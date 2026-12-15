@@ -71,7 +71,7 @@ dialog#login::backdrop{background:rgba(0,0,0,.7)}
 #login label{display:flex;flex-direction:column;gap:4px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
 #login input{height:44px;padding:0 10px;border:1.5px solid var(--line2);background:var(--deep);font-size:16px;color:var(--ink)}
 #lMsg{min-height:1em;font-size:12px;color:var(--acc);margin:0}
-#login .row2{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.row2{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .kbar b{color:var(--ink);font-size:13px}
 .kbar .hot b{color:var(--acc)}
 .kbar .chk{margin-left:auto}
@@ -183,7 +183,7 @@ dialog#login::backdrop{background:rgba(0,0,0,.7)}
       <select id="eort" aria-label="Ort"><option value="def">Berlin + Top-Line-ups woanders</option><option value="ber">Nur Berlin</option><option value="out">Nur außerhalb Berlins</option><option value="all">Alles</option></select>
       <select id="etop" aria-label="Top-Line-up"><option value="1">Top = ab 1 meiner DJs</option><option value="2" selected>Top = ab 2 meiner DJs</option><option value="3">Top = ab 3 meiner DJs</option><option value="4">Top = ab 4 meiner DJs</option></select>
       <select id="ezeit" aria-label="Zeitraum"><option value="7">Nächste 7 Tage</option><option value="30">Nächste 30 Tage</option><option value="90" selected>Nächste 3 Monate</option><option value="9999">Alle kommenden</option></select>
-      <select id="eland" aria-label="Land"><option value="">Alle Länder</option></select>
+      <select id="eland" aria-label="Land"><option value="">Alle Länder</option><option value="DE">Deutschland</option><option value="NL">Niederlande</option><option value="BE">Belgien</option><option value="IT">Italien</option><option value="ES">Spanien</option><option value="FR">Frankreich</option><option value="UK">Großbritannien</option><option value="CH">Schweiz</option><option value="AT">Österreich</option><option value="DK">Dänemark</option><option value="CZ">Tschechien</option><option value="PL">Polen</option><option value="PT">Portugal</option><option value="X">Andere Länder</option></select>
       <select id="elab" aria-label="Label"><option value="">Alle Labels/Reihen</option></select>
       <input id="emax" type="number" min="0" step="5" placeholder="max. €" aria-label="Maximaler Preis in Euro">
       <label><input type="checkbox" id="etix"> nur mit Ticketlink</label>
@@ -198,14 +198,15 @@ dialog#login::backdrop{background:rgba(0,0,0,.7)}
   <div class="wrap">
     <div class="fbar">
       <input id="fq" type="search" placeholder="Suche: Festival, Ort oder DJ" aria-label="Suche">
+      <select id="frel" aria-label="Auswahl"><option value="mine">Mit meinen DJs + vorgemerkte</option><option value="all">Alle Festivals</option></select>
       <select id="ftyp" aria-label="Typ"><option value="">Camping &amp; Stadt</option><option>Camping</option><option>Stadt</option></select>
-      <select id="fland" aria-label="Land"><option value="">Alle Länder</option><option value="DE">Deutschland</option><option value="X">Ausland</option></select>
+      <select id="fland" aria-label="Land"><option value="">Alle Länder</option><option value="DE">Deutschland</option><option value="NL">Niederlande</option><option value="BE">Belgien</option><option value="IT">Italien</option><option value="ES">Spanien</option><option value="FR">Frankreich</option><option value="UK">Großbritannien</option><option value="CH">Schweiz</option><option value="AT">Österreich</option><option value="DK">Dänemark</option><option value="CZ">Tschechien</option><option value="PL">Polen</option><option value="PT">Portugal</option><option value="X">Andere Länder</option></select>
       <select id="fdur" aria-label="Dauer"><option value="">Jede Dauer</option><option value="2">Ab 2 Tagen</option><option value="1">Nur 1 Tag</option></select>
       <select id="ffit" aria-label="Passung"><option value="0">Jede Passung</option><option value="2">Ab ●●</option><option value="3">Nur ●●●</option></select>
       <input id="fmax" type="number" min="0" step="10" placeholder="max. €" aria-label="Maximaler Ticketpreis in Euro">
       <span class="n" id="fn"></span>
     </div>
-    <p class="hint">Passung: ●●● sehr nah an deinem Sound · ●● große Festivals mit passenden Floors · ● techno-nah, eher breiter. Gestreift = Termin noch offen.</p>
+    <p class="hint">Standard: Festivals, auf denen mindestens einer deiner DJs spielt oder gespielt hat, plus alles, was du vorgemerkt hast. Passung: ●●● sehr nah an deinem Sound · ●● große Festivals mit passenden Floors · ● techno-nah, eher breiter. Gestreift = Termin noch offen.</p>
     <div id="flist"></div><p class="state" id="fS">Lade …</p>
   </div>
 </section>
@@ -249,19 +250,44 @@ dialog#login::backdrop{background:rgba(0,0,0,.7)}
 .dj b{font-weight:700;text-transform:uppercase;font-size:13px}.dj small{color:var(--mute);display:block;font-size:11px}
 .dj.has{border-left:4px solid var(--acc)}
 .dj button{min-width:44px;min-height:44px;border:0;background:transparent;cursor:pointer;font-size:20px;color:var(--mute)}
-.dj button:hover{color:var(--acc)}
+.dj .djrm:hover{color:var(--acc)}
+.djopen{flex:1;text-align:left;background:none;border:0;padding:6px 0;cursor:pointer;color:inherit;font:inherit;min-height:44px}
+.djopen:hover b{color:var(--acc)}
+button.chip{background:none;color:inherit;font-family:inherit;cursor:pointer}button.chip.mine{background:var(--acc);color:#111}button.chip:hover{border-color:var(--ink)}
+dialog#djd{background:#1b1b1a;color:var(--ink);border:2px solid var(--line2);padding:0;width:min(560px,94vw);max-height:86vh}
+dialog#djd::backdrop{background:rgba(0,0,0,.7)}
+#djd .lh{height:12px;background:repeating-linear-gradient(135deg,var(--acc) 0 12px,#111 12px 24px)}
+.djdin{padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px}
+#djd h2{font-size:34px}
+.dlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.dlist li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px dashed var(--line2)}
+.dlist .dd{font-weight:700;font-size:12px;text-transform:uppercase}
+.dlist .dt b{font-size:13px;text-transform:uppercase}.dlist .dt a{text-decoration:none}.dlist .dt a:hover{text-decoration:underline}
+.dlist small{display:block;color:var(--mute);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+details.grp{margin-top:6px}
+details.grp>summary.mh{font-family:"Big Shoulders Stencil Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(26px,3vw,34px);line-height:1.1}
+.mine-tag{font-size:11px;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:.06em}
+@media(max-width:600px){.acct{flex-basis:100%;justify-content:space-between}}details.grp>summary{cursor:pointer;list-style:none}details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::after{content:"▾";margin-left:auto;font-size:22px;color:var(--mute);transition:transform .2s}
+details.grp:not([open])>summary::after{transform:rotate(-90deg)}
+.cnt2{font-family:"Space Mono",monospace;font-size:14px;color:var(--acc);font-weight:700}
+.more2{margin-top:12px}
 </style>
 <section class="band view" id="v-djs" aria-label="Meine DJs">
   <div class="wrap">
-    <h2 class="sh" style="margin-bottom:8px">DJs</h2>
-    <p class="hint" id="djHelp">Die Basis-Liste gilt für alle. Eigene DJs kommen dazu.</p>
-    <form class="djadd" id="djf"><input id="dji" placeholder="DJ hinzufügen, z. B. Novah" aria-label="DJ-Name" autocomplete="off"><select id="djTarget" aria-label="Liste" hidden style="height:44px;border:1.5px solid var(--line2);background:var(--deep);padding:0 8px"><option value="own">zu meinen DJs</option><option value="base">zur Basis-Liste</option></select><button class="btn pri" type="submit">Hinzufügen</button></form>
-    <h2 class="mh" id="djOwnH" hidden>Meine DJs</h2>
-    <div class="djs" id="djlistOwn" hidden style="margin:10px 0 6px"></div>
-    <h2 class="mh" id="djBaseH">Basis-Liste</h2>
+    <h2 class="sh" style="margin-bottom:8px">Meine DJs</h2>
+    <p class="hint" id="djHelp"></p>
+    <form class="djadd" id="djf"><input id="dji" list="djsug" placeholder="DJ suchen oder hinzufügen" aria-label="DJ suchen oder hinzufügen" autocomplete="off"><datalist id="djsug"></datalist><button class="btn pri" type="submit">Hinzufügen</button></form>
+    <h2 class="mh" id="djH">Meine DJs</h2>
     <div class="djs" id="djlist" style="margin-top:10px"></div><p class="state" id="djS">Lade …</p>
   </div>
 </section>
+<dialog id="djd" aria-labelledby="djdT"><div class="lh"></div><div class="djdin">
+  <div class="row2"><h2 id="djdT">DJ</h2><button type="button" class="lnk" id="djdX" aria-label="Schließen">✕</button></div>
+  <p class="hint" style="margin:0">Nächste bekannte Termine</p>
+  <div id="djdBody"></div>
+  <div class="row2"><button type="button" class="btn pri" id="djdAdd" hidden>+ Zu meinen DJs</button><span class="mine-tag" id="djdMine" hidden>✓ In deiner Liste</span></div>
+</div></dialog>
 </main>
 <dialog id="login" aria-labelledby="lT"><div class="lh"></div><form id="lForm">
   <div class="row2"><h2 id="lT">Zur Schicht</h2><button type="button" class="lnk" id="lClose" aria-label="Schließen">✕</button></div>
@@ -292,6 +318,8 @@ const today=()=>{const t=new Date();t.setHours(0,0,0,0);return t};
 const dLabel=s=>{const d=parse(s);return d.toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit"})};
 const fmtTs=t=>t?new Date(t).toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit",year:"numeric"}):"";
 const ST=[["int","Vormerken"],["tix","Ticket"],["war","Gestempelt"]];
+const TOPL=["DE","NL","BE","IT","ES","FR","UK","CH","AT","DK","CZ","PL","PT"];
+const landOk=(c,l)=>!l||(l==="X"?!TOPL.includes(c):c===l);
 const K={lineup:"Line-up",festival:"Neues Festival",ticket:"Tickets",event:"Neues Event",date:"Termin"};
 
 let FEST=[],EVENTS=[],NEWS=[],DJS_BASE=[],DJS_OWN=[],CREW={},MARKS={},META=null,LAST=0,SHOWN=12,calM=null,selDay=null,VIEW="neu";
@@ -432,11 +460,11 @@ function relevant(ev,o){const ber=norm(ev.city)==="berlin";const n=mineIn(ev.djs
 function evOpts(){return{q:norm($("eq").value),ort:$("eort").value,top:+$("etop").value,zeit:+$("ezeit").value,land:$("eland").value,lab:$("elab").value,max:$("emax").value===""?null:+$("emax").value,tix:$("etix").checked}}
 function filterEvents(o,ignoreTime){const t0=today(),t1=new Date(t0);t1.setDate(t1.getDate()+o.zeit);
   return EVENTS.filter(ev=>{const d=parse(ev.date);if(d<t0)return false;if(!ignoreTime&&d>t1)return false;
-    if(!relevant(ev,o))return false;if(o.land&&ev.country!==o.land)return false;if(o.lab&&!(ev.labels||[]).includes(o.lab))return false;
+    if(!relevant(ev,o))return false;if(!landOk(ev.country,o.land))return false;if(o.lab&&!(ev.labels||[]).includes(o.lab))return false;
     if(o.max!=null&&ev.priceMin!=null&&ev.priceMin>o.max)return false;if(o.tix&&!safe(ev.ticketUrl))return false;
     if(o.q&&!norm([ev.title,ev.venue,ev.city,ev.country,(ev.djs||[]).join(" "),(ev.labels||[]).join(" ")].join(" ")).includes(o.q))return false;return true})
    .sort((a,b)=>String(a.date).localeCompare(String(b.date))||mineIn(b.djs).length-mineIn(a.djs).length)}
-const chipsOf=(djs,labels)=>byMine(djs).map(d=>`<span class="chip${isMine(d)?" mine":""}">${esc(d)}</span>`).join("")+(labels||[]).map(l=>`<span class="chip lab">${esc(l)}</span>`).join("");
+const chipsOf=(djs,labels)=>byMine(djs).map(d=>`<button type="button" class="chip${isMine(d)?" mine":""}" data-dj="${esc(d)}">${esc(d)}</button>`).join("")+(labels||[]).map(l=>`<span class="chip lab">${esc(l)}</span>`).join("");
 function evRow(ev){const mine=mineIn(ev.djs);const tix=safe(ev.ticketUrl),src=safe(ev.url);const isNew=(ev.addedAt||0)>LAST;const d=parse(ev.date);
   return `<article class="row"><div class="dblk"><b>${pad(d.getDate())}</b><span>${MS[d.getMonth()]}</span><small>${esc(d.toLocaleDateString("de-DE",{weekday:"short"}).replace(".",""))}${ev.time?"<br>"+esc(ev.time):""}</small></div>
   <div class="body"><h3 class="nm">${src?`<a href="${esc(src)}" target="_blank" rel="noopener">${esc(ev.title)}</a>`:esc(ev.title)}${isNew?'<span class="rnew">● NEU</span>':""}</h3>
@@ -453,6 +481,8 @@ function fillSelect(sel,vals,first){const v=sel.value;sel.innerHTML=`<option val
 const fEnd=f=>{const d=parse(f.start);d.setDate(d.getDate()+Math.max(1,f.days||1)-1);return d};
 const isOver=f=>!f.tba&&!!f.start&&fEnd(f)<today();
 const fView=f=>isOver(f)?{...f,tba:true,expected:f.expected||"nächste Ausgabe offen",price:null,saleNote:null,ticketUrl:null}:f;
+function festMine(f){const parts=String(f.lineup||"").split(/,|·|\(|\)|:|\+| b2b | f2f | × | x /i).map(p=>p.replace(/^\s*(2026|2027|2028|2029|2030|Vorjahr|bestätigt|dabei|bisher|noch keins)\b.*?$/i,"").trim()).filter(p=>p.length>1);return [...new Set(parts.filter(isMine))]}
+const fRel=f=>$("frel").value==="all"||festMine(f).length>0||!!MARKS["festival_"+f.id];
 function fOpts(){return{q:norm($("fq").value),typ:$("ftyp").value,land:$("fland").value,dur:$("fdur").value,fit:+$("ffit").value,max:$("fmax").value===""?null:+$("fmax").value}}
 function fRow(f){const isNew=(f.changedAt||0)>LAST;const tix=safe(f.ticketUrl),src=safe(f.url);
   const sub=f.tba?"":(f.days===1?"1 Tag":(f.days||"?")+" Tage");const d=f.tba||!f.start?null:parse(f.start);
@@ -464,11 +494,11 @@ function fRow(f){const isNew=(f.changedAt||0)>LAST;const tix=safe(f.ticketUrl),s
   ${f.lineup?`<p class="lu"><b>Line-up:</b> ${lu}</p>`:""}${f.note?`<p class="note">${esc(f.note)}</p>`:""}</div>
   <div class="side"><span class="fitd" aria-label="Passung ${f.fit} von 3">${"●".repeat(f.fit||1)}<i>${"●".repeat(3-(f.fit||1))}</i></span><span class="tag">${esc(f.typ||"")}</span><span class="price">${esc(f.price||"Preis offen")}</span>${f.saleNote?`<span class="sale">${esc(f.saleNote)}</span>`:""}${tix?`<a class="tix" href="${esc(tix)}" target="_blank" rel="noopener">TICKETS →</a>`:""}${crewLine("festival",f.id)}${markBtns("festival",f.id)}</div></article>`}
 function drawFest(){if(!FEST.length){$("flist").innerHTML="";$("fS").hidden=false;$("fS").textContent=LOADED?"Noch keine Festivals.":"Lade Festivals …";return}
-  const o=fOpts();const r=FEST.map(fView).filter(f=>(!o.typ||f.typ===o.typ)&&(!o.land||(o.land==="DE"?f.country==="DE":f.country!=="DE"))&&(!o.dur||(o.dur==="1"?f.days===1:f.days>=2))&&(f.fit||1)>=o.fit&&(o.max==null||f.priceMin==null||f.priceMin<=o.max)&&(!o.q||norm([f.name,f.loc,f.country,f.sound,f.lineup,f.note].join(" ")).includes(o.q)))
+  const o=fOpts();const r=FEST.map(fView).filter(f=>fRel(f)&&(!o.typ||f.typ===o.typ)&&landOk(f.country,o.land)&&(!o.dur||(o.dur==="1"?f.days===1:f.days>=2))&&(f.fit||1)>=o.fit&&(o.max==null||f.priceMin==null||f.priceMin<=o.max)&&(!o.q||norm([f.name,f.loc,f.country,f.sound,f.lineup,f.note].join(" ")).includes(o.q)))
    .sort((a,b)=>(a.tba?1:0)-(b.tba?1:0)||String(a.start).localeCompare(String(b.start))||(b.fit||0)-(a.fit||0));
   $("fn").textContent=r.length+" von "+FEST.length;$("fS").hidden=!!r.length;$("fS").textContent="Nichts gefunden.";
   let h="",cur="";for(const f of r){const k=f.tba?"tba":String(f.start).slice(0,7);if(k!==cur){h+=`<h2 class="mh">${f.tba?"Termin noch offen":M[parse(f.start).getMonth()]+" "+parse(f.start).getFullYear()}</h2>`;cur=k}h+=fRow(f)}$("flist").innerHTML=h}
-["fq","ftyp","fland","fdur","ffit","fmax"].forEach(i=>$(i).addEventListener("input",drawFest));
+["fq","frel","ftyp","fland","fdur","ffit","fmax"].forEach(i=>$(i).addEventListener("input",()=>{drawFest();drawCal()}));
 
 /* --- Feed --- */
 function feedItems(){return [...NEWS.map(n=>({...n})),...EVENTS.filter(e=>e.addedAt&&parse(e.date)>=today()&&mineIn(e.djs).length).map(e=>({at:e.addedAt,festival:e.title,event:dLabel(e.date)+" · "+(e.venue?e.venue+", ":"")+e.city,djs:e.djs,url:e.ticketUrl||e.url,kind:"event",note:e.price?("Eintritt: "+e.price):"",_ev:e}))].sort((a,b)=>(b.at||0)-(a.at||0))}
@@ -484,7 +514,7 @@ $("seen").addEventListener("click",()=>{LAST=Date.now();try{localStorage.setItem
 /* --- Kalender --- */
 function calItems(){const o=evOpts();const only=$("cOnly").checked;const map={};const add=(k,it)=>{(map[k]=map[k]||[]).push(it)};
   for(const ev of filterEvents({...o},true)){const m=!!MARKS["event_"+ev.id];if(only&&!m)continue;add(String(ev.date).slice(0,10),{t:ev.title,c:m?"mk":"",ev})}
-  for(const f of FEST){if(f.tba||!f.start)continue;const m=!!MARKS["festival_"+f.id];if(only&&!m)continue;const d=parse(f.start);for(let i=0;i<Math.max(1,f.days||1);i++){const x=new Date(d);x.setDate(d.getDate()+i);add(iso(x),{t:f.name,c:m?"mk":"fe",f})}}
+  for(const f of FEST){if(f.tba||!f.start||!fRel(f))continue;const m=!!MARKS["festival_"+f.id];if(only&&!m)continue;const d=parse(f.start);for(let i=0;i<Math.max(1,f.days||1);i++){const x=new Date(d);x.setDate(d.getDate()+i);add(iso(x),{t:f.name,c:m?"mk":"fe",f})}}
   return map}
 function drawCal(){if(!calM){const t=today();calM=new Date(t.getFullYear(),t.getMonth(),1)}
   $("cT").textContent=M[calM.getMonth()]+" "+calM.getFullYear();const map=calItems();
@@ -500,32 +530,58 @@ $("cNext").addEventListener("click",()=>{calM=new Date(calM.getFullYear(),calM.g
 $("cOnly").addEventListener("input",drawCal);
 
 /* --- Merkliste --- */
+let MKOPEN={tix:true,int:true,war:false},MKMORE={};try{Object.assign(MKOPEN,JSON.parse(localStorage.getItem("sp_mkopen")||"{}"))}catch(e){}
 function drawMarks(){const groups={int:[],tix:[],war:[]};for(const [k,st] of Object.entries(MARKS)){const i=k.indexOf("_"),kind=k.slice(0,i),ref=k.slice(i+1);const it=kind==="event"?EVENTS.find(e=>e.id===ref):FEST.find(f=>f.id===ref);if(it&&groups[st])groups[st].push({kind,it})}
   const L={tix:"Eingetragen · Ticket",int:"Vorgemerkt",war:"Abgestempelt"};
   const total=Object.values(groups).reduce((a,b)=>a+b.length,0);
-  $("mlist").innerHTML=!USER?'<p class="state">Melde dich an, um deine Schichten zu sehen. <button type="button" class="lnk" id="loginBtn">Anmelden</button></p>':total?["tix","int","war"].filter(s=>groups[s].length).map(s=>`<h2 class="mh">${L[s]} (${groups[s].length})</h2>`+groups[s].sort((a,b)=>String(a.it.date||a.it.start).localeCompare(String(b.it.date||b.it.start))).map(({kind,it})=>kind==="event"?evRow(it):fRow(it)).join("")).join(""):'<p class="state">Noch keine Schicht eingetragen. Tippe bei einem Event oder Festival auf „Vormerken“, „Ticket“ oder „Gestempelt“.</p>'}
+  if(!USER){$("mlist").innerHTML='<p class="state">Melde dich an, um deine Schichten zu sehen. <button type="button" class="lnk" id="loginBtn">Anmelden</button></p>';return}
+  if(!total){$("mlist").innerHTML='<p class="state">Noch keine Schicht eingetragen. Tippe bei einem Event oder Festival auf „Vormerken“, „Ticket“ oder „Gestempelt“.</p>';return}
+  $("mlist").innerHTML=["tix","int","war"].map(s=>{const g=groups[s].sort((a,b)=>s==="war"?String(b.it.date||b.it.start).localeCompare(String(a.it.date||a.it.start)):String(a.it.date||a.it.start).localeCompare(String(b.it.date||b.it.start)));const n=MKMORE[s]?g.length:5;
+    return `<details class="grp" data-g="${s}"${MKOPEN[s]?" open":""}><summary class="mh">${L[s]} <span class="cnt2">${g.length}</span></summary>${g.length?g.slice(0,n).map(({kind,it})=>kind==="event"?evRow(it):fRow(it)).join(""):'<p class="state">Nichts hier.</p>'}${g.length>5?`<button type="button" class="btn more2" data-mkmore="${s}">${MKMORE[s]?"Weniger anzeigen":"Mehr anzeigen ("+(g.length-5)+")"}</button>`:""}</details>`}).join("")}
+$("mlist").addEventListener("toggle",e=>{const d=e.target.closest("details[data-g]");if(!d)return;MKOPEN[d.dataset.g]=d.open;try{localStorage.setItem("sp_mkopen",JSON.stringify(MKOPEN))}catch(x){}},true);
+$("mlist").addEventListener("click",e=>{const b=e.target.closest("[data-mkmore]");if(!b)return;const g=b.dataset.mkmore;MKMORE[g]=!MKMORE[g];drawMarks()});
 
-/* --- DJs: Basis-Liste + eigene --- */
-function gigs(d){const t0=today();const ns=[d.name,...(d.aliases||[]),...(ALIASES[norm(d.name)]||[])].map(norm);return EVENTS.filter(e=>parse(e.date)>=t0&&(e.djs||[]).some(x=>{const a=norm(x);return ns.some(b=>a===b||(b.length>4&&a.includes(b)))})).length}
-function djCard(d,canRm){const n=gigs(d);return `<div class="dj${n?" has":""}"><div><b>${esc(d.name)}</b><small>${n?n+" kommende Gigs":"keine Gigs gefunden"}</small></div>${canRm?`<button type="button" data-rm="${d.id}" aria-label="${esc(d.name)} entfernen">×</button>`:""}</div>`}
-function drawDjs(){const srt=a=>[...a].sort((x,y)=>x.name.localeCompare(y.name,"de"));
-  $("djS").hidden=true;$("djTarget").hidden=!ADMIN;
-  $("djHelp").textContent=USER?(ADMIN?"Du bist Admin: Die Basis-Liste gilt für die ganze Crew. Eigene DJs zählen nur für dich.":"Die Basis-Liste kommt von Pauly und gilt für alle. Deine eigenen DJs kommen dazu und zählen nur für dich – die tägliche Kontrolle sucht ab dem nächsten Morgen auch nach ihnen."):"Melde dich an, um eigene DJs hinzuzufügen.";
-  $("djOwnH").hidden=!USER;$("djlistOwn").hidden=!USER;
-  $("djlistOwn").innerHTML=DJS_OWN.length?srt(DJS_OWN).map(d=>djCard(d,true)).join(""):'<p class="state">Noch keine eigenen DJs.</p>';
-  $("djBaseH").textContent="Basis-Liste ("+DJS_BASE.length+")";
-  $("djlist").innerHTML=srt(DJS_BASE).map(d=>djCard(d,ADMIN)).join("")}
-$("djf").addEventListener("submit",async e=>{e.preventDefault();if(!USER){openLogin("Melde dich an, um DJs hinzuzufügen.");return}const n=$("dji").value.trim();if(!n)return;
-  const base=ADMIN&&$("djTarget").value==="base";const r=await SB.from("djs").insert({name:n,owner:base?null:USER.id});
-  if(r.error){toast(/duplicate|unique/i.test(r.error.message)?"Steht schon auf der Liste.":"Speichern fehlgeschlagen.");return}$("dji").value="";toast(n+" hinzugefügt");await loadUserData();drawAll()});
-document.addEventListener("click",async e=>{const b=e.target.closest("[data-rm]");if(!b||!USER)return;const d=[...DJS_OWN,...DJS_BASE].find(x=>String(x.id)===b.dataset.rm);if(!d)return;if(!confirm(d.name+" entfernen?"))return;b.disabled=true;
-  const r=await SB.from("djs").delete().eq("id",d.id);if(r.error){b.disabled=false;toast("Löschen fehlgeschlagen.");return}await loadUserData();drawAll()});
+/* --- DJs: eine Liste pro Nutzer --- */
+function djNames(d){return [d.name,...(d.aliases||[]),...(ALIASES[norm(d.name)]||[])].map(norm).filter(Boolean)}
+const nameHit=(x,ns)=>{const a=norm(x);return ns.some(b=>a===b||(b.length>4&&a.includes(b))||(a.length>4&&b.includes(a)))};
+function djDates(d){const ns=djNames(d),t0=today(),out=[];
+  for(const e of EVENTS)if(parse(e.date)>=t0&&(e.djs||[]).some(x=>nameHit(x,ns)))out.push({date:e.date,title:e.title,where:[e.venue,e.city,e.country].filter(Boolean).join(" · "),link:safe(e.ticketUrl)||safe(e.url),kind:"Event"});
+  for(const f0 of FEST){const f=fView(f0);const parts=String(f.lineup||"").split(/,|·|\(|\)|:|\+/);if(!parts.some(p=>nameHit(p.replace(/\b(b2b|f2f)\b.*$/i,"").trim(),ns)))continue;if(!f.tba&&f.start&&fEnd(f)<t0)continue;
+    const prev=/^\s*(Vorjahr|20\d\d\s*(:|dabei))/i.test(String(f.lineup).split("·").find(p=>ns.some(n=>norm(p).includes(n)))||"")&&!/bestätigt|bisher/i.test(String(f.lineup).split("·").find(p=>ns.some(n=>norm(p).includes(n)))||"");
+    out.push({date:f.tba?"9999":f.start,title:f.name,where:[f.loc,f.country].filter(Boolean).join(" · ")+(prev?" · im Vorjahr dabei":""),link:safe(f.ticketUrl)||safe(f.url),kind:"Festival",tba:f.tba,exp:f.expected})}
+  return out.sort((a,b)=>a.date.localeCompare(b.date))}
+function djCard(d,canRm){const n=djDates(d).length;return `<div class="dj${n?" has":""}"><button type="button" class="djopen" data-dj="${esc(d.name)}"><b>${esc(d.name)}</b><small>${n?n+" kommende Termine":"keine Termine gefunden"}</small></button>${canRm?`<button type="button" class="djrm" data-rm="${d.id}" aria-label="${esc(d.name)} entfernen">×</button>`:""}</div>`}
+function drawDjs(){const q=norm($("dji").value);const list=[...DJS_BASE,...DJS_OWN].sort((x,y)=>x.name.localeCompare(y.name,"de"));const shown=q?list.filter(d=>djNames(d).some(n=>n.includes(q))):list;
+  $("djS").hidden=true;
+  $("djHelp").textContent=USER?"Nach diesen DJs sucht die tägliche Kontrolle für dich. Neue DJs wirken sofort auf Events und Festivals, die schon bekannt sind – nach weiteren Terminen sucht die Kontrolle ab dem nächsten Morgen.":"Das ist Paulys Auswahl. Melde dich an, um deine eigene Liste zu bearbeiten.";
+  $("djH").textContent="Meine DJs ("+list.length+")"+(q?" · "+shown.length+" Treffer":"");
+  $("djlist").innerHTML=shown.length?shown.map(d=>djCard(d,!!USER)).join(""):`<p class="state">${q?"Kein DJ in deiner Liste passt.":"Noch keine DJs."}${q&&USER?` <button type="submit" form="djf" class="lnk">„${esc($("dji").value.trim())}“ hinzufügen</button>`:""}</p>`;
+  const known=new Set();for(const e of EVENTS)for(const x of (e.djs||[]))known.add(x);for(const c of CREWDJS)known.add(c.name);
+  $("djsug").innerHTML=[...known].filter(x=>!isMine(x)).sort((a,b)=>a.localeCompare(b,"de")).slice(0,800).map(x=>`<option value="${esc(x)}">`).join("")}
+$("dji").addEventListener("input",drawDjs);
+async function addDj(n){if(!USER){openLogin("Melde dich an, um DJs hinzuzufügen.");return false}n=String(n||"").trim();if(!n)return false;
+  if([...DJS_BASE,...DJS_OWN].some(d=>norm(d.name)===norm(n))){toast(n+" steht schon in deiner Liste.");return false}
+  const r=await SB.from("djs").insert({name:n,owner:USER.id});if(r.error){toast(/duplicate|unique/i.test(r.error.message)?"Steht schon auf der Liste.":"Speichern fehlgeschlagen.");return false}
+  toast(n+" hinzugefügt");await loadUserData();drawAll();return true}
+$("djf").addEventListener("submit",async e=>{e.preventDefault();if(await addDj($("dji").value)){$("dji").value="";drawDjs()}});
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-rm]");if(!b||!USER)return;const d=[...DJS_OWN,...DJS_BASE].find(x=>String(x.id)===b.dataset.rm);if(!d)return;if(!confirm(d.name+" aus deiner Liste entfernen?"))return;b.disabled=true;
+  const r=await SB.from("djs").delete().eq("id",d.id);if(r.error){b.disabled=false;toast("Löschen fehlgeschlagen.");return}toast(d.name+" entfernt");await loadUserData();drawAll()});
+/* DJ-Fenster */
+let DJV={name:"",all:false};
+function drawDjDlg(){const nm=DJV.name;const d=[...DJS_BASE,...DJS_OWN].find(x=>norm(x.name)===norm(nm))||{name:nm,aliases:ALIASES[norm(nm)]||[]};const mine=isMine(nm);
+  const dates=djDates(d);const n=DJV.all?dates.length:5;
+  $("djdT").textContent=d.name;
+  $("djdBody").innerHTML=(dates.length?`<ul class="dlist">${dates.slice(0,n).map(x=>{const dt=x.tba?(x.exp||"Termin offen"):parse(x.date).toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit",year:"2-digit"});return `<li><span class="dd">${esc(dt)}</span><span class="dt"><b>${x.link?`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}</b><small>${esc(x.kind)} · ${esc(x.where)}</small></span></li>`}).join("")}</ul>`:'<p class="state">Keine kommenden Termine bekannt. Die tägliche Kontrolle sucht weiter.</p>')
+    +(dates.length>5?`<button type="button" class="btn" id="djdMore">${DJV.all?"Weniger anzeigen":"Mehr anzeigen ("+(dates.length-5)+")"}</button>`:"");
+  $("djdAdd").hidden=mine||!USER;$("djdAdd").textContent="+ Zu meinen DJs";$("djdMine").hidden=!mine}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-dj]");if(!b)return;DJV={name:b.dataset.dj,all:false};drawDjDlg();$("djd").showModal()});
+$("djd").addEventListener("click",async e=>{if(e.target.id==="djdMore"){DJV.all=!DJV.all;drawDjDlg()}if(e.target.id==="djdX"||e.target===$("djd"))$("djd").close();if(e.target.id==="djdAdd"){if(await addDj(DJV.name))drawDjDlg()}});
 
 /* --- Kennzahlen --- */
 function drawK(unseen){const t0=today(),t1=new Date(t0);t1.setDate(t1.getDate()+30);const ev30=EVENTS.filter(e=>{const d=parse(e.date);return d>=t0&&d<=t1&&relevant(e,{ort:"def",top:+$("etop").value})}).length;
   $("kpis").innerHTML=`<span class="${unseen?"hot":""}"><b>${unseen||0}</b> neu</span><span><b>${ev30}</b> Events / 30 Tage</span><span><b>${FEST.length}</b> Festivals</span><span><b>${Object.keys(MARKS).length}</b> Schichten</span><span><b>${DJS_BASE.length+DJS_OWN.length}</b> DJs</span>`+(META?`<span class="chk">Check ${esc(fmtTs(META.lastCheck))}${META.nextCheck?" · nächster "+esc(META.nextCheck):""}</span>`:"")}
 
-function drawAll(){const lands=[...new Set(EVENTS.map(e=>e.country).filter(Boolean))].sort();fillSelect($("eland"),lands,"Alle Länder");
+function drawAll(){
   const labs=[...new Set(EVENTS.flatMap(e=>e.labels||[]))].sort();fillSelect($("elab"),labs,"Alle Labels/Reihen");
   const u=drawFeed();drawEvents();drawFest();drawCal();drawMarks();drawDjs();drawK(u);drawHero()}
 route();
@@ -534,20 +590,20 @@ route();
 const SUPA_URL="https://iqswuiiootethdcsmskn.supabase.co",SUPA_KEY="sb_publishable_O7Op6l26YEIB1dNyK9I22Q_4N9bxzCo";
 let SB=null,USER=null,ADMIN=false,PROFILE=null;
 function toast(t){const el=$("toast");el.textContent=t;el.hidden=false;clearTimeout(el._t);el._t=setTimeout(()=>el.hidden=true,3200)}
-let ALIASES={};
+let ALIASES={},CREWDJS=[];
 function setMy(){MY=[...DJS_BASE,...DJS_OWN].flatMap(d=>[d.name,...(d.aliases||[]),...(ALIASES[norm(d.name)]||[])]).map(norm).filter(Boolean)}
 async function getJSON(f){try{const r=await fetch("data/"+f+"?t="+Math.floor(Date.now()/6e5),{cache:"no-cache"});if(!r.ok)throw 0;const j=await r.json();try{localStorage.setItem("sp_"+f,JSON.stringify(j))}catch(e){}return j}catch(e){try{return JSON.parse(localStorage.getItem("sp_"+f))}catch(x){return null}}}
-async function loadPublic(){const [ev,fe,nw,mt,al]=await Promise.all(["events.json","festivals.json","news.json","meta.json","aliases.json"].map(getJSON));
+async function loadPublic(){const [ev,fe,nw,mt,al,cd]=await Promise.all(["events.json","festivals.json","news.json","meta.json","aliases.json","crew-djs.json"].map(getJSON));CREWDJS=Array.isArray(cd)?cd:[];
   ALIASES={};if(al&&typeof al==="object")for(const [k,v] of Object.entries(al))ALIASES[norm(k)]=Array.isArray(v)?v:[];setMy();
   EVENTS=Array.isArray(ev)?ev:[];FEST=Array.isArray(fe)?fe:[];NEWS=Array.isArray(nw)?nw.sort((a,b)=>(b.at||0)-(a.at||0)):[];META=mt||null;LOADED=true}
 async function loadUserData(){if(!SB)return;
-  const dj=await SB.from("djs").select("id,owner,name,aliases");if(!dj.error){DJS_BASE=dj.data.filter(d=>!d.owner);DJS_OWN=USER?dj.data.filter(d=>d.owner===USER.id):[]}
+  const dj=await SB.from("djs").select("id,owner,name,aliases");if(!dj.error){DJS_BASE=[];DJS_OWN=dj.data}
   MARKS={};CREW={};
   if(USER){const [mk,pr]=await Promise.all([SB.from("marks").select("user_id,kind,ref,status"),SB.from("profiles").select("id,name,is_admin")]);
     const names={};for(const p of (pr.data||[]))names[p.id]=p.name;PROFILE=(pr.data||[]).find(p=>p.id===USER.id)||null;ADMIN=!!PROFILE?.is_admin;
     for(const m of (mk.data||[])){const k=m.kind+"_"+m.ref;if(m.user_id===USER.id)MARKS[k]=m.status;else (CREW[k]=CREW[k]||[]).push({name:names[m.user_id]||"?",status:m.status})}}
   else{ADMIN=false;PROFILE=null}
-  try{localStorage.setItem("sp_djs",JSON.stringify(DJS_BASE))}catch(e){}
+  try{if(!USER)localStorage.setItem("sp_djs",JSON.stringify(DJS_OWN))}catch(e){}
   setMy();drawAcct()}
 function drawAcct(){$("acct").innerHTML=USER?`<span>${esc(PROFILE?.name||USER.email)}${ADMIN?" · Admin":""}</span> <button type="button" class="lnk" id="logout">Abmelden</button>`:`<button type="button" class="lnk" id="loginBtn">Anmelden</button>`}
 document.addEventListener("click",async e=>{if(e.target.id==="loginBtn")openLogin();if(e.target.id==="logout"){await SB.auth.signOut();USER=null;await loadUserData();drawAll()}});
@@ -566,7 +622,7 @@ $("lForm").addEventListener("submit",async e=>{e.preventDefault();if(!SB){$("lMs
 
 let LOADED=false;
 const tmo=setTimeout(()=>{if(!LOADED)for(const s of ["feedS","eS","fS"]){$(s).hidden=false;$(s).textContent="Daten konnten gerade nicht geladen werden."}},10000);
-(async()=>{try{DJS_BASE=JSON.parse(localStorage.getItem("sp_djs"))||[]}catch(e){}setMy();
+(async()=>{try{DJS_OWN=JSON.parse(localStorage.getItem("sp_djs"))||[]}catch(e){}setMy();
   await loadPublic();clearTimeout(tmo);drawAll();
   try{const {createClient}=await import("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm");
     SB=createClient(SUPA_URL,SUPA_KEY,{auth:{persistSession:true,autoRefreshToken:true}});

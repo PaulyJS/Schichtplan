@@ -17,8 +17,8 @@ Die App funktioniert ohne Claude: Fällt die tägliche Kontrolle aus, bleiben al
 
 ## Einrichtung
 
-1. `supabase.sql` einmal im Supabase SQL Editor ausführen.
+1. `supabase.sql`, danach `supabase-fix-1.sql` und `supabase-update-2.sql` nacheinander im Supabase SQL Editor ausführen.
 2. Supabase → Authentication → Sign In / Providers → Email: „Confirm email“ ausschalten.
 3. Supabase → Authentication → URL Configuration: Site URL `https://paulyjs.github.io/Schichtplan/`.
 4. GitHub → Settings → Pages: „Deploy from a branch“, Branch `main`, Ordner `/ (root)`.
-5. Das erste Konto, das sich anmeldet, wird Admin (darf die Basis-DJ-Liste ändern).
+5. Das erste Konto, das sich anmeldet, wird Admin. Seine DJ-Liste ist die Startliste für alle neuen Nutzer und das, was Gäste ohne Login sehen.
