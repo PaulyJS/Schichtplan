@@ -1,5 +1,5 @@
-# Exportiert jeden Morgen die DJ-Namen aller Nutzer (ohne persönliche Daten)
-# nach data/crew-djs.json – danach sucht die tägliche Kontrolle von Claude.
+# Exportiert jeden Morgen die DJ-Namen aller Nutzer und die Zahl der Vormerkungen
+# (ohne persönliche Daten) nach data/crew-djs.json und data/crew-marks.json – danach sucht die tägliche Kontrolle von Claude.
 name: Crew-DJs exportieren
 on:
   schedule:
@@ -20,9 +20,12 @@ jobs:
           curl -sf -X POST "$SUPA_URL/rest/v1/rpc/crew_dj_names" \
             -H "apikey: $SUPA_KEY" -H "Content-Type: application/json" -d '{}' \
             | python3 -c "import json,sys;d=json.load(sys.stdin);json.dump(d,open('data/crew-djs.json','w'),ensure_ascii=False,indent=1)"
+          curl -sf -X POST "$SUPA_URL/rest/v1/rpc/crew_marked" \
+            -H "apikey: $SUPA_KEY" -H "Content-Type: application/json" -d '{}' \
+            | python3 -c "import json,sys;d=json.load(sys.stdin);json.dump(d,open('data/crew-marks.json','w'),ensure_ascii=False,indent=1)"
       - name: Speichern, falls geändert
         run: |
           git config user.name "schichtplan-bot"
           git config user.email "schichtplan-bot@users.noreply.github.com"
-          git add data/crew-djs.json
+          git add data/crew-djs.json data/crew-marks.json
           git diff --cached --quiet || (git commit -m "Crew-DJs aktualisiert" && git push)

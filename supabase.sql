@@ -109,6 +109,14 @@ language sql stable security definer set search_path = public as $$
 $$;
 grant execute on function public.crew_dj_names() to anon, authenticated;
 
+-- Für die tägliche Kontrolle: welche Events/Festivals jemand vorgemerkt hat (nur Anzahl, keine Namen)
+create or replace function public.crew_marked()
+returns table (kind text, ref text, people integer)
+language sql stable security definer set search_path = public as $$
+  select kind, ref, count(*)::int from public.marks where status in ('int','tix') group by kind, ref order by 1, 2
+$$;
+grant execute on function public.crew_marked() to anon, authenticated;
+
 -- ---------- Startdaten ----------
 insert into public.djs (owner, name, aliases)
 select null, v.name, v.aliases from (values

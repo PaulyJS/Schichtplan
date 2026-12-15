@@ -506,7 +506,7 @@ function drawMarks(){const groups={int:[],tix:[],war:[]};for(const [k,st] of Obj
   $("mlist").innerHTML=!USER?'<p class="state">Melde dich an, um deine Schichten zu sehen. <button type="button" class="lnk" id="loginBtn">Anmelden</button></p>':total?["tix","int","war"].filter(s=>groups[s].length).map(s=>`<h2 class="mh">${L[s]} (${groups[s].length})</h2>`+groups[s].sort((a,b)=>String(a.it.date||a.it.start).localeCompare(String(b.it.date||b.it.start))).map(({kind,it})=>kind==="event"?evRow(it):fRow(it)).join("")).join(""):'<p class="state">Noch keine Schicht eingetragen. Tippe bei einem Event oder Festival auf „Vormerken“, „Ticket“ oder „Gestempelt“.</p>'}
 
 /* --- DJs: Basis-Liste + eigene --- */
-function gigs(d){const t0=today();const ns=[d.name,...(d.aliases||[])].map(norm);return EVENTS.filter(e=>parse(e.date)>=t0&&(e.djs||[]).some(x=>{const a=norm(x);return ns.some(b=>a===b||(b.length>4&&a.includes(b)))})).length}
+function gigs(d){const t0=today();const ns=[d.name,...(d.aliases||[]),...(ALIASES[norm(d.name)]||[])].map(norm);return EVENTS.filter(e=>parse(e.date)>=t0&&(e.djs||[]).some(x=>{const a=norm(x);return ns.some(b=>a===b||(b.length>4&&a.includes(b)))})).length}
 function djCard(d,canRm){const n=gigs(d);return `<div class="dj${n?" has":""}"><div><b>${esc(d.name)}</b><small>${n?n+" kommende Gigs":"keine Gigs gefunden"}</small></div>${canRm?`<button type="button" data-rm="${d.id}" aria-label="${esc(d.name)} entfernen">×</button>`:""}</div>`}
 function drawDjs(){const srt=a=>[...a].sort((x,y)=>x.name.localeCompare(y.name,"de"));
   $("djS").hidden=true;$("djTarget").hidden=!ADMIN;
@@ -534,9 +534,11 @@ route();
 const SUPA_URL="https://iqswuiiootethdcsmskn.supabase.co",SUPA_KEY="sb_publishable_O7Op6l26YEIB1dNyK9I22Q_4N9bxzCo";
 let SB=null,USER=null,ADMIN=false,PROFILE=null;
 function toast(t){const el=$("toast");el.textContent=t;el.hidden=false;clearTimeout(el._t);el._t=setTimeout(()=>el.hidden=true,3200)}
-function setMy(){MY=[...DJS_BASE,...DJS_OWN].flatMap(d=>[d.name,...(d.aliases||[])]).map(norm).filter(Boolean)}
+let ALIASES={};
+function setMy(){MY=[...DJS_BASE,...DJS_OWN].flatMap(d=>[d.name,...(d.aliases||[]),...(ALIASES[norm(d.name)]||[])]).map(norm).filter(Boolean)}
 async function getJSON(f){try{const r=await fetch("data/"+f+"?t="+Math.floor(Date.now()/6e5),{cache:"no-cache"});if(!r.ok)throw 0;const j=await r.json();try{localStorage.setItem("sp_"+f,JSON.stringify(j))}catch(e){}return j}catch(e){try{return JSON.parse(localStorage.getItem("sp_"+f))}catch(x){return null}}}
-async function loadPublic(){const [ev,fe,nw,mt]=await Promise.all(["events.json","festivals.json","news.json","meta.json"].map(getJSON));
+async function loadPublic(){const [ev,fe,nw,mt,al]=await Promise.all(["events.json","festivals.json","news.json","meta.json","aliases.json"].map(getJSON));
+  ALIASES={};if(al&&typeof al==="object")for(const [k,v] of Object.entries(al))ALIASES[norm(k)]=Array.isArray(v)?v:[];setMy();
   EVENTS=Array.isArray(ev)?ev:[];FEST=Array.isArray(fe)?fe:[];NEWS=Array.isArray(nw)?nw.sort((a,b)=>(b.at||0)-(a.at||0)):[];META=mt||null;LOADED=true}
 async function loadUserData(){if(!SB)return;
   const dj=await SB.from("djs").select("id,owner,name,aliases");if(!dj.error){DJS_BASE=dj.data.filter(d=>!d.owner);DJS_OWN=USER?dj.data.filter(d=>d.owner===USER.id):[]}
