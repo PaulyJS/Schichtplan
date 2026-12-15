@@ -163,7 +163,8 @@ dialog#login::backdrop{background:rgba(0,0,0,.7)}
 .rnew{font-size:11px;color:var(--acc);margin-left:8px;white-space:nowrap}
 .meta{margin:0;color:var(--mute);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
 .meta b{color:var(--acc)}
-.lu{font-size:12px;margin:0}.lu>b:first-child{color:var(--mute);font-weight:400}
+.lu{font-size:12px;margin:0}
+.ludj{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline dotted #6a6a64;text-underline-offset:3px}.ludj.mine{color:var(--acc);font-weight:700}.ludj:hover{color:var(--ink);text-decoration-color:var(--acc)}.lu>b:first-child{color:var(--mute);font-weight:400}
 .note{font-size:12px;color:var(--mute);margin:0}
 .side{display:flex;flex-direction:column;align-items:flex-end;gap:7px;text-align:right}
 .price{font-weight:700;font-size:13px;white-space:nowrap;text-transform:uppercase}
@@ -497,9 +498,14 @@ const fView=f=>isOver(f)?{...f,tba:true,expected:f.expected||"nächste Ausgabe o
 function festMine(f){const parts=String(f.lineup||"").split(/,|·|\(|\)|:|\+| b2b | f2f | × | x /i).map(p=>p.replace(/^\s*(2026|2027|2028|2029|2030|Vorjahr|bestätigt|dabei|bisher|noch keins)\b.*?$/i,"").trim()).filter(p=>p.length>1);return [...new Set(parts.filter(isMine))]}
 const fRel=f=>$("frel").value==="all"||festMine(f).length>0||!!MARKS["festival_"+f.id];
 function fOpts(){return{q:norm($("fq").value),typ:$("ftyp").value,land:$("fland").value,dur:$("fdur").value,fit:+$("ffit").value,max:$("fmax").value===""?null:+$("fmax").value}}
+const LU_SKIP=/^(\d{4}|vorjahr|bestätigt|bisher|dabei|noch|keins|keiner|nicht|geprüft|laut|line-up|seite|jahrgang|eindeutig|weitere|auch|als|fr|sa|so|do|mi|di|mo|stage|unreal-stage|distortion ø|day|by|night|all|long|\.+|…|u\. a\.)$/i;
+function luHtml(t){return String(t||"").split(/(,|·|\(|\)|:|\+| b2b | f2f | × | x |…)/i).map(p=>{const n=p.trim().replace(/^(2026|2027|2028|2029|2030|Vorjahr|bestätigt|dabei|bisher)\b\s*/i,"").replace(/\s+(bestätigt|dabei|bisher)$/i,"").replace(/^(b2b|f2f|bisher nur|bisher|u\. a\.|nur)\s+/i,"").replace(/\s+live$/i,"").trim();
+  if(n.length<2||/^[,·():+…]$/.test(p.trim())||/^\s*(b2b|f2f|×|x)\s*$/i.test(p)||/^auch\b/i.test(n)||/keins|keiner|nicht|eindeutig|night long|gefunden|geprüft|bekannt/i.test(n)||LU_SKIP.test(n)||/\d{2}\.\d{2}/.test(n)||/^(Fr|Sa|So|Do|Mi|Di|Mo) \d/.test(n)||n.split(" ").length>4)return esc(p);
+  const pre=p.slice(0,p.indexOf(n));const post=p.slice(p.indexOf(n)+n.length);
+  return esc(pre)+`<button type="button" class="ludj${isMine(n)?" mine":""}" data-dj="${esc(n)}">${esc(n)}</button>`+esc(post)}).join("")}
 function fRow(f){const isNew=(f.changedAt||0)>LAST;const tix=safe(f.ticketUrl),src=safe(f.url);
   const sub=f.tba?"":(f.days===1?"1 Tag":(f.days||"?")+" Tage");const d=f.tba||!f.start?null:parse(f.start);
-  const lu=String(f.lineup||"").split(/(,|·|\(|\)|:)/).map(p=>isMine(p.replace(/^\s*\+?\s*/,"").replace(/\s*(b2b|f2f|×).*$/i,""))&&p.trim().length>2?`<b style="color:var(--acc)">${esc(p)}</b>`:esc(p)).join("");
+  const lu=luHtml(f.lineup);
   const blk=d?`<div class="dblk"><b>${pad(d.getDate())}</b><span>${MS[d.getMonth()]}</span><small>${esc(sub)}</small></div>`:`<div class="dblk tbd"><b>TBA</b><small>${esc(f.expected||"offen")}</small></div>`;
   return `<article class="row${f.tba?" tba":""}">${blk}
   <div class="body"><h3 class="nm">${src?`<a href="${esc(src)}" target="_blank" rel="noopener">${esc(f.name)}</a>`:esc(f.name)}${isNew?'<span class="rnew">● NEU</span>':""}</h3>
@@ -558,7 +564,7 @@ $("mlist").addEventListener("click",e=>{const b=e.target.closest("[data-mkmore]"
 function djNames(d){return [d.name,...(d.aliases||[]),...(ALIASES[norm(d.name)]||[])].map(norm).filter(Boolean)}
 const nameHit=(x,ns)=>{const a=norm(x);return ns.some(b=>a===b||(b.length>4&&a.includes(b))||(a.length>4&&b.includes(a)))};
 function djDates(d){const ns=djNames(d),t0=today(),out=[];
-  for(const e of EVENTS)if(parse(e.date)>=t0&&(e.djs||[]).some(x=>nameHit(x,ns)))out.push({date:e.date,title:e.title,where:[e.venue,e.city,e.country].filter(Boolean).join(" · "),link:safe(e.ticketUrl)||safe(e.url),kind:"Event"});
+  for(const e of EVENTS)if(parse(e.date)>=t0&&(e.djs||[]).some(x=>nameHit(x,ns)))out.push({date:e.date,title:e.title,where:[e.venue,e.city,e.country].filter(Boolean).join(" · "),link:safe(e.ticketUrl)||safe(e.url),kind:"Event",hidden:!relevant(e,{ort:$("eort").value,top:+$("etop").value})});
   for(const f0 of FEST){const f=fView(f0);const parts=String(f.lineup||"").split(/,|·|\(|\)|:|\+/);if(!parts.some(p=>nameHit(p.replace(/\b(b2b|f2f)\b.*$/i,"").trim(),ns)))continue;if(!f.tba&&f.start&&fEnd(f)<t0)continue;
     const prev=/^\s*(Vorjahr|20\d\d\s*(:|dabei))/i.test(String(f.lineup).split("·").find(p=>ns.some(n=>norm(p).includes(n)))||"")&&!/bestätigt|bisher/i.test(String(f.lineup).split("·").find(p=>ns.some(n=>norm(p).includes(n)))||"");
     out.push({date:f.tba?"9999":f.start,title:f.name,where:[f.loc,f.country].filter(Boolean).join(" · ")+(prev?" · im Vorjahr dabei":""),link:safe(f.ticketUrl)||safe(f.url),kind:"Festival",tba:f.tba,exp:f.expected})}
@@ -588,7 +594,7 @@ let DJV={name:"",all:false};
 function drawDjDlg(){const nm=DJV.name;const d=[...DJS_BASE,...DJS_OWN].find(x=>norm(x.name)===norm(nm))||{name:nm,aliases:ALIASES[norm(nm)]||[]};const mine=isMine(nm);
   const dates=djDates(d);const n=DJV.all?dates.length:5;
   $("djdT").textContent=d.name;
-  $("djdBody").innerHTML=(dates.length?`<ul class="dlist">${dates.slice(0,n).map(x=>{const dt=x.tba?(x.exp||"Termin offen"):parse(x.date).toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit",year:"2-digit"});return `<li><span class="dd">${esc(dt)}</span><span class="dt"><b>${x.link?`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}</b><small>${esc(x.kind)} · ${esc(x.where)}</small></span></li>`}).join("")}</ul>`:(pending(d)?'<p class="state">Neu in der Crew: Die tägliche Kontrolle sucht bei ihrem nächsten Lauf (morgens 07:17) gezielt nach allen Terminen dieses DJs. Was schon bekannt ist, steht hier sofort.</p>':'<p class="state">Keine kommenden Termine bekannt. Die tägliche Kontrolle sucht weiter.</p>'))
+  $("djdBody").innerHTML=(dates.length?`<ul class="dlist">${dates.slice(0,n).map(x=>{const dt=x.tba?(x.exp||"Termin offen"):parse(x.date).toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit",year:"2-digit"});return `<li><span class="dd">${esc(dt)}</span><span class="dt"><b>${x.link?`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}</b><small>${esc(x.kind)} · ${esc(x.where)}${x.hidden?" · nicht in deiner Event-Liste":""}</small></span></li>`}).join("")}</ul>`:(pending(d)?'<p class="state">Neu in der Crew: Die tägliche Kontrolle sucht bei ihrem nächsten Lauf (morgens 07:17) gezielt nach allen Terminen dieses DJs. Was schon bekannt ist, steht hier sofort.</p>':'<p class="state">Keine kommenden Termine bekannt. Die tägliche Kontrolle sucht weiter.</p>'))
     +(dates.length>5?`<button type="button" class="btn" id="djdMore">${DJV.all?"Weniger anzeigen":"Mehr anzeigen ("+(dates.length-5)+")"}</button>`:"");
   $("djdAdd").hidden=mine||!USER;$("djdAdd").textContent="+ Zu meinen DJs";$("djdMine").hidden=!mine}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-dj]");if(!b)return;DJV={name:b.dataset.dj,all:false};drawDjDlg();$("djd").showModal()});
