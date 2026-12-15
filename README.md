@@ -2,7 +2,7 @@
 
 Rave-Schichtplan der Crew: Club-Events, Festivals und Line-up-Ankündigungen für Hard Techno, Bounce, Groove und Trance in Europa.
 
-**App:** https://paulyjs.github.io/schichtplan/
+**App:** https://paulyjs.github.io/Schichtplan/
 
 ## Aufbau
 
@@ -19,6 +19,6 @@ Die App funktioniert ohne Claude: Fällt die tägliche Kontrolle aus, bleiben al
 
 1. `supabase.sql` einmal im Supabase SQL Editor ausführen.
 2. Supabase → Authentication → Sign In / Providers → Email: „Confirm email“ ausschalten.
-3. Supabase → Authentication → URL Configuration: Site URL `https://paulyjs.github.io/schichtplan/`.
+3. Supabase → Authentication → URL Configuration: Site URL `https://paulyjs.github.io/Schichtplan/`.
 4. GitHub → Settings → Pages: „Deploy from a branch“, Branch `main`, Ordner `/ (root)`.
 5. Das erste Konto, das sich anmeldet, wird Admin (darf die Basis-DJ-Liste ändern).
