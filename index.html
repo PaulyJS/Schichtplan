@@ -179,7 +179,7 @@ dialog#login::backdrop{background:rgba(0,0,0,.7)}
 <section class="band view" id="v-events" aria-label="Events">
   <div class="wrap">
     <div class="fbar">
-      <input id="eq" type="search" placeholder="Suche: Event, Club, Stadt, DJ" aria-label="Suche">
+      <span class="fw"><input id="eq" type="search" placeholder="Suche: Event, Club, Stadt, DJ" aria-label="Suche"><button type="button" class="clr" data-clr="eq" aria-label="Eingabe löschen" hidden>✕</button></span>
       <select id="eort" aria-label="Ort"><option value="def">Berlin + Top-Line-ups woanders</option><option value="ber">Nur Berlin</option><option value="out">Nur außerhalb Berlins</option><option value="all">Alles</option></select>
       <select id="etop" aria-label="Top-Line-up"><option value="1">Top = ab 1 meiner DJs</option><option value="2" selected>Top = ab 2 meiner DJs</option><option value="3">Top = ab 3 meiner DJs</option><option value="4">Top = ab 4 meiner DJs</option></select>
       <select id="ezeit" aria-label="Zeitraum"><option value="7">Nächste 7 Tage</option><option value="30">Nächste 30 Tage</option><option value="90" selected>Nächste 3 Monate</option><option value="9999">Alle kommenden</option></select>
@@ -197,7 +197,7 @@ dialog#login::backdrop{background:rgba(0,0,0,.7)}
 <section class="band view" id="v-festivals" aria-label="Festivals">
   <div class="wrap">
     <div class="fbar">
-      <input id="fq" type="search" placeholder="Suche: Festival, Ort oder DJ" aria-label="Suche">
+      <span class="fw"><input id="fq" type="search" placeholder="Suche: Festival, Ort oder DJ" aria-label="Suche"><button type="button" class="clr" data-clr="fq" aria-label="Eingabe löschen" hidden>✕</button></span>
       <select id="frel" aria-label="Auswahl"><option value="mine">Mit meinen DJs + vorgemerkte</option><option value="all">Alle Festivals</option></select>
       <select id="ftyp" aria-label="Typ"><option value="">Camping &amp; Stadt</option><option>Camping</option><option>Stadt</option></select>
       <select id="fland" aria-label="Land"><option value="">Alle Länder</option><option value="DE">Deutschland</option><option value="NL">Niederlande</option><option value="BE">Belgien</option><option value="IT">Italien</option><option value="ES">Spanien</option><option value="FR">Frankreich</option><option value="UK">Großbritannien</option><option value="CH">Schweiz</option><option value="AT">Österreich</option><option value="DK">Dänemark</option><option value="CZ">Tschechien</option><option value="PL">Polen</option><option value="PT">Portugal</option><option value="X">Andere Länder</option></select>
@@ -244,7 +244,10 @@ dialog#login::backdrop{background:rgba(0,0,0,.7)}
 
 <style>
 .djadd{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.djadd input{flex:1 1 240px}
+.fw{position:relative;display:flex;flex:1 1 240px}.fw input{flex:1;width:100%;padding-right:44px!important}
+.clr{position:absolute;right:0;top:0;bottom:0;width:44px;border:0;background:none;color:var(--mute);font-size:16px;cursor:pointer}
+.clr:hover{color:var(--acc)}
+input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
 .djs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:6px}
 .dj{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line2);padding:4px 4px 4px 12px;background:var(--card)}
 .dj b{font-weight:700;text-transform:uppercase;font-size:13px}.dj small{color:var(--mute);display:block;font-size:11px}
@@ -277,9 +280,9 @@ details.grp:not([open])>summary::after{transform:rotate(-90deg)}
   <div class="wrap">
     <h2 class="sh" style="margin-bottom:8px">Meine DJs</h2>
     <p class="hint" id="djHelp"></p>
-    <form class="djadd" id="djf"><input id="dji" list="djsug" placeholder="DJ suchen oder hinzufügen" aria-label="DJ suchen oder hinzufügen" autocomplete="off"><datalist id="djsug"></datalist><button class="btn pri" type="submit">Hinzufügen</button></form>
-    <h2 class="mh" id="djH">Meine DJs</h2>
-    <div class="djs" id="djlist" style="margin-top:10px"></div><p class="state" id="djS">Lade …</p>
+    <form class="djadd" id="djf"><span class="fw"><input id="dji" list="djsug" placeholder="DJ suchen oder hinzufügen" aria-label="DJ suchen oder hinzufügen" autocomplete="off"><button type="button" class="clr" data-clr="dji" aria-label="Eingabe löschen" hidden>✕</button></span><datalist id="djsug"></datalist><button class="btn pri" type="submit">Hinzufügen</button></form>
+    <details class="grp" id="djGrp"><summary class="mh" id="djH">Meine DJs</summary>
+    <div class="djs" id="djlist" style="margin-top:10px"></div></details><p class="state" id="djS">Lade …</p>
   </div>
 </section>
 <dialog id="djd" aria-labelledby="djdT"><div class="lh"></div><div class="djdin">
@@ -554,16 +557,19 @@ function djCard(d,canRm){const n=djDates(d).length;return `<div class="dj${n?" h
 function drawDjs(){const q=norm($("dji").value);const list=[...DJS_BASE,...DJS_OWN].sort((x,y)=>x.name.localeCompare(y.name,"de"));const shown=q?list.filter(d=>djNames(d).some(n=>n.includes(q))):list;
   $("djS").hidden=true;
   $("djHelp").textContent=USER?"Nach diesen DJs sucht die tägliche Kontrolle für dich. Neue DJs wirken sofort auf Events und Festivals, die schon bekannt sind – nach weiteren Terminen sucht die Kontrolle ab dem nächsten Morgen.":"Das ist Paulys Auswahl. Melde dich an, um deine eigene Liste zu bearbeiten.";
-  $("djH").textContent="Meine DJs ("+list.length+")"+(q?" · "+shown.length+" Treffer":"");
+  $("djH").innerHTML="Meine DJs <span class=\"cnt2\">"+list.length+(q?" · "+shown.length+" Treffer":"")+"</span>";if(q)$("djGrp").open=true;
   $("djlist").innerHTML=shown.length?shown.map(d=>djCard(d,!!USER)).join(""):`<p class="state">${q?"Kein DJ in deiner Liste passt.":"Noch keine DJs."}${q&&USER?` <button type="submit" form="djf" class="lnk">„${esc($("dji").value.trim())}“ hinzufügen</button>`:""}</p>`;
   const known=new Set();for(const e of EVENTS)for(const x of (e.djs||[]))known.add(x);for(const c of CREWDJS)known.add(c.name);
   $("djsug").innerHTML=[...known].filter(x=>!isMine(x)).sort((a,b)=>a.localeCompare(b,"de")).slice(0,800).map(x=>`<option value="${esc(x)}">`).join("")}
 $("dji").addEventListener("input",drawDjs);
+function syncClr(){for(const b of document.querySelectorAll("[data-clr]"))b.hidden=!$(b.dataset.clr).value}
+document.addEventListener("input",e=>{if(e.target.closest(".fw"))syncClr()});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-clr]");if(!b)return;const i=$(b.dataset.clr);i.value="";i.dispatchEvent(new Event("input",{bubbles:true}));if(b.dataset.clr==="dji")$("djGrp").open=false;syncClr();i.focus()});
 async function addDj(n){if(!USER){openLogin("Melde dich an, um DJs hinzuzufügen.");return false}n=String(n||"").trim();if(!n)return false;
   if([...DJS_BASE,...DJS_OWN].some(d=>norm(d.name)===norm(n))){toast(n+" steht schon in deiner Liste.");return false}
   const r=await SB.from("djs").insert({name:n,owner:USER.id});if(r.error){toast(/duplicate|unique/i.test(r.error.message)?"Steht schon auf der Liste.":"Speichern fehlgeschlagen.");return false}
   toast(n+" hinzugefügt");await loadUserData();drawAll();return true}
-$("djf").addEventListener("submit",async e=>{e.preventDefault();if(await addDj($("dji").value)){$("dji").value="";drawDjs()}});
+$("djf").addEventListener("submit",async e=>{e.preventDefault();if(await addDj($("dji").value)){$("dji").value="";syncClr();drawDjs()}});
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-rm]");if(!b||!USER)return;const d=[...DJS_OWN,...DJS_BASE].find(x=>String(x.id)===b.dataset.rm);if(!d)return;if(!confirm(d.name+" aus deiner Liste entfernen?"))return;b.disabled=true;
   const r=await SB.from("djs").delete().eq("id",d.id);if(r.error){b.disabled=false;toast("Löschen fehlgeschlagen.");return}toast(d.name+" entfernt");await loadUserData();drawAll()});
 /* DJ-Fenster */
