@@ -1,5 +1,47 @@
 [
  {
+  "id": "2026-12-15-galactica-festival-festival",
+  "at": 1797339563879,
+  "kind": "festival",
+  "festival": "Galactica Festival",
+  "festivalId": "galactica-festival",
+  "event": "Mitte Aug. 2027, Riccione",
+  "djs": [
+   "Adrián Mills",
+   "KUKO",
+   "Serafina",
+   "Nikolina"
+  ],
+  "note": "Neuer Festival-Tipp aus Italien: Galactica im Cocoricò – 2026 mit Adrián Mills, KUKO, Serafina und Nikolina, Termin 2027 noch offen.",
+  "url": "https://moveo.telepass.com/galactica-festival-2026/"
+ },
+ {
+  "id": "2026-12-15-unreal-catania-festival",
+  "at": 1797339563878,
+  "kind": "festival",
+  "festival": "Unreal Catania (Phase 2 × Unreal)",
+  "festivalId": "unreal-catania",
+  "event": "Juli 2027, Catania",
+  "djs": [
+   "Adrián Mills",
+   "KUKO",
+   "Cloudy"
+  ],
+  "note": "Neuer Festival-Tipp: Unreal gastiert jeden Sommer auf Sizilien – 2026 mit Adrián Mills, KUKO und Cloudy.",
+  "url": "https://ra.co/events/2363606"
+ },
+ {
+  "id": "2026-12-15-kappa-futurfestival-ticket",
+  "at": 1797339563877,
+  "kind": "ticket",
+  "festival": "Kappa FuturFestival",
+  "festivalId": "kappa-futurfestival",
+  "event": "02.–04.07.2027, Turin",
+  "djs": [],
+  "note": "Early-Bird- und reguläre Tickets für Kappa 2027 sind laut Shop ausverkauft – es gibt eine Warteliste.",
+  "url": "https://www.technoairlines.com/festival/kappa-futurfestival-turin-italy-2027"
+ },
+ {
   "id": "2026-12-15-time-warp-germany-lineup",
   "at": 1797323868220,
   "kind": "lineup",

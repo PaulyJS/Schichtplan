@@ -1052,6 +1052,31 @@
   "updatedAt": 1797257265091
  },
  {
+  "id": "2027-01-29-milano-gate-trance-italy",
+  "title": "TRANCE ITALY: Anetha & Amygdala",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "venue": "Gate Milano",
+  "city": "Mailand",
+  "country": "IT",
+  "djs": [
+   "Anetha",
+   "Amygdala",
+   "Resa Utopica"
+  ],
+  "labels": [
+   "Trance Italy"
+  ],
+  "flagship": false,
+  "price": "Preis siehe Xceed",
+  "priceMin": null,
+  "ticketUrl": "https://xceed.me/en/milano/event/trance-italy-anetha-amygdala/248676",
+  "url": "https://de.ra.co/events/2562586",
+  "note": "Resa Utopica (Gründer von Trance Italy) eröffnet die Nacht.",
+  "addedAt": 1797339563879,
+  "updatedAt": 1797339563879
+ },
+ {
   "id": "2027-01-30-berlin-aeden-nox-cultura",
   "title": "NOX CULTURA",
   "date": "2027-01-30",
