@@ -10,7 +10,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Schichtplan">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon-192.png">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<link rel="icon" href="icon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -78,6 +79,7 @@ dialog#login::backdrop{background:rgba(0,0,0,.7)}
 .kbar b{color:var(--ink);font-size:13px}
 .kbar .hot b{color:var(--acc)}
 .kbar .chk{margin-left:auto}
+.tabs .c:empty{display:none}
 @media(max-width:600px){.kbar .chk{margin-left:0;flex-basis:100%}
   .hcap{top:20px;bottom:auto;left:12px;right:auto;max-width:calc(100% - 168px);text-align:left;background:rgba(10,10,10,.78);padding:3px 8px;font-size:10px}
   .hdots{right:6px;top:16px}}
@@ -116,11 +118,11 @@ dialog#login::backdrop{background:rgba(0,0,0,.7)}
 </style>
 <nav class="tabs" aria-label="Bereiche"><div class="row0">
   <a href="#neu" data-v="neu">Neu<span class="c" id="cNeu" hidden></span></a>
-  <a href="#events" data-v="events">Events</a>
-  <a href="#festivals" data-v="festivals">Festivals</a>
+  <a href="#events" data-v="events">Events<span class="c" id="cEv"></span></a>
+  <a href="#festivals" data-v="festivals">Festivals<span class="c" id="cFe"></span></a>
   <a href="#kalender" data-v="kalender">Kalender</a>
-  <a href="#merkliste" data-v="merkliste">Meine Schichten</a>
-  <a href="#djs" data-v="djs">DJs</a>
+  <a href="#merkliste" data-v="merkliste">Meine Schichten<span class="c" id="cMk"></span></a>
+  <a href="#djs" data-v="djs">DJs<span class="c" id="cDj"></span></a>
 </div></nav>
 
 <style>
@@ -480,7 +482,11 @@ function evRow(ev){const mine=mineIn(ev.djs);const tix=safe(ev.ticketUrl),src=sa
   <div class="side"><span class="price">${esc(ev.price||"Preis offen")}</span>${ev.saleNote?`<span class="sale">${esc(ev.saleNote)}</span>`:""}${tix?`<a class="tix" href="${esc(tix)}" target="_blank" rel="noopener">TICKETS →</a>`:""}${crewLine("event",ev.id)}${markBtns("event",ev.id)}</div></article>`}
 function drawEvents(){if(!EVENTS.length){$("elist").innerHTML="";$("eS").hidden=false;$("eS").textContent="Noch keine Events. Die tägliche Kontrolle füllt diese Liste.";$("en").textContent="";return}
   const r=filterEvents(evOpts());$("en").textContent=r.length+" Events";$("eS").hidden=!!r.length;$("eS").textContent="Keine Events für diese Filter.";
-  let h="",cur="";for(const ev of r){const m=String(ev.date).slice(0,7);if(m!==cur){const d=parse(ev.date);h+=`<h2 class="mh">${M[d.getMonth()]} ${d.getFullYear()}</h2>`;cur=m}h+=evRow(ev)}$("elist").innerHTML=h}
+  $("cEv").textContent=r.length||"";$("elist").innerHTML=monthGroups(r,ev=>String(ev.date).slice(0,7),k=>{const d=parse(k+"-01");return M[d.getMonth()]+" "+d.getFullYear()},evRow,"e")}
+const CLOSED=new Set();try{for(const k of JSON.parse(localStorage.getItem("sp_closed")||"[]"))CLOSED.add(k)}catch(e){}
+function monthGroups(list,keyOf,label,row,p){const g=new Map();for(const x of list){const k=keyOf(x);if(!g.has(k))g.set(k,[]);g.get(k).push(x)}
+  return [...g].map(([k,a])=>`<details class="grp mon" data-mon="${p}:${k}"${CLOSED.has(p+":"+k)?"":" open"}><summary class="mh">${esc(label(k))} <span class="cnt2">${a.length}</span></summary>${a.map(row).join("")}</details>`).join("")}
+document.addEventListener("toggle",e=>{const d=e.target;if(!d.matches||!d.matches("details[data-mon]"))return;if(d.open)CLOSED.delete(d.dataset.mon);else CLOSED.add(d.dataset.mon);try{localStorage.setItem("sp_closed",JSON.stringify([...CLOSED]))}catch(x){}},true);
 function fillSelect(sel,vals,first){const v=sel.value;sel.innerHTML=`<option value="">${first}</option>`+vals.map(x=>`<option>${esc(x)}</option>`).join("");if(vals.includes(v))sel.value=v}
 ["eq","eort","etop","ezeit","eland","elab","emax","etix"].forEach(i=>$(i).addEventListener("input",()=>{drawEvents();drawCal()}));
 
@@ -504,7 +510,7 @@ function drawFest(){if(!FEST.length){$("flist").innerHTML="";$("fS").hidden=fals
   const o=fOpts();const r=FEST.map(fView).filter(f=>fRel(f)&&(!o.typ||f.typ===o.typ)&&landOk(f.country,o.land)&&(!o.dur||(o.dur==="1"?f.days===1:f.days>=2))&&(f.fit||1)>=o.fit&&(o.max==null||f.priceMin==null||f.priceMin<=o.max)&&(!o.q||norm([f.name,f.loc,f.country,f.sound,f.lineup,f.note].join(" ")).includes(o.q)))
    .sort((a,b)=>(a.tba?1:0)-(b.tba?1:0)||String(a.start).localeCompare(String(b.start))||(b.fit||0)-(a.fit||0));
   $("fn").textContent=r.length+" von "+FEST.length;$("fS").hidden=!!r.length;$("fS").textContent="Nichts gefunden.";
-  let h="",cur="";for(const f of r){const k=f.tba?"tba":String(f.start).slice(0,7);if(k!==cur){h+=`<h2 class="mh">${f.tba?"Termin noch offen":M[parse(f.start).getMonth()]+" "+parse(f.start).getFullYear()}</h2>`;cur=k}h+=fRow(f)}$("flist").innerHTML=h}
+  $("cFe").textContent=r.length||"";$("flist").innerHTML=monthGroups(r,f=>f.tba?"tba":String(f.start).slice(0,7),k=>k==="tba"?"Termin noch offen":(d=>M[d.getMonth()]+" "+d.getFullYear())(parse(k+"-01")),fRow,"f")}
 ["fq","frel","ftyp","fland","fdur","ffit","fmax"].forEach(i=>$(i).addEventListener("input",()=>{drawFest();drawCal()}));
 
 /* --- Feed --- */
@@ -590,7 +596,8 @@ $("djd").addEventListener("click",async e=>{if(e.target.id==="djdMore"){DJV.all=
 
 /* --- Kennzahlen --- */
 function drawK(unseen){const t0=today(),t1=new Date(t0);t1.setDate(t1.getDate()+30);const ev30=EVENTS.filter(e=>{const d=parse(e.date);return d>=t0&&d<=t1&&relevant(e,{ort:"def",top:+$("etop").value})}).length;
-  $("kpis").innerHTML=`<span class="${unseen?"hot":""}"><b>${unseen||0}</b> neu</span><span><b>${ev30}</b> Events / 30 Tage</span><span><b>${FEST.length}</b> Festivals</span><span><b>${Object.keys(MARKS).length}</b> Schichten</span><span><b>${DJS_BASE.length+DJS_OWN.length}</b> DJs</span>`+(META?`<span class="chk">Check ${esc(fmtTs(META.lastCheck))}${META.nextCheck?" · nächster "+esc(META.nextCheck):""}</span>`:"")}
+  $("kpis").innerHTML=META?`<span>Kontrolle ${esc(fmtTs(META.lastCheck))}${META.nextCheck?" · nächste "+esc(META.nextCheck):""}</span>`:"";
+  const nm=Object.keys(MARKS).length,nd=DJS_BASE.length+DJS_OWN.length;$("cMk").textContent=nm||"";$("cDj").textContent=nd||""}
 
 function drawAll(){
   const labs=[...new Set(EVENTS.flatMap(e=>e.labels||[]))].sort();fillSelect($("elab"),labs,"Alle Labels/Reihen");
