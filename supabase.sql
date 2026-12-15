@@ -117,6 +117,15 @@ language sql stable security definer set search_path = public as $$
 $$;
 grant execute on function public.crew_marked() to anon, authenticated;
 
+-- Zugriffsrechte für die App
+grant select on public.djs to anon, authenticated;
+grant insert, update, delete on public.djs to authenticated;
+grant select, insert, update, delete on public.marks to authenticated;
+grant select on public.profiles to authenticated;
+grant update (name) on public.profiles to authenticated;
+grant usage, select on all sequences in schema public to authenticated;
+
+
 -- ---------- Startdaten ----------
 insert into public.djs (owner, name, aliases)
 select null, v.name, v.aliases from (values
