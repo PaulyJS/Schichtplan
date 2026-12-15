@@ -268,6 +268,8 @@ dialog#djd::backdrop{background:rgba(0,0,0,.7)}
 #djd .lh{height:12px;background:repeating-linear-gradient(135deg,var(--acc) 0 12px,#111 12px 24px)}
 .djdin{padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px}
 #djd h2{font-size:34px}
+.dsec{font-family:"Big Shoulders Stencil Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:24px;margin:10px 0 0;padding-bottom:4px;border-bottom:2px solid var(--line2);display:flex;gap:8px;align-items:baseline}
+#djdBody .btn{margin-top:8px}
 .dlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .dlist li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px dashed var(--line2)}
 .dlist .dd{font-weight:700;font-size:12px;text-transform:uppercase}
@@ -293,7 +295,6 @@ details.grp:not([open])>summary::after{transform:rotate(-90deg)}
 </section>
 <dialog id="djd" aria-labelledby="djdT"><div class="lh"></div><div class="djdin">
   <div class="row2"><h2 id="djdT">DJ</h2><button type="button" class="lnk" id="djdX" aria-label="Schließen">✕</button></div>
-  <p class="hint" style="margin:0">Nächste bekannte Termine</p>
   <div id="djdBody"></div>
   <div class="row2"><button type="button" class="btn pri" id="djdAdd" hidden>+ Zu meinen DJs</button><span class="mine-tag" id="djdMine" hidden>✓ In deiner Liste</span></div>
 </div></dialog>
@@ -564,10 +565,10 @@ $("mlist").addEventListener("click",e=>{const b=e.target.closest("[data-mkmore]"
 function djNames(d){return [d.name,...(d.aliases||[]),...(ALIASES[norm(d.name)]||[])].map(norm).filter(Boolean)}
 const nameHit=(x,ns)=>{const a=norm(x);return ns.some(b=>a===b||(b.length>4&&a.includes(b))||(a.length>4&&b.includes(a)))};
 function djDates(d){const ns=djNames(d),t0=today(),out=[];
-  for(const e of EVENTS)if(parse(e.date)>=t0&&(e.djs||[]).some(x=>nameHit(x,ns)))out.push({date:e.date,title:e.title,where:[e.venue,e.city,e.country].filter(Boolean).join(" · "),link:safe(e.ticketUrl)||safe(e.url),kind:"Event",hidden:!relevant(e,{ort:$("eort").value,top:+$("etop").value})});
+  for(const e of EVENTS)if(parse(e.date)>=t0&&(e.djs||[]).some(x=>nameHit(x,ns)))out.push({date:e.date,title:e.title,where:[e.venue,e.city,e.country].filter(Boolean).join(" · "),link:safe(e.ticketUrl)||safe(e.url),kind:"Event",top:relevant(e,{ort:$("eort").value,top:+$("etop").value})});
   for(const f0 of FEST){const f=fView(f0);const parts=String(f.lineup||"").split(/,|·|\(|\)|:|\+/);if(!parts.some(p=>nameHit(p.replace(/\b(b2b|f2f)\b.*$/i,"").trim(),ns)))continue;if(!f.tba&&f.start&&fEnd(f)<t0)continue;
     const prev=/^\s*(Vorjahr|20\d\d\s*(:|dabei))/i.test(String(f.lineup).split("·").find(p=>ns.some(n=>norm(p).includes(n)))||"")&&!/bestätigt|bisher/i.test(String(f.lineup).split("·").find(p=>ns.some(n=>norm(p).includes(n)))||"");
-    out.push({date:f.tba?"9999":f.start,title:f.name,where:[f.loc,f.country].filter(Boolean).join(" · ")+(prev?" · im Vorjahr dabei":""),link:safe(f.ticketUrl)||safe(f.url),kind:"Festival",tba:f.tba,exp:f.expected})}
+    out.push({date:f.tba?"9999":f.start,title:f.name,where:[f.loc,f.country].filter(Boolean).join(" · ")+(prev?" · im Vorjahr dabei":""),link:safe(f.ticketUrl)||safe(f.url),kind:"Festival",tba:f.tba,exp:f.expected,top:festMine(f0).length>0||!!MARKS["festival_"+f0.id]})}
   return out.sort((a,b)=>a.date.localeCompare(b.date))}
 const pending=d=>CHECKED.size>0&&!CHECKED.has(norm(d.name));
 function djCard(d,canRm){const n=djDates(d).length;return `<div class="dj${n?" has":""}"><button type="button" class="djopen" data-dj="${esc(d.name)}"><b>${esc(d.name)}</b><small>${n?n+" kommende Termine":"keine Termine gefunden"}${pending(d)?" · neu: wird bei der nächsten Kontrolle gesucht":""}</small></button>${canRm?`<button type="button" class="djrm" data-rm="${d.id}" aria-label="${esc(d.name)} entfernen">×</button>`:""}</div>`}
@@ -590,15 +591,18 @@ $("djf").addEventListener("submit",async e=>{e.preventDefault();if(await addDj($
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-rm]");if(!b||!USER)return;const d=[...DJS_OWN,...DJS_BASE].find(x=>String(x.id)===b.dataset.rm);if(!d)return;if(!confirm(d.name+" aus deiner Liste entfernen?"))return;b.disabled=true;
   const r=await SB.from("djs").delete().eq("id",d.id);if(r.error){b.disabled=false;toast("Löschen fehlgeschlagen.");return}toast(d.name+" entfernt");await loadUserData();drawAll()});
 /* DJ-Fenster */
-let DJV={name:"",all:false};
+let DJV={name:"",t:false,a:false};
+function dItems(list,key){const n=DJV[key]?list.length:5;return `<ul class="dlist">${list.slice(0,n).map(x=>{const dt=x.tba?(x.exp||"Termin offen"):parse(x.date).toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit",year:"2-digit"});return `<li><span class="dd">${esc(dt)}</span><span class="dt"><b>${x.link?`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}</b><small>${esc(x.kind)} · ${esc(x.where)}</small></span></li>`}).join("")}</ul>`+(list.length>5?`<button type="button" class="btn" data-djmore="${key}">${DJV[key]?"Weniger anzeigen":"Mehr anzeigen ("+(list.length-5)+")"}</button>`:"")}
 function drawDjDlg(){const nm=DJV.name;const d=[...DJS_BASE,...DJS_OWN].find(x=>norm(x.name)===norm(nm))||{name:nm,aliases:ALIASES[norm(nm)]||[]};const mine=isMine(nm);
-  const dates=djDates(d);const n=DJV.all?dates.length:5;
+  const dates=djDates(d),top=dates.filter(x=>x.top);
   $("djdT").textContent=d.name;
-  $("djdBody").innerHTML=(dates.length?`<ul class="dlist">${dates.slice(0,n).map(x=>{const dt=x.tba?(x.exp||"Termin offen"):parse(x.date).toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit",year:"2-digit"});return `<li><span class="dd">${esc(dt)}</span><span class="dt"><b>${x.link?`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}</b><small>${esc(x.kind)} · ${esc(x.where)}${x.hidden?" · nicht in deiner Event-Liste":""}</small></span></li>`}).join("")}</ul>`:(pending(d)?'<p class="state">Neu in der Crew: Die tägliche Kontrolle sucht bei ihrem nächsten Lauf (morgens 07:17) gezielt nach allen Terminen dieses DJs. Was schon bekannt ist, steht hier sofort.</p>':'<p class="state">Keine kommenden Termine bekannt. Die tägliche Kontrolle sucht weiter.</p>'))
-    +(dates.length>5?`<button type="button" class="btn" id="djdMore">${DJV.all?"Weniger anzeigen":"Mehr anzeigen ("+(dates.length-5)+")"}</button>`:"");
+  $("djdBody").innerHTML=dates.length?
+    `<h3 class="dsec">Top-Picks <span class="cnt2">${top.length}</span></h3><p class="hint" style="margin:0 0 4px">Steht auch unter Events oder Festivals.</p>`+(top.length?dItems(top,"t"):'<p class="state">Gerade kein Top-Pick – unten stehen alle Termine.</p>')
+    +`<h3 class="dsec">Kommende Termine <span class="cnt2">${dates.length}</span></h3><p class="hint" style="margin:0 0 4px">Alle bekannten Bookings, auch Solo-Gigs.</p>`+dItems(dates,"a")
+    :(pending(d)?'<p class="state">Neu in der Crew: Die nächste Schnellsuche bzw. Kontrolle sucht gezielt nach allen Terminen dieses DJs. Was schon bekannt ist, steht hier sofort.</p>':'<p class="state">Keine kommenden Termine bekannt. Die tägliche Kontrolle sucht weiter.</p>');
   $("djdAdd").hidden=mine||!USER;$("djdAdd").textContent="+ Zu meinen DJs";$("djdMine").hidden=!mine}
-document.addEventListener("click",e=>{const b=e.target.closest("[data-dj]");if(!b)return;DJV={name:b.dataset.dj,all:false};drawDjDlg();$("djd").showModal()});
-$("djd").addEventListener("click",async e=>{if(e.target.id==="djdMore"){DJV.all=!DJV.all;drawDjDlg()}if(e.target.id==="djdX"||e.target===$("djd"))$("djd").close();if(e.target.id==="djdAdd"){if(await addDj(DJV.name))drawDjDlg()}});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-dj]");if(!b)return;DJV={name:b.dataset.dj,t:false,a:false};drawDjDlg();$("djd").showModal()});
+$("djd").addEventListener("click",async e=>{{const m=e.target.closest("[data-djmore]");if(m){DJV[m.dataset.djmore]=!DJV[m.dataset.djmore];drawDjDlg()}}if(e.target.id==="djdX"||e.target===$("djd"))$("djd").close();if(e.target.id==="djdAdd"){if(await addDj(DJV.name))drawDjDlg()}});
 
 /* --- Kennzahlen --- */
 function drawK(unseen){const t0=today(),t1=new Date(t0);t1.setDate(t1.getDate()+30);const ev30=EVENTS.filter(e=>{const d=parse(e.date);return d>=t0&&d<=t1&&relevant(e,{ort:"def",top:+$("etop").value})}).length;
