@@ -62,6 +62,9 @@ a{color:inherit}button,input,select{font:inherit;color:inherit}
 .lnk{background:none;border:0;color:var(--acc);font:inherit;font-weight:700;text-transform:uppercase;letter-spacing:.06em;cursor:pointer;min-height:36px;padding:0 4px}
 .crew{font-size:11px;color:var(--mark);text-transform:uppercase;letter-spacing:.04em}
 .crew::before{content:"Crew: ";color:var(--mute)}
+#ptr{position:fixed;left:50%;top:0;transform:translate(-50%,-50px);z-index:60;width:40px;height:40px;border-radius:50%;background:var(--acc);color:#111;font-weight:700;font-size:22px;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.6);pointer-events:none}
+#ptr.on{transform:translate(-50%,16px)!important;animation:spin 1s linear infinite}
+@keyframes spin{to{rotate:360deg}}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#111;padding:10px 16px;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.06em;z-index:50;border:2px solid #111}
 dialog#login{background:#1b1b1a;color:var(--ink);border:2px solid var(--line2);padding:0;width:min(420px,92vw)}
 dialog#login::backdrop{background:rgba(0,0,0,.7)}
@@ -302,6 +305,7 @@ details.grp:not([open])>summary::after{transform:rotate(-90deg)}
   <div class="row2"><button type="button" class="lnk" id="lSwitch">Noch kein Konto? Registrieren</button><span class="hint" style="margin:0">Passwort vergessen? Sag Pauly Bescheid.</span></div>
 </form></dialog>
 <div id="toast" role="status" hidden></div>
+<div id="ptr" aria-hidden="true">↻</div>
 <footer class="foot"><div class="wrap"><span class="st">Schicht<b>plan</b></span><span>Rave-Schichtplan der Crew · Berlin &amp; Europa · Kontrolle täglich 07:17 · Hard Techno · Bounce · Groove · Trance</span></div></footer>
 <div class="haz" aria-hidden="true"></div>
 
@@ -612,7 +616,7 @@ async function loadUserData(){if(!SB)return;
   else{ADMIN=false;PROFILE=null}
   try{if(!USER)localStorage.setItem("sp_djs",JSON.stringify(DJS_OWN))}catch(e){}
   setMy();drawAcct()}
-function drawAcct(){$("acct").innerHTML=USER?`<span>${esc(PROFILE?.name||USER.email)}${ADMIN?" · Admin":""}</span> <button type="button" class="lnk" id="logout">Abmelden</button>`:`<button type="button" class="lnk" id="loginBtn">Anmelden</button>`}
+function drawAcct(){$("acct").innerHTML=`<button type="button" class="lnk" id="refreshBtn" aria-label="Aktualisieren">↻ Aktualisieren</button> `+(USER?`<span>${esc(PROFILE?.name||USER.email)}${ADMIN?" · Admin":""}</span> <button type="button" class="lnk" id="logout">Abmelden</button>`:`<button type="button" class="lnk" id="loginBtn">Anmelden</button>`)}
 document.addEventListener("click",async e=>{if(e.target.id==="loginBtn")openLogin();if(e.target.id==="logout"){await SB.auth.signOut();USER=null;await loadUserData();drawAll()}});
 let MODE="in";
 function openLogin(msg){$("lMsg").textContent=msg||"";setMode("in");$("login").showModal()}
@@ -627,7 +631,15 @@ $("lForm").addEventListener("submit",async e=>{e.preventDefault();if(!SB){$("lMs
   if(!r.data.session){$("lMsg").textContent="Fast geschafft: Bitte bestätige deine E-Mail und melde dich dann an.";return}
   $("login").close();toast("Willkommen in der Schicht!")});
 
-let LOADED=false;
+let LOADED=false,REFRESHING=false;
+async function refreshAll(){if(REFRESHING)return;REFRESHING=true;$("ptr").classList.add("on");
+  try{await loadPublic();await loadUserData();drawAll();toast("Aktualisiert · Stand "+(META?fmtTs(META.lastCheck):""))}catch(e){toast("Gerade keine Verbindung")}
+  REFRESHING=false;$("ptr").classList.remove("on");$("ptr").style.transform=""}
+document.addEventListener("click",e=>{if(e.target.id==="refreshBtn")refreshAll()});
+{let y0=null,pull=0;
+ addEventListener("touchstart",e=>{y0=scrollY<=0?e.touches[0].clientY:null;pull=0},{passive:true});
+ addEventListener("touchmove",e=>{if(y0==null)return;pull=Math.max(0,Math.min(120,e.touches[0].clientY-y0));$("ptr").style.transform=`translate(-50%,${pull-50}px) rotate(${pull*3}deg)`},{passive:true});
+ addEventListener("touchend",()=>{if(y0!=null&&pull>80)refreshAll();else $("ptr").style.transform="";y0=null;pull=0});}
 const tmo=setTimeout(()=>{if(!LOADED)for(const s of ["feedS","eS","fS"]){$(s).hidden=false;$(s).textContent="Daten konnten gerade nicht geladen werden."}},10000);
 (async()=>{try{DJS_OWN=JSON.parse(localStorage.getItem("sp_djs"))||[]}catch(e){}setMy();
   await loadPublic();clearTimeout(tmo);drawAll();
