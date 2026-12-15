@@ -62,13 +62,13 @@
   "typ": "Stadt",
   "sound": "Techno, House",
   "fit": 2,
-  "lineup": "2027 bestätigt: Cloudy (auch b2b KI/KI), Adrián Mills (auch als 2High), Mischluft b2b Serafina, Ueberrest (+ Sven Väth, Richie Hawtin, Charlotte de Witte, I Hate Models, Indira Paganotto, Ben Klock …)",
+  "lineup": "2027 bestätigt: Cloudy (auch b2b KI/KI), Adrián Mills (auch als 2High), Mischluft b2b Serafina, Ueberrest, Funk Tribu (+ Sven Väth, Richie Hawtin, Charlotte de Witte, I Hate Models, Indira Paganotto, Ben Klock …)",
   "note": "Indoor, 19–14 Uhr, mehrere Floors; einzige deutsche Ausgabe 2027",
   "price": "ab 83,70 €",
   "priceMin": 83.7,
   "ticketUrl": "https://www.time-warp.de/tickets/",
   "url": "https://www.time-warp.de/tickets/",
-  "changedAt": 1797323868220
+  "changedAt": 1797339866626
  },
  {
   "id": "trance-world-festival",
@@ -212,13 +212,13 @@
   "typ": "Stadt",
   "sound": "Techno, Hard Dance, Hard Trance",
   "fit": 3,
-  "lineup": "2027 bestätigt: Kuko, Kobosil, Pegassi, Ueberrest, Benwal (b2b DJ Boring), Nikolina (+ I Hate Models, Sara Landry, Holy Priest, Indira Paganotto, Alan Fitzpatrick, Charlie Sparks, VTSS, Skin On Skin …)",
+  "lineup": "2027 bestätigt: Kuko, Kobosil, Pegassi, Ueberrest, Benwal (b2b DJ Boring), Nikolina, Funk Tribu (+ I Hate Models, Sara Landry, Holy Priest, Indira Paganotto, Alan Fitzpatrick, Charlie Sparks, VTSS, Skin On Skin …)",
   "note": "Erstmals 3 Tage, komplett outdoor",
   "price": "Early Bird ca. 130 £ (Stufen bis 165 £, Stand unsicher)",
   "saleNote": "Early Bird seit 02.10. im Verkauf",
   "ticketUrl": "https://www.skiddle.com/festivals/terminal-v-festival/",
   "url": "https://www.skiddle.com/festivals/terminal-v-festival/",
-  "changedAt": 1797315641369
+  "changedAt": 1797339866626
  },
  {
   "id": "world-club-dome",
@@ -708,9 +708,10 @@
   "typ": "Camping",
   "sound": "Techno, Hard Techno, Trance",
   "fit": 3,
-  "lineup": "2026 dabei: Cloudy, Kuko, Cara Elizabeth, Paraçek, Kobosil, Somewhen, Klangkuenstler, Pegassi, PRADA2000, Mika Heggemann, Trancemaster Krause",
+  "lineup": "2026 dabei: Cloudy, Kuko, Cara Elizabeth, Paraçek, Kobosil, Somewhen, Klangkuenstler, Pegassi, PRADA2000, Mika Heggemann, Trancemaster Krause, Funk Tribu",
   "note": "Eine Quelle nennt 07.–09.08.",
-  "url": "https://www.sonnemondsterne.de"
+  "url": "https://www.sonnemondsterne.de",
+  "changedAt": 1797339866626
  },
  {
   "id": "glitch-festival",
