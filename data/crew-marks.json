@@ -1,1 +1,97 @@
-[]
+[
+ {
+  "kind": "festival",
+  "ref": "240-back-home",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "44-festival",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "airbeat-one",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "copenhagen-distortion",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "dour-festival",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "echelon-festival",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "ferra-festival",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "hive-festival",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "kappa-futurfestival",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "nibirii-festival",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "pollerwiesen-festival",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "rheingrun-x-teletech",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "sea-you-festival",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "shifted-festival",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "sonne-mond-sterne",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "terminal-v",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "verknipt-festival",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "verknipt-germany-open-air",
+  "people": 1
+ },
+ {
+  "kind": "festival",
+  "ref": "world-club-dome",
+  "people": 1
+ }
+]
