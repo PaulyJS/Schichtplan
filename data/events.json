@@ -1953,5 +1953,34 @@
   "note": "Preis siehe RA (aus RA-Tourdaten übernommen).",
   "addedAt": 1797323868220,
   "updatedAt": 1797323868220
+ },
+ {
+  "id": "2027-04-10-warschau-sektor6d-tribe",
+  "title": "Funk Tribu presents TRIBE",
+  "date": "2027-04-10",
+  "time": "22:00–08:00",
+  "venue": "SEKTOR6D",
+  "city": "Warschau",
+  "country": "PL",
+  "djs": [
+   "Afem Syko b2b Supergloss",
+   "Funk Tribu",
+   "Linds",
+   "Naked Relaxing",
+   "ØTTA",
+   "Serafina",
+   "THEVIACYA"
+  ],
+  "labels": [
+   "TRIBE"
+  ],
+  "flagship": false,
+  "priceMin": null,
+  "ticketUrl": "https://www.sektor6d.pl/tickets",
+  "url": "https://www.sektor6d.pl/events/funk-tribu-tribe-bilety-2027",
+  "saleNote": "im Verkauf (seit 10.12.)",
+  "note": "Funk Tribu mit A/V-Show. Preis nicht angegeben.",
+  "addedAt": 1797352012703,
+  "updatedAt": 1797352012703
  }
 ]
