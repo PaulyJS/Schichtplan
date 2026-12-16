@@ -377,5 +377,40 @@
   ],
   "note": "Neuer Festival-Tipp: Alps View Festival in der Schweiz mit Paraçek, Somewhen und Jokesonyou, Early Bird ab 39 CHF.",
   "url": "https://alpsviewfestival.ch/"
+ },
+ {
+  "id": "2026-12-16-love-family-park-lineup",
+  "at": 1797417207741,
+  "kind": "lineup",
+  "festival": "Love Family Park",
+  "festivalId": "love-family-park",
+  "event": "Sa 14. – So 15.08.2027 · Rebstockpark Frankfurt",
+  "djs": [
+   "Nikolina",
+   "Somewhen",
+   "Ueberrest",
+   "Cara Elizabeth",
+   "Funk Tribu",
+   "Southstar",
+   "Afem Syko"
+  ],
+  "note": "Love Family Park hat die erste Line-up-Welle 2027 veröffentlicht, mit sieben Crew-DJs.",
+  "url": "https://www.technoairlines.com/festival/love-family-park-frankfurt-germany-2027"
+ },
+ {
+  "id": "2026-12-16-extrema-outdoor-lineup",
+  "at": 1797417207741,
+  "kind": "lineup",
+  "festival": "Extrema Outdoor",
+  "festivalId": "extrema-outdoor",
+  "event": "Fr 14. – So 16.05.2027 · De Plas, Houthalen-Helchteren",
+  "djs": [
+   "Funk Tribu",
+   "X CLUB.",
+   "Ben Techy",
+   "Benwal"
+  ],
+  "note": "Extrema Outdoor 2027 hat das Line-up veröffentlicht, mit Funk Tribu, X CLUB., Ben Techy und Benwal.",
+  "url": "https://www.technoairlines.com/festival/extrema-outdoor-houthalen-helchteren-belgium-2027"
  }
 ]
