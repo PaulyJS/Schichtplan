@@ -846,6 +846,29 @@
   "updatedAt": 1797323868220
  },
  {
+  "id": "2027-01-01-basel-nordstern-day-one-kobosil",
+  "title": "Day One: Kobosil",
+  "date": "2027-01-01",
+  "time": "ab 23:00",
+  "venue": "Nordstern",
+  "city": "Basel",
+  "country": "CH",
+  "djs": [
+   "Kobosil",
+   "MARCISM"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586992",
+  "url": "https://www.technoairlines.com/event/kobosil-nordstern-2027-01-01",
+  "saleNote": "",
+  "note": "Preis noch nicht gefunden",
+  "addedAt": 1797416770295,
+  "updatedAt": 1797416770295
+ },
+ {
   "id": "2027-01-02-barcelona-input-240kmh-zwilling-wilderich-dvaid",
   "title": "240 KM/H pres. ZWILLING, WILDERÍCH & DVAID",
   "date": "2027-01-02",
