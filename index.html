@@ -651,7 +651,7 @@ function buildClubs(){const list=[],idx=new Map();
 const clubById=id=>CI.find(c=>c.id===id);
 let SAVEDCL=new Set(LS.get("sp_clubs",[])),CITIES=LS.get("sp_cities",[]),CQINIT=false;
 const REQ=new Set(LS.get("sp_clubreq",[]));
-function cityOf(q){const n=norm(q);if(!n)return "";const c=CI.find(x=>norm(x.city)===n);return c?c.city:""}
+function cityOf(q){const n=norm(q);if(!n)return "";const c=CI.find(x=>norm(x.city)===n||(x.cityAlt&&norm(x.cityAlt)===n));return c?c.city:""}
 function pushCity(q){const c=cityOf(q);if(!c)return;CITIES=[c,...CITIES.filter(x=>norm(x)!==norm(c))].slice(0,4);LS.set("sp_cities",CITIES)}
 function nextLine(c){const e=c.evs[0];if(!e)return `<span class="nx" style="color:var(--mute)">${c.known?"Noch keine Termine bekannt":"Keine weiteren Infos"}</span>`;
   const isT=String(e.date).slice(0,10)===iso(today());const m=mineIn(e.djs);
@@ -663,7 +663,7 @@ function drawClubs(){if(!CQINIT&&LOADED){CQINIT=true;$("cq").value=CITIES[0]||"B
   const q=$("cq").value.trim(),nq=norm(q);
   $("crec").innerHTML=CITIES.length?`<div class="meta">Zuletzt gesucht</div><div class="chips">${CITIES.map(c=>`<button type="button" class="fc" data-city="${esc(c)}" aria-pressed="${norm(c)===nq}">${ICO.clock}${esc(c)}</button>`).join("")}</div>`:"";
   if(!CI.length){$("clist").innerHTML=`<p class="state">${LOADED?"Noch keine Clubs in den Daten.":"Lade …"}</p>`;return}
-  const hit=nq?CI.filter(c=>norm([c.name,c.city,c.area,(c.aliases||[]).join(" ")].join(" ")).includes(nq)):CI;
+  const hit=nq?CI.filter(c=>norm([c.name,c.city,c.cityAlt,c.area,(c.aliases||[]).join(" ")].join(" ")).includes(nq)):CI;
   const r=[...hit].sort(clubSort);const saved=nq?[]:r.filter(c=>SAVEDCL.has(c.id));
   let h="";
   if(!r.length){const asked=REQ.has(norm(q));
@@ -674,7 +674,7 @@ function drawClubs(){if(!CQINIT&&LOADED){CQINIT=true;$("cq").value=CITIES[0]||"B
   $("clist").innerHTML=h}
 $("cq").addEventListener("input",()=>{CMORE=false;drawClubs()});
 $("cf").addEventListener("submit",e=>{e.preventDefault();const q=$("cq").value.trim();pushCity(q);
-  if(q.length>=3&&!CI.some(c=>norm([c.name,c.city,c.area,(c.aliases||[]).join(" ")].join(" ")).includes(norm(q))))clubReq(q);else drawClubs();$("cq").blur()});
+  if(q.length>=3&&!CI.some(c=>norm([c.name,c.city,c.cityAlt,c.area,(c.aliases||[]).join(" ")].join(" ")).includes(norm(q))))clubReq(q);else drawClubs();$("cq").blur()});
 document.addEventListener("click",e=>{let b=e.target.closest("[data-city]");if(b){$("cq").value=b.dataset.city;pushCity(b.dataset.city);syncClr();drawClubs();return}
   b=e.target.closest("[data-cmore]");if(b){CMORE=true;drawClubs()}});
 async function clubReq(name){name=String(name||"").trim().slice(0,80);if(name.length<2)return;const k=norm(name);if(REQ.has(k)){drawClubs();return}
@@ -685,7 +685,7 @@ async function clubReq(name){name=String(name||"").trim().slice(0,80);if(name.le
 function drawClub(){const c=clubById(CLUBID);const el=$("cdet");
   if(!c){el.innerHTML=`<a class="back" href="#clubs">‹ Alle Clubs</a><p class="state">${LOADED?"Diesen Club kennen wir noch nicht.":"Lade …"}</p>`;return}
   const saved=SAVEDCL.has(c.id);const maps="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent([c.name,c.address||c.city,c.country].filter(Boolean).join(", "));
-  const web=safe(c.website)||("https://www.google.com/search?q="+encodeURIComponent(c.name+" "+c.city));
+  const web=safe(c.website)||safe(c.sources&&c.sources.ra)||safe(c.instagram)||("https://www.google.com/search?q="+encodeURIComponent(c.name+" "+c.city));
   el.innerHTML=`<a class="back" href="#clubs">‹ Alle Clubs</a>
   <p class="cinfo">${esc([c.area,c.city+(c.country?", "+c.country:"")].filter(Boolean).join(" · "))}</p>
   ${c.address?`<p class="meta" style="margin:4px 0 0">${esc(c.address)}</p>`:""}${c.sound||c.days?`<p class="meta" style="margin:4px 0 0">${esc([c.sound,c.days].filter(Boolean).join(" · "))}</p>`:""}
