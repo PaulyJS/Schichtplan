@@ -239,6 +239,16 @@ dialog.sheet.mid{margin:auto;width:min(440px,94vw);border:1.5px solid var(--line
 @keyframes spin{to{rotate:360deg}}
 #toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;font-weight:700;font-size:13px;z-index:70;max-width:92vw}
 .view{display:none}.view.on{display:block}
+/* Leiste unten */
+body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:6px max(4px,calc(50% - 380px)) calc(6px + env(safe-area-inset-bottom));background:#131312;border-top:1px solid var(--line);transition:transform .25s ease}
+.bnav.hide{transform:translateY(110%)}
+.bnav a{display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:var(--mute);font:600 10px/1.1 var(--fi);padding:2px 0;min-height:52px;justify-content:center;white-space:nowrap}
+.bnav a i{display:flex;align-items:center;justify-content:center;width:48px;height:30px;border-radius:15px;transition:background .2s,color .2s}
+.bnav a[aria-current=page]{color:var(--ink)}
+.bnav a[aria-current=page] i{background:var(--acc);color:var(--bg)}
+#toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+dialog.sheet{transition:transform .2s ease}
 @media(min-width:900px){.hsub{height:150px}}
 </style>
 </head>
@@ -325,6 +335,15 @@ dialog.sheet.mid{margin:auto;width:min(440px,94vw);border:1.5px solid var(--line
   <p class="help" id="djHelp"></p>
 </section>
 </main>
+
+<nav class="bnav" id="bnav" aria-label="Schnellmenü">
+  <a href="#start" data-v="start"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/><path d="M10 20v-6h4v6"/></svg></i>Start</a>
+  <a href="#events" data-v="events"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></i>Events</a>
+  <a href="#festivals" data-v="festivals"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 20L12 5l9 15z"/><path d="M12 5V2M9 20l3-6 3 6"/></svg></i>Festivals</a>
+  <a href="#clubs" data-v="clubs"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13z"/><path d="M9 21v-5h6v5M8 11h2M14 11h2"/></svg></i>Clubs</a>
+  <a href="#schichten" data-v="schichten"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></i>Schichten</a>
+  <a href="#djs" data-v="djs"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1"/><rect x="17" y="14" width="4" height="7" rx="1"/></svg></i>DJs</a>
+</nav>
 
 <dialog class="sheet" id="efp" aria-labelledby="efpT"><div class="grab"></div><div class="shin">
   <div class="shh"><h2 id="efpT">Filter</h2><button type="button" class="hbtn" data-act="close" aria-label="Schließen">✕</button></div>
@@ -435,7 +454,7 @@ function route(){let h=decodeURIComponent((location.hash||"#start").slice(1));
   let v=h.split("/")[0];v=OLD[v]||v;if(!VIEWS.includes(v))v="start";
   const prev=VIEW+CLUBID;VIEW=v;CLUBID=v==="club"?h.slice(5):"";
   for(const x of VIEWS)$("v-"+x).classList.toggle("on",x===VIEW);
-  for(const a of document.querySelectorAll(".menu nav a")){if(a.dataset.v===VIEW||(VIEW==="club"&&a.dataset.v==="clubs"))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")}
+  for(const a of document.querySelectorAll(".menu nav a,.bnav a")){if(a.dataset.v===VIEW||(VIEW==="club"&&a.dataset.v==="clubs"))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")}
   $("hstart").hidden=VIEW!=="start";$("hsub").hidden=VIEW==="start";
   closeMenu();if(prev!==VIEW+CLUBID)scrollTo(0,0);
   drawHead();if(VIEW==="club")drawClub();onScroll()}
@@ -447,7 +466,9 @@ function drawHead(){let t=TITLE[VIEW]||"";if(VIEW==="club"){const c=clubById(CLU
 function applyMode(){for(const [k,p] of [["events","e"],["festivals","f"]]){$(p+"-list").hidden=MODE[k]==="cal";$(p+"-cal").hidden=MODE[k]!=="cal"}}
 $("vt").addEventListener("click",e=>{const b=e.target.closest("[data-mode]");if(!b)return;MODE[VIEW]=b.dataset.mode;LS.set("sp_mode",MODE);drawHead()});
 addEventListener("hashchange",route);
-function onScroll(){$("mbar").hidden=VIEW==="start"||scrollY<120||!$("menu").hidden}
+let LASTY=0;
+function onScroll(){$("mbar").hidden=VIEW==="start"||scrollY<120||!$("menu").hidden;
+  const y=scrollY,bn=$("bnav");if(y<80||y<LASTY-6)bn.classList.remove("hide");else if(y>LASTY+6)bn.classList.add("hide");LASTY=y}
 addEventListener("scroll",onScroll,{passive:true});
 function openMenu(){$("menu").hidden=false;document.body.classList.add("lock");onScroll();$("menu").querySelector("[data-act=close-menu]").focus()}
 function closeMenu(){if($("menu").hidden)return;$("menu").hidden=true;document.body.classList.remove("lock");onScroll()}
@@ -462,6 +483,12 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(
   else if(a==="clubreq")clubReq(b.dataset.name)});
 /* Klick neben ein Blatt schließt es */
 for(const d of document.querySelectorAll("dialog"))d.addEventListener("click",e=>{if(e.target===d)d.close()});
+/* Blatt nach unten wischen schließt es */
+for(const d of document.querySelectorAll("dialog.sheet")){let y0=null,dy=0;
+  d.addEventListener("touchstart",e=>{y0=d.scrollTop<=0?e.touches[0].clientY:null;dy=0},{passive:true});
+  d.addEventListener("touchmove",e=>{if(y0==null)return;dy=e.touches[0].clientY-y0;if(dy<0){dy=0;return}d.style.transform=`translateY(${Math.min(dy,400)}px)`},{passive:true});
+  d.addEventListener("touchend",()=>{if(y0!=null&&dy>90)d.close();d.style.transform="";y0=null;dy=0});
+  d.addEventListener("close",()=>{d.style.transform=""})}
 
 /* ============ Schichten (Markierungen) ============ */
 function markBtns(kind,id){const cur=MARKS[kind+"_"+id];return `<div class="marks">${ST.map(([k,l])=>`<button type="button" class="mk" data-mk="${esc(kind)}|${esc(id)}|${k}" aria-pressed="${cur===k}">${l}</button>`).join("")}</div>`}
@@ -473,7 +500,7 @@ document.addEventListener("click",async e=>{const b=e.target.closest("[data-mk]"
   const [kind,ref,st]=b.dataset.mk.split("|");const key=kind+"_"+ref;const cur=MARKS[key];b.disabled=true;
   const r=cur===st?await SB.from("marks").delete().match({user_id:USER.id,kind,ref}):await SB.from("marks").upsert({user_id:USER.id,kind,ref,status:st,at:new Date().toISOString()});
   if(r.error)toast("Speichern fehlgeschlagen");else{if(cur===st)delete MARKS[key];else MARKS[key]=st;if(cur!==st&&st==="int")toast("Vorgemerkt")}
-  b.disabled=false;const sh=$("isd").open?$("isd").dataset.item:"";drawAll();if(sh)openItem(sh,true)});
+  b.disabled=false;const sh=$("isd").open?$("isd").dataset.cur:"";drawAll();if(sh)openItem(sh,true)});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-openx]");if(!b)return;const d=b.closest(".it").querySelector(".xd");if(d){d.open=true;d.scrollIntoView({block:"nearest"})}});
 document.addEventListener("click",e=>{const b=e.target.closest("[data-dmore]");if(!b)return;b.nextElementSibling.hidden=false;b.remove()});
 
@@ -630,7 +657,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-news]");if
 
 /* Detail-Blatt für ein Event/Festival */
 function openItem(spec,keep){const [kind,id]=spec.split("|");const it=kind==="event"?(EVENTS.find(e=>e.id===id)||PROGEV.find(e=>e.id===id)):FEST.find(f=>f.id===id);if(!it)return;
-  $("isd").dataset.item=spec;$("isdK").textContent=kind==="event"?"Event":"Festival";
+  $("isd").dataset.cur=spec;$("isdK").textContent=kind==="event"?"Event":"Festival";
   const open=keep?!!$("isdB").querySelector(".xd[open]"):false;
   $("isdB").innerHTML=`<ul class="its">${kind==="event"?evRow(it,open):fRow(it,open)}</ul>`;if(!$("isd").open)$("isd").showModal()}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-item]");if(!b)return;openItem(b.dataset.item)});
