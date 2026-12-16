@@ -725,7 +725,7 @@ function drawClub(){const c=clubById(CLUBID);const el=$("cdet");
   <div class="cbtns"><button type="button" class="cbtn${saved?"":" pri"}" data-clubsave="${esc(c.id)}" aria-pressed="${saved}">${ICO.star}${saved?"Gemerkt":"Club merken"}</button><a class="cbtn" href="${esc(maps)}" target="_blank" rel="noopener">${ICO.pin}Route</a><a class="cbtn" href="${esc(web)}" target="_blank" rel="noopener">${ICO.ext}Website</a></div>
   <h2 class="sh" style="padding:18px 0 2px">Programm <em>${c.evs.length||""}</em></h2>
   ${c.evs.length?`<ul class="its">${c.evs.map(x=>evRow(x)).join("")}</ul>`:'<p class="state">Noch keine Termine bekannt. Die tägliche Kontrolle sucht weiter.</p>'}
-  <p class="meta" style="margin:12px 0 0">Quelle: Club-Programm, RA${META?" · Stand "+esc(fmtTs(META.lastCheck)):""}</p>`;
+  `;
   if(!c.known&&SB&&!REQ.has(norm(c.name)))clubReqSilent(c)}
 async function clubReqSilent(c){REQ.add(norm(c.name));try{const r=await SB.from("club_requests").insert({name:c.name,city:c.city||null,user_id:USER?.id||null});if(!r.error)LS.set("sp_clubreq",[...REQ]);else REQ.delete(norm(c.name))}catch(e){REQ.delete(norm(c.name))}}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-clubsave]");if(!b)return;const id=b.dataset.clubsave;if(SAVEDCL.has(id))SAVEDCL.delete(id);else{SAVEDCL.add(id);toast("Club gemerkt")}LS.set("sp_clubs",[...SAVEDCL]);drawClub();drawClubs()});
@@ -803,10 +803,11 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-dj]");if(!
 $("djd").addEventListener("click",async e=>{const m=e.target.closest("[data-djmore]");if(m){DJV[m.dataset.djmore]=!DJV[m.dataset.djmore];drawDjDlg()}if(e.target.id==="djdAdd"){if(await addDj(DJV.name))drawDjDlg()}});
 
 /* ============ Status, Zähler, Konto ============ */
-function drawStatus(){const stale=META&&META.lastCheck&&Date.now()-META.lastCheck>26*3600e3;const t=new Date();
-  const st=META?(stale?"⚠ Stand veraltet · Kontrolle "+fmtTs(META.lastCheck):"Kontrolle "+fmtTs(META.lastCheck)+" ✓"+(META.nextCheck?" · nächste "+META.nextCheck:"")):"";
-  $("sMeta").textContent=WD[t.getDay()]+" "+pad(t.getDate())+"."+pad(t.getMonth()+1)+"."+(st?" · "+st:"");$("sMeta").classList.toggle("stale",!!stale);
-  $("mK").textContent=st;$("mK").style.color=stale?"var(--acc)":"";
+function drawStatus(){const stale=!!(META&&META.lastCheck&&Date.now()-META.lastCheck>26*3600e3);
+  /* Stand wird nur noch angezeigt, wenn die Daten veraltet sind */
+  const st=stale?"⚠ Stand veraltet · letzte Kontrolle "+fmtTs(META.lastCheck):"";
+  $("sMeta").textContent=st;$("sMeta").hidden=!stale;$("sMeta").classList.toggle("stale",stale);
+  $("mK").textContent=st;$("mK").hidden=!stale;$("mK").style.color=stale?"var(--acc)":"";
   if(stale)$("sMeta").title="Die tägliche Kontrolle hat seit über 26 Stunden keine neuen Daten geliefert. Sie wird automatisch neu gestartet."}
 function drawCounts(){const ne=newEvents().filter(e=>e.addedAt>LAST).length;
   $("mStart").textContent=ne||"";$("mEv").textContent=NEV||"";$("mFe").textContent=NFE||"";$("mCl").textContent=CI.length||"";
@@ -854,7 +855,7 @@ $("lForm").addEventListener("submit",async e=>{e.preventDefault();if(!SB){$("lMs
 
 let REFRESHING=false;
 async function refreshAll(){if(REFRESHING)return;REFRESHING=true;$("ptr").classList.add("on");
-  try{await loadPublic();await loadUserData();drawAll();toast("Aktualisiert · Stand "+(META?fmtTs(META.lastCheck):""))}catch(e){toast("Gerade keine Verbindung")}
+  try{await loadPublic();await loadUserData();drawAll()}catch(e){toast("Gerade keine Verbindung")}
   REFRESHING=false;$("ptr").classList.remove("on");$("ptr").style.transform=""}
 {let y0=null,pull=0;const busy=()=>!$("menu").hidden||document.querySelector("dialog[open]");
  addEventListener("touchstart",e=>{y0=scrollY<=0&&!busy()?e.touches[0].clientY:null;pull=0},{passive:true});
