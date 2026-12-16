@@ -426,5 +426,46 @@
   ],
   "note": "Bei Awakenings Upclose 2027 steht am Samstag auch HURTS im Line-up.",
   "url": "https://de.ra.co/dj/hurts"
+ },
+ {
+  "id": "2026-12-16-ikarus-festival-lineup",
+  "at": 1797417391837,
+  "kind": "lineup",
+  "festival": "Ikarus Festival",
+  "festivalId": "ikarus-festival",
+  "event": "Fr 25. – So 27.06.2027 · Allgäu Airport Memmingen",
+  "djs": [
+   "Paraçek"
+  ],
+  "note": "Ikarus Festival 2027 hat Paraçek bestätigt.",
+  "url": "https://www.festivalhopper.de/festival/ikarus-festival-2027"
+ },
+ {
+  "id": "2026-12-16-dour-festival-lineup",
+  "at": 1797417391837,
+  "kind": "lineup",
+  "festival": "Dour Festival",
+  "festivalId": "dour-festival",
+  "event": "Mi 07. – So 11.07.2027 · Dour",
+  "djs": [
+   "Nikolina",
+   "PRADA2000",
+   "Ueberrest"
+  ],
+  "note": "Dour Festival 2027 hat in der ersten Welle auch Nikolina, PRADA2000 und Ueberrest bestätigt.",
+  "url": "https://www.technoairlines.com/festival/dour-festival-dour-belgium-2027"
+ },
+ {
+  "id": "2026-12-16-electric-love-lineup",
+  "at": 1797417391837,
+  "kind": "lineup",
+  "festival": "Electric Love",
+  "festivalId": "electric-love",
+  "event": "Sa 10.07.2027 · Club Circus, Salzburgring",
+  "djs": [
+   "Ueberrest"
+  ],
+  "note": "Electric Love 2027 hat Ueberrest bestätigt, er spielt am Samstag mit DJ Azzel447 (Felix Lobrecht).",
+  "url": "https://www.weekend.at/bundesland/salzburg/electric-love-2027-line-up-stars-artists"
  }
 ]
