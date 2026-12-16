@@ -362,5 +362,20 @@
   ],
   "note": "Awakenings Upclose 2027 hat das Line-up veröffentlicht, am Sonntag spielen gleich fünf Crew-DJs.",
   "url": "https://edmidentity.com/2026/12/12/awakenings-upclose-2027-lineup/"
+ },
+ {
+  "id": "2026-12-16-alps-view-festival",
+  "at": 1797417110395,
+  "kind": "festival",
+  "festival": "Alps View Festival",
+  "festivalId": "alps-view-festival",
+  "event": "Fr 23. – Sa 24.04.2027 · La Vue-des-Alpes (CH)",
+  "djs": [
+   "Paraçek",
+   "Somewhen",
+   "Jokesonyou"
+  ],
+  "note": "Neuer Festival-Tipp: Alps View Festival in der Schweiz mit Paraçek, Somewhen und Jokesonyou, Early Bird ab 39 CHF.",
+  "url": "https://alpsviewfestival.ch/"
  }
 ]

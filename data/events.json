@@ -914,6 +914,55 @@
   "updatedAt": 1797257265091
  },
  {
+  "time": "ab 23:00",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603142",
+  "saleNote": "",
+  "note": "Preis nicht angegeben.",
+  "title": "Virage Winter Rave x Galop Galop",
+  "date": "2027-01-08",
+  "venue": "Virage",
+  "city": "Paris",
+  "country": "FR",
+  "djs": [
+   "Annie",
+   "Niotech",
+   "two girls one mom",
+   "Westfall"
+  ],
+  "url": "https://www.technoairlines.com/event/virage-winter-rave-x-galop-galop-virage-2027-01-08",
+  "id": "2027-01-08-paris-virage",
+  "addedAt": 1797417110395,
+  "updatedAt": 1797417110395
+ },
+ {
+  "time": "ab 23:00",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "saleNote": "",
+  "note": "Preis nicht angegeben.",
+  "title": "George Radsport – Grelle Forelle Club Night",
+  "date": "2027-01-08",
+  "venue": "Grelle Forelle",
+  "city": "Wien",
+  "country": "AT",
+  "djs": [
+   "GEORGE RADSPORT",
+   "SUITSIDE",
+   "Alexis Hera"
+  ],
+  "url": "https://www.technoairlines.com/event/george-radsport-grelle-forelle-club-night-grelle-forelle-2027-01-08",
+  "id": "2027-01-08-wien-grelle-forelle",
+  "addedAt": 1797417110395,
+  "updatedAt": 1797417110395
+ },
+ {
   "id": "2027-01-15-berlin-humboldthain-anechoic",
   "title": "Anechoic",
   "date": "2027-01-15",
@@ -963,6 +1012,28 @@
   "updatedAt": 1797257265091
  },
  {
+  "time": "ab 23:00",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "saleNote": "",
+  "note": "Preis nicht angegeben.",
+  "title": "SIGNAL presents Ueberrest",
+  "date": "2027-01-22",
+  "venue": "O - Der Klub",
+  "city": "Wien",
+  "country": "AT",
+  "djs": [
+   "Ueberrest"
+  ],
+  "url": "https://www.technoairlines.com/event/signal-presents-ueberrest-o-der-klub-2027-01-22",
+  "id": "2027-01-22-wien-o-der-klub",
+  "addedAt": 1797417110395,
+  "updatedAt": 1797417110395
+ },
+ {
   "id": "2027-01-23-berlin-lokschuppen-milliampere",
   "title": "MILLIAMPERE",
   "date": "2027-01-23",
@@ -991,6 +1062,52 @@
   "note": "WILDERÍCH b2b DJ Achim Feuervogel",
   "addedAt": 1797257265091,
   "updatedAt": 1797257265091
+ },
+ {
+  "time": "ab 23:00",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "saleNote": "",
+  "note": "Preis nicht angegeben.",
+  "title": "Techno to Trance with Cleopard2000 & EARGASM GOD",
+  "date": "2027-01-23",
+  "venue": "MÄX",
+  "city": "Zürich",
+  "country": "CH",
+  "djs": [
+   "Cleopard2000",
+   "EARGASM GOD",
+   "Elon Bass"
+  ],
+  "url": "https://www.technoairlines.com/event/techno-to-trance-with-cleopard2000-eargasm-god-max-2027-01-23",
+  "id": "2027-01-23-zurich-max",
+  "addedAt": 1797417110395,
+  "updatedAt": 1797417110395
+ },
+ {
+  "time": "ab 23:00",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "saleNote": "",
+  "note": "Preis nicht angegeben.",
+  "title": "Klang909 with Benwal",
+  "date": "2027-01-27",
+  "venue": "PRST",
+  "city": "Wien",
+  "country": "AT",
+  "djs": [
+   "Benwal"
+  ],
+  "url": "https://www.technoairlines.com/event/klang909-with-benwal-prst-2027-01-27",
+  "id": "2027-01-27-wien-prst",
+  "addedAt": 1797417110395,
+  "updatedAt": 1797417110395
  },
  {
   "id": "2027-01-29-berlin-dstrkt-onyx-ueberrest-recharge",
@@ -1293,6 +1410,57 @@
   "updatedAt": 1797257265091
  },
  {
+  "time": "ab 23:59",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "saleNote": "",
+  "note": "Preis nicht angegeben.",
+  "title": "THUNDER",
+  "date": "2027-02-06",
+  "venue": "Mia Mao",
+  "city": "Paris",
+  "country": "FR",
+  "djs": [
+   "ASLØ",
+   "Ben Techy",
+   "DJ RATZ",
+   "EXPROZ",
+   "MOSMOZ"
+  ],
+  "url": "https://www.technoairlines.com/event/thunder-aslo-ben-techy-dj-ratz-exproz-mosmoz-mia-mao-2027-02-06",
+  "id": "2027-02-06-paris-mia-mao",
+  "addedAt": 1797417110395,
+  "updatedAt": 1797417110395
+ },
+ {
+  "time": "ab 23:00",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "saleNote": "",
+  "note": "Line-up unvollständig (+4 weitere). Preis nicht angegeben.",
+  "title": "Step Forward pres. MCR-T",
+  "date": "2027-02-06",
+  "venue": "Grelle Forelle",
+  "city": "Wien",
+  "country": "AT",
+  "djs": [
+   "MCR-T",
+   "GEN97",
+   "Who is ela¿",
+   "BRX"
+  ],
+  "url": "https://www.technoairlines.com/event/step-forward-pres-mcr-t-grelle-forelle-2027-02-06",
+  "id": "2027-02-06-wien-grelle-forelle",
+  "addedAt": 1797417110395,
+  "updatedAt": 1797417110395
+ },
+ {
   "id": "2027-02-11-berlin-renate-benwal-next-door",
   "title": "Benwal presents: Next Door",
   "date": "2027-02-11",
@@ -1399,6 +1567,28 @@
   "url": "https://www.darkxnash.de/en/pages/techno-calendar",
   "addedAt": 1797257265091,
   "updatedAt": 1797257265091
+ },
+ {
+  "time": "ab 23:00",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "saleNote": "",
+  "note": "Preis nicht angegeben.",
+  "title": "SIGNAL presents Pegassi",
+  "date": "2027-02-19",
+  "venue": "O - Der Klub",
+  "city": "Wien",
+  "country": "AT",
+  "djs": [
+   "Pegassi"
+  ],
+  "url": "https://www.technoairlines.com/event/signal-presents-pegassi-o-der-klub-2027-02-19",
+  "id": "2027-02-19-wien-o-der-klub",
+  "addedAt": 1797417110395,
+  "updatedAt": 1797417110395
  },
  {
   "id": "2027-02-20-erfurt-warehouse-unreal-winson",

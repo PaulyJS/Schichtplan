@@ -103,6 +103,28 @@
   "changedAt": 1797257265091
  },
  {
+  "id": "alps-view-festival",
+  "name": "Alps View Festival",
+  "start": "2027-04-23",
+  "dateText": "Fr 23. – Sa 24.04.2027",
+  "days": 2,
+  "loc": "La Vue-des-Alpes (Neuchâtel)",
+  "country": "CH",
+  "typ": "Camping",
+  "sound": "Techno, Hard Techno",
+  "fit": 2,
+  "note": "Open Air auf dem Pass (1.283 m) mit beheiztem Zelt, kein Camping; Shuttles ab Neuchâtel und La Chaux-de-Fonds.",
+  "url": "https://alpsviewfestival.ch/",
+  "tba": false,
+  "expected": "",
+  "lineup": "2027 bestätigt: Paraçek, Somewhen, Jokesonyou (+ Johannes Schuster, Nicolas Julian, Nhū, Caravel, Eva Charley …)",
+  "changedAt": 1797417110395,
+  "price": "ab 39 CHF (Early Bird, Tag), 2 Tage 67 CHF",
+  "priceMin": 42,
+  "ticketUrl": "https://my.weezevent.com/alps-view-festival-2027",
+  "saleNote": "Early Bird im Verkauf"
+ },
+ {
   "id": "mayday",
   "name": "MAYDAY",
   "start": "2027-04-30",
