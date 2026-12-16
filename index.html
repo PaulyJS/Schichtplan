@@ -854,7 +854,7 @@ $("lForm").addEventListener("submit",async e=>{e.preventDefault();if(!SB){$("lMs
   $("login").close();toast("Willkommen in der Schicht!")});
 
 let REFRESHING=false;
-async function refreshAll(){if(REFRESHING)return;REFRESHING=true;$("ptr").classList.add("on");
+async function refreshAll(){if(REFRESHING)return;try{const r=await navigator.serviceWorker?.getRegistration();r&&r.update()}catch(e){}REFRESHING=true;$("ptr").classList.add("on");
   try{await loadPublic();await loadUserData();drawAll()}catch(e){toast("Gerade keine Verbindung")}
   REFRESHING=false;$("ptr").classList.remove("on");$("ptr").style.transform=""}
 {let y0=null,pull=0;const busy=()=>!$("menu").hidden||document.querySelector("dialog[open]");
@@ -870,7 +870,12 @@ const tmo=setTimeout(()=>{if(!LOADED)for(const s of ["eS","fS"]){$(s).hidden=fal
     SB.auth.onAuthStateChange(async(ev,ses)=>{const u=ses?.user||null;if((u?.id||null)===(USER?.id||null)&&ev!=="SIGNED_IN")return;USER=u;await loadUserData();drawAll()});
     await loadUserData();drawAll()}catch(e){drawAcct()}
   setInterval(async()=>{if(document.hidden)return;await loadPublic();drawAll()},15*60*1000);
-  if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+  if("serviceWorker" in navigator){
+    /* Neue Version: sobald ein neuer Service Worker übernimmt, einmal neu laden */
+    const hadCtl=!!navigator.serviceWorker.controller;let reloaded=false;
+    navigator.serviceWorker.addEventListener("controllerchange",()=>{if(!hadCtl||reloaded)return;reloaded=true;location.reload()});
+    navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(reg=>{
+      const chk=()=>reg.update().catch(()=>{});document.addEventListener("visibilitychange",()=>{if(!document.hidden)chk()});setInterval(chk,30*60*1000)}).catch(()=>{})}
 })();
 }
 </script>
