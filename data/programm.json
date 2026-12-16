@@ -57,6 +57,55 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-ohm-berlin-2026-12-17",
+  "club": "ohm-berlin",
+  "date": "2026-12-17",
+  "time": "ab 22:00",
+  "title": "Ouch",
+  "djs": [
+   "Fifi",
+   "DJ Goodboy",
+   "Marylou",
+   "On Out",
+   "Rafush",
+   "Marco O."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ohmberlin.com",
+  "url": "https://ohmberlin.com",
+  "addedAt": 1797425125100,
+  "updatedAt": 1797425125100
+ },
+ {
+  "id": "p-aeden-berlin-2026-12-18",
+  "club": "aeden-berlin",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Freenetica Crew",
+  "djs": [
+   "Alberto Tolo",
+   "Sciahri",
+   "Hertz Collision",
+   "TONI BA",
+   "Jacopo Forli",
+   "Linda shiro",
+   "Soffice",
+   "Gabrielle",
+   "Mat Hex",
+   "Hassen",
+   "BLØEM",
+   "Rasalas",
+   "Phreenetic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573544",
+  "url": "https://aedenberlin.com",
+  "addedAt": 1797425125100,
+  "updatedAt": 1797425125100
+ },
+ {
   "id": "p-golden-gate-berlin-2026-12-18",
   "club": "golden-gate-berlin",
   "date": "2026-12-18",
@@ -103,6 +152,26 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-ohm-berlin-2026-12-18",
+  "club": "ohm-berlin",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "10 Years Awkwardly Social",
+  "djs": [
+   "Simo Cell",
+   "Genoe",
+   "FoxMind",
+   "cheng nwsh",
+   "DJ Carlita"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ohmberlin.com",
+  "url": "https://ohmberlin.com",
+  "addedAt": 1797425125100,
+  "updatedAt": 1797425125100
+ },
+ {
   "id": "p-ritter-butzke-berlin-2026-12-18",
   "club": "ritter-butzke-berlin",
   "date": "2026-12-18",
@@ -139,6 +208,55 @@
   "updatedAt": 1797424976674
  },
  {
+  "id": "p-void-club-hall-berlin-2026-12-18",
+  "club": "void-club-hall-berlin",
+  "date": "2026-12-18",
+  "time": "",
+  "title": "FREE PARTY",
+  "djs": [
+   "Anne Hoeber",
+   "Theo Slickers",
+   "Mathias Birnbaum",
+   "Honschu Lee",
+   "Lizzee",
+   "Upzet",
+   "Antiquis Anima",
+   "Nerv",
+   "K-Fray",
+   "Mxnxnxke"
+  ],
+  "price": "Eintritt frei",
+  "priceMin": 0,
+  "ticketUrl": "https://ra.co/events/2567883",
+  "url": "https://www.void-club.de",
+  "addedAt": 1797425109745,
+  "updatedAt": 1797425109745
+ },
+ {
+  "id": "p-aeden-berlin-2026-12-19",
+  "club": "aeden-berlin",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Khatima · saHHara",
+  "djs": [
+   "Sina XX",
+   "Anahita Shamsaei",
+   "saHHar",
+   "Salma",
+   "Meriem S",
+   "Nora Moon",
+   "Karim Alkhayat",
+   "pink-panther",
+   "XZ5000"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2567048",
+  "url": "https://aedenberlin.com",
+  "addedAt": 1797425125100,
+  "updatedAt": 1797425125100
+ },
+ {
   "id": "p-berghain-berlin-2026-12-19",
   "club": "berghain-berlin",
   "date": "2026-12-19",
@@ -167,6 +285,26 @@
   "url": "https://berghain.berlin/en/event/80756/",
   "addedAt": 1797424925451,
   "updatedAt": 1797424925451
+ },
+ {
+  "id": "p-fitzroy-berlin-2026-12-19",
+  "club": "fitzroy-berlin",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "FILLAN with ADNS, Malingula, Matthieu P, sinkaaf",
+  "djs": [
+   "FILLAN",
+   "ADNS",
+   "Malingula",
+   "Matthieu P",
+   "sinkaaf"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://fr.ra.co/events/2579396",
+  "url": "https://fitzroy-berlin.de/event/fillan-with-adns-malingula-matthieu-p-sinkaaf/",
+  "addedAt": 1797425125100,
+  "updatedAt": 1797425125100
  },
  {
   "id": "p-golden-gate-berlin-2026-12-19",
@@ -226,6 +364,42 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-kreuzwerk-berlin-2026-12-19",
+  "club": "kreuzwerk-berlin",
+  "date": "2026-12-19",
+  "time": "",
+  "title": "OVERLOAD",
+  "djs": [
+   "AS90",
+   "Barbad",
+   "BOYCA",
+   "Buday",
+   "David Asko",
+   "Mar/us",
+   "Metaraph"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://kreuzwerk.club/event/191226-OVERLOAD",
+  "url": "https://kreuzwerk.club/event/191226-OVERLOAD",
+  "addedAt": 1797425109745,
+  "updatedAt": 1797425109745
+ },
+ {
+  "id": "p-ohm-berlin-2026-12-19",
+  "club": "ohm-berlin",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "20 years of version",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ohmberlin.com",
+  "url": "https://ohmberlin.com",
+  "addedAt": 1797425125100,
+  "updatedAt": 1797425125100
+ },
+ {
   "id": "p-tresor-berlin-2026-12-19",
   "club": "tresor-berlin",
   "date": "2026-12-19",
@@ -245,6 +419,37 @@
   "url": "https://tresorberlin.com/event/20261219-tresor-true-spirit/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-void-club-hall-berlin-2026-12-19",
+  "club": "void-club-hall-berlin",
+  "date": "2026-12-19",
+  "time": "",
+  "title": "SPLIT SIGNAL – FACE2FACE & BACK2BACK",
+  "djs": [
+   "Dirty Plates",
+   "Iza",
+   "Upzet",
+   "Soniq",
+   "Lay.Dee Strange",
+   "Mr.Lafont",
+   "Swat",
+   "Enjean",
+   "K.Eule",
+   "Kutscher",
+   "Louping",
+   "Kevalanja",
+   "CosmiKat",
+   "Kainam",
+   "Marie Touveneau",
+   "DJ Le Flair"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://de.ra.co/events/2579857",
+  "url": "https://www.void-club.de",
+  "addedAt": 1797425109745,
+  "updatedAt": 1797425109745
  },
  {
   "id": "p-tresor-berlin-2026-12-21",
@@ -304,6 +509,26 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-void-club-hall-berlin-2026-12-25",
+  "club": "void-club-hall-berlin",
+  "date": "2026-12-25",
+  "time": "",
+  "title": "ENTER THE VOID #83 – X-MAS EDITION",
+  "djs": [
+   "Lady Tracy",
+   "Antiquis Anima",
+   "Kumatai",
+   "Interkonekt",
+   "Flow TNTS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://de.ra.co/events/2599747",
+  "url": "https://www.void-club.de",
+  "addedAt": 1797425109745,
+  "updatedAt": 1797425109745
+ },
+ {
   "id": "p-berghain-berlin-2026-12-26",
   "club": "berghain-berlin",
   "date": "2026-12-26",
@@ -324,6 +549,64 @@
   "url": "https://berghain.berlin/en/event/80757/",
   "addedAt": 1797424925451,
   "updatedAt": 1797424925451
+ },
+ {
+  "id": "p-kreuzwerk-berlin-2026-12-26",
+  "club": "kreuzwerk-berlin",
+  "date": "2026-12-26",
+  "time": "",
+  "title": "Vault Sessions x Primal Instinct – 32 HR WKNDR",
+  "djs": [
+   "Amphia",
+   "Ana Rs",
+   "BUTZ",
+   "Chlär",
+   "Danya",
+   "evin",
+   "FENIMORE",
+   "GLIA",
+   "HAMY",
+   "KAMELIIA",
+   "Katia Curie",
+   "Kim She",
+   "Mac Declos",
+   "Lobster",
+   "Naomi",
+   "Neo",
+   "Maōh",
+   "Stef Mandesidis",
+   "The Chronics",
+   "Toobris",
+   "BENZA",
+   "VSC",
+   "Yanamaste"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://kreuzwerk.club/event/261226-VaultSessionsxPrimalInstinct-32HRWKNDR",
+  "url": "https://kreuzwerk.club/event/261226-VaultSessionsxPrimalInstinct-32HRWKNDR",
+  "addedAt": 1797425109745,
+  "updatedAt": 1797425109745
+ },
+ {
+  "id": "p-void-club-hall-berlin-2026-12-26",
+  "club": "void-club-hall-berlin",
+  "date": "2026-12-26",
+  "time": "",
+  "title": "EXPEDICION 32",
+  "djs": [
+   "Finja",
+   "Xitual",
+   "Baraquz",
+   "Madame",
+   "N2 aka Vertigo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://de.ra.co/events/2599689",
+  "url": "https://www.void-club.de",
+  "addedAt": 1797425109745,
+  "updatedAt": 1797425109745
  },
  {
   "id": "p-tresor-berlin-2026-12-28",
@@ -393,6 +676,30 @@
   "url": "https://tresorberlin.com/event/20261230-tresor-final-knall/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-void-club-hall-berlin-2026-12-30",
+  "club": "void-club-hall-berlin",
+  "date": "2026-12-30",
+  "time": "",
+  "title": "VOID PRE-NYE",
+  "djs": [
+   "Lay.Dee Strange",
+   "Unknown",
+   "Will Tempo",
+   "IHOPEIEXIST",
+   "buktuu",
+   "Marco Stenzel",
+   "Ida Scheppert",
+   "Crashkitt",
+   "Emma Ro.zn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://de.ra.co/events/2585707",
+  "url": "https://www.void-club.de",
+  "addedAt": 1797425109745,
+  "updatedAt": 1797425109745
  },
  {
   "id": "p-kater-blau-berlin-2026-12-31",
@@ -543,6 +850,31 @@
   "url": "https://tresorberlin.com/event/20261231-tresor-new-years-eve-2026-27/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-void-club-hall-berlin-2026-12-31",
+  "club": "void-club-hall-berlin",
+  "date": "2026-12-31",
+  "time": "",
+  "title": "VOID NEW YEAR'S EVE",
+  "djs": [
+   "Soniq",
+   "Aynaet",
+   "Upzet",
+   "Dirty Plates",
+   "Ed Shepherd",
+   "Emaenu",
+   "Honschu Lee",
+   "MJ Stylisch",
+   "Wi5dom",
+   "Ektoside"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588798",
+  "url": "https://www.void-club.de",
+  "addedAt": 1797425109745,
+  "updatedAt": 1797425109745
  },
  {
   "id": "p-berghain-berlin-2027-01-01",
