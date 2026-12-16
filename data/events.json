@@ -1893,6 +1893,28 @@
   "updatedAt": 1797323868220
  },
  {
+  "time": "ab 19:00",
+  "labels": [],
+  "flagship": false,
+  "price": "18,56 £",
+  "priceMin": 22,
+  "ticketUrl": "https://www.ents24.com/bristol-events/strange-brew/djdave/7571995",
+  "saleNote": "",
+  "note": "Preis inkl. Gebühr, ca. 22 €.",
+  "title": "DJ_Dave – The Hardcore Software Tour",
+  "date": "2027-03-03",
+  "venue": "Strange Brew",
+  "city": "Bristol",
+  "country": "UK",
+  "djs": [
+   "DJ_Dave"
+  ],
+  "url": "https://www.ents24.com/bristol-events/strange-brew/djdave/7571995",
+  "id": "2027-03-03-bristol-strange-brew",
+  "addedAt": 1797417332854,
+  "updatedAt": 1797417332854
+ },
+ {
   "id": "2027-03-05-berlin-ost-verknipt-germany",
   "title": "VERKNIPT Germany – Berlin (Nacht 1)",
   "date": "2027-03-05",
@@ -2009,6 +2031,50 @@
   "url": "https://ra.co/events/2596518",
   "addedAt": 1797257265091,
   "updatedAt": 1797257265091
+ },
+ {
+  "time": "ab 19:00",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "saleNote": "",
+  "note": "Laut ents24 derzeit keine Tickets verfügbar (evtl. ausverkauft oder noch nicht im Verkauf).",
+  "title": "DJ_Dave – The Hardcore Software Tour",
+  "date": "2027-03-06",
+  "venue": "Colours Hoxton",
+  "city": "London",
+  "country": "UK",
+  "djs": [
+   "DJ_Dave"
+  ],
+  "url": "https://www.ents24.com/london-events/colours/djdave/7572081",
+  "id": "2027-03-06-london-colours-hoxton",
+  "addedAt": 1797417332854,
+  "updatedAt": 1797417332854
+ },
+ {
+  "time": "",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "saleNote": "",
+  "note": "Preis nicht angegeben.",
+  "title": "DJ_Dave",
+  "date": "2027-03-09",
+  "venue": "Botanique",
+  "city": "Brüssel",
+  "country": "BE",
+  "djs": [
+   "DJ_Dave"
+  ],
+  "url": "https://de.ra.co/dj/dj_dave",
+  "id": "2027-03-09-brussel-botanique",
+  "addedAt": 1797417332854,
+  "updatedAt": 1797417332854
  },
  {
   "id": "2027-03-13-berlin-dstrkt-onyx-somewhen",
