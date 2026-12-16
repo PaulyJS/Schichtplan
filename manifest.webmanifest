@@ -2,7 +2,7 @@
   "name": "Schichtplan",
   "short_name": "Schichtplan",
   "description": "Rave-Schichtplan der Crew: Events, Festivals und Line-ups für Hard Techno, Bounce, Groove und Trance in Europa.",
-  "start_url": "./#neu",
+  "start_url": "./#start",
   "scope": "./",
   "display": "standalone",
   "background_color": "#121211",

@@ -2,9 +2,9 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Schichtplan</title>
-<meta name="theme-color" content="#121211">
+<meta name="theme-color" content="#131312">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -14,617 +14,791 @@
 <link rel="icon" href="icon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@800;900&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: knapp wie ein Rave-Flyer, Infos vor Deko
-   IDEA: Fabrikhalle bei Nacht – die App ist die Halle, Neuigkeiten erscheinen als Szene im Kopf
-   PICTURE: SVG-Szene im Kopf (Halle innen; bei Neu: LED-Tafel, Open-Air-Bühne, Clubtür oder Hallentor)
-   COLOUR and TYPE: Betongrau, Signalrot als Akzent, Warngelb für die Merkliste; Big Shoulders Stencil + Space Mono
-   LAYOUT: Bildkopf, Kennzahlen-Leiste, sticky Tabs, je Tab Filterleiste + Liste/Kalender */
-:root{color-scheme:dark;--ink:#e6e3de;--mute:#9c9890;--line:#3a3a37;--line2:#4a4a46;--acc:#ff2d20;--mark:#e8ff3a;--plate:#2b2b29;--card:rgba(0,0,0,.25);--deep:#121211}
+/* Schichtplan – Runde-6-Design: ruhiger flacher Hintergrund, ein Akzent (Signalrot),
+   Inter für Text, Big Shoulders Stencil nur für Überschriften, Space Mono nur für kleine Meta-Zeilen.
+   Navigation über ☰-Menü, Unterseiten mit schmaler Fensterband-Kopfleiste. */
+:root{color-scheme:dark;--bg:#131312;--bg2:#0d0d0c;--ink:#f1efea;--mute:#a8a49c;--line:#2e2e2b;--line2:#3a3a37;--acc:#ff3b2f;
+  --fs:"Big Shoulders Stencil Display",Impact,sans-serif;--fi:"Inter",system-ui,-apple-system,sans-serif;--fm:"Space Mono",ui-monospace,monospace;--pad:max(20px,calc(50% - 360px))}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-body{margin:0;color:var(--ink);font:14px/1.55 "Space Mono",ui-monospace,monospace;overflow-x:clip;background-color:#1b1b1a;background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1px),radial-gradient(rgba(0,0,0,.35) 1px,transparent 1px),linear-gradient(180deg,#232321 0%,#171716 100%);background-size:3px 3px,5px 5px,100% 100%;background-attachment:fixed}
-h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
-.st,h1,h2{font-family:"Big Shoulders Stencil Display",Impact,sans-serif;font-weight:900;text-transform:uppercase}
-.band{padding:22px max(5vw,16px) 30px}.wrap{max-width:1240px;margin:0 auto}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 var(--fi);overflow-x:clip;-webkit-text-size-adjust:100%}
+body.lock{overflow:hidden}
 a{color:inherit}button,input,select{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
-.haz{height:12px;background:repeating-linear-gradient(135deg,var(--acc) 0 12px,#111 12px 24px)}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+h1,h2,h3{margin:0;text-wrap:balance}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.foot{padding:26px max(5vw,16px) 22px;border-top:2px solid var(--line);color:var(--mute);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
-.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline}
-.foot .st{font-size:30px;color:var(--ink);letter-spacing:.02em}.foot .st b{color:var(--acc);font-weight:900}
+.meta{font-family:var(--fm);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+.acc{color:var(--acc)}
+.wrap{padding:0 var(--pad) 40px}
+.state{color:var(--mute);font-size:14px;padding:18px 0;margin:0}
+.lnk{background:none;border:0;padding:0 2px;min-height:36px;color:var(--mute);font-size:13px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.lnk:hover{color:var(--ink)}
+.btn{min-height:44px;padding:0 16px;border:1.5px solid var(--line2);background:none;font-weight:700;font-size:14px}
+.btn:hover{border-color:var(--ink)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.hbtn{width:44px;height:44px;border:1.5px solid var(--line2);background:none;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;flex:none;padding:0}
+.sh{display:flex;align-items:center;gap:10px;margin:0;font:900 22px/1 var(--fs);letter-spacing:.02em;text-transform:uppercase}
+.sh::before{content:"";width:5px;height:18px;background:var(--acc);flex:none}
+.sh em{font-style:normal;color:var(--acc)}
+.fw{position:relative;display:flex;flex:1 1 auto}
+.fw input{flex:1;width:100%;height:46px;padding:0 46px 0 40px;border:1.5px solid var(--line2);border-radius:0;background:var(--bg2);font-size:16px}
+.fw input:focus{border-color:var(--ink);outline:0}
+.fw .ico{position:absolute;left:12px;top:14px;pointer-events:none}
+.clr{position:absolute;right:1px;top:1px;bottom:1px;width:44px;border:0;background:none;color:var(--mute);display:flex;align-items:center;justify-content:center}
+.clr:hover{color:var(--acc)}
+input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+
+/* Kopf Start */
+.hstart{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:12px var(--pad) 10px;padding-top:max(12px,env(safe-area-inset-top));background:var(--bg);border-bottom:1px solid var(--line)}
+.hstart h1{font:900 26px/1 var(--fs);text-transform:uppercase}
+.hstart h1 span,.mbar b span{color:var(--acc)}
+.hlogo{width:34px;height:34px;border-radius:8px;display:block}
+.hstart .hlogo{margin-left:auto}
+/* Kopf Unterseiten: Fensterband */
+.hsub{position:relative;height:132px;overflow:hidden;background:var(--bg2)}
+.hwin svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hsub .hbtn{position:absolute;top:max(12px,env(safe-area-inset-top));left:max(12px,calc(50% - 368px));border:0;background:rgba(13,13,12,.85)}
+.hsub .hlogo{position:absolute;top:max(16px,calc(env(safe-area-inset-top) + 4px));right:max(14px,calc(50% - 366px))}
+.hsub h1{position:absolute;left:var(--pad);right:max(120px,calc(50% - 260px));bottom:12px;font:900 46px/1 var(--fs);text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hsub h1.long{font-size:32px;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:.95}
+.hsub:has(#vt[hidden]) h1{right:var(--pad)}
+.vt{position:absolute;right:max(14px,calc(50% - 366px));bottom:12px;display:flex;border:1.5px solid var(--line2);background:rgba(13,13,12,.85)}
+.vt button{width:44px;height:44px;border:0;background:none;color:var(--ink);display:flex;align-items:center;justify-content:center;padding:0}
+.vt button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.mbar{position:fixed;left:0;right:0;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:8px var(--pad);padding-top:max(8px,env(safe-area-inset-top));background:rgba(19,19,18,.96);border-bottom:1px solid var(--line)}
+.mbar b{font:900 22px/1 var(--fs);text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mbar .hlogo{margin-left:auto;width:30px;height:30px}
+
+/* Menü */
+.menu{position:fixed;inset:0;z-index:40;background:var(--bg);overflow:auto}
+.menu .hwin{position:absolute;left:0;right:0;top:0;height:200px;opacity:.25}
+.min{position:relative;min-height:100%;max-width:760px;margin:0 auto;padding:14px 20px 24px;padding-top:max(14px,env(safe-area-inset-top));display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(19,19,18,.5),rgba(19,19,18,.94) 160px)}
+.mtop{display:flex;align-items:center;justify-content:space-between}
+.mbrand{display:flex;align-items:center;gap:10px;font:900 24px/1 var(--fs);text-transform:uppercase}
+.menu nav{margin-top:24px}
+.menu ul{list-style:none;margin:0;padding:0}
+.menu nav a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font:900 40px/1 var(--fs);text-transform:uppercase}
+.menu nav a[aria-current=page]{color:var(--acc)}
+.menu nav a span{font:400 14px var(--fm);color:var(--acc)}
+.mfoot{margin-top:auto;padding-top:28px;display:flex;flex-direction:column;gap:6px}
+.mfoot .row{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+.mfoot .lnk{font-size:14px}
+
+/* Start */
+.smeta{padding-top:12px;margin:0}
+.smeta.stale{color:var(--acc);font-weight:700}
+.shd{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:18px 0 4px}
+.sl{list-style:none;margin:0;padding:0}
+.sli{width:100%;display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:12px;align-items:center;padding:9px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;color:inherit;text-decoration:none}
+.sli.nodb{grid-template-columns:minmax(0,1fr) auto}
+.sli:hover .t{text-decoration:underline}
+.sdb{text-align:center;border:1.5px solid var(--line2);padding:4px 0}
+.sdb b{display:block;font:900 20px/1 var(--fs)}
+.sli .t{display:block;font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sli .s{display:block;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sli .s b,.sli .d b{color:var(--acc)}
+.sli .d{display:block;font-size:13px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nb{min-width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid var(--acc);color:var(--acc);font:700 13px var(--fi)}
+.ndot{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+
+/* Chips + Filter */
+.chipbar{display:flex;gap:6px;align-items:center;padding:10px 0 2px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;padding:2px 0}
+.fc{flex:none;min-height:36px;padding:0 12px;border:1.5px solid var(--line2);border-radius:18px;background:none;font:600 13px var(--fi);white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
+.fc[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:700}
+.fbtn{flex:none;position:relative;width:40px;height:40px;border:1.5px solid var(--ink);border-radius:50%;background:none;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.fbtn i{position:absolute;top:-5px;right:-5px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:var(--acc);color:var(--bg);font:700 11px/18px var(--fi);font-style:normal}
+.cntl{margin:4px 0 0;display:flex;gap:10px;align-items:center;min-height:28px}
+.cntl .lnk{font-size:12px;min-height:28px}
+
+/* Listen-Zeilen */
+.grp{margin-top:10px}
+.grp>summary{list-style:none;cursor:pointer;padding:10px 0 2px}
+.grp>summary::-webkit-details-marker{display:none}
+.grp>summary .sh::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s}
+.grp:not([open])>summary .sh::after{transform:rotate(-45deg)}
+.its{list-style:none;margin:0;padding:0}
+.it{display:grid;grid-template-columns:52px minmax(0,1fr) 44px;gap:12px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.db{text-align:center;border:1.5px solid var(--line2);padding:6px 0}
+.db b{display:block;font:900 26px/1 var(--fs)}
+.db .meta{display:block;margin-top:2px}
+.db.tbd{border-style:dashed}.db.tbd b{font-size:18px;padding:3px 0}
+.itop{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.badge{background:var(--acc);color:var(--bg);padding:2px 6px;font-weight:700}
+.badge.o{background:none;color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.fit{color:var(--acc);letter-spacing:1px}.fit i{font-style:normal;color:var(--line2)}
+.it h3{margin:4px 0 2px;font-size:15px;font-weight:700;line-height:1.3}
+.it h3 a{text-decoration:none}.it h3 a:hover{text-decoration:underline}
+.loc{margin:0;font-size:13px;color:var(--mute)}
+.djl{margin:6px 0 0;font-size:13px;line-height:1.45}
+.dn{background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left}
+.dn:hover{text-decoration:underline}
+.dn.mine{color:var(--acc);font-weight:700}
+.dmore{background:none;border:0;padding:0 2px;color:var(--mute);font:inherit;font-size:12px;text-decoration:underline}
+.lu{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.it:has(.xd[open]) .lu{display:block}
+.acts{display:flex;gap:6px 12px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.tixb{display:inline-flex;align-items:center;gap:4px;min-height:34px;padding:0 12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;font-size:12px}
+.tixb:hover{background:#fff}
+.crew{font-size:12px;color:var(--mute)}.crew b{color:var(--ink);font-weight:600}
+.xd>summary{list-style:none;display:inline-flex;align-items:center;min-height:34px;font-size:12px;font-weight:600;color:var(--mute);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.xd>summary::-webkit-details-marker{display:none}
+.xd[open]>summary{color:var(--ink)}
+.xdin{display:flex;flex-direction:column;gap:8px;padding:2px 0 4px;font-size:13px}
+.xdin p{margin:0}
+.xdin .note{color:var(--mute)}
+.labs{display:flex;flex-wrap:wrap;gap:5px}.lab{font-size:11px;padding:2px 7px;border:1px dashed var(--line2);color:var(--mute)}
+.marks{display:flex;gap:6px;flex-wrap:wrap}
+.mk{min-height:36px;padding:0 10px;border:1.5px solid var(--line2);background:none;font-size:12px;font-weight:600}
+.mk[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.bm{width:44px;height:44px;border:0;background:none;color:var(--mute);display:flex;align-items:center;justify-content:center;padding:0}
+.bm.on{color:var(--acc)}
+.tba .db{opacity:.8}
+
+/* Kalender */
+.calh{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0 10px}
+.calh .sh{font-size:26px}.calh .sh::before{display:none}
+.cgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.dow{text-align:center;padding:2px 0}
+.day{min-height:48px;aspect-ratio:1/1;max-height:84px;border:1px solid var(--line);background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font:600 15px var(--fi);padding:0}
+.day.has{border-color:var(--line2);font-weight:800}
+.day.out{opacity:.3}
+.day.today{border:1.5px solid var(--acc)}
+.day[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.dots{display:flex;gap:3px;height:5px}.dots b{width:5px;height:5px;border-radius:50%;background:var(--acc)}
+.agenda{margin-top:16px}
+
+/* Clubs */
+.cform{padding:12px 0 0}
+.recent{padding:10px 0 4px}
+.recent .chips{margin-top:6px}
+.cl{display:grid;grid-template-columns:minmax(0,1fr) 20px;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.cl b{display:block;font-size:16px}
+.cl small{display:block;font-size:12px;color:var(--mute)}
+.cl .nx{display:block;font-size:13px;margin-top:4px}
+.cl .nx b{display:inline;font-size:13px;color:var(--acc)}
+.cl .nx .h{color:var(--acc);font-weight:700}
+.cl:hover b{text-decoration:underline}
+.cinfo{margin:12px 0 0;font-size:14px;color:#c9c5bd}
+.cbtns{display:flex;gap:8px;margin-top:12px}
+.cbtn{flex:1;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;font:700 13px var(--fi);border:1.5px solid var(--line2);background:none}
+.cbtn.pri{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.back{display:inline-flex;align-items:center;min-height:40px;font-size:13px;color:var(--mute);text-decoration:none;margin-top:6px}
+.unk{margin:14px 0 0;padding:12px 14px;border:1.5px dashed var(--line2);font-size:14px;color:#c9c5bd}
+.unk p{margin:0 0 10px}
+
+/* Schichten */
+.sgrp{margin-top:8px}
+.sgrp>summary{list-style:none;cursor:pointer;padding:12px 0 4px}
+.sgrp>summary::-webkit-details-marker{display:none}
+.sgrp>summary .sh::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg) translate(-3px,-3px)}
+.sgrp:not([open])>summary .sh::after{transform:rotate(-45deg)}
+.stag{white-space:nowrap}.stag.tix{color:var(--acc)}
+
+/* DJs */
+.djform{padding:12px 0 0}
+.djr{width:100%;min-height:56px;display:grid;grid-template-columns:minmax(0,1fr) auto 20px;gap:10px;align-items:center;border:0;border-bottom:1px solid var(--line);background:none;padding:6px 0;text-align:left}
+.djr b{display:block;font-size:15px}.djr small{display:block;font-size:12px;color:var(--mute)}
+.djr:hover b{text-decoration:underline}
+.djs2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;min-height:56px;border-bottom:1px solid var(--line)}
+.djs2 .dn b{display:block;font-size:15px}.djs2 small{display:block;font-size:12px;color:var(--mute)}
+.addb{min-height:36px;padding:0 12px;border:1.5px solid var(--acc);background:none;color:var(--acc);font-weight:700;font-size:13px}
+.help{font-size:13px;color:var(--mute);margin:10px 0 0}
+
+/* Blätter (Dialoge) */
+dialog.sheet{margin:auto auto 0;width:min(680px,100vw);max-width:100vw;max-height:88vh;border:0;border-top:1.5px solid var(--line2);background:var(--bg);color:var(--ink);padding:0;overflow:auto}
+dialog.sheet::backdrop{background:rgba(0,0,0,.65)}
+dialog.sheet.mid{margin:auto;width:min(440px,94vw);border:1.5px solid var(--line2)}
+.grab{width:40px;height:4px;border-radius:2px;background:var(--line2);margin:8px auto 0}
+.shin{padding:4px 20px 24px;padding-bottom:max(24px,env(safe-area-inset-bottom))}
+.shh{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;background:var(--bg)}
+.shh h2{font:900 32px/1 var(--fs);text-transform:uppercase}
+.fl{display:flex;flex-direction:column;gap:5px;margin-top:12px;font-size:12px;font-weight:600;color:var(--mute)}
+.fl select,.fl input[type=number]{height:46px;padding:0 10px;border:1.5px solid var(--line2);border-radius:0;background:var(--bg2);font-size:16px;color:var(--ink)}
+.fl.cb{flex-direction:row;align-items:center;gap:10px;min-height:44px;font-size:14px;color:var(--ink)}
+.fl.cb input{width:20px;height:20px;accent-color:var(--acc)}
+.shf{display:flex;gap:8px;margin-top:20px}.shf .btn{flex:1}
+.dsec{margin-top:16px}
+.dlist{list-style:none;margin:6px 0 0;padding:0}
+.dlist li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.dlist .dd{font-weight:700;font-size:13px}
+.dlist b{font-size:14px}.dlist a{text-decoration:none}.dlist a:hover{text-decoration:underline}
+.dlist small{display:block;color:var(--mute);font-size:12px}
+.mine-tag{font-size:13px;font-weight:700;color:var(--acc)}
+#login form{display:flex;flex-direction:column;gap:12px}
+#login label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:var(--mute)}
+#login input{height:46px;padding:0 10px;border:1.5px solid var(--line2);background:var(--bg2);font-size:16px;color:var(--ink)}
+#lMsg{min-height:1em;font-size:13px;color:var(--acc);margin:0}
+
+#ptr{position:fixed;left:50%;top:0;transform:translate(-50%,-50px);z-index:60;width:40px;height:40px;border-radius:50%;background:var(--acc);color:var(--bg);font-weight:700;font-size:22px;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.6);pointer-events:none}
+#ptr.on{transform:translate(-50%,16px)!important;animation:spin 1s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+#toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;font-weight:700;font-size:13px;z-index:70;max-width:92vw}
+.view{display:none}.view.on{display:block}
+@media(min-width:900px){.hsub{height:150px}}
 </style>
 </head>
 <body>
 
-<style>
-.hero{position:relative;height:clamp(240px,26vw,330px);overflow:hidden;background:var(--deep)}
-.art,.art svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.art svg.in{animation:fi .8s ease}
-@keyframes fi{from{opacity:0}}
-.hero .haz{position:absolute;left:0;right:0;top:0;z-index:2}
-.brand{position:absolute;left:max(5vw,46px);bottom:16px;display:flex;align-items:flex-end;gap:14px}
-.hero h1{font-size:clamp(50px,7vw,86px);line-height:.88;color:#ece9e3;text-shadow:0 2px 0 #000,0 0 26px rgba(0,0,0,.85)}
-.hero h1 span{color:var(--acc)}
-.stamp{margin-bottom:14px;flex:none;transform:rotate(-8deg);border:3px solid var(--acc);color:var(--acc);padding:4px 10px;font-size:10px;line-height:1.25;letter-spacing:.14em;text-transform:uppercase;text-align:center;font-weight:700;opacity:.85;background:rgba(10,10,10,.55)}
-.stamp b{font-family:"Big Shoulders Stencil Display",Impact,sans-serif;font-size:19px;letter-spacing:.08em;line-height:1}
-@media(max-width:700px){.stamp{display:none}}
-.hcap{position:absolute;right:max(5vw,46px);bottom:20px;max-width:48%;font-size:11px;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;text-align:right;color:#bdb9b1;text-shadow:0 1px 0 #000,0 0 12px #000}
-.hcap b{color:var(--acc)}
-.hdots{position:absolute;right:max(5vw,46px);top:18px;display:flex;z-index:3}
-.hdots button{width:34px;height:34px;border:0;background:transparent;cursor:pointer;padding:0;display:grid;place-items:center}
-.hdots button::before{content:"";width:20px;height:4px;background:#6a6a64;box-shadow:0 0 0 1px #000}
-.hdots button[aria-pressed=true]::before{background:var(--acc)}
-.kbar{display:flex;flex-wrap:wrap;gap:2px 20px;padding:8px max(5vw,16px);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);background:rgba(0,0,0,.3)}
-.kbar{justify-content:space-between;align-items:center}.kin{display:flex;flex-wrap:wrap;gap:2px 20px;flex:1}
-.acct{display:flex;gap:10px;align-items:center;white-space:nowrap}
-.lnk{background:none;border:0;color:var(--acc);font:inherit;font-weight:700;text-transform:uppercase;letter-spacing:.06em;cursor:pointer;min-height:36px;padding:0 4px}
-.crew{font-size:11px;color:var(--mark);text-transform:uppercase;letter-spacing:.04em}
-.crew::before{content:"Crew: ";color:var(--mute)}
-#ptr{position:fixed;left:50%;top:0;transform:translate(-50%,-50px);z-index:60;width:40px;height:40px;border-radius:50%;background:var(--acc);color:#111;font-weight:700;font-size:22px;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.6);pointer-events:none}
-#ptr.on{transform:translate(-50%,16px)!important;animation:spin 1s linear infinite}
-@keyframes spin{to{rotate:360deg}}
-#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#111;padding:10px 16px;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.06em;z-index:50;border:2px solid #111}
-dialog#login{background:#1b1b1a;color:var(--ink);border:2px solid var(--line2);padding:0;width:min(420px,92vw)}
-dialog#login::backdrop{background:rgba(0,0,0,.7)}
-#login .lh{height:12px;background:repeating-linear-gradient(135deg,var(--acc) 0 12px,#111 12px 24px)}
-#login form{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px}
-#login h2{font-size:34px}
-#login label{display:flex;flex-direction:column;gap:4px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
-#login input{height:44px;padding:0 10px;border:1.5px solid var(--line2);background:var(--deep);font-size:16px;color:var(--ink)}
-#lMsg{min-height:1em;font-size:12px;color:var(--acc);margin:0}
-.row2{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-.kbar b{color:var(--ink);font-size:13px}
-.kbar .hot b{color:var(--acc)}
-.kbar .chk{margin-left:auto}
-.tabs .c:empty{display:none}
-@media(max-width:600px){.kbar .chk{margin-left:0;flex-basis:100%}
-  .hcap{top:20px;bottom:auto;left:12px;right:auto;max-width:calc(100% - 168px);text-align:left;background:rgba(10,10,10,.78);padding:3px 8px;font-size:10px}
-  .hdots{right:6px;top:16px}}
-</style>
-<header class="hero" id="hero">
-  <div class="art" id="art"></div>
-  <div class="haz"></div>
-  <div class="hdots" id="hdots"></div>
-  <div class="brand"><h1>Schicht<br><span>plan</span></h1><div class="stamp" aria-hidden="true">Werk BLN<br><b>Seit 2026</b><br>Nachtschicht</div></div>
-  <div class="hcap" id="hcap" aria-live="polite">WERK BLN / EU<br>KONTROLLE 07:17</div>
+<header class="hstart" id="hstart">
+  <button type="button" class="hbtn" data-act="menu" aria-label="Menü öffnen"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <h1>Schicht<span>plan</span></h1>
+  <img class="hlogo" src="icon-192.png" alt="">
 </header>
-<div class="kbar"><div id="kpis" class="kin"><span><b>–</b> neu</span></div><div class="acct" id="acct"></div></div>
+<header class="hsub" id="hsub" hidden>
+  <div class="hwin" aria-hidden="true"></div>
+  <button type="button" class="hbtn" data-act="menu" aria-label="Menü öffnen"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <img class="hlogo" src="icon-192.png" alt="Schichtplan">
+  <h1 id="hT"></h1>
+  <div class="vt" id="vt" role="group" aria-label="Darstellung" hidden>
+    <button type="button" data-mode="list" aria-label="Liste" aria-pressed="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12"/><rect x="3" y="5" width="2.5" height="2.5" fill="currentColor"/><rect x="3" y="11" width="2.5" height="2.5" fill="currentColor"/><rect x="3" y="17" width="2.5" height="2.5" fill="currentColor"/></svg></button>
+    <button type="button" data-mode="cal" aria-label="Kalender" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="5" width="18" height="16"/><path d="M3 10h18M8 3v4M16 3v4"/><rect x="7" y="13" width="3" height="3" fill="currentColor"/></svg></button>
+  </div>
+</header>
+<div class="mbar" id="mbar" hidden>
+  <button type="button" class="hbtn" data-act="menu" aria-label="Menü öffnen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  <b id="mbT"></b>
+  <img class="hlogo" src="icon-192.png" alt="">
+</div>
 
-<style>
-.tabs{position:sticky;top:0;z-index:9;background:#171716;border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
-.tabs .row0{display:flex;overflow-x:auto;scrollbar-width:none}
-.tabs a{flex:1 0 auto;text-align:center;padding:13px 16px;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-left:1px solid var(--line);white-space:nowrap}
-.tabs a:first-child{border-left:0}
-.tabs a:hover{background:#232321}
-.tabs a[aria-current=page]{background:var(--acc);color:#111}
-.tabs .c{margin-left:6px;color:var(--acc)}.tabs a[aria-current=page] .c{color:#111}
-.view{display:none}.view.on{display:block}
-.fbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
-.fbar input,.fbar select,.djadd input{height:44px;padding:0 10px;border:1.5px solid var(--line2);border-radius:0;background:var(--deep);font-size:16px}
-.fbar select{font-size:14px}
-.fbar input[type=search]{flex:1 1 240px}.fbar input[type=number]{width:120px}
-.fbar label{display:flex;align-items:center;gap:6px;font-size:12px;text-transform:uppercase;min-height:44px}
-.fbar .n{margin-left:auto;color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
-.btn{min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:0;background:transparent;cursor:pointer;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
-.btn:hover{background:#2b2b29}
-.btn.pri{background:var(--ink);color:#111}
-.state{color:var(--mute);padding:24px 0;text-transform:uppercase;font-size:12px;letter-spacing:.06em}
-.hint{color:var(--mute);font-size:12px;margin:0 0 14px;max-width:90ch}
-.sh{font-size:clamp(30px,4vw,40px);margin-right:auto}
-@media(max-width:600px){.tabs{position:static}.fbar select{flex:1 1 45%;font-size:16px}.fbar .n{margin-left:0}}
-</style>
-<nav class="tabs" aria-label="Bereiche"><div class="row0">
-  <a href="#neu" data-v="neu">Neu<span class="c" id="cNeu" hidden></span></a>
-  <a href="#events" data-v="events">Events<span class="c" id="cEv"></span></a>
-  <a href="#festivals" data-v="festivals">Festivals<span class="c" id="cFe"></span></a>
-  <a href="#kalender" data-v="kalender">Kalender</a>
-  <a href="#merkliste" data-v="merkliste">Meine Schichten<span class="c" id="cMk"></span></a>
-  <a href="#djs" data-v="djs">DJs<span class="c" id="cDj"></span></a>
-</div></nav>
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menü" hidden>
+  <div class="hwin" aria-hidden="true"></div>
+  <div class="min">
+    <div class="mtop"><div class="mbrand"><img class="hlogo" src="icon-192.png" alt="">Schichtplan</div>
+      <button type="button" class="hbtn" data-act="close-menu" aria-label="Menü schließen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+    <nav aria-label="Hauptmenü"><ul>
+      <li><a href="#start" data-v="start">Start<span id="mStart"></span></a></li>
+      <li><a href="#events" data-v="events">Events<span id="mEv"></span></a></li>
+      <li><a href="#festivals" data-v="festivals">Festivals<span id="mFe"></span></a></li>
+      <li><a href="#clubs" data-v="clubs">Clubs<span id="mCl"></span></a></li>
+      <li><a href="#schichten" data-v="schichten">Meine Schichten<span id="mMk"></span></a></li>
+      <li><a href="#djs" data-v="djs">DJs<span id="mDj"></span></a></li>
+    </ul></nav>
+    <div class="mfoot">
+      <div class="meta" id="mK"></div>
+      <div class="row"><button type="button" class="lnk" data-act="refresh">↻ Aktualisieren</button><span class="row" id="acct"></span></div>
+    </div>
+  </div>
+</div>
 
-<style>
-.feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
-.card{border:1px solid var(--line2);background:var(--card);display:flex;flex-direction:column}
-.card.new{border-color:var(--acc)}
-.card .hd{display:flex;justify-content:space-between;gap:10px;padding:7px 12px;background:var(--plate);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
-.card .hd b{color:var(--acc);white-space:nowrap}
-.card .bd{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px}
-.card h3{font-family:"Big Shoulders Stencil Display",Impact,sans-serif;font-weight:900;font-size:28px;line-height:1;text-transform:uppercase}
-.card .d{font-size:11px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
-.card p{margin:0;font-size:12px}
-.card a.src{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
-.chips{display:flex;flex-wrap:wrap;gap:5px}
-.chip{font-size:11px;font-weight:700;padding:3px 7px;border:1px solid #6a6a64;text-transform:uppercase;letter-spacing:.02em}
-.chip.mine{background:var(--acc);border-color:var(--acc);color:#111}
-.chip.lab{border-style:dashed;color:var(--mute)}
-</style>
 <main>
-<section class="band view" id="v-neu" aria-label="Neu">
-  <div class="wrap">
-    <div class="fbar"><h2 class="sh">Aushang</h2><button class="btn" id="seen" type="button">Alles gelesen</button></div>
-    <p class="hint">Was seit deinem letzten Blick neu am Brett hängt: Line-up-Ankündigungen, Events mit deinen DJs, neue Festivals und Ticket-Hinweise. Rot = DJs aus deiner Liste. Das Bild oben zeigt die neuesten Meldungen.</p>
-    <div class="feed" id="feed"></div><p class="state" id="feedS">Lade …</p>
-    <button class="btn" id="fmore" type="button" hidden style="margin-top:14px">Ältere anzeigen</button>
-  </div>
+<section class="view wrap" id="v-start" aria-label="Start">
+  <p class="meta smeta" id="sMeta"></p>
+  <div class="shd"><h2 class="sh">Neu <em id="sNeuN"></em></h2><span><button type="button" class="lnk" data-act="seen" id="sSeen" hidden>Gelesen</button> <button type="button" class="lnk" data-more-start="neu" id="sNeuM">Alle</button></span></div>
+  <ul class="sl" id="sNeu"></ul>
+  <div class="shd"><h2 class="sh">Festival Line-up Announcements <em id="sLuN"></em></h2><button type="button" class="lnk" data-more-start="lu" id="sLuM">Alle</button></div>
+  <ul class="sl" id="sLu"></ul>
+  <div class="shd"><h2 class="sh">Dieses Wochenende <em id="sWeN"></em></h2><button type="button" class="lnk" data-more-start="we" id="sWeM">Alle</button></div>
+  <ul class="sl" id="sWe"></ul>
 </section>
 
-<style>
-.row{display:grid;grid-template-columns:70px minmax(0,1fr) 220px;gap:8px 18px;padding:16px 0;border-bottom:1px dashed var(--line2)}
-.dblk{border:2px solid var(--ink);text-align:center;padding:5px 0 6px;align-self:start}
-.dblk b{display:block;font-family:"Big Shoulders Stencil Display",Impact,sans-serif;font-weight:900;font-size:34px;line-height:.95}
-.dblk span{display:block;font-size:11px;font-weight:700;letter-spacing:.1em}
-.dblk small{display:block;font-size:10px;line-height:1.3;color:var(--mute);border-top:1px solid var(--line2);margin:5px 4px 0;padding-top:4px;text-transform:uppercase}
-.dblk.tbd{border-style:dashed}.dblk.tbd b{font-size:24px;padding-top:4px}
-.body{display:flex;flex-direction:column;gap:5px}
-.nm{font-size:15px;font-weight:700;line-height:1.3;text-transform:uppercase}.nm a{text-decoration:none}.nm a:hover{text-decoration:underline}
-.rnew{font-size:11px;color:var(--acc);margin-left:8px;white-space:nowrap}
-.meta{margin:0;color:var(--mute);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
-.meta b{color:var(--acc)}
-.lu{font-size:12px;margin:0}
-.ludj{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline dotted #6a6a64;text-underline-offset:3px}.ludj.mine{color:var(--acc);font-weight:700}.ludj:hover{color:var(--ink);text-decoration-color:var(--acc)}.lu>b:first-child{color:var(--mute);font-weight:400}
-.note{font-size:12px;color:var(--mute);margin:0}
-.side{display:flex;flex-direction:column;align-items:flex-end;gap:7px;text-align:right}
-.price{font-weight:700;font-size:13px;white-space:nowrap;text-transform:uppercase}
-.tix{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;background:var(--ink);color:#111;text-decoration:none;font-weight:700;font-size:11px;letter-spacing:.06em;white-space:nowrap}
-.tix:hover{background:#fff}
-.fitd{font-size:16px;letter-spacing:2px;color:var(--acc);white-space:nowrap}.fitd i{font-style:normal;color:var(--line2)}
-.tag{font-size:11px;font-weight:700;padding:2px 7px;border:1px solid var(--ink);text-transform:uppercase}
-.marks{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
-.mk{min-height:34px;padding:0 9px;border:1px solid var(--line2);border-radius:0;background:transparent;font-size:11px;text-transform:uppercase;cursor:pointer}
-.mk:hover{border-color:var(--ink)}
-.mk[aria-pressed=true]{background:var(--mark);border-color:var(--mark);color:#111;font-weight:700}
-.sale{font-size:11px;color:var(--acc);font-weight:700;text-transform:uppercase}
-.tba{background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(255,255,255,.025) 14px 28px)}
-.mh{font-size:clamp(26px,3vw,34px);margin:28px 0 0;padding-bottom:6px;border-bottom:3px solid var(--ink);display:flex;align-items:center;gap:10px}
-.mh::before{content:"";width:12px;height:12px;background:var(--acc);flex:none}
-@media(max-width:700px){.row{grid-template-columns:62px minmax(0,1fr);gap:8px 14px}.side{grid-column:2;align-items:flex-start;text-align:left;flex-direction:row;flex-wrap:wrap}.marks{justify-content:flex-start}}
-</style>
-<section class="band view" id="v-events" aria-label="Events">
-  <div class="wrap">
-    <div class="fbar">
-      <span class="fw"><input id="eq" type="search" placeholder="Suche: Event, Club, Stadt, DJ" aria-label="Suche"><button type="button" class="clr" data-clr="eq" aria-label="Eingabe löschen" hidden>✕</button></span>
-      <select id="eort" aria-label="Ort"><option value="def">Berlin + Top-Line-ups woanders</option><option value="ber">Nur Berlin</option><option value="out">Nur außerhalb Berlins</option><option value="all">Alles</option></select>
-      <select id="etop" aria-label="Top-Line-up"><option value="1">Top = ab 1 meiner DJs</option><option value="2" selected>Top = ab 2 meiner DJs</option><option value="3">Top = ab 3 meiner DJs</option><option value="4">Top = ab 4 meiner DJs</option></select>
-      <select id="ezeit" aria-label="Zeitraum"><option value="7">Nächste 7 Tage</option><option value="30">Nächste 30 Tage</option><option value="90" selected>Nächste 3 Monate</option><option value="9999">Alle kommenden</option></select>
-      <select id="eland" aria-label="Land"><option value="">Alle Länder</option><option value="DE">Deutschland</option><option value="NL">Niederlande</option><option value="BE">Belgien</option><option value="IT">Italien</option><option value="ES">Spanien</option><option value="FR">Frankreich</option><option value="UK">Großbritannien</option><option value="CH">Schweiz</option><option value="AT">Österreich</option><option value="DK">Dänemark</option><option value="CZ">Tschechien</option><option value="PL">Polen</option><option value="PT">Portugal</option><option value="X">Andere Länder</option></select>
-      <select id="elab" aria-label="Label"><option value="">Alle Labels/Reihen</option></select>
-      <input id="emax" type="number" min="0" step="5" placeholder="max. €" aria-label="Maximaler Preis in Euro">
-      <label><input type="checkbox" id="etix"> nur mit Ticketlink</label>
-      <span class="n" id="en"></span>
-    </div>
-    <p class="hint">Berlin: jedes Event mit mindestens einem deiner DJs oder als Labelnacht. Woanders nur Top-Line-ups: Ab wie vielen deiner DJs ein Event als Top zählt, stellst du oben ein; große Labelnächte zählen immer.</p>
-    <div id="elist"></div><p class="state" id="eS">Lade …</p>
-  </div>
+<section class="view wrap" id="v-events" aria-label="Events">
+  <div id="echips"></div>
+  <div id="e-list"><div id="elist"></div><p class="state" id="eS">Lade …</p></div>
+  <div id="e-cal" hidden></div>
 </section>
 
-<section class="band view" id="v-festivals" aria-label="Festivals">
-  <div class="wrap">
-    <div class="fbar">
-      <span class="fw"><input id="fq" type="search" placeholder="Suche: Festival, Ort oder DJ" aria-label="Suche"><button type="button" class="clr" data-clr="fq" aria-label="Eingabe löschen" hidden>✕</button></span>
-      <select id="frel" aria-label="Auswahl"><option value="mine">Mit meinen DJs + vorgemerkte</option><option value="all">Alle Festivals</option></select>
-      <select id="ftyp" aria-label="Typ"><option value="">Camping &amp; Stadt</option><option>Camping</option><option>Stadt</option></select>
-      <select id="fland" aria-label="Land"><option value="">Alle Länder</option><option value="DE">Deutschland</option><option value="NL">Niederlande</option><option value="BE">Belgien</option><option value="IT">Italien</option><option value="ES">Spanien</option><option value="FR">Frankreich</option><option value="UK">Großbritannien</option><option value="CH">Schweiz</option><option value="AT">Österreich</option><option value="DK">Dänemark</option><option value="CZ">Tschechien</option><option value="PL">Polen</option><option value="PT">Portugal</option><option value="X">Andere Länder</option></select>
-      <select id="fdur" aria-label="Dauer"><option value="">Jede Dauer</option><option value="2">Ab 2 Tagen</option><option value="1">Nur 1 Tag</option></select>
-      <select id="ffit" aria-label="Passung"><option value="0">Jede Passung</option><option value="2">Ab ●●</option><option value="3">Nur ●●●</option></select>
-      <input id="fmax" type="number" min="0" step="10" placeholder="max. €" aria-label="Maximaler Ticketpreis in Euro">
-      <span class="n" id="fn"></span>
-    </div>
-    <p class="hint">Standard: Festivals, auf denen mindestens einer deiner DJs spielt oder gespielt hat, plus alles, was du vorgemerkt hast. Passung: ●●● sehr nah an deinem Sound · ●● große Festivals mit passenden Floors · ● techno-nah, eher breiter. Gestreift = Termin noch offen.</p>
-    <div id="flist"></div><p class="state" id="fS">Lade …</p>
-  </div>
+<section class="view wrap" id="v-festivals" aria-label="Festivals">
+  <div id="fchips"></div>
+  <div id="f-list"><div id="flist"></div><p class="state" id="fS">Lade …</p></div>
+  <div id="f-cal" hidden></div>
 </section>
 
-<style>
-.calh{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
-.calh h2{font-size:clamp(28px,3.4vw,38px);min-width:8ch;text-align:center}
-.calh label{margin-left:auto;font-size:12px;text-transform:uppercase;display:flex;gap:6px;align-items:center;min-height:44px}
-.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}
-.dow{font-size:11px;color:var(--mute);text-align:center;padding:4px 0;letter-spacing:.1em;text-transform:uppercase}
-.day{min-height:96px;border:1px solid var(--line);border-radius:0;padding:4px 5px;background:var(--card);cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:2px;overflow:hidden}
-.day:hover{border-color:var(--line2);background:rgba(255,255,255,.03)}
-.day.out{opacity:.35}.day.today{border:2px solid var(--acc)}.day[aria-pressed=true]{outline:2px solid var(--mark);outline-offset:-2px}
-.day .num{font-family:"Big Shoulders Stencil Display",Impact,sans-serif;font-weight:900;font-size:18px;line-height:1}
-.ev{font-size:10px;line-height:1.3;padding:1px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--ink);color:#111;font-weight:700;text-transform:uppercase}
-.ev.fe{background:var(--acc)}.ev.mk{background:var(--mark)}
-.more{font-size:10px;color:var(--mute)}
-.agenda{margin-top:18px}
-.cnt{display:none}
-@media(max-width:600px){.day{min-height:54px}.ev{display:none}.day .cnt{display:block;font-size:12px;font-weight:700;color:var(--acc)}}
-</style>
-<section class="band view" id="v-kalender" aria-label="Kalender">
-  <div class="wrap">
-    <div class="calh"><button class="btn" id="cPrev" type="button" aria-label="Vorheriger Monat">‹</button><h2 id="cT"></h2><button class="btn" id="cNext" type="button" aria-label="Nächster Monat">›</button>
-      <label><input type="checkbox" id="cOnly"> nur meine Schichten</label></div>
-    <p class="hint">Hell = Event, Rot = Festival, Gelb = deine Schichten. Tag antippen für Details. Es gelten die Event-Filter aus dem Tab „Events“.</p>
-    <div class="grid" id="cal"></div>
-    <div class="agenda" id="agenda"></div>
-  </div>
+<section class="view wrap" id="v-clubs" aria-label="Clubs">
+  <form class="cform" id="cf" role="search"><span class="fw"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a8a49c" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="cq" type="search" placeholder="Stadt oder Club suchen" aria-label="Stadt oder Club suchen" autocomplete="off" enterkeyhint="search"><button type="button" class="clr" data-clr="cq" aria-label="Suche leeren" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></span></form>
+  <div class="recent" id="crec"></div>
+  <div id="clist"></div>
 </section>
 
-<section class="band view" id="v-merkliste" aria-label="Merkliste">
-  <div class="wrap"><h2 class="sh" style="margin-bottom:4px">Meine Schichten</h2><p class="hint">Vorgemerkt = interessiert · Eingetragen = Ticket gekauft · Abgestempelt = warst du schon.</p><div id="mlist"></div></div>
-</section>
+<section class="view wrap" id="v-club" aria-label="Club"><div id="cdet"></div></section>
 
-<style>
-.djadd{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.fw{position:relative;display:flex;flex:1 1 240px}.fw input{flex:1;width:100%;padding-right:44px!important}
-.clr{position:absolute;right:0;top:0;bottom:0;width:44px;border:0;background:none;color:var(--mute);font-size:16px;cursor:pointer}
-.clr:hover{color:var(--acc)}
-input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
-.djs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:6px}
-.dj{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line2);padding:4px 4px 4px 12px;background:var(--card)}
-.dj b{font-weight:700;text-transform:uppercase;font-size:13px}.dj small{color:var(--mute);display:block;font-size:11px}
-.dj.has{border-left:4px solid var(--acc)}
-.dj button{min-width:44px;min-height:44px;border:0;background:transparent;cursor:pointer;font-size:20px;color:var(--mute)}
-.dj .djrm:hover{color:var(--acc)}
-.djopen{flex:1;text-align:left;background:none;border:0;padding:6px 0;cursor:pointer;color:inherit;font:inherit;min-height:44px}
-.djopen:hover b{color:var(--acc)}
-button.chip{background:none;color:inherit;font-family:inherit;cursor:pointer}button.chip.mine{background:var(--acc);color:#111}button.chip:hover{border-color:var(--ink)}
-dialog#djd{background:#1b1b1a;color:var(--ink);border:2px solid var(--line2);padding:0;width:min(560px,94vw);max-height:86vh}
-dialog#djd::backdrop{background:rgba(0,0,0,.7)}
-#djd .lh{height:12px;background:repeating-linear-gradient(135deg,var(--acc) 0 12px,#111 12px 24px)}
-.djdin{padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px}
-#djd h2{font-size:34px}
-.dsec{font-family:"Big Shoulders Stencil Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:24px;margin:10px 0 0;padding-bottom:4px;border-bottom:2px solid var(--line2);display:flex;gap:8px;align-items:baseline}
-#djdBody .btn{margin-top:8px}
-.dlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
-.dlist li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px dashed var(--line2)}
-.dlist .dd{font-weight:700;font-size:12px;text-transform:uppercase}
-.dlist .dt b{font-size:13px;text-transform:uppercase}.dlist .dt a{text-decoration:none}.dlist .dt a:hover{text-decoration:underline}
-.dlist small{display:block;color:var(--mute);font-size:11px;text-transform:uppercase;letter-spacing:.04em}
-details.grp{margin-top:6px}
-details.grp>summary.mh{font-family:"Big Shoulders Stencil Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(26px,3vw,34px);line-height:1.1}
-.mine-tag{font-size:11px;font-weight:700;color:var(--acc);text-transform:uppercase;letter-spacing:.06em}
-@media(max-width:600px){.acct{flex-basis:100%;justify-content:space-between}}details.grp>summary{cursor:pointer;list-style:none}details.grp>summary::-webkit-details-marker{display:none}
-details.grp>summary::after{content:"▾";margin-left:auto;font-size:22px;color:var(--mute);transition:transform .2s}
-details.grp:not([open])>summary::after{transform:rotate(-90deg)}
-.cnt2{font-family:"Space Mono",monospace;font-size:14px;color:var(--acc);font-weight:700}
-.more2{margin-top:12px}
-</style>
-<section class="band view" id="v-djs" aria-label="Meine DJs">
-  <div class="wrap">
-    <h2 class="sh" style="margin-bottom:8px">Meine DJs</h2>
-    <p class="hint" id="djHelp"></p>
-    <form class="djadd" id="djf"><span class="fw"><input id="dji" list="djsug" placeholder="DJ suchen oder hinzufügen" aria-label="DJ suchen oder hinzufügen" autocomplete="off"><button type="button" class="clr" data-clr="dji" aria-label="Eingabe löschen" hidden>✕</button></span><datalist id="djsug"></datalist><button class="btn pri" type="submit">Hinzufügen</button></form>
-    <details class="grp" id="djGrp"><summary class="mh" id="djH">Meine DJs</summary>
-    <div class="djs" id="djlist" style="margin-top:10px"></div></details><p class="state" id="djS">Lade …</p>
-  </div>
+<section class="view wrap" id="v-schichten" aria-label="Meine Schichten"><p class="meta" style="margin:12px 0 0">Crew sieht, wer wohin geht · ✓ = Ticket</p><div id="mlist"></div></section>
+
+<section class="view wrap" id="v-djs" aria-label="DJs">
+  <form class="djform" id="djf"><label for="dji" class="meta" style="display:block;margin-bottom:6px">DJ suchen oder hinzufügen</label><span class="fw"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a8a49c" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="dji" type="search" placeholder="Name eingeben" autocomplete="off" enterkeyhint="done"><button type="button" class="clr" data-clr="dji" aria-label="Suche leeren" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></span></form>
+  <div id="djres"></div>
+  <details class="sgrp" id="djGrp"><summary><h2 class="sh" id="djH">Alle meine DJs</h2></summary><ul class="sl" id="djlist"></ul></details>
+  <p class="help" id="djHelp"></p>
 </section>
-<dialog id="djd" aria-labelledby="djdT"><div class="lh"></div><div class="djdin">
-  <div class="row2"><h2 id="djdT">DJ</h2><button type="button" class="lnk" id="djdX" aria-label="Schließen">✕</button></div>
-  <div id="djdBody"></div>
-  <div class="row2"><button type="button" class="btn pri" id="djdAdd" hidden>+ Zu meinen DJs</button><span class="mine-tag" id="djdMine" hidden>✓ In deiner Liste</span></div>
-</div></dialog>
 </main>
-<dialog id="login" aria-labelledby="lT"><div class="lh"></div><form id="lForm">
-  <div class="row2"><h2 id="lT">Zur Schicht</h2><button type="button" class="lnk" id="lClose" aria-label="Schließen">✕</button></div>
+
+<dialog class="sheet" id="efp" aria-labelledby="efpT"><div class="grab"></div><div class="shin">
+  <div class="shh"><h2 id="efpT">Filter</h2><button type="button" class="hbtn" data-act="close" aria-label="Schließen">✕</button></div>
+  <label class="fl">Suche<span class="fw"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a8a49c" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="eq" type="search" placeholder="Event, Club, Stadt, DJ" autocomplete="off"><button type="button" class="clr" data-clr="eq" aria-label="Eingabe löschen" hidden>✕</button></span></label>
+  <label class="fl">Ort<select id="eort"><option value="">Überall</option><option value="ber">Nur Berlin</option><option value="out">Nur außerhalb Berlins</option></select></label>
+  <label class="fl">„Für dich“ zählt woanders als Top ab<select id="etop"><option value="1">1 deiner DJs</option><option value="2" selected>2 deiner DJs</option><option value="3">3 deiner DJs</option><option value="4">4 deiner DJs</option></select></label>
+  <label class="fl">Zeitraum<select id="ezeit"><option value="7">Nächste 7 Tage</option><option value="30">Nächste 30 Tage</option><option value="90" selected>Nächste 3 Monate</option><option value="9999">Alle kommenden</option></select></label>
+  <label class="fl">Tage<select id="ewt"><option value="">Alle Tage</option><option value="we">Nur Fr–So</option></select></label>
+  <label class="fl">Land<select id="eland"><option value="">Alle Länder</option><option value="DE">Deutschland</option><option value="NL">Niederlande</option><option value="BE">Belgien</option><option value="IT">Italien</option><option value="ES">Spanien</option><option value="FR">Frankreich</option><option value="UK">Großbritannien</option><option value="CH">Schweiz</option><option value="AT">Österreich</option><option value="DK">Dänemark</option><option value="CZ">Tschechien</option><option value="PL">Polen</option><option value="PT">Portugal</option><option value="X">Andere Länder</option></select></label>
+  <label class="fl">Label / Reihe<select id="elab"><option value="">Alle Labels/Reihen</option></select></label>
+  <label class="fl">Maximaler Preis (€)<input id="emax" type="number" min="0" step="5" inputmode="numeric" placeholder="egal"></label>
+  <label class="fl cb"><input type="checkbox" id="etix"> Nur mit Ticketlink</label>
+  <p class="help">„Für dich“: In Berlin jedes Event mit mindestens einem deiner DJs oder als Labelnacht, woanders nur Top-Line-ups; große Labelnächte zählen immer.</p>
+  <div class="shf"><button type="button" class="btn" data-reset="e">Zurücksetzen</button><button type="button" class="btn pri" data-act="close">Fertig</button></div>
+</div></dialog>
+
+<dialog class="sheet" id="ffp" aria-labelledby="ffpT"><div class="grab"></div><div class="shin">
+  <div class="shh"><h2 id="ffpT">Filter</h2><button type="button" class="hbtn" data-act="close" aria-label="Schließen">✕</button></div>
+  <label class="fl">Suche<span class="fw"><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a8a49c" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="fq" type="search" placeholder="Festival, Ort oder DJ" autocomplete="off"><button type="button" class="clr" data-clr="fq" aria-label="Eingabe löschen" hidden>✕</button></span></label>
+  <label class="fl">Typ<select id="ftyp"><option value="">Camping &amp; Stadt</option><option>Camping</option><option>Stadt</option></select></label>
+  <label class="fl">Land<select id="fland"><option value="">Alle Länder</option><option value="DE">Deutschland</option><option value="NL">Niederlande</option><option value="BE">Belgien</option><option value="IT">Italien</option><option value="ES">Spanien</option><option value="FR">Frankreich</option><option value="UK">Großbritannien</option><option value="CH">Schweiz</option><option value="AT">Österreich</option><option value="DK">Dänemark</option><option value="CZ">Tschechien</option><option value="PL">Polen</option><option value="PT">Portugal</option><option value="X">Andere Länder</option></select></label>
+  <label class="fl">Dauer<select id="fdur"><option value="">Jede Dauer</option><option value="2">Ab 2 Tagen</option><option value="1">Nur 1 Tag</option></select></label>
+  <label class="fl">Passung<select id="ffit"><option value="0">Jede Passung</option><option value="2">Ab ●●</option><option value="3">Nur ●●●</option></select></label>
+  <label class="fl">Maximaler Ticketpreis (€)<input id="fmax" type="number" min="0" step="10" inputmode="numeric" placeholder="egal"></label>
+  <p class="help">„Für dich“: Festivals, auf denen mindestens einer deiner DJs spielt oder gespielt hat, plus alles, was du vorgemerkt hast. Passung: ●●● sehr nah an deinem Sound · ●● große Festivals mit passenden Floors · ● techno-nah, eher breiter.</p>
+  <div class="shf"><button type="button" class="btn" data-reset="f">Zurücksetzen</button><button type="button" class="btn pri" data-act="close">Fertig</button></div>
+</div></dialog>
+
+<dialog class="sheet" id="isd" aria-label="Details"><div class="grab"></div><div class="shin">
+  <div class="shh"><span class="meta" id="isdK"></span><button type="button" class="hbtn" data-act="close" aria-label="Schließen">✕</button></div>
+  <div id="isdB"></div>
+</div></dialog>
+
+<dialog class="sheet" id="djd" aria-labelledby="djdT"><div class="grab"></div><div class="shin">
+  <div class="shh"><h2 id="djdT">DJ</h2><button type="button" class="hbtn" data-act="close" aria-label="Schließen">✕</button></div>
+  <div class="row" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><button type="button" class="btn pri" id="djdAdd" hidden>+ Zu meinen DJs</button><span class="mine-tag" id="djdMine" hidden>✓ In deiner Liste</span></div>
+  <div id="djdBody"></div>
+</div></dialog>
+
+<dialog class="sheet mid" id="login" aria-labelledby="lT"><div class="shin"><form id="lForm">
+  <div class="shh"><h2 id="lT">Zur Schicht</h2><button type="button" class="hbtn" data-act="close" aria-label="Schließen">✕</button></div>
   <p id="lMsg"></p>
   <label hidden>Name (sieht die Crew)<input id="lName" autocomplete="nickname" maxlength="30"></label>
   <label>E-Mail<input id="lMail" type="email" autocomplete="email" required></label>
   <label>Passwort<input id="lPw" type="password" minlength="6" required></label>
   <button class="btn pri" id="lGo" type="submit">Anmelden</button>
-  <div class="row2"><button type="button" class="lnk" id="lSwitch">Noch kein Konto? Registrieren</button><span class="hint" style="margin:0">Passwort vergessen? Sag Pauly Bescheid.</span></div>
-</form></dialog>
+  <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center"><button type="button" class="lnk" id="lSwitch">Noch kein Konto? Registrieren</button><span class="meta">Passwort vergessen? Sag Pauly Bescheid.</span></div>
+</form></div></dialog>
+
 <div id="toast" role="status" hidden></div>
 <div id="ptr" aria-hidden="true">↻</div>
-<footer class="foot"><div class="wrap"><span class="st">Schicht<b>plan</b></span><span>Rave-Schichtplan der Crew · Berlin &amp; Europa · Kontrolle täglich 07:17 · Hard Techno · Bounce · Groove · Trance</span></div></footer>
-<div class="haz" aria-hidden="true"></div>
 
 <script>
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe=u=>typeof u==="string"&&/^https:\/\//.test(u)?u:"";
-const fid=n=>String(n).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ø/g,"o").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
-const norm=n=>String(n).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ø/g,"o").replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();
+const fid=n=>String(n).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ø/g,"o").replace(/ß/g,"ss").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const norm=n=>String(n??"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ø/g,"o").replace(/ß/g,"ss").replace(/[^a-z0-9 ]+/g," ").replace(/\s+/g," ").trim();
 const M=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
-const MS=["JAN","FEB","MÄR","APR","MAI","JUN","JUL","AUG","SEP","OKT","NOV","DEZ"];
+const MS=["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"];
+const WD=["So","Mo","Di","Mi","Do","Fr","Sa"];
 const pad=n=>String(n).padStart(2,"0");
 const iso=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
 const parse=s=>{const [y,m,d]=String(s).slice(0,10).split("-").map(Number);return new Date(y,(m||1)-1,d||1)};
 const today=()=>{const t=new Date();t.setHours(0,0,0,0);return t};
-const dLabel=s=>{const d=parse(s);return d.toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit"})};
+const addDays=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const dLabel=s=>{const d=parse(s);return WD[d.getDay()]+" "+pad(d.getDate())+"."+pad(d.getMonth()+1)+"."};
 const fmtTs=t=>t?new Date(t).toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit",year:"numeric"}):"";
-const ST=[["int","Vormerken"],["tix","Ticket"],["war","Gestempelt"]];
+const ST=[["int","Vormerken"],["tix","Ticket gekauft"],["war","Gestempelt"]];
 const TOPL=["DE","NL","BE","IT","ES","FR","UK","CH","AT","DK","CZ","PL","PT"];
 const landOk=(c,l)=>!l||(l==="X"?!TOPL.includes(c):c===l);
 const K={lineup:"Line-up",festival:"Neues Festival",ticket:"Tickets",event:"Neues Event",date:"Termin"};
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const ICO={
+  bm:f=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="${f?"currentColor":"none"}" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>`,
+  tix:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z" transform="translate(0 2)"/><path d="M8 11l3 3 5-6"/></svg>',
+  war:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>',
+  chev:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>',
+  filt:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4"/></svg>',
+  clock:'<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  star:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.4 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg>',
+  pin:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+  ext:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>'};
 
-let FEST=[],EVENTS=[],NEWS=[],DJS_BASE=[],DJS_OWN=[],CREW={},MARKS={},META=null,LAST=0,SHOWN=12,calM=null,selDay=null,VIEW="neu";
-try{LAST=+localStorage.getItem("rr_seen")||+localStorage.getItem("fx27seen")||0}catch(e){}
+let FEST=[],EVENTS=[],NEWS=[],CLUBS=[],DJS_BASE=[],DJS_OWN=[],CREW={},MARKS={},META=null,LAST=0,VIEW="start",CLUBID="",LOADED=false;
+let SB=null,USER=null,ADMIN=false,PROFILE=null,ALIASES={},CREWDJS=[],CHECKED=new Set();
+LAST=+LS.get("rr_seen",0)||+LS.get("fx27seen",0)||0;
 let MY=[];
 const isMine=n=>{const x=norm(n);return x.length>1&&MY.some(m=>x===m||(m.length>4&&x.includes(m))||(x.length>4&&m.includes(x)))};
 const mineIn=a=>(a||[]).filter(isMine);
 const byMine=a=>[...(a||[])].sort((x,y)=>isMine(y)-isMine(x));
+let EFY=LS.get("sp_efy",true),FFY=LS.get("sp_ffy",true);
+const MODE=Object.assign({events:"list",festivals:"list"},LS.get("sp_mode",{}));
 
-/* ============ Kopfbild: gezeichnete Szenen ============ */
-const ACC="#ff2d20";
-const hsh=s=>{let h=2166136261;for(const c of String(s))h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
-const rng=s=>{let a=hsh(s)||1;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}};
-const tr=(s,n)=>{s=String(s||"").toUpperCase();return s.length>n?s.slice(0,n-1)+"…":s};
-const FS="font-family:'Big Shoulders Stencil Display',Impact,sans-serif;font-weight:900";
-const FM="font-family:'Space Mono',monospace;font-weight:700";
-const f2=n=>n.toFixed(2);
-const DEFS=`<defs>
-<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${ACC}"/><stop offset="1" stop-color="#4a0a06"/></linearGradient>
-<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2efe8" stop-opacity=".2"/><stop offset="1" stop-color="#f2efe8" stop-opacity="0"/></linearGradient>
-<linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121211" stop-opacity="0"/><stop offset="1" stop-color="#121211" stop-opacity=".96"/></linearGradient>
-<radialGradient id="g4"><stop offset="0" stop-color="${ACC}" stop-opacity=".7"/><stop offset="1" stop-color="${ACC}" stop-opacity="0"/></radialGradient>
-<linearGradient id="g7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0b0d"/><stop offset="1" stop-color="#231816"/></linearGradient>
-<pattern id="g5" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.4" fill="#000" opacity=".55"/><rect width="1.4" height="4" fill="#000" opacity=".55"/></pattern>
-<filter id="g6" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>`;
-const fade=`<rect x="0" y="150" width="1200" height="170" fill="url(#g3)"/>`;
-function truss(){let s=`<rect x="0" y="0" width="1200" height="54" fill="#121211"/><path d="M0 18H1200M0 46H1200" stroke="#4a4844" stroke-width="3"/>`;for(let x=0;x<1200;x+=40)s+=`<path d="M${x} 18L${x+20} 46L${x+40} 18" stroke="#4a4844" stroke-width="2" fill="none"/>`;return s}
-function stars(r,n,h){let s="";for(let i=0;i<n;i++)s+=`<circle cx="${(r()*1200)|0}" cy="${(r()*h)|0}" r="${(r()*1.2+.4).toFixed(1)}" fill="#e6e3de" opacity="${f2(r()*.5+.15)}"/>`;return s}
-function ledLines(lines,x,y,step,anchor){return lines.map((l,i)=>`<text x="${x}" y="${y+i*step}" text-anchor="${anchor||"start"}" style="${FM};font-size:${l.s||18}px;letter-spacing:.05em" fill="${l.c}" filter="url(#g6)">${esc(l.t)}</text>`).join("")}
+/* ============ Fensterband (Kopfleiste) ============ */
+function winSvg(p){let r=7,s="";const op=[.35,.5,.7,.85,1,1,.5,1];
+  for(let y=14;y<=104;y+=30)for(let x=20;x<1200;x+=44){r=(r*1103515245+12345)&0x7fffffff;s+=`<rect x="${x}" y="${y}" width="40" height="26" opacity="${op[r%8]}"/>`}
+  return `<svg viewBox="0 0 1220 132" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="${p}a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3b2f"/><stop offset="1" stop-color="#3d0805"/></linearGradient><linearGradient id="${p}f" x1="0" y1="0" x2="0" y2="1"><stop offset=".1" stop-color="#131312" stop-opacity=".12"/><stop offset="1" stop-color="#131312"/></linearGradient></defs><g fill="url(#${p}a)">${s}</g><rect width="1220" height="132" fill="url(#${p}f)"/></svg>`}
+document.querySelectorAll(".hwin").forEach((el,i)=>el.innerHTML=winSvg("w"+i));
 
-/* Halle innen – Standard und Line-up-Tafel */
-function hall(r,lines){
-  let s=`<rect width="1200" height="320" fill="#121211"/><rect x="150" y="60" width="900" height="174" fill="#1b1a18"/>`;
-  for(let y=68;y<226;y+=39)for(let x=158;x<1010;x+=44)s+=`<rect x="${x}" y="${y}" width="40" height="35" fill="url(#g1)" opacity="${f2(.4+r()*.6)}"/>`;
-  s+=`<path d="M150 60H1050V234H150Z" fill="none" stroke="#3a3936" stroke-width="5"/>`;
-  if(lines){const h=24+lines.length*24;s+=`<rect x="378" y="60" width="444" height="${h}" fill="#0b0b0b" stroke="#3d3c38" stroke-width="4"/>`+ledLines(lines,398,85,24)+`<rect x="378" y="60" width="444" height="${h}" fill="url(#g5)"/>`}
-  for(let i=0;i<16;i++)s+=`<path d="M600 232L${-600+i*160} 320" stroke="#2f2d2a" stroke-width="2"/>`;
-  s+=`<rect x="0" y="232" width="1200" height="88" fill="#121211" opacity=".55"/>`+fade+truss();
-  for(const x of [120,355,845,1080])s+=`<rect x="${x-12}" y="46" width="24" height="274" fill="#2a2926"/><path d="M${x-12} 46V320M${x+12} 46V320" stroke="#45433f" stroke-width="4"/>`;
-  for(const x of [240,480,720,960])s+=`<path d="M${x} 46V76" stroke="#4a4844" stroke-width="2"/><polygon points="${x-14},86 ${x+14},86 ${x+9},76 ${x-9},76" fill="#55524d"/><polygon points="${x-14},86 ${x+14},86 ${x+72},300 ${x-72},300" fill="url(#g2)"/>`;
-  return s}
-
-/* Open Air – Camping-Festival: Bühne, Lichtstrahlen, Zelte, Crowd */
-function field(r,name,lines){
-  let s=`<rect width="1200" height="320" fill="url(#g7)"/>`+stars(r,80,140)+`<circle cx="${(950+r()*90)|0}" cy="${(44+r()*20)|0}" r="15" fill="#d9d4c8" opacity=".85"/>`;
-  for(let i=0;i<8;i++){const a=(-72+i*20+r()*8)*Math.PI/180,x=600+Math.tan(a)*110;s+=`<polygon points="592,96 608,96 ${(x+24)|0},-20 ${(x-24)|0},-20" fill="${ACC}" opacity="${f2(.07+r()*.1)}"/>`}
-  let t="M0 320V212";for(let x=0;x<1200;x+=30)t+=`Q${x+15} ${(196-r()*26)|0} ${x+30} ${(210-r()*8)|0}`;s+=`<path d="${t}V320Z" fill="#141413"/>`;
-  for(let i=0;i<14;i++){const left=i<7,x=left?120+r()*250:840+r()*260,y=226+r()*18,w=34+r()*26,h=18+r()*12;s+=`<polygon points="${x|0},${y|0} ${(x+w/2)|0},${(y-h)|0} ${(x+w)|0},${y|0}" fill="#26251f" stroke="#3a3936" stroke-width="2"/>`;if(r()<.35)s+=`<circle cx="${(x+w/2)|0}" cy="${(y-5)|0}" r="3" fill="${ACC}" opacity=".8"/>`}
-  s+=`<polygon points="400,92 600,64 800,92" fill="#1a1918" stroke="#3a3936" stroke-width="3"/>`;
-  s+=`<rect x="420" y="92" width="360" height="20" fill="${ACC}"/><text x="600" y="108" text-anchor="middle" style="${FS};font-size:17px;letter-spacing:.06em" fill="#111">${esc(tr(name,30))}</text>`;
-  for(const x of [420,764]){s+=`<rect x="${x}" y="112" width="16" height="110" fill="none" stroke="#4a4844" stroke-width="3"/>`;for(let y=112;y<222;y+=22)s+=`<path d="M${x} ${y}L${x+16} ${y+22}" stroke="#4a4844" stroke-width="2"/>`}
-  if(lines){s+=`<rect x="444" y="116" width="312" height="${18+lines.length*20}" fill="#0b0b0b"/>`+ledLines(lines,600,134,20,"middle")+`<rect x="444" y="116" width="312" height="${18+lines.length*20}" fill="url(#g5)"/>`}
-  else s+=`<rect x="444" y="116" width="312" height="62" fill="url(#g1)" opacity=".9"/><rect x="444" y="116" width="312" height="62" fill="url(#g5)"/>`;
-  s+=`<rect x="404" y="222" width="392" height="12" fill="#0e0e0e"/>`;
-  for(let x=-10;x<1210;x+=13+r()*9){const y=262+r()*16;s+=`<circle cx="${x|0}" cy="${y|0}" r="${(6+r()*2)|0}" fill="#0a0a0a"/><rect x="${(x-9)|0}" y="${(y+6)|0}" width="18" height="60" rx="7" fill="#0a0a0a"/>`;if(r()<.18)s+=`<path d="M${x|0} ${(y+8)|0}L${(x+(r()<.5?-14:14))|0} ${(y-22)|0}" stroke="#0a0a0a" stroke-width="5" stroke-linecap="round"/>`}
-  return s+`<rect x="0" y="210" width="1200" height="110" fill="url(#g3)" opacity=".7"/>`}
-
-/* Clubtür – neues Club-Event */
-function door(r,venue,title,date){
-  let s=`<rect width="1200" height="320" fill="#232220"/>`;
-  for(let y=0;y<320;y+=100)for(let x=(y/100%2)*-100;x<1200;x+=200){s+=`<rect x="${x+2}" y="${y+2}" width="196" height="96" fill="#262523" opacity="${f2(.5+r()*.5)}" stroke="#2f2e2b" stroke-width="2"/>`;for(const [a,b] of [[24,22],[172,22],[24,74],[172,74]])s+=`<circle cx="${x+a}" cy="${y+b}" r="3.5" fill="#191917"/>`}
-  for(let i=0;i<5;i++){const x=150+i*34+r()*10,y=110+r()*40;s+=`<rect x="${x|0}" y="${y|0}" width="60" height="84" fill="${r()<.4?ACC:"#3a3936"}" opacity="${f2(.35+r()*.4)}" transform="rotate(${((r()-.5)*8).toFixed(1)} ${x|0} ${y|0})"/>`}
-  s+=`<rect x="604" y="54" width="172" height="32" fill="#111" stroke="#3d3c38" stroke-width="3"/><text x="690" y="76" text-anchor="middle" style="${FM};font-size:14px;letter-spacing:.08em" fill="#e6e3de">${esc(tr(venue,17))}</text>`;
-  s+=`<circle cx="690" cy="102" r="46" fill="url(#g4)"/><circle cx="690" cy="102" r="6" fill="${ACC}"/>`;
-  s+=`<rect x="640" y="118" width="100" height="182" fill="#161615" stroke="#3d3c38" stroke-width="5"/><path d="M640 160H740M640 220H740" stroke="#2a2927" stroke-width="3"/><rect x="687" y="120" width="5" height="180" fill="${ACC}" filter="url(#g6)"/><rect x="666" y="200" width="14" height="5" fill="#55524d"/>`;
-  s+=`<polygon points="684,300 696,300 790,320 590,320" fill="${ACC}" opacity=".22"/>`;
-  const d=date?parse(date):null;
-  s+=`<rect x="770" y="108" width="84" height="114" fill="${ACC}" transform="rotate(2 770 108)"/><g transform="rotate(2 770 108)"><text x="812" y="150" text-anchor="middle" style="${FS};font-size:38px" fill="#111">${d?pad(d.getDate()):"??"}</text><text x="812" y="166" text-anchor="middle" style="${FM};font-size:11px" fill="#111">${d?MS[d.getMonth()]:""}</text>`;
-  const w=String(title||"").toUpperCase().split(/\s+/);let ln=["",""],k=0;for(const x of w){if((ln[k]+" "+x).trim().length>11){if(k===1){ln[1]=tr(ln[1]+" "+x,11);break}k=1}ln[k]=(ln[k]+" "+x).trim()}
-  s+=`<text x="812" y="190" text-anchor="middle" style="${FM};font-size:10px" fill="#111">${esc(ln[0])}</text><text x="812" y="203" text-anchor="middle" style="${FM};font-size:10px" fill="#111">${esc(ln[1])}</text></g>`;
-  for(let i=0;i<8;i++){const x=388+i*30+r()*8,y=206+r()*10;s+=`<circle cx="${x|0}" cy="${y|0}" r="9" fill="#0e0e0e"/><rect x="${(x-12)|0}" y="${(y+11)|0}" width="24" height="${(300-y-11)|0}" rx="8" fill="#0e0e0e"/>`}
-  s+=`<path d="M370 262H630" stroke="${ACC}" stroke-width="3" opacity=".6"/><rect x="366" y="256" width="8" height="44" fill="#55524d"/><rect x="626" y="256" width="8" height="44" fill="#55524d"/>`;
-  return s+`<rect x="0" y="300" width="1200" height="20" fill="#161615"/>`+fade}
-
-/* Hallentor von außen – Tickets, Termine, Stadtfestivals */
-function gate(r,sign,sub){
-  let s=`<rect width="1200" height="320" fill="url(#g7)"/>`+stars(r,50,90);
-  s+=`<rect x="962" y="10" width="34" height="120" fill="#33322f"/><rect x="962" y="26" width="34" height="7" fill="${ACC}"/><rect x="962" y="42" width="34" height="7" fill="${ACC}"/>`;
-  s+=`<rect x="0" y="122" width="1200" height="180" fill="#2c2b28"/>`;
-  for(let x=0;x<1200;x+=100)s+=`<polygon points="${x},122 ${x},82 ${x+100},122" fill="#3b3a36" stroke="#4a4844" stroke-width="2"/><rect x="${x+2}" y="86" width="7" height="34" fill="url(#g1)" opacity="${f2(.5+r()*.5)}"/>`;
-  for(let x=24;x<1180;x+=58){if(x>520&&x<880)continue;s+=`<rect x="${x}" y="148" width="40" height="44" fill="url(#g1)" opacity="${f2(.35+r()*.6)}"/><path d="M${x+20} 148V192M${x} 170H${x+40}" stroke="#2c2b28" stroke-width="3"/>`}
-  s+=`<rect x="546" y="140" width="308" height="44" fill="#0b0b0b" stroke="${ACC}" stroke-width="2"/><text x="700" y="173" text-anchor="middle" style="${FS};font-size:30px;letter-spacing:.06em" fill="${ACC}" filter="url(#g6)">${esc(tr(sign,18))}</text>`;
-  s+=`<rect x="610" y="196" width="180" height="106" fill="#1e1e1d" stroke="#3d3c38" stroke-width="4"/>`;for(let y=204;y<300;y+=9)s+=`<path d="M612 ${y}H788" stroke="#2c2b28" stroke-width="2"/>`;
-  s+=`<rect x="612" y="286" width="176" height="16" fill="${ACC}" opacity=".55" filter="url(#g6)"/><text x="700" y="232" text-anchor="middle" style="${FM};font-size:12px" fill="#bdb9b1">${esc(tr(sub,22))}</text>`;
-  s+=`<polygon points="612,302 788,302 900,320 500,320" fill="${ACC}" opacity=".25"/><rect x="0" y="302" width="1200" height="18" fill="#141413"/>`;
-  return s+fade}
-
-const svgWrap=(inner,label)=>`<svg viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(label)}">${DEFS}${inner}</svg>`;
-const findFest=name=>{const n=norm(name);return FEST.find(f=>norm(f.name)===n)||FEST.find(f=>{const m=norm(f.name);return m.length>3&&(n.includes(m)||m.includes(n))})};
-function scene(it){
-  if(!it)return{k:"hall",svg:svgWrap(hall(rng("halle")),"Innenansicht einer Industriehalle mit Stahlträgern, Hängelampen und rot leuchtender Fensterwand")};
-  const r=rng((it.festival||"")+(it.event||"")+(it.at||0)),f=findFest(it.festival||""),djs=byMine(it.djs);
-  const k=it.kind||"lineup";
-  if(k==="event"){const e=it._ev||{};return{svg:svgWrap(door(r,e.venue||e.city||"Club",e.title||it.festival,e.date),"Clubeingang mit Schlange und Plakat für "+(e.title||""))}}
-  if(k==="lineup"){
-    const names=djs.slice(0,3).map(d=>({t:"› "+tr(d,28),c:isMine(d)?ACC:"#e6e3de"}));
-    if(djs.length>3)names.push({t:"+ "+(djs.length-3)+" WEITERE",c:"#9c9890",s:14});
-    if(f&&f.typ==="Camping")return{svg:svgWrap(field(r,it.festival,names.slice(0,4)),"Open-Air-Bühne mit Line-up von "+it.festival)};
-    return{svg:svgWrap(hall(r,[{t:"▲ LINE-UP · "+tr(it.festival,24),c:"#9c9890",s:14},...names.slice(0,3)]),"LED-Tafel in der Halle mit Line-up von "+it.festival)}}
-  if(k==="festival"){if(f&&f.typ==="Stadt")return{svg:svgWrap(gate(r,"Neu im Plan",it.festival),"Hallentor mit Leuchtschrift: neues Festival "+it.festival)};return{svg:svgWrap(field(r,it.festival,null),"Open-Air-Bühne: neues Festival "+it.festival)}}
-  if(k==="ticket")return{svg:svgWrap(gate(r,"Tickets",it.festival),"Hallentor mit Leuchtschrift Tickets: "+it.festival)};
-  if(k==="date")return{svg:svgWrap(gate(r,"Neuer Termin",it.festival),"Hallentor mit Leuchtschrift Neuer Termin: "+it.festival)};
-  return{svg:svgWrap(hall(r),"Industriehalle")}}
-
-const HERO={items:[],i:0,key:""};
-const RM=matchMedia("(prefers-reduced-motion: reduce)");
-function drawHero(){
-  const neu=VIEW==="neu";const items=neu?feedItems().slice(0,4):[];HERO.items=items;if(HERO.i>=items.length)HERO.i=0;
-  const it=items[HERO.i];const key=it?((it.kind||"")+"|"+it.festival+"|"+it.at+"|"+(it.djs||[]).join(",")+"|"+FEST.length):"hall";
-  if(key!==HERO.key){const sc=scene(it);$("art").innerHTML=sc.svg;const sv=$("art").firstChild;if(HERO.key)sv.classList.add("in");HERO.key=key}
-  $("hcap").innerHTML=it?`<b>● ${esc(String(K[it.kind]||"Line-up").toUpperCase())}</b><br>${esc(tr(it.festival,28))}`:`WERK BLN / EU<br>KONTROLLE ${META&&META.nextCheck?esc(String(META.nextCheck).split(", ").pop()||"07:17"):"07:17"}`;
-  $("hdots").innerHTML=items.length>1?items.map((x,i)=>`<button type="button" data-hi="${i}" aria-pressed="${i===HERO.i}" aria-label="Meldung ${i+1}: ${esc(x.festival||"")}"></button>`).join(""):""}
-$("hdots").addEventListener("click",e=>{const b=e.target.closest("[data-hi]");if(!b)return;HERO.i=+b.dataset.hi;HERO.hold=Date.now();drawHero()});
-setInterval(()=>{if(VIEW!=="neu"||HERO.items.length<2||RM.matches||document.hidden||Date.now()-(HERO.hold||0)<20000)return;HERO.i=(HERO.i+1)%HERO.items.length;drawHero()},8000);
-
-/* --- Tabs --- */
-const views=["neu","events","festivals","kalender","merkliste","djs"];
-function route(){const h=(location.hash||"#neu").slice(1);VIEW=views.includes(h)?h:"neu";for(const x of views){$("v-"+x).classList.toggle("on",x===VIEW)}for(const a of document.querySelectorAll(".tabs a")){if(a.dataset.v===VIEW)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")}drawHero()}
+/* ============ Navigation ============ */
+const VIEWS=["start","events","festivals","clubs","club","schichten","djs"];
+const OLD={neu:"start",kalender:"events",merkliste:"schichten"};
+const TITLE={events:"Events",festivals:"Festivals",clubs:"Clubs",schichten:"Meine Schichten",djs:"DJs"};
+function route(){let h=decodeURIComponent((location.hash||"#start").slice(1));
+  if(h==="kalender"){MODE.events="cal"}
+  let v=h.split("/")[0];v=OLD[v]||v;if(!VIEWS.includes(v))v="start";
+  const prev=VIEW+CLUBID;VIEW=v;CLUBID=v==="club"?h.slice(5):"";
+  for(const x of VIEWS)$("v-"+x).classList.toggle("on",x===VIEW);
+  for(const a of document.querySelectorAll(".menu nav a")){if(a.dataset.v===VIEW||(VIEW==="club"&&a.dataset.v==="clubs"))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")}
+  $("hstart").hidden=VIEW!=="start";$("hsub").hidden=VIEW==="start";
+  closeMenu();if(prev!==VIEW+CLUBID)scrollTo(0,0);
+  drawHead();if(VIEW==="club")drawClub();onScroll()}
+function drawHead(){let t=TITLE[VIEW]||"";if(VIEW==="club"){const c=clubById(CLUBID);t=c?c.name:"Club"}
+  $("hT").textContent=t;$("hT").classList.toggle("long",t.length>12);$("mbT").textContent=t;
+  const tog=VIEW==="events"||VIEW==="festivals";$("vt").hidden=!tog;
+  if(tog){const m=MODE[VIEW];for(const b of $("vt").children)b.setAttribute("aria-pressed",String(b.dataset.mode===m))}
+  applyMode()}
+function applyMode(){for(const [k,p] of [["events","e"],["festivals","f"]]){$(p+"-list").hidden=MODE[k]==="cal";$(p+"-cal").hidden=MODE[k]!=="cal"}}
+$("vt").addEventListener("click",e=>{const b=e.target.closest("[data-mode]");if(!b)return;MODE[VIEW]=b.dataset.mode;LS.set("sp_mode",MODE);drawHead()});
 addEventListener("hashchange",route);
+function onScroll(){$("mbar").hidden=VIEW==="start"||scrollY<120||!$("menu").hidden}
+addEventListener("scroll",onScroll,{passive:true});
+function openMenu(){$("menu").hidden=false;document.body.classList.add("lock");onScroll();$("menu").querySelector("[data-act=close-menu]").focus()}
+function closeMenu(){if($("menu").hidden)return;$("menu").hidden=true;document.body.classList.remove("lock");onScroll()}
+addEventListener("keydown",e=>{if(e.key==="Escape")closeMenu()});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
+  if(a==="menu")openMenu();else if(a==="close-menu")closeMenu();
+  else if(a==="close"){const d=b.closest("dialog");if(d)d.close()}
+  else if(a==="refresh"){closeMenu();refreshAll()}
+  else if(a==="login"){closeMenu();openLogin()}
+  else if(a==="logout"){(async()=>{await SB.auth.signOut();USER=null;await loadUserData();drawAll()})()}
+  else if(a==="seen"){LAST=Date.now();LS.set("rr_seen",LAST);drawAll()}
+  else if(a==="clubreq")clubReq(b.dataset.name)});
+/* Klick neben ein Blatt schließt es */
+for(const d of document.querySelectorAll("dialog"))d.addEventListener("click",e=>{if(e.target===d)d.close()});
 
-/* --- Schichten (eigene) + Crew --- */
+/* ============ Schichten (Markierungen) ============ */
 function markBtns(kind,id){const cur=MARKS[kind+"_"+id];return `<div class="marks">${ST.map(([k,l])=>`<button type="button" class="mk" data-mk="${esc(kind)}|${esc(id)}|${k}" aria-pressed="${cur===k}">${l}</button>`).join("")}</div>`}
-function crewLine(kind,id){const c=CREW[kind+"_"+id];if(!c||!c.length)return "";return `<span class="crew" title="Crew">${c.map(x=>esc(x.name)+(x.status==="tix"?" ✓":x.status==="war"?" ●":"")).join(", ")}</span>`}
+function bmBtn(kind,id,title){const cur=MARKS[kind+"_"+id];
+  if(cur==="tix"||cur==="war")return `<button type="button" class="bm on" data-openx aria-label="${cur==="tix"?"Ticket gekauft":"Gestempelt"} – Status ändern">${ICO[cur]}</button>`;
+  return `<button type="button" class="bm${cur?" on":""}" data-mk="${esc(kind)}|${esc(id)}|int" aria-pressed="${!!cur}" aria-label="${esc(title||"")} vormerken">${ICO.bm(!!cur)}</button>`}
+function crewLine(kind,id){const c=CREW[kind+"_"+id];if(!c||!c.length)return "";return `<span class="crew">Crew: ${c.map(x=>"<b>"+esc(x.name)+"</b>"+(x.status==="tix"?" ✓":x.status==="war"?" ●":"")).join(", ")}</span>`}
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-mk]");if(!b)return;if(!USER){openLogin("Melde dich an, um Schichten einzutragen.");return}
   const [kind,ref,st]=b.dataset.mk.split("|");const key=kind+"_"+ref;const cur=MARKS[key];b.disabled=true;
   const r=cur===st?await SB.from("marks").delete().match({user_id:USER.id,kind,ref}):await SB.from("marks").upsert({user_id:USER.id,kind,ref,status:st,at:new Date().toISOString()});
-  if(r.error){b.title="Speichern fehlgeschlagen";toast("Speichern fehlgeschlagen")}else{if(cur===st)delete MARKS[key];else MARKS[key]=st}
-  b.disabled=false;drawAll()});
+  if(r.error)toast("Speichern fehlgeschlagen");else{if(cur===st)delete MARKS[key];else MARKS[key]=st;if(cur!==st&&st==="int")toast("Vorgemerkt")}
+  b.disabled=false;const sh=$("isd").open?$("isd").dataset.item:"";drawAll();if(sh)openItem(sh,true)});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-openx]");if(!b)return;const d=b.closest(".it").querySelector(".xd");if(d){d.open=true;d.scrollIntoView({block:"nearest"})}});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-dmore]");if(!b)return;b.nextElementSibling.hidden=false;b.remove()});
 
-/* --- Events --- */
-function relevant(ev,o){const ber=norm(ev.city)==="berlin";const n=mineIn(ev.djs).length;const lab=(ev.labels||[]).length>0;
-  const top=n>=o.top||ev.flagship;
-  if(o.ort==="ber")return ber&&(n>=1||lab);
-  if(o.ort==="out")return !ber&&top;
-  if(o.ort==="all")return true;
-  return ber?(n>=1||lab):top}
-function evOpts(){return{q:norm($("eq").value),ort:$("eort").value,top:+$("etop").value,zeit:+$("ezeit").value,land:$("eland").value,lab:$("elab").value,max:$("emax").value===""?null:+$("emax").value,tix:$("etix").checked}}
-function filterEvents(o,ignoreTime){const t0=today(),t1=new Date(t0);t1.setDate(t1.getDate()+o.zeit);
-  return EVENTS.filter(ev=>{const d=parse(ev.date);if(d<t0)return false;if(!ignoreTime&&d>t1)return false;
-    if(!relevant(ev,o))return false;if(!landOk(ev.country,o.land))return false;if(o.lab&&!(ev.labels||[]).includes(o.lab))return false;
-    if(o.max!=null&&ev.priceMin!=null&&ev.priceMin>o.max)return false;if(o.tix&&!safe(ev.ticketUrl))return false;
-    if(o.q&&!norm([ev.title,ev.venue,ev.city,ev.country,(ev.djs||[]).join(" "),(ev.labels||[]).join(" ")].join(" ")).includes(o.q))return false;return true})
-   .sort((a,b)=>String(a.date).localeCompare(String(b.date))||mineIn(b.djs).length-mineIn(a.djs).length)}
-const chipsOf=(djs,labels)=>byMine(djs).map(d=>`<button type="button" class="chip${isMine(d)?" mine":""}" data-dj="${esc(d)}">${esc(d)}</button>`).join("")+(labels||[]).map(l=>`<span class="chip lab">${esc(l)}</span>`).join("");
-function evRow(ev){const mine=mineIn(ev.djs);const tix=safe(ev.ticketUrl),src=safe(ev.url);const isNew=(ev.addedAt||0)>LAST;const d=parse(ev.date);
-  return `<article class="row"><div class="dblk"><b>${pad(d.getDate())}</b><span>${MS[d.getMonth()]}</span><small>${esc(d.toLocaleDateString("de-DE",{weekday:"short"}).replace(".",""))}${ev.time?"<br>"+esc(ev.time):""}</small></div>
-  <div class="body"><h3 class="nm">${src?`<a href="${esc(src)}" target="_blank" rel="noopener">${esc(ev.title)}</a>`:esc(ev.title)}${isNew?'<span class="rnew">● NEU</span>':""}</h3>
-  <p class="meta">${esc(ev.venue||"")}${ev.venue?" · ":""}${esc(ev.city||"")} · ${esc(ev.country||"")}${mine.length?` · <b>${mine.length} deiner DJs</b>`:""}</p>
-  <div class="chips">${chipsOf(ev.djs,ev.labels)}</div>${ev.note?`<p class="note">${esc(ev.note)}</p>`:""}</div>
-  <div class="side"><span class="price">${esc(ev.price||"Preis offen")}</span>${ev.saleNote?`<span class="sale">${esc(ev.saleNote)}</span>`:""}${tix?`<a class="tix" href="${esc(tix)}" target="_blank" rel="noopener">TICKETS →</a>`:""}${crewLine("event",ev.id)}${markBtns("event",ev.id)}</div></article>`}
-function drawEvents(){if(!EVENTS.length){$("elist").innerHTML="";$("eS").hidden=false;$("eS").textContent="Noch keine Events. Die tägliche Kontrolle füllt diese Liste.";$("en").textContent="";return}
-  const r=filterEvents(evOpts());$("en").textContent=r.length+" Events";$("eS").hidden=!!r.length;$("eS").textContent="Keine Events für diese Filter.";
-  $("cEv").textContent=r.length||"";$("elist").innerHTML=monthGroups(r,ev=>String(ev.date).slice(0,7),k=>{const d=parse(k+"-01");return M[d.getMonth()]+" "+d.getFullYear()},evRow,"e")}
-const CLOSED=new Set();try{for(const k of JSON.parse(localStorage.getItem("sp_closed")||"[]"))CLOSED.add(k)}catch(e){}
-function monthGroups(list,keyOf,label,row,p){const g=new Map();for(const x of list){const k=keyOf(x);if(!g.has(k))g.set(k,[]);g.get(k).push(x)}
-  return [...g].map(([k,a])=>`<details class="grp mon" data-mon="${p}:${k}"${CLOSED.has(p+":"+k)?"":" open"}><summary class="mh">${esc(label(k))} <span class="cnt2">${a.length}</span></summary>${a.map(row).join("")}</details>`).join("")}
-document.addEventListener("toggle",e=>{const d=e.target;if(!d.matches||!d.matches("details[data-mon]"))return;if(d.open)CLOSED.delete(d.dataset.mon);else CLOSED.add(d.dataset.mon);try{localStorage.setItem("sp_closed",JSON.stringify([...CLOSED]))}catch(x){}},true);
-function fillSelect(sel,vals,first){const v=sel.value;sel.innerHTML=`<option value="">${first}</option>`+vals.map(x=>`<option>${esc(x)}</option>`).join("");if(vals.includes(v))sel.value=v}
-["eq","eort","etop","ezeit","eland","elab","emax","etix"].forEach(i=>$(i).addEventListener("input",()=>{drawEvents();drawCal()}));
-
-/* --- Festivals --- */
-const fEnd=f=>{const d=parse(f.start);d.setDate(d.getDate()+Math.max(1,f.days||1)-1);return d};
-const isOver=f=>!f.tba&&!!f.start&&fEnd(f)<today();
-const fView=f=>isOver(f)?{...f,tba:true,expected:f.expected||"nächste Ausgabe offen",price:null,saleNote:null,ticketUrl:null}:f;
-function festMine(f){const parts=String(f.lineup||"").split(/,|·|\(|\)|:|\+| b2b | f2f | × | x /i).map(p=>p.replace(/^\s*(2026|2027|2028|2029|2030|Vorjahr|bestätigt|dabei|bisher|noch keins)\b.*?$/i,"").trim()).filter(p=>p.length>1);return [...new Set(parts.filter(isMine))]}
-const fRel=f=>$("frel").value==="all"||festMine(f).length>0||!!MARKS["festival_"+f.id];
-function fOpts(){return{q:norm($("fq").value),typ:$("ftyp").value,land:$("fland").value,dur:$("fdur").value,fit:+$("ffit").value,max:$("fmax").value===""?null:+$("fmax").value}}
+/* ============ Zeilen ============ */
+const dn=d=>`<button type="button" class="dn${isMine(d)?" mine":""}" data-dj="${esc(d)}">${esc(d)}</button>`;
+function djLine(djs){const a=byMine(djs);if(!a.length)return "";const L=6;
+  return `<p class="djl">${a.slice(0,L).map(dn).join(", ")}${a.length>L?` <button type="button" class="dmore" data-dmore>+${a.length-L} weitere</button><span hidden>, ${a.slice(L).map(dn).join(", ")}</span>`:""}</p>`}
+const isTop=ev=>mineIn(ev.djs).length>=(+$("etop").value||2)||!!ev.flagship;
+function evRow(ev,open){const tix=safe(ev.ticketUrl),src=safe(ev.url);const isNew=(ev.addedAt||0)>LAST;const d=parse(ev.date);
+  const price=ev.price||(ev.priceMin!=null?"ab "+ev.priceMin+" €":"Preis offen");
+  return `<li class="it"><div class="db"><b>${pad(d.getDate())}</b><span class="meta">${WD[d.getDay()]}</span></div>
+  <div><div class="itop">${isTop(ev)?'<span class="meta badge">Top</span>':""}${isNew?'<span class="meta badge o">Neu</span>':""}<span class="meta">${esc(price)}${ev.time?" · "+esc(ev.time):""}</span></div>
+  <h3>${esc(ev.title)}</h3><p class="loc">${esc([ev.venue,ev.city].filter(Boolean).join(" · "))}${ev.country&&ev.country!=="DE"?", "+esc(ev.country):""}</p>
+  ${djLine(ev.djs)}
+  <div class="acts">${tix?`<a class="tixb" href="${esc(tix)}" target="_blank" rel="noopener">Tickets →</a>`:""}${crewLine("event",ev.id)}</div>
+  <details class="xd"${open?" open":""}><summary>Details &amp; Status</summary><div class="xdin">${ev.saleNote?`<p class="acc">${esc(ev.saleNote)}</p>`:""}${ev.note?`<p class="note">${esc(ev.note)}</p>`:""}${(ev.labels||[]).length?`<div class="labs">${ev.labels.map(l=>`<span class="lab">${esc(l)}</span>`).join("")}</div>`:""}${src?`<a href="${esc(src)}" target="_blank" rel="noopener">Zur Quelle →</a>`:""}${markBtns("event",ev.id)}</div></details></div>
+  ${bmBtn("event",ev.id,ev.title)}</li>`}
 const LU_SKIP=/^(\d{4}|vorjahr|bestätigt|bisher|dabei|noch|keins|keiner|nicht|geprüft|laut|line-up|seite|jahrgang|eindeutig|weitere|auch|als|fr|sa|so|do|mi|di|mo|stage|unreal-stage|distortion ø|day|by|night|all|long|\.+|…|u\. a\.)$/i;
 function luHtml(t){return String(t||"").split(/(,|·|\(|\)|:|\+| b2b | f2f | × | x |…)/i).map(p=>{const n=p.trim().replace(/^(2026|2027|2028|2029|2030|Vorjahr|bestätigt|dabei|bisher)\b\s*/i,"").replace(/\s+(bestätigt|dabei|bisher)$/i,"").replace(/^(b2b|f2f|bisher nur|bisher|u\. a\.|nur)\s+/i,"").replace(/\s+live$/i,"").trim();
   if(n.length<2||/^[,·():+…]$/.test(p.trim())||/^\s*(b2b|f2f|×|x)\s*$/i.test(p)||/^auch\b/i.test(n)||/keins|keiner|nicht|eindeutig|night long|gefunden|geprüft|bekannt/i.test(n)||LU_SKIP.test(n)||/\d{2}\.\d{2}/.test(n)||/^(Fr|Sa|So|Do|Mi|Di|Mo) \d/.test(n)||n.split(" ").length>4)return esc(p);
   const pre=p.slice(0,p.indexOf(n));const post=p.slice(p.indexOf(n)+n.length);
-  return esc(pre)+`<button type="button" class="ludj${isMine(n)?" mine":""}" data-dj="${esc(n)}">${esc(n)}</button>`+esc(post)}).join("")}
-function fRow(f){const isNew=(f.changedAt||0)>LAST;const tix=safe(f.ticketUrl),src=safe(f.url);
-  const sub=f.tba?"":(f.days===1?"1 Tag":(f.days||"?")+" Tage");const d=f.tba||!f.start?null:parse(f.start);
-  const lu=luHtml(f.lineup);
-  const blk=d?`<div class="dblk"><b>${pad(d.getDate())}</b><span>${MS[d.getMonth()]}</span><small>${esc(sub)}</small></div>`:`<div class="dblk tbd"><b>TBA</b><small>${esc(f.expected||"offen")}</small></div>`;
-  return `<article class="row${f.tba?" tba":""}">${blk}
-  <div class="body"><h3 class="nm">${src?`<a href="${esc(src)}" target="_blank" rel="noopener">${esc(f.name)}</a>`:esc(f.name)}${isNew?'<span class="rnew">● NEU</span>':""}</h3>
-  <p class="meta">${f.tba?"":esc(f.dateText||"")+" · "}${esc(f.loc||"")} · ${esc(f.country||"")} · ${esc(f.sound||"")}</p>
-  ${f.lineup?`<p class="lu"><b>Line-up:</b> ${lu}</p>`:""}${f.note?`<p class="note">${esc(f.note)}</p>`:""}</div>
-  <div class="side"><span class="fitd" aria-label="Passung ${f.fit} von 3">${"●".repeat(f.fit||1)}<i>${"●".repeat(3-(f.fit||1))}</i></span><span class="tag">${esc(f.typ||"")}</span><span class="price">${esc(f.price||"Preis offen")}</span>${f.saleNote?`<span class="sale">${esc(f.saleNote)}</span>`:""}${tix?`<a class="tix" href="${esc(tix)}" target="_blank" rel="noopener">TICKETS →</a>`:""}${crewLine("festival",f.id)}${markBtns("festival",f.id)}</div></article>`}
-function drawFest(){if(!FEST.length){$("flist").innerHTML="";$("fS").hidden=false;$("fS").textContent=LOADED?"Noch keine Festivals.":"Lade Festivals …";return}
-  const o=fOpts();const r=FEST.map(fView).filter(f=>fRel(f)&&(!o.typ||f.typ===o.typ)&&landOk(f.country,o.land)&&(!o.dur||(o.dur==="1"?f.days===1:f.days>=2))&&(f.fit||1)>=o.fit&&(o.max==null||f.priceMin==null||f.priceMin<=o.max)&&(!o.q||norm([f.name,f.loc,f.country,f.sound,f.lineup,f.note].join(" ")).includes(o.q)))
-   .sort((a,b)=>(a.tba?1:0)-(b.tba?1:0)||String(a.start).localeCompare(String(b.start))||(b.fit||0)-(a.fit||0));
-  $("fn").textContent=r.length+" von "+FEST.length;$("fS").hidden=!!r.length;$("fS").textContent="Nichts gefunden.";
-  $("cFe").textContent=r.length||"";$("flist").innerHTML=monthGroups(r,f=>f.tba?"tba":String(f.start).slice(0,7),k=>k==="tba"?"Termin noch offen":(d=>M[d.getMonth()]+" "+d.getFullYear())(parse(k+"-01")),fRow,"f")}
-["fq","frel","ftyp","fland","fdur","ffit","fmax"].forEach(i=>$(i).addEventListener("input",()=>{drawFest();drawCal()}));
+  return esc(pre)+dn(n)+esc(post)}).join("")}
+const fEnd=f=>{const d=parse(f.start);d.setDate(d.getDate()+Math.max(1,f.days||1)-1);return d};
+const isOver=f=>!f.tba&&!!f.start&&fEnd(f)<today();
+const fView=f=>isOver(f)?{...f,tba:true,expected:f.expected||"nächste Ausgabe offen",price:null,saleNote:null,ticketUrl:null}:f;
+function festMine(f){const parts=String(f.lineup||"").split(/,|·|\(|\)|:|\+| b2b | f2f | × | x /i).map(p=>p.replace(/^\s*(2026|2027|2028|2029|2030|Vorjahr|bestätigt|dabei|bisher|noch keins)\b.*?$/i,"").trim()).filter(p=>p.length>1);return [...new Set(parts.filter(isMine))]}
+function fRow(f,open){f=fView(f);const isNew=(f.changedAt||0)>LAST;const tix=safe(f.ticketUrl),src=safe(f.url);
+  const d=f.tba||!f.start?null:parse(f.start);
+  const blk=d?`<div class="db"><b>${pad(d.getDate())}</b><span class="meta">${MS[d.getMonth()]}</span></div>`:`<div class="db tbd"><b>TBA</b></div>`;
+  const when=f.tba?(f.expected||"Termin offen"):(f.dateText||"");
+  return `<li class="it${f.tba?" tba":""}">${blk}
+  <div><div class="itop">${f.typ?`<span class="meta badge o">${esc(f.typ)}</span>`:""}${isNew?'<span class="meta badge">Neu</span>':""}<span class="meta fit" aria-label="Passung ${f.fit||1} von 3">${"●".repeat(f.fit||1)}<i>${"●".repeat(3-(f.fit||1))}</i></span><span class="meta">${esc(f.price||"Preis offen")}</span></div>
+  <h3>${esc(f.name)}</h3><p class="loc">${esc([when,f.loc].filter(Boolean).join(" · "))}${f.country?", "+esc(f.country):""}</p>
+  ${f.lineup?`<p class="djl lu">${luHtml(f.lineup)}</p>`:""}
+  <div class="acts">${tix?`<a class="tixb" href="${esc(tix)}" target="_blank" rel="noopener">Tickets →</a>`:""}${crewLine("festival",f.id)}</div>
+  <details class="xd"${open?" open":""}><summary>Details &amp; Status</summary><div class="xdin">${f.saleNote?`<p class="acc">${esc(f.saleNote)}</p>`:""}${f.sound?`<p class="meta">${esc(f.sound)}</p>`:""}${f.note?`<p class="note">${esc(f.note)}</p>`:""}${src?`<a href="${esc(src)}" target="_blank" rel="noopener">Zur Quelle →</a>`:""}${markBtns("festival",f.id)}</div></details></div>
+  ${bmBtn("festival",f.id,f.name)}</li>`}
 
-/* --- Feed --- */
-function feedItems(){return [...NEWS.map(n=>({...n})),...EVENTS.filter(e=>e.addedAt&&parse(e.date)>=today()&&mineIn(e.djs).length).map(e=>({at:e.addedAt,festival:e.title,event:dLabel(e.date)+" · "+(e.venue?e.venue+", ":"")+e.city,djs:e.djs,url:e.ticketUrl||e.url,kind:"event",note:e.price?("Eintritt: "+e.price):"",_ev:e}))].sort((a,b)=>(b.at||0)-(a.at||0))}
-function drawFeed(){const items=feedItems();
-  const unseen=items.filter(i=>(i.at||0)>LAST).length;$("cNeu").hidden=!unseen;$("cNeu").textContent=unseen;$("seen").hidden=!unseen;
-  if(!items.length){$("feed").innerHTML="";$("feedS").hidden=false;$("feedS").textContent=LOADED?"Noch nichts Neues.":"Lade …";$("fmore").hidden=true;return 0}
-  $("feedS").hidden=true;$("feed").innerHTML=items.slice(0,SHOWN).map(n=>{const u=safe(n.url);const nw=(n.at||0)>LAST;
-    return `<article class="card${nw?" new":""}"><div class="hd"><span>${esc(K[n.kind]||"Line-up")} · ${esc(fmtTs(n.at))}</span>${nw?"<b>● NEU</b>":""}</div><div class="bd"><h3>${esc(n.festival||"")}</h3>${n.event?`<div class="d">${esc(n.event)}</div>`:""}<div class="chips">${chipsOf(n.djs)}</div>${n.note?`<p>${esc(n.note)}</p>`:""}${u?`<a class="src" href="${esc(u)}" target="_blank" rel="noopener">Zur Quelle →</a>`:""}</div></article>`}).join("");
-  $("fmore").hidden=items.length<=SHOWN;return unseen}
-$("fmore").addEventListener("click",()=>{SHOWN+=24;drawFeed()});
-$("seen").addEventListener("click",()=>{LAST=Date.now();try{localStorage.setItem("rr_seen",String(LAST))}catch(e){}drawAll()});
+/* Gruppen (auf-/zuklappbar) */
+const CLOSED=new Set(LS.get("sp_closed",[]));
+function groups(list,keyOf,label,row,p){const g=new Map();for(const x of list){const k=keyOf(x);if(!g.has(k))g.set(k,[]);g.get(k).push(x)}
+  return [...g].map(([k,a])=>`<details class="grp" data-mon="${p}:${k}"${CLOSED.has(p+":"+k)?"":" open"}><summary><h2 class="sh">${esc(label(k))} <em>${a.length}</em></h2></summary><ul class="its">${a.map(x=>row(x)).join("")}</ul></details>`).join("")}
+document.addEventListener("toggle",e=>{const d=e.target;if(!d.matches||!d.matches("details[data-mon]"))return;if(d.open)CLOSED.delete(d.dataset.mon);else CLOSED.add(d.dataset.mon);LS.set("sp_closed",[...CLOSED])},true);
+const monLabel=k=>{const d=parse(k+"-01");return M[d.getMonth()]+" "+d.getFullYear()};
 
-/* --- Kalender --- */
-function calItems(){const o=evOpts();const only=$("cOnly").checked;const map={};const add=(k,it)=>{(map[k]=map[k]||[]).push(it)};
-  for(const ev of filterEvents({...o},true)){const m=!!MARKS["event_"+ev.id];if(only&&!m)continue;add(String(ev.date).slice(0,10),{t:ev.title,c:m?"mk":"",ev})}
-  for(const f of FEST){if(f.tba||!f.start||!fRel(f))continue;const m=!!MARKS["festival_"+f.id];if(only&&!m)continue;const d=parse(f.start);for(let i=0;i<Math.max(1,f.days||1);i++){const x=new Date(d);x.setDate(d.getDate()+i);add(iso(x),{t:f.name,c:m?"mk":"fe",f})}}
+/* ============ Filter: Für dich + letzte 3 ============ */
+const DEF={eort:"",etop:"2",ezeit:"90",ewt:"",eland:"",elab:"",emax:"",etix:"",ftyp:"",fland:"",fdur:"",ffit:"0",fmax:""};
+const PANEL={e:["eort","etop","ezeit","ewt","eland","elab","emax","etix"],f:["ftyp","fland","fdur","ffit","fmax"]};
+const SUGG={e:[["eort","ber"],["ewt","we"],["etix","1"]],f:[["ftyp","Camping"],["ftyp","Stadt"],["ffit","3"]]};
+const RECENT=Object.assign({e:[],f:[]},LS.get("sp_recent",{}));
+const ctl=id=>{const el=$(id);return el.type==="checkbox"?(el.checked?"1":""):el.value};
+const setCtl=(id,v)=>{const el=$(id);if(el.type==="checkbox")el.checked=v==="1";else el.value=v};
+function chipLabel(id,v){switch(id){
+  case "eort":return v==="ber"?"Berlin":"Außerhalb Berlins";
+  case "etop":return "Top ab "+v+" DJs";
+  case "ezeit":return v==="7"?"7 Tage":v==="30"?"30 Tage":v==="9999"?"Alle Termine":"3 Monate";
+  case "ewt":return "Fr–So";
+  case "eland":case "fland":return v==="X"?"Andere Länder":v;
+  case "emax":case "fmax":return "bis "+v+" €";
+  case "etix":return "Mit Tickets";
+  case "fdur":return v==="1"?"1 Tag":"Mehrtägig";
+  case "ffit":return v==="3"?"●●●":"ab ●●";
+  default:return v}}
+function pushRecent(p,id){const v=ctl(id);if(v===DEF[id]||v==="")return;RECENT[p]=[[id,v],...RECENT[p].filter(x=>!(x[0]===id&&x[1]===v))].slice(0,3);LS.set("sp_recent",RECENT)}
+function chipList(p){const a=[...RECENT[p]];for(const s of SUGG[p]){if(a.length>=3)break;if(!a.some(x=>x[0]===s[0]&&x[1]===s[1]))a.push(s)}return a.slice(0,3)}
+const activeN=p=>PANEL[p].filter(id=>ctl(id)!==DEF[id]).length+($(p+"q").value.trim()?1:0);
+function drawChips(p,countText){const fy=p==="e"?EFY:FFY,n=activeN(p);
+  $(p+"chips").innerHTML=`<div class="chipbar"><div class="chips"><button type="button" class="fc" data-fy="${p}" aria-pressed="${fy}">Für dich</button>${chipList(p).map(([id,v])=>`<button type="button" class="fc" data-chip="${p}|${id}|${esc(v)}" aria-pressed="${ctl(id)===v}">${esc(chipLabel(id,v))}</button>`).join("")}</div><button type="button" class="fbtn" data-fp="${p}" aria-label="Filter${n?" ("+n+" aktiv)":""}">${ICO.filt}${n?`<i>${n}</i>`:""}</button></div>
+  <p class="meta cntl"><span>${esc(countText)}</span>${n?`<button type="button" class="lnk" data-reset="${p}">Filter zurücksetzen</button>`:""}${$(p+"q").value.trim()?`<span>Suche: „${esc($(p+"q").value.trim())}“</span>`:""}</p>`}
+function redraw(p){if(p==="e"){drawEvents();drawCal("events")}else{drawFest();drawCal("festivals")}drawCounts()}
+document.addEventListener("click",e=>{let b=e.target.closest("[data-fy]");
+  if(b){const p=b.dataset.fy;if(p==="e"){EFY=!EFY;LS.set("sp_efy",EFY)}else{FFY=!FFY;LS.set("sp_ffy",FFY)}redraw(p);return}
+  b=e.target.closest("[data-chip]");if(b){const [p,id,v]=b.dataset.chip.split("|");setCtl(id,ctl(id)===v?DEF[id]:v);redraw(p);return}
+  b=e.target.closest("[data-fp]");if(b){$(b.dataset.fp+"fp").showModal();return}
+  b=e.target.closest("[data-reset]");if(b){const p=b.dataset.reset;for(const id of PANEL[p])setCtl(id,DEF[id]);$(p+"q").value="";syncClr();redraw(p)}});
+for(const p of ["e","f"]){for(const id of PANEL[p]){$(id).addEventListener("input",()=>redraw(p));$(id).addEventListener("change",()=>{pushRecent(p,id);redraw(p)})}
+  $(p+"q").addEventListener("input",()=>redraw(p))}
+
+/* ============ Events ============ */
+function relevant(ev,top){const ber=norm(ev.city)==="berlin";const n=mineIn(ev.djs).length;const lab=(ev.labels||[]).length>0;
+  return ber?(n>=1||lab):(n>=top||!!ev.flagship)}
+function evOpts(){return{fy:EFY,q:norm($("eq").value),ort:$("eort").value,top:+$("etop").value,zeit:+$("ezeit").value,wt:$("ewt").value,land:$("eland").value,lab:$("elab").value,max:$("emax").value===""?null:+$("emax").value,tix:$("etix").checked}}
+function filterEvents(o,ignoreTime){const t0=today(),t1=addDays(t0,o.zeit);
+  return EVENTS.filter(ev=>{const d=parse(ev.date);if(d<t0)return false;if(!ignoreTime&&d>t1)return false;
+    if(o.fy&&!relevant(ev,o.top))return false;const ber=norm(ev.city)==="berlin";if(o.ort==="ber"&&!ber)return false;if(o.ort==="out"&&ber)return false;
+    if(o.wt==="we"&&![5,6,0].includes(d.getDay()))return false;
+    if(!landOk(ev.country,o.land))return false;if(o.lab&&!(ev.labels||[]).includes(o.lab))return false;
+    if(o.max!=null&&ev.priceMin!=null&&ev.priceMin>o.max)return false;if(o.tix&&!safe(ev.ticketUrl))return false;
+    if(o.q&&!norm([ev.title,ev.venue,ev.city,ev.country,(ev.djs||[]).join(" "),(ev.labels||[]).join(" ")].join(" ")).includes(o.q))return false;return true})
+   .sort((a,b)=>String(a.date).localeCompare(String(b.date))||mineIn(b.djs).length-mineIn(a.djs).length)}
+const weekEnd=()=>{const t=today();return addDays(t,(7-t.getDay())%7)};
+let NEV=0,NFE=0;
+function drawEvents(){const r=filterEvents(evOpts());NEV=r.length;drawChips("e",r.length+" Events");
+  if(!EVENTS.length){$("elist").innerHTML="";$("eS").hidden=false;$("eS").textContent=LOADED?"Noch keine Events. Die tägliche Kontrolle füllt diese Liste.":"Lade …";return}
+  $("eS").hidden=!!r.length;$("eS").textContent="Keine Events für diese Filter.";
+  const we=iso(weekEnd());
+  $("elist").innerHTML=groups(r,ev=>String(ev.date).slice(0,10)<=we?"week":String(ev.date).slice(0,7),k=>k==="week"?"Diese Woche":monLabel(k),x=>evRow(x),"e")}
+
+/* ============ Festivals ============ */
+const fRel=f=>!FFY||festMine(f).length>0||!!MARKS["festival_"+f.id];
+function fOpts(){return{q:norm($("fq").value),typ:$("ftyp").value,land:$("fland").value,dur:$("fdur").value,fit:+$("ffit").value,max:$("fmax").value===""?null:+$("fmax").value}}
+function festFiltered(){const o=fOpts();return FEST.map(fView).filter(f=>fRel(f)&&(!o.typ||f.typ===o.typ)&&landOk(f.country,o.land)&&(!o.dur||(o.dur==="1"?f.days===1:f.days>=2))&&(f.fit||1)>=o.fit&&(o.max==null||f.priceMin==null||f.priceMin<=o.max)&&(!o.q||norm([f.name,f.loc,f.country,f.sound,f.lineup,f.note].join(" ")).includes(o.q)))
+   .sort((a,b)=>(a.tba?1:0)-(b.tba?1:0)||String(a.start).localeCompare(String(b.start))||(b.fit||0)-(a.fit||0))}
+function drawFest(){const r=festFiltered();NFE=r.length;drawChips("f",r.length+" von "+FEST.length+" Festivals");
+  if(!FEST.length){$("flist").innerHTML="";$("fS").hidden=false;$("fS").textContent=LOADED?"Noch keine Festivals.":"Lade …";return}
+  $("fS").hidden=!!r.length;$("fS").textContent="Nichts gefunden.";
+  $("flist").innerHTML=groups(r,f=>f.tba?"tba":String(f.start).slice(0,7),k=>k==="tba"?"Termin noch offen":monLabel(k),x=>fRow(x),"f")}
+
+/* ============ Kalender (Events / Festivals) ============ */
+const CAL={events:{m:null,sel:null},festivals:{m:null,sel:null}};
+function calMap(k){const map={};const add=(d,it)=>{(map[d]=map[d]||[]).push(it)};
+  if(k==="events")for(const ev of filterEvents(evOpts(),true))add(String(ev.date).slice(0,10),{ev,mk:!!MARKS["event_"+ev.id]});
+  else for(const f of festFiltered()){if(f.tba||!f.start)continue;const d=parse(f.start);for(let i=0;i<Math.max(1,f.days||1);i++)add(iso(addDays(d,i)),{f,mk:!!MARKS["festival_"+f.id]})}
   return map}
-function drawCal(){if(!calM){const t=today();calM=new Date(t.getFullYear(),t.getMonth(),1)}
-  $("cT").textContent=M[calM.getMonth()]+" "+calM.getFullYear();const map=calItems();
-  const first=new Date(calM);const off=(first.getDay()+6)%7;const start=new Date(first);start.setDate(1-off);const tIso=iso(today());
-  let h=["Mo","Di","Mi","Do","Fr","Sa","So"].map(d=>`<div class="dow">${d}</div>`).join("");
-  for(let i=0;i<42;i++){const d=new Date(start);d.setDate(start.getDate()+i);const k=iso(d);const its=map[k]||[];
-    h+=`<button type="button" class="day${d.getMonth()!==calM.getMonth()?" out":""}${k===tIso?" today":""}" data-day="${k}" aria-pressed="${selDay===k}" aria-label="${esc(d.toLocaleDateString("de-DE"))}: ${its.length} Einträge"><span class="num">${d.getDate()}</span>${its.slice(0,3).map(x=>`<span class="ev ${x.c}">${esc(x.t)}</span>`).join("")}${its.length>3?`<span class="more">+${its.length-3}</span>`:""}${its.length?`<span class="cnt">${its.length}</span>`:""}</button>`}
-  $("cal").innerHTML=h;
-  const its=selDay?(map[selDay]||[]):[];$("agenda").innerHTML=selDay?(`<h2 class="mh">${esc(parse(selDay).toLocaleDateString("de-DE",{weekday:"long",day:"numeric",month:"long"}))}</h2>`+(its.length?its.map(x=>x.ev?evRow(x.ev):fRow(x.f)).join(""):'<p class="state">Nichts an diesem Tag.</p>')):""}
-$("cal").addEventListener("click",e=>{const b=e.target.closest("[data-day]");if(!b)return;selDay=selDay===b.dataset.day?null:b.dataset.day;drawCal()});
-$("cPrev").addEventListener("click",()=>{calM=new Date(calM.getFullYear(),calM.getMonth()-1,1);drawCal()});
-$("cNext").addEventListener("click",()=>{calM=new Date(calM.getFullYear(),calM.getMonth()+1,1);drawCal()});
-$("cOnly").addEventListener("input",drawCal);
+function drawCal(k){const c=CAL[k];if(!c.m){const t=today();c.m=new Date(t.getFullYear(),t.getMonth(),1)}const map=calMap(k);
+  const first=c.m,off=(first.getDay()+6)%7,start=addDays(first,-off),tIso=iso(today());
+  let h=`<div class="calh"><button type="button" class="hbtn" data-calnav="${k}|-1" aria-label="Voriger Monat">‹</button><h2 class="sh">${M[first.getMonth()]} ${first.getFullYear()}</h2><button type="button" class="hbtn" data-calnav="${k}|1" aria-label="Nächster Monat">›</button></div><div class="cgrid">`+["Mo","Di","Mi","Do","Fr","Sa","So"].map(d=>`<div class="meta dow">${d}</div>`).join("");
+  const rows=((off+new Date(first.getFullYear(),first.getMonth()+1,0).getDate())>35)?42:35;
+  for(let i=0;i<rows;i++){const d=addDays(start,i),key=iso(d),its=map[key]||[];
+    h+=`<button type="button" class="day${d.getMonth()!==first.getMonth()?" out":""}${key===tIso?" today":""}${its.length?" has":""}" data-calday="${k}|${key}" aria-pressed="${c.sel===key}" aria-label="${d.getDate()}. ${M[d.getMonth()]}${its.length?", "+its.length+(k==="events"?" Events":" Festivals"):""}">${d.getDate()}<span class="dots">${its.slice(0,3).map(()=>"<b></b>").join("")}</span></button>`}
+  h+="</div>";
+  const its=c.sel?(map[c.sel]||[]):[];
+  h+=`<div class="agenda">${c.sel?`<h2 class="sh">${esc(parse(c.sel).toLocaleDateString("de-DE",{weekday:"long",day:"numeric",month:"long"}))} <em>${its.length||""}</em></h2>`+(its.length?`<ul class="its">${its.map(x=>x.ev?evRow(x.ev):fRow(x.f)).join("")}</ul>`:'<p class="state">Nichts an diesem Tag.</p>'):'<p class="state">Tag antippen für Details. Es gelten deine Filter.</p>'}</div>`;
+  $(k==="events"?"e-cal":"f-cal").innerHTML=h}
+document.addEventListener("click",e=>{let b=e.target.closest("[data-calnav]");
+  if(b){const [k,n]=b.dataset.calnav.split("|");const c=CAL[k];c.m=new Date(c.m.getFullYear(),c.m.getMonth()+ +n,1);c.sel=null;drawCal(k);return}
+  b=e.target.closest("[data-calday]");if(b){const [k,d]=b.dataset.calday.split("|");CAL[k].sel=CAL[k].sel===d?null:d;drawCal(k)}});
 
-/* --- Merkliste --- */
-let MKOPEN={tix:true,int:true,war:false},MKMORE={};try{Object.assign(MKOPEN,JSON.parse(localStorage.getItem("sp_mkopen")||"{}"))}catch(e){}
-function drawMarks(){const groups={int:[],tix:[],war:[]};for(const [k,st] of Object.entries(MARKS)){const i=k.indexOf("_"),kind=k.slice(0,i),ref=k.slice(i+1);const it=kind==="event"?EVENTS.find(e=>e.id===ref):FEST.find(f=>f.id===ref);if(it&&groups[st])groups[st].push({kind,it})}
-  const L={tix:"Eingetragen · Ticket",int:"Vorgemerkt",war:"Abgestempelt"};
+/* ============ Start ============ */
+const SMORE={neu:false,lu:false,we:false};
+const findFest=(name,id)=>(id&&FEST.find(f=>f.id===id))||(()=>{const n=norm(name);return FEST.find(f=>norm(f.name)===n)||FEST.find(f=>{const m=norm(f.name);return m.length>3&&(n.includes(m)||m.includes(n))})})();
+const sdb=(a,b)=>`<span class="sdb"><b>${a}</b><span class="meta">${b}</span></span>`;
+const mineB=a=>{const m=mineIn(a);return m.length?`<b>${esc(m.slice(0,4).join(", "))}</b>${m.length>4?" +"+(m.length-4):""}`:""};
+function newEvents(){return EVENTS.filter(e=>e.addedAt&&parse(e.date)>=today()&&mineIn(e.djs).length).sort((a,b)=>(b.addedAt||0)-(a.addedAt||0))}
+function weekendEvents(){const t=today(),dow=(t.getDay()+6)%7;const fri=dow>=4?t:addDays(t,4-dow),sun=addDays(t,6-dow);const a=iso(fri),b=iso(sun);
+  return EVENTS.filter(e=>{const d=String(e.date).slice(0,10);return d>=a&&d<=b&&relevant(e,+$("etop").value||2)}).sort((x,y)=>String(x.date).localeCompare(String(y.date))||mineIn(y.djs).length-mineIn(x.djs).length)}
+function luNews(){const lim=Date.now()-120*864e5;return NEWS.filter(n=>(n.kind||"lineup")==="lineup"&&(n.at||0)>lim).sort((a,b)=>(b.at||0)-(a.at||0))}
+function drawStart(){
+  const ne=newEvents(),unseen=ne.filter(e=>e.addedAt>LAST).length;
+  $("sNeuN").textContent=unseen||"";$("sSeen").hidden=!unseen;
+  const shownNe=ne.slice(0,SMORE.neu?20:3);
+  $("sNeu").innerHTML=shownNe.length?shownNe.map(e=>{const d=parse(e.date);return `<li><button type="button" class="sli" data-item="event|${esc(e.id)}">${sdb(pad(d.getDate()),MS[d.getMonth()])}<span><span class="t">${esc(e.title)}</span><span class="s">${esc([e.venue,e.city].filter(Boolean).join(" · "))} · ${mineB(e.djs)}</span></span>${e.addedAt>LAST?'<span class="ndot" aria-label="neu"></span>':"<span></span>"}</button></li>`}).join(""):`<li class="state">${LOADED?"Gerade nichts Neues mit deinen DJs.":"Lade …"}</li>`;
+  $("sNeuM").hidden=ne.length<=3;$("sNeuM").textContent=SMORE.neu?"Weniger":"Alle";
+  const lu=luNews();$("sLuN").textContent=lu.length||"";
+  $("sLu").innerHTML=lu.length?lu.slice(0,SMORE.lu?15:3).map(n=>{const f=findFest(n.festival,n.festivalId);const m=mineIn(n.djs);
+    const sub=f?[f.tba?(f.expected||"Termin offen"):f.dateText,f.loc].filter(Boolean).join(" · "):(n.event||"");
+    return `<li><button type="button" class="sli nodb" ${f?`data-item="festival|${esc(f.id)}"`:`data-news="${esc(n.id||"")}"`}><span><span class="t">${esc(n.festival)}</span><span class="s">${esc(sub)}</span><span class="d">${m.length?`<b>${esc(m.join(", "))}</b>`:esc((n.djs||[]).slice(0,5).join(", "))}</span></span>${m.length?`<span class="nb" aria-label="${m.length} deiner DJs">${m.length}</span>`:"<span></span>"}</button></li>`}).join(""):`<li class="state">${LOADED?"Keine neuen Line-ups.":"Lade …"}</li>`;
+  $("sLuM").hidden=lu.length<=3;$("sLuM").textContent=SMORE.lu?"Weniger":"Alle";
+  const we=weekendEvents();$("sWeN").textContent=we.length||"";
+  $("sWe").innerHTML=we.length?we.slice(0,SMORE.we?40:5).map(e=>{const d=parse(e.date);return `<li><button type="button" class="sli" data-item="event|${esc(e.id)}">${sdb(pad(d.getDate()),WD[d.getDay()])}<span><span class="t">${esc(e.title)}</span><span class="s">${esc([e.venue,e.city].filter(Boolean).join(" · "))}${mineIn(e.djs).length?" · "+mineB(e.djs):""}</span></span><span></span></button></li>`}).join(""):`<li class="state">${LOADED?"Fürs Wochenende ist noch nichts dabei.":"Lade …"}</li>`;
+  $("sWeM").hidden=we.length<=5;$("sWeM").textContent=SMORE.we?"Weniger":"Alle"}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-more-start]");if(!b)return;SMORE[b.dataset.moreStart]=!SMORE[b.dataset.moreStart];drawStart()});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-news]");if(!b)return;const n=NEWS.find(x=>x.id===b.dataset.news);if(n&&safe(n.url))open(safe(n.url),"_blank","noopener")});
+
+/* Detail-Blatt für ein Event/Festival */
+function openItem(spec,keep){const [kind,id]=spec.split("|");const it=kind==="event"?EVENTS.find(e=>e.id===id):FEST.find(f=>f.id===id);if(!it)return;
+  $("isd").dataset.item=spec;$("isdK").textContent=kind==="event"?"Event":"Festival";
+  const open=keep?!!$("isdB").querySelector(".xd[open]"):false;
+  $("isdB").innerHTML=`<ul class="its">${kind==="event"?evRow(it,open):fRow(it,open)}</ul>`;if(!$("isd").open)$("isd").showModal()}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-item]");if(!b)return;openItem(b.dataset.item)});
+
+/* ============ Clubs ============ */
+let CI=[];
+function buildClubs(){const list=[],idx=new Map();
+  const add=c=>{list.push(c);for(const n of [c.name,...(c.aliases||[])])idx.set(norm(n)+"|"+norm(c.city),c)};
+  for(const c of CLUBS)if(c&&c.name&&c.city)add({...c,id:c.id||fid(c.name+"-"+c.city),known:true,evs:[]});
+  const t0=iso(today());
+  for(const e of EVENTS){if(!e.venue||String(e.date).slice(0,10)<t0)continue;const k=norm(e.venue)+"|"+norm(e.city);
+    let c=idx.get(k);
+    if(!c){const v=norm(e.venue),ci=norm(e.city);c=list.find(x=>norm(x.city)===ci&&[x.name,...(x.aliases||[])].some(n=>{const m=norm(n);return m.length>4&&(v.includes(m)||m.includes(v))}))}
+    if(!c){c={id:fid(e.venue+"-"+e.city),name:e.venue,city:e.city,country:e.country,known:false,evs:[]};add(c)}
+    c.evs.push(e)}
+  for(const c of list)c.evs.sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+  CI=list}
+const clubById=id=>CI.find(c=>c.id===id);
+let SAVEDCL=new Set(LS.get("sp_clubs",[])),CITIES=LS.get("sp_cities",[]),CQINIT=false;
+const REQ=new Set(LS.get("sp_clubreq",[]));
+function cityOf(q){const n=norm(q);if(!n)return "";const c=CI.find(x=>norm(x.city)===n);return c?c.city:""}
+function pushCity(q){const c=cityOf(q);if(!c)return;CITIES=[c,...CITIES.filter(x=>norm(x)!==norm(c))].slice(0,4);LS.set("sp_cities",CITIES)}
+function nextLine(c){const e=c.evs[0];if(!e)return `<span class="nx" style="color:var(--mute)">${c.known?"Noch keine Termine bekannt":"Keine weiteren Infos"}</span>`;
+  const isT=String(e.date).slice(0,10)===iso(today());const m=mineIn(e.djs);
+  return `<span class="nx">${isT?'<span class="h">Heute</span>':esc(dLabel(e.date))} · ${esc(e.title)}${m.length?" · <b>"+esc(m.slice(0,3).join(", "))+"</b>":""}</span>`}
+function clubRow(c){return `<a class="cl" href="#club/${esc(c.id)}"><span><b>${esc(c.name)}${SAVEDCL.has(c.id)?' <span class="acc">★</span>':""}</b><small>${esc([c.area,c.city].filter(Boolean).join(" · "))}${c.country?", "+esc(c.country):""}</small>${nextLine(c)}</span>${ICO.chev}</a>`}
+const clubSort=(a,b)=>(SAVEDCL.has(b.id)-SAVEDCL.has(a.id))||((a.evs[0]?0:1)-(b.evs[0]?0:1))||String(a.evs[0]?.date||"").localeCompare(String(b.evs[0]?.date||""))||a.name.localeCompare(b.name,"de");
+let CMORE=false;
+function drawClubs(){if(!CQINIT&&LOADED){CQINIT=true;$("cq").value=CITIES[0]||"Berlin";syncClr()}
+  const q=$("cq").value.trim(),nq=norm(q);
+  $("crec").innerHTML=CITIES.length?`<div class="meta">Zuletzt gesucht</div><div class="chips">${CITIES.map(c=>`<button type="button" class="fc" data-city="${esc(c)}" aria-pressed="${norm(c)===nq}">${ICO.clock}${esc(c)}</button>`).join("")}</div>`:"";
+  if(!CI.length){$("clist").innerHTML=`<p class="state">${LOADED?"Noch keine Clubs in den Daten.":"Lade …"}</p>`;return}
+  const hit=nq?CI.filter(c=>norm([c.name,c.city,c.area,(c.aliases||[]).join(" ")].join(" ")).includes(nq)):CI;
+  const r=[...hit].sort(clubSort);const saved=nq?[]:r.filter(c=>SAVEDCL.has(c.id));
+  let h="";
+  if(!r.length){const asked=REQ.has(norm(q));
+    h=`<div class="unk"><p>Zu „${esc(q)}“ haben wir noch keine Informationen.</p>${asked?'<p class="acc">✓ Gemeldet: Der Club wird bei der nächsten Kontrolle recherchiert und ist danach in der App.</p>':`<button type="button" class="btn pri" data-act="clubreq" data-name="${esc(q)}">In die Daten aufnehmen</button>`}</div>`}
+  else{const lim=CMORE||nq?400:30;
+    h=`<h2 class="sh" style="padding:16px 0 2px">${nq?esc(cityOf(q)||"Treffer"):"Alle Clubs"} <em>${r.length}</em></h2><div>${r.slice(0,lim).map(clubRow).join("")}</div>`+(r.length>lim?`<button type="button" class="btn" style="margin-top:12px;width:100%" data-cmore>Alle ${r.length} anzeigen</button>`:"");
+    if(nq&&!cityOf(q)&&!r.some(c=>norm(c.name)===nq)&&nq.length>=3&&!REQ.has(norm(q)))h+=`<div class="unk"><p>Dein Club ist nicht dabei?</p><button type="button" class="btn" data-act="clubreq" data-name="${esc(q)}">„${esc(q)}“ in die Daten aufnehmen</button></div>`}
+  $("clist").innerHTML=h}
+$("cq").addEventListener("input",()=>{CMORE=false;drawClubs()});
+$("cf").addEventListener("submit",e=>{e.preventDefault();const q=$("cq").value.trim();pushCity(q);
+  if(q.length>=3&&!CI.some(c=>norm([c.name,c.city,c.area,(c.aliases||[]).join(" ")].join(" ")).includes(norm(q))))clubReq(q);else drawClubs();$("cq").blur()});
+document.addEventListener("click",e=>{let b=e.target.closest("[data-city]");if(b){$("cq").value=b.dataset.city;pushCity(b.dataset.city);syncClr();drawClubs();return}
+  b=e.target.closest("[data-cmore]");if(b){CMORE=true;drawClubs()}});
+async function clubReq(name){name=String(name||"").trim().slice(0,80);if(name.length<2)return;const k=norm(name);if(REQ.has(k)){drawClubs();return}
+  let ok=false;if(SB){try{const r=await SB.from("club_requests").insert({name,user_id:USER?.id||null});ok=!r.error}catch(e){}}
+  if(ok){REQ.add(k);LS.set("sp_clubreq",[...REQ]);toast("Danke! „"+name+"“ wird bei der nächsten Kontrolle aufgenommen.")}
+  else toast("Melden hat gerade nicht geklappt. Bitte später nochmal.");
+  drawClubs()}
+function drawClub(){const c=clubById(CLUBID);const el=$("cdet");
+  if(!c){el.innerHTML=`<a class="back" href="#clubs">‹ Alle Clubs</a><p class="state">${LOADED?"Diesen Club kennen wir noch nicht.":"Lade …"}</p>`;return}
+  const saved=SAVEDCL.has(c.id);const maps="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent([c.name,c.address||c.city,c.country].filter(Boolean).join(", "));
+  const web=safe(c.website)||("https://www.google.com/search?q="+encodeURIComponent(c.name+" "+c.city));
+  el.innerHTML=`<a class="back" href="#clubs">‹ Alle Clubs</a>
+  <p class="cinfo">${esc([c.area,c.city+(c.country?", "+c.country:"")].filter(Boolean).join(" · "))}</p>
+  ${c.address?`<p class="meta" style="margin:4px 0 0">${esc(c.address)}</p>`:""}${c.sound||c.days?`<p class="meta" style="margin:4px 0 0">${esc([c.sound,c.days].filter(Boolean).join(" · "))}</p>`:""}
+  ${c.known?"":'<p class="unk" style="margin-top:12px">Zu diesem Club haben wir noch keine weiteren Infos. Er kommt bei der nächsten Kontrolle in die Daten.</p>'}
+  <div class="cbtns"><button type="button" class="cbtn${saved?"":" pri"}" data-clubsave="${esc(c.id)}" aria-pressed="${saved}">${ICO.star}${saved?"Gemerkt":"Club merken"}</button><a class="cbtn" href="${esc(maps)}" target="_blank" rel="noopener">${ICO.pin}Route</a><a class="cbtn" href="${esc(web)}" target="_blank" rel="noopener">${ICO.ext}Website</a></div>
+  <h2 class="sh" style="padding:18px 0 2px">Programm <em>${c.evs.length||""}</em></h2>
+  ${c.evs.length?`<ul class="its">${c.evs.map(x=>evRow(x)).join("")}</ul>`:'<p class="state">Noch keine Termine bekannt. Die tägliche Kontrolle sucht weiter.</p>'}
+  <p class="meta" style="margin:12px 0 0">Quelle: Club-Programm, RA${META?" · Stand "+esc(fmtTs(META.lastCheck)):""}</p>`;
+  if(!c.known&&SB&&!REQ.has(norm(c.name)))clubReqSilent(c)}
+async function clubReqSilent(c){REQ.add(norm(c.name));try{const r=await SB.from("club_requests").insert({name:c.name,city:c.city||null,user_id:USER?.id||null});if(!r.error)LS.set("sp_clubreq",[...REQ]);else REQ.delete(norm(c.name))}catch(e){REQ.delete(norm(c.name))}}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-clubsave]");if(!b)return;const id=b.dataset.clubsave;if(SAVEDCL.has(id))SAVEDCL.delete(id);else{SAVEDCL.add(id);toast("Club gemerkt")}LS.set("sp_clubs",[...SAVEDCL]);drawClub();drawClubs()});
+
+/* ============ Meine Schichten ============ */
+const MKOPEN=Object.assign({tix:true,int:true,war:false},LS.get("sp_mkopen",{})),MKMORE={};
+function drawMarks(){
+  if(!USER){$("mlist").innerHTML='<p class="state">Melde dich an, um deine Schichten zu sehen.</p><button type="button" class="btn pri" data-act="login">Anmelden</button>';return}
+  const groups={int:[],tix:[],war:[]};for(const [k,st] of Object.entries(MARKS)){const i=k.indexOf("_"),kind=k.slice(0,i),ref=k.slice(i+1);const it=kind==="event"?EVENTS.find(e=>e.id===ref):FEST.find(f=>f.id===ref);if(it&&groups[st])groups[st].push({kind,it})}
   const total=Object.values(groups).reduce((a,b)=>a+b.length,0);
-  if(!USER){$("mlist").innerHTML='<p class="state">Melde dich an, um deine Schichten zu sehen. <button type="button" class="lnk" id="loginBtn">Anmelden</button></p>';return}
-  if(!total){$("mlist").innerHTML='<p class="state">Noch keine Schicht eingetragen. Tippe bei einem Event oder Festival auf „Vormerken“, „Ticket“ oder „Gestempelt“.</p>';return}
-  $("mlist").innerHTML=["tix","int","war"].map(s=>{const g=groups[s].sort((a,b)=>s==="war"?String(b.it.date||b.it.start).localeCompare(String(a.it.date||a.it.start)):String(a.it.date||a.it.start).localeCompare(String(b.it.date||b.it.start)));const n=MKMORE[s]?g.length:5;
-    return `<details class="grp" data-g="${s}"${MKOPEN[s]?" open":""}><summary class="mh">${L[s]} <span class="cnt2">${g.length}</span></summary>${g.length?g.slice(0,n).map(({kind,it})=>kind==="event"?evRow(it):fRow(it)).join(""):'<p class="state">Nichts hier.</p>'}${g.length>5?`<button type="button" class="btn more2" data-mkmore="${s}">${MKMORE[s]?"Weniger anzeigen":"Mehr anzeigen ("+(g.length-5)+")"}</button>`:""}</details>`}).join("")}
-$("mlist").addEventListener("toggle",e=>{const d=e.target.closest("details[data-g]");if(!d)return;MKOPEN[d.dataset.g]=d.open;try{localStorage.setItem("sp_mkopen",JSON.stringify(MKOPEN))}catch(x){}},true);
+  if(!total){$("mlist").innerHTML='<p class="state">Noch keine Schicht eingetragen. Tippe bei einem Event oder Festival auf das Lesezeichen.</p>';return}
+  const L={tix:"Eingetragen",int:"Vorgemerkt",war:"Abgestempelt"},T={tix:"Ticket ✓",int:"Vorgemerkt",war:"Gestempelt"};
+  const dt=x=>String(x.it.date||x.it.start||"9999");
+  $("mlist").innerHTML=["tix","int","war"].map(s=>{const g=groups[s].sort((a,b)=>s==="war"?dt(b).localeCompare(dt(a)):dt(a).localeCompare(dt(b)));const n=MKMORE[s]?g.length:5;
+    return `<details class="sgrp" data-g="${s}"${MKOPEN[s]?" open":""}><summary><h2 class="sh">${L[s]} <em>${g.length}</em></h2></summary><ul class="sl">${g.length?g.slice(0,n).map(({kind,it})=>{const f=kind==="festival"?fView(it):null;const d=f?(f.tba||!f.start?null:parse(f.start)):parse(it.date);
+      const sub=kind==="event"?[it.venue,it.city].filter(Boolean).join(" · "):[f.tba?(f.expected||"Termin offen"):f.dateText,f.loc].filter(Boolean).join(" · ");const crew=(CREW[kind+"_"+it.id]||[]).map(x=>x.name);
+      return `<li><button type="button" class="sli" data-item="${kind}|${esc(it.id)}">${d?sdb(pad(d.getDate()),MS[d.getMonth()]):sdb("TBA","")}<span><span class="t">${esc(it.title||it.name)}</span><span class="s">${esc(sub)}${crew.length?" · + "+esc(crew.slice(0,3).join(", ")):""}</span></span><span class="meta stag ${s}">${T[s]}</span></button></li>`}).join(""):'<li class="state">Nichts hier.</li>'}</ul>${g.length>5?`<button type="button" class="btn" style="margin-top:10px;width:100%" data-mkmore="${s}">${MKMORE[s]?"Weniger anzeigen":"Mehr anzeigen ("+(g.length-5)+")"}</button>`:""}</details>`}).join("")}
+$("mlist").addEventListener("toggle",e=>{const d=e.target.closest("details[data-g]");if(!d)return;MKOPEN[d.dataset.g]=d.open;LS.set("sp_mkopen",MKOPEN)},true);
 $("mlist").addEventListener("click",e=>{const b=e.target.closest("[data-mkmore]");if(!b)return;const g=b.dataset.mkmore;MKMORE[g]=!MKMORE[g];drawMarks()});
 
-/* --- DJs: eine Liste pro Nutzer --- */
+/* ============ DJs ============ */
 function djNames(d){return [d.name,...(d.aliases||[]),...(ALIASES[norm(d.name)]||[])].map(norm).filter(Boolean)}
 const nameHit=(x,ns)=>{const a=norm(x);return ns.some(b=>a===b||(b.length>4&&a.includes(b))||(a.length>4&&b.includes(a)))};
-function djDates(d){const ns=djNames(d),t0=today(),out=[];
-  for(const e of EVENTS)if(parse(e.date)>=t0&&(e.djs||[]).some(x=>nameHit(x,ns)))out.push({date:e.date,title:e.title,where:[e.venue,e.city,e.country].filter(Boolean).join(" · "),link:safe(e.ticketUrl)||safe(e.url),kind:"Event",top:relevant(e,{ort:$("eort").value,top:+$("etop").value})});
+function djDates(d){const ns=djNames(d),t0=today(),out=[],top=+$("etop").value||2;
+  for(const e of EVENTS)if(parse(e.date)>=t0&&(e.djs||[]).some(x=>nameHit(x,ns)))out.push({date:e.date,title:e.title,city:e.city,where:[e.venue,e.city,e.country].filter(Boolean).join(" · "),link:safe(e.ticketUrl)||safe(e.url),kind:"Event",top:relevant(e,top)});
   for(const f0 of FEST){const f=fView(f0);const parts=String(f.lineup||"").split(/,|·|\(|\)|:|\+/);if(!parts.some(p=>nameHit(p.replace(/\b(b2b|f2f)\b.*$/i,"").trim(),ns)))continue;if(!f.tba&&f.start&&fEnd(f)<t0)continue;
-    const prev=/^\s*(Vorjahr|20\d\d\s*(:|dabei))/i.test(String(f.lineup).split("·").find(p=>ns.some(n=>norm(p).includes(n)))||"")&&!/bestätigt|bisher/i.test(String(f.lineup).split("·").find(p=>ns.some(n=>norm(p).includes(n)))||"");
-    out.push({date:f.tba?"9999":f.start,title:f.name,where:[f.loc,f.country].filter(Boolean).join(" · ")+(prev?" · im Vorjahr dabei":""),link:safe(f.ticketUrl)||safe(f.url),kind:"Festival",tba:f.tba,exp:f.expected,top:festMine(f0).length>0||!!MARKS["festival_"+f0.id]})}
+    const seg=String(f.lineup).split("·").find(p=>ns.some(n=>norm(p).includes(n)))||"";const prev=/^\s*(Vorjahr|20\d\d\s*(:|dabei))/i.test(seg)&&!/bestätigt|bisher/i.test(seg);
+    out.push({date:f.tba?"9999":f.start,title:f.name,city:f.loc,where:[f.loc,f.country].filter(Boolean).join(" · ")+(prev?" · im Vorjahr dabei":""),link:safe(f.ticketUrl)||safe(f.url),kind:"Festival",tba:f.tba,exp:f.expected,top:festMine(f0).length>0||!!MARKS["festival_"+f0.id]})}
   return out.sort((a,b)=>a.date.localeCompare(b.date))}
 const pending=d=>CHECKED.size>0&&!CHECKED.has(norm(d.name));
-function djCard(d,canRm){const n=djDates(d).length;return `<div class="dj${n?" has":""}"><button type="button" class="djopen" data-dj="${esc(d.name)}"><b>${esc(d.name)}</b><small>${n?n+" kommende Termine":"keine Termine gefunden"}${pending(d)?" · neu: wird bei der nächsten Kontrolle gesucht":""}</small></button>${canRm?`<button type="button" class="djrm" data-rm="${d.id}" aria-label="${esc(d.name)} entfernen">×</button>`:""}</div>`}
-function drawDjs(){const q=norm($("dji").value);const list=[...DJS_BASE,...DJS_OWN].sort((x,y)=>x.name.localeCompare(y.name,"de"));const shown=q?list.filter(d=>djNames(d).some(n=>n.includes(q))):list;
-  $("djS").hidden=true;
-  $("djHelp").textContent=USER?"Nach diesen DJs sucht die tägliche Kontrolle für dich. Neue DJs wirken sofort auf Events und Festivals, die schon bekannt sind – nach weiteren Terminen sucht die Kontrolle ab dem nächsten Morgen.":"Das ist Paulys Auswahl. Melde dich an, um deine eigene Liste zu bearbeiten.";
-  $("djH").innerHTML="Meine DJs <span class=\"cnt2\">"+list.length+(q?" · "+shown.length+" Treffer":"")+"</span>";if(q)$("djGrp").open=true;
-  $("djlist").innerHTML=shown.length?shown.map(d=>djCard(d,!!USER)).join(""):`<p class="state">${q?"Kein DJ in deiner Liste passt.":"Noch keine DJs."}${q&&USER?` <button type="submit" form="djf" class="lnk">„${esc($("dji").value.trim())}“ hinzufügen</button>`:""}</p>`;
-  const known=new Set();for(const e of EVENTS)for(const x of (e.djs||[]))known.add(x);for(const c of CREWDJS)known.add(c.name);
-  $("djsug").innerHTML=[...known].filter(x=>!isMine(x)).sort((a,b)=>a.localeCompare(b,"de")).slice(0,800).map(x=>`<option value="${esc(x)}">`).join("")}
+const allMine=()=>[...DJS_BASE,...DJS_OWN].sort((x,y)=>x.name.localeCompare(y.name,"de"));
+function djRow(d){const ds=djDates(d),nx=ds.find(x=>!x.tba);
+  return `<li><button type="button" class="djr" data-dj="${esc(d.name)}"><span><b>${esc(d.name)}</b><small>${nx?"Nächster: "+esc(dLabel(nx.date))+" · "+esc(nx.city||""):pending(d)?"Neu: wird bei der nächsten Kontrolle gesucht":"Keine Termine bekannt"}</small></span><span class="meta${ds.length?" acc":""}">${ds.length} Termine</span>${ICO.chev}</button></li>`}
+function drawDjs(){const q=norm($("dji").value),list=allMine();
+  $("djH").innerHTML=`Alle meine DJs <em>${list.length}</em>`;
+  $("djHelp").textContent=USER?"Nach diesen DJs sucht die tägliche Kontrolle für dich. Neue DJs wirken sofort auf bekannte Events und Festivals, nach weiteren Terminen wird ab dem nächsten Morgen gesucht.":"Das ist Paulys Auswahl. Melde dich an, um deine eigene Liste zu bearbeiten.";
+  if($("djGrp").open)$("djlist").innerHTML=list.length?list.map(djRow).join(""):'<li class="state">Noch keine DJs.</li>';
+  if(!q){$("djres").innerHTML="";return}
+  const hits=list.filter(d=>djNames(d).some(n=>n.includes(q)));
+  const cnt=new Map();const seen=new Set(list.flatMap(djNames));
+  const bump=n=>{if(!n||isMine(n))return;const k=norm(n);if(!k.includes(q)||seen.has(k))return;const c=cnt.get(k)||{name:n,n:0};c.n++;cnt.set(k,c)};
+  for(const e of EVENTS)for(const x of (e.djs||[]))bump(x);for(const c of CREWDJS)bump(c.name);
+  const sug=[...cnt.values()].sort((a,b)=>b.n-a.n||a.name.localeCompare(b.name,"de")).slice(0,5);
+  const raw=$("dji").value.trim();
+  let h=`<h2 class="sh" style="padding:18px 0 2px">In deiner Liste <em>${hits.length}</em></h2>`+(hits.length?`<ul class="sl">${hits.map(djRow).join("")}</ul>`:'<p class="state" style="padding:8px 0">Kein DJ in deiner Liste passt.</p>');
+  h+=`<h2 class="sh" style="padding:18px 0 2px">Noch nicht in deiner Liste</h2><ul class="sl">${sug.map(s=>`<li class="djs2"><button type="button" class="dn" data-dj="${esc(s.name)}"><b>${esc(s.name)}</b><small>steht in ${s.n} bekannten Line-up${s.n>1?"s":""}</small></button><button type="button" class="addb" data-add="${esc(s.name)}">+ Hinzufügen</button></li>`).join("")}${!hits.some(d=>norm(d.name)===q)&&!sug.some(s=>norm(s.name)===q)?`<li class="djs2"><span><b>${esc(raw)}</b><small>neu – die Kontrolle sucht ab morgen nach Terminen</small></span><button type="button" class="addb" data-add="${esc(raw)}">+ Hinzufügen</button></li>`:""}</ul>`;
+  $("djres").innerHTML=h}
+$("djGrp").addEventListener("toggle",()=>{if($("djGrp").open)drawDjs()});
 $("dji").addEventListener("input",drawDjs);
+$("djf").addEventListener("submit",async e=>{e.preventDefault();const v=$("dji").value.trim();if(!v)return;if(allMine().some(d=>norm(d.name)===norm(v))){$("dji").blur();return}if(await addDj(v)){$("dji").value="";syncClr();drawDjs()}});
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-add]");if(!b)return;b.disabled=true;if(await addDj(b.dataset.add)){$("dji").value="";syncClr()}b.disabled=false;drawDjs()});
 function syncClr(){for(const b of document.querySelectorAll("[data-clr]"))b.hidden=!$(b.dataset.clr).value}
 document.addEventListener("input",e=>{if(e.target.closest(".fw"))syncClr()});
-document.addEventListener("click",e=>{const b=e.target.closest("[data-clr]");if(!b)return;const i=$(b.dataset.clr);i.value="";i.dispatchEvent(new Event("input",{bubbles:true}));if(b.dataset.clr==="dji")$("djGrp").open=false;syncClr();i.focus()});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-clr]");if(!b)return;const i=$(b.dataset.clr);i.value="";i.dispatchEvent(new Event("input",{bubbles:true}));syncClr();i.focus()});
 async function addDj(n){if(!USER){openLogin("Melde dich an, um DJs hinzuzufügen.");return false}n=String(n||"").trim();if(!n)return false;
-  if([...DJS_BASE,...DJS_OWN].some(d=>norm(d.name)===norm(n))){toast(n+" steht schon in deiner Liste.");return false}
+  if(allMine().some(d=>norm(d.name)===norm(n))){toast(n+" steht schon in deiner Liste.");return false}
   const r=await SB.from("djs").insert({name:n,owner:USER.id});if(r.error){toast(/duplicate|unique/i.test(r.error.message)?"Steht schon auf der Liste.":"Speichern fehlgeschlagen.");return false}
   toast(n+" hinzugefügt");await loadUserData();drawAll();return true}
-$("djf").addEventListener("submit",async e=>{e.preventDefault();if(await addDj($("dji").value)){$("dji").value="";syncClr();drawDjs()}});
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-rm]");if(!b||!USER)return;const d=[...DJS_OWN,...DJS_BASE].find(x=>String(x.id)===b.dataset.rm);if(!d)return;if(!confirm(d.name+" aus deiner Liste entfernen?"))return;b.disabled=true;
-  const r=await SB.from("djs").delete().eq("id",d.id);if(r.error){b.disabled=false;toast("Löschen fehlgeschlagen.");return}toast(d.name+" entfernt");await loadUserData();drawAll()});
+  const r=await SB.from("djs").delete().eq("id",d.id);if(r.error){b.disabled=false;toast("Löschen fehlgeschlagen.");return}toast(d.name+" entfernt");$("djd").close();await loadUserData();drawAll()});
 /* DJ-Fenster */
 let DJV={name:"",t:false,a:false};
-function dItems(list,key){const n=DJV[key]?list.length:5;return `<ul class="dlist">${list.slice(0,n).map(x=>{const dt=x.tba?(x.exp||"Termin offen"):parse(x.date).toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit",year:"2-digit"});return `<li><span class="dd">${esc(dt)}</span><span class="dt"><b>${x.link?`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}</b><small>${esc(x.kind)} · ${esc(x.where)}</small></span></li>`}).join("")}</ul>`+(list.length>5?`<button type="button" class="btn" data-djmore="${key}">${DJV[key]?"Weniger anzeigen":"Mehr anzeigen ("+(list.length-5)+")"}</button>`:"")}
-function drawDjDlg(){const nm=DJV.name;const d=[...DJS_BASE,...DJS_OWN].find(x=>norm(x.name)===norm(nm))||{name:nm,aliases:ALIASES[norm(nm)]||[]};const mine=isMine(nm);
+function dItems(list,key){const n=DJV[key]?list.length:5;return `<ul class="dlist">${list.slice(0,n).map(x=>{const dt=x.tba?(x.exp||"Termin offen"):parse(x.date).toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit",year:"2-digit"});return `<li><span class="dd">${esc(dt)}</span><span><b>${x.link?`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a>`:esc(x.title)}</b><small>${esc(x.kind)} · ${esc(x.where)}</small></span></li>`}).join("")}</ul>`+(list.length>5?`<button type="button" class="btn" style="margin-top:10px;width:100%" data-djmore="${key}">${DJV[key]?"Weniger anzeigen":"Mehr anzeigen ("+(list.length-5)+")"}</button>`:"")}
+function drawDjDlg(){const nm=DJV.name;const d=allMine().find(x=>norm(x.name)===norm(nm))||{name:nm,aliases:ALIASES[norm(nm)]||[]};const mine=isMine(nm);
   const dates=djDates(d),top=dates.filter(x=>x.top);
   $("djdT").textContent=d.name;
-  $("djdBody").innerHTML=dates.length?
-    `<h3 class="dsec">Top-Picks <span class="cnt2">${top.length}</span></h3><p class="hint" style="margin:0 0 4px">Steht auch unter Events oder Festivals.</p>`+(top.length?dItems(top,"t"):'<p class="state">Gerade kein Top-Pick – unten stehen alle Termine.</p>')
-    +`<h3 class="dsec">Kommende Termine <span class="cnt2">${dates.length}</span></h3><p class="hint" style="margin:0 0 4px">Alle bekannten Bookings, auch Solo-Gigs.</p>`+dItems(dates,"a")
-    :(pending(d)?'<p class="state">Neu in der Crew: Die nächste Schnellsuche bzw. Kontrolle sucht gezielt nach allen Terminen dieses DJs. Was schon bekannt ist, steht hier sofort.</p>':'<p class="state">Keine kommenden Termine bekannt. Die tägliche Kontrolle sucht weiter.</p>');
-  $("djdAdd").hidden=mine||!USER;$("djdAdd").textContent="+ Zu meinen DJs";$("djdMine").hidden=!mine}
-document.addEventListener("click",e=>{const b=e.target.closest("[data-dj]");if(!b)return;DJV={name:b.dataset.dj,t:false,a:false};drawDjDlg();$("djd").showModal()});
-$("djd").addEventListener("click",async e=>{{const m=e.target.closest("[data-djmore]");if(m){DJV[m.dataset.djmore]=!DJV[m.dataset.djmore];drawDjDlg()}}if(e.target.id==="djdX"||e.target===$("djd"))$("djd").close();if(e.target.id==="djdAdd"){if(await addDj(DJV.name))drawDjDlg()}});
+  const own=USER&&d.id!=null&&(d.owner===USER.id||ADMIN);
+  $("djdBody").innerHTML=(dates.length?
+    `<div class="dsec"><h3 class="sh">Top-Picks <em>${top.length}</em></h3><p class="help" style="margin:4px 0 0">Steht auch unter Events oder Festivals.</p>`+(top.length?dItems(top,"t"):'<p class="state">Gerade kein Top-Pick – unten stehen alle Termine.</p>')+`</div>`
+    +`<div class="dsec"><h3 class="sh">Alle Termine <em>${dates.length}</em></h3><p class="help" style="margin:4px 0 0">Alle bekannten Bookings, auch Solo-Gigs.</p>`+dItems(dates,"a")+`</div>`
+    :(pending(d)?'<p class="state">Neu in der Crew: Die nächste Schnellsuche bzw. Kontrolle sucht gezielt nach allen Terminen dieses DJs.</p>':'<p class="state">Keine kommenden Termine bekannt. Die tägliche Kontrolle sucht weiter.</p>'))
+    +(own&&mine?`<button type="button" class="lnk" style="margin-top:16px" data-rm="${esc(d.id)}">Aus meiner Liste entfernen</button>`:"");
+  $("djdAdd").hidden=mine||!USER;$("djdMine").hidden=!mine}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-dj]");if(!b)return;DJV={name:b.dataset.dj,t:false,a:false};drawDjDlg();if(!$("djd").open)$("djd").showModal()});
+$("djd").addEventListener("click",async e=>{const m=e.target.closest("[data-djmore]");if(m){DJV[m.dataset.djmore]=!DJV[m.dataset.djmore];drawDjDlg()}if(e.target.id==="djdAdd"){if(await addDj(DJV.name))drawDjDlg()}});
 
-/* --- Kennzahlen --- */
-function drawK(unseen){const t0=today(),t1=new Date(t0);t1.setDate(t1.getDate()+30);const ev30=EVENTS.filter(e=>{const d=parse(e.date);return d>=t0&&d<=t1&&relevant(e,{ort:"def",top:+$("etop").value})}).length;
-  const stale=META&&META.lastCheck&&Date.now()-META.lastCheck>26*3600e3;
-  $("kpis").innerHTML=META?`<span${stale?' style="color:#ff3b3b;font-weight:700" title="Die tägliche Kontrolle hat seit über 26 Stunden keine neuen Daten geliefert. Sie wird automatisch neu gestartet."':""}>${stale?"⚠ Stand veraltet · ":""}Kontrolle ${esc(fmtTs(META.lastCheck))}${!stale&&META.nextCheck?" · nächste "+esc(META.nextCheck):""}</span>`:"";
-  const nm=Object.keys(MARKS).length,nd=DJS_BASE.length+DJS_OWN.length;$("cMk").textContent=nm||"";$("cDj").textContent=nd||""}
+/* ============ Status, Zähler, Konto ============ */
+function drawStatus(){const stale=META&&META.lastCheck&&Date.now()-META.lastCheck>26*3600e3;const t=new Date();
+  const st=META?(stale?"⚠ Stand veraltet · Kontrolle "+fmtTs(META.lastCheck):"Kontrolle "+fmtTs(META.lastCheck)+" ✓"+(META.nextCheck?" · nächste "+META.nextCheck:"")):"";
+  $("sMeta").textContent=WD[t.getDay()]+" "+pad(t.getDate())+"."+pad(t.getMonth()+1)+"."+(st?" · "+st:"");$("sMeta").classList.toggle("stale",!!stale);
+  $("mK").textContent=st;$("mK").style.color=stale?"var(--acc)":"";
+  if(stale)$("sMeta").title="Die tägliche Kontrolle hat seit über 26 Stunden keine neuen Daten geliefert. Sie wird automatisch neu gestartet."}
+function drawCounts(){const ne=newEvents().filter(e=>e.addedAt>LAST).length;
+  $("mStart").textContent=ne||"";$("mEv").textContent=NEV||"";$("mFe").textContent=NFE||"";$("mCl").textContent=CI.length||"";
+  $("mMk").textContent=Object.keys(MARKS).length||"";$("mDj").textContent=(DJS_BASE.length+DJS_OWN.length)||""}
+function drawAcct(){$("acct").innerHTML=USER?`<span class="meta">${esc(PROFILE?.name||"Angemeldet")}${ADMIN?" · Admin":""}</span><button type="button" class="lnk" data-act="logout">Abmelden</button>`:`<button type="button" class="lnk" data-act="login">Konto · Anmelden</button>`}
+function fillSelect(sel,vals,first){const v=sel.value;sel.innerHTML=`<option value="">${first}</option>`+vals.map(x=>`<option>${esc(x)}</option>`).join("");if(vals.includes(v))sel.value=v}
 
 function drawAll(){
-  const labs=[...new Set(EVENTS.flatMap(e=>e.labels||[]))].sort();fillSelect($("elab"),labs,"Alle Labels/Reihen");
-  const u=drawFeed();drawEvents();drawFest();drawCal();drawMarks();drawDjs();drawK(u);drawHero()}
+  fillSelect($("elab"),[...new Set(EVENTS.flatMap(e=>e.labels||[]))].sort(),"Alle Labels/Reihen");
+  buildClubs();
+  drawStart();drawEvents();drawFest();drawCal("events");drawCal("festivals");drawClubs();drawMarks();drawDjs();drawStatus();drawCounts();drawAcct();
+  if(VIEW==="club")drawClub();drawHead()}
 route();
 
-/* --- Daten: öffentliche JSON-Dateien + Supabase für Persönliches --- */
+/* ============ Daten: öffentliche JSON-Dateien + Supabase ============ */
 const SUPA_URL="https://iqswuiiootethdcsmskn.supabase.co",SUPA_KEY="sb_publishable_O7Op6l26YEIB1dNyK9I22Q_4N9bxzCo";
-let SB=null,USER=null,ADMIN=false,PROFILE=null;
 function toast(t){const el=$("toast");el.textContent=t;el.hidden=false;clearTimeout(el._t);el._t=setTimeout(()=>el.hidden=true,3200)}
-let ALIASES={},CREWDJS=[],CHECKED=new Set();
 function setMy(){MY=[...DJS_BASE,...DJS_OWN].flatMap(d=>[d.name,...(d.aliases||[]),...(ALIASES[norm(d.name)]||[])]).map(norm).filter(Boolean)}
-async function getJSON(f){try{const r=await fetch("data/"+f+"?t="+Math.floor(Date.now()/6e5),{cache:"no-cache"});if(!r.ok)throw 0;const j=await r.json();try{localStorage.setItem("sp_"+f,JSON.stringify(j))}catch(e){}return j}catch(e){try{return JSON.parse(localStorage.getItem("sp_"+f))}catch(x){return null}}}
-async function loadPublic(){const [ev,fe,nw,mt,al,cd,stt]=await Promise.all(["events.json","festivals.json","news.json","meta.json","aliases.json","crew-djs.json","state.json"].map(getJSON));CHECKED=new Set(((stt&&stt.checkedDjs)||[]).map(norm));CREWDJS=Array.isArray(cd)?cd:[];
+async function getJSON(f){try{const r=await fetch("data/"+f+"?t="+Math.floor(Date.now()/6e5),{cache:"no-cache"});if(!r.ok)throw 0;const j=await r.json();LS.set("sp_"+f,j);return j}catch(e){return LS.get("sp_"+f,null)}}
+async function loadPublic(){const [ev,fe,nw,mt,al,cd,stt,cl]=await Promise.all(["events.json","festivals.json","news.json","meta.json","aliases.json","crew-djs.json","state.json","clubs.json"].map(getJSON));
+  CHECKED=new Set(((stt&&stt.checkedDjs)||[]).map(norm));CREWDJS=Array.isArray(cd)?cd:[];
   ALIASES={};if(al&&typeof al==="object")for(const [k,v] of Object.entries(al))ALIASES[norm(k)]=Array.isArray(v)?v:[];setMy();
-  EVENTS=Array.isArray(ev)?ev:[];FEST=Array.isArray(fe)?fe:[];NEWS=Array.isArray(nw)?nw.sort((a,b)=>(b.at||0)-(a.at||0)):[];META=mt||null;LOADED=true}
+  EVENTS=Array.isArray(ev)?ev:[];FEST=Array.isArray(fe)?fe:[];NEWS=Array.isArray(nw)?nw.sort((a,b)=>(b.at||0)-(a.at||0)):[];META=mt||null;
+  CLUBS=Array.isArray(cl)?cl:(cl&&Array.isArray(cl.clubs)?cl.clubs:[]);LOADED=true}
 async function loadUserData(){if(!SB)return;
   const dj=await SB.from("djs").select("id,owner,name,aliases");if(!dj.error){DJS_BASE=[];DJS_OWN=dj.data}
   MARKS={};CREW={};
@@ -632,34 +806,30 @@ async function loadUserData(){if(!SB)return;
     const names={};for(const p of (pr.data||[]))names[p.id]=p.name;PROFILE=(pr.data||[]).find(p=>p.id===USER.id)||null;ADMIN=!!PROFILE?.is_admin;
     for(const m of (mk.data||[])){const k=m.kind+"_"+m.ref;if(m.user_id===USER.id)MARKS[k]=m.status;else (CREW[k]=CREW[k]||[]).push({name:names[m.user_id]||"?",status:m.status})}}
   else{ADMIN=false;PROFILE=null}
-  try{if(!USER)localStorage.setItem("sp_djs",JSON.stringify(DJS_OWN))}catch(e){}
+  if(!USER)LS.set("sp_djs",DJS_OWN);
   setMy();drawAcct()}
-function drawAcct(){$("acct").innerHTML=`<button type="button" class="lnk" id="refreshBtn" aria-label="Aktualisieren">↻ Aktualisieren</button> `+(USER?`<span>${esc(PROFILE?.name||USER.email)}${ADMIN?" · Admin":""}</span> <button type="button" class="lnk" id="logout">Abmelden</button>`:`<button type="button" class="lnk" id="loginBtn">Anmelden</button>`)}
-document.addEventListener("click",async e=>{if(e.target.id==="loginBtn")openLogin();if(e.target.id==="logout"){await SB.auth.signOut();USER=null;await loadUserData();drawAll()}});
-let MODE="in";
-function openLogin(msg){$("lMsg").textContent=msg||"";setMode("in");$("login").showModal()}
-function setMode(m){MODE=m;$("lName").parentElement.hidden=m==="in";$("lGo").textContent=m==="in"?"Anmelden":"Konto anlegen";$("lSwitch").textContent=m==="in"?"Noch kein Konto? Registrieren":"Schon ein Konto? Anmelden";$("lPw").autocomplete=m==="in"?"current-password":"new-password"}
-$("lSwitch").addEventListener("click",()=>setMode(MODE==="in"?"up":"in"));
-$("lClose").addEventListener("click",()=>$("login").close());
+let MODEL="in";
+function openLogin(msg){$("lMsg").textContent=msg||"";setMode("in");if(!$("login").open)$("login").showModal()}
+function setMode(m){MODEL=m;$("lName").parentElement.hidden=m==="in";$("lGo").textContent=m==="in"?"Anmelden":"Konto anlegen";$("lSwitch").textContent=m==="in"?"Noch kein Konto? Registrieren":"Schon ein Konto? Anmelden";$("lPw").autocomplete=m==="in"?"current-password":"new-password"}
+$("lSwitch").addEventListener("click",()=>setMode(MODEL==="in"?"up":"in"));
 $("lForm").addEventListener("submit",async e=>{e.preventDefault();if(!SB){$("lMsg").textContent="Login gerade nicht erreichbar.";return}
   const email=$("lMail").value.trim(),password=$("lPw").value;$("lGo").disabled=true;$("lMsg").textContent="";
-  const r=MODE==="in"?await SB.auth.signInWithPassword({email,password}):await SB.auth.signUp({email,password,options:{data:{name:$("lName").value.trim()}}});
+  const r=MODEL==="in"?await SB.auth.signInWithPassword({email,password}):await SB.auth.signUp({email,password,options:{data:{name:$("lName").value.trim()}}});
   $("lGo").disabled=false;
   if(r.error){$("lMsg").textContent=/invalid login/i.test(r.error.message)?"E-Mail oder Passwort falsch.":/registered/i.test(r.error.message)?"Für diese E-Mail gibt es schon ein Konto.":/password/i.test(r.error.message)?"Passwort zu kurz (mind. 6 Zeichen).":r.error.message;return}
   if(!r.data.session){$("lMsg").textContent="Fast geschafft: Bitte bestätige deine E-Mail und melde dich dann an.";return}
   $("login").close();toast("Willkommen in der Schicht!")});
 
-let LOADED=false,REFRESHING=false;
+let REFRESHING=false;
 async function refreshAll(){if(REFRESHING)return;REFRESHING=true;$("ptr").classList.add("on");
   try{await loadPublic();await loadUserData();drawAll();toast("Aktualisiert · Stand "+(META?fmtTs(META.lastCheck):""))}catch(e){toast("Gerade keine Verbindung")}
   REFRESHING=false;$("ptr").classList.remove("on");$("ptr").style.transform=""}
-document.addEventListener("click",e=>{if(e.target.id==="refreshBtn")refreshAll()});
-{let y0=null,pull=0;
- addEventListener("touchstart",e=>{y0=scrollY<=0?e.touches[0].clientY:null;pull=0},{passive:true});
+{let y0=null,pull=0;const busy=()=>!$("menu").hidden||document.querySelector("dialog[open]");
+ addEventListener("touchstart",e=>{y0=scrollY<=0&&!busy()?e.touches[0].clientY:null;pull=0},{passive:true});
  addEventListener("touchmove",e=>{if(y0==null)return;pull=Math.max(0,Math.min(120,e.touches[0].clientY-y0));$("ptr").style.transform=`translate(-50%,${pull-50}px) rotate(${pull*3}deg)`},{passive:true});
  addEventListener("touchend",()=>{if(y0!=null&&pull>80)refreshAll();else $("ptr").style.transform="";y0=null;pull=0});}
-const tmo=setTimeout(()=>{if(!LOADED)for(const s of ["feedS","eS","fS"]){$(s).hidden=false;$(s).textContent="Daten konnten gerade nicht geladen werden."}},10000);
-(async()=>{try{DJS_OWN=JSON.parse(localStorage.getItem("sp_djs"))||[]}catch(e){}setMy();
+const tmo=setTimeout(()=>{if(!LOADED)for(const s of ["eS","fS"]){$(s).hidden=false;$(s).textContent="Daten konnten gerade nicht geladen werden."}},10000);
+(async()=>{DJS_OWN=LS.get("sp_djs",[])||[];setMy();
   await loadPublic();clearTimeout(tmo);drawAll();
   try{const {createClient}=await import("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm");
     SB=createClient(SUPA_URL,SUPA_KEY,{auth:{persistSession:true,autoRefreshToken:true}});
