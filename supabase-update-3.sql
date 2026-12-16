@@ -10,6 +10,7 @@ create table if not exists public.club_requests (
   at timestamptz not null default now()
 );
 alter table public.club_requests enable row level security;
+grant select, insert on public.club_requests to anon, authenticated;
 drop policy if exists "club_requests anlegen" on public.club_requests;
 create policy "club_requests anlegen" on public.club_requests for insert to anon, authenticated
   with check (user_id is null or user_id = auth.uid());
