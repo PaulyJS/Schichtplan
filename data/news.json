@@ -392,9 +392,10 @@
    "Cara Elizabeth",
    "Funk Tribu",
    "Southstar",
-   "Afem Syko"
+   "Afem Syko",
+   "DJ Gigola"
   ],
-  "note": "Love Family Park hat die erste Line-up-Welle 2027 veröffentlicht, mit sieben Crew-DJs.",
+  "note": "Love Family Park hat die erste Line-up-Welle 2027 veröffentlicht, mit acht Crew-DJs.",
   "url": "https://www.technoairlines.com/festival/love-family-park-frankfurt-germany-2027"
  },
  {
@@ -412,5 +413,18 @@
   ],
   "note": "Extrema Outdoor 2027 hat das Line-up veröffentlicht, mit Funk Tribu, X CLUB., Ben Techy und Benwal.",
   "url": "https://www.technoairlines.com/festival/extrema-outdoor-houthalen-helchteren-belgium-2027"
+ },
+ {
+  "id": "2026-12-16-awakenings-upclose-hurts",
+  "at": 1797417307112,
+  "kind": "lineup",
+  "festival": "Awakenings Upclose",
+  "festivalId": "awakenings-upclose",
+  "event": "Sa, 15.05.2027 · Spaarnwoude",
+  "djs": [
+   "HURTS"
+  ],
+  "note": "Bei Awakenings Upclose 2027 steht am Samstag auch HURTS im Line-up.",
+  "url": "https://de.ra.co/dj/hurts"
  }
 ]

@@ -154,6 +154,28 @@
   "updatedAt": 1797257265091
  },
  {
+  "time": "",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "saleNote": "",
+  "note": "Line-up evtl. unvollständig. Preis nicht angegeben.",
+  "title": "Eddytude & FRIENDS x Adam Riese with GEORGE RADSPORT",
+  "date": "2026-12-18",
+  "venue": "Adam Riese",
+  "city": "Frankfurt am Main",
+  "country": "DE",
+  "djs": [
+   "GEORGE RADSPORT"
+  ],
+  "url": "https://de.ra.co/dj/georgeradsport",
+  "id": "2026-12-18-frankfurt-am-main-adam-riese",
+  "addedAt": 1797417295152,
+  "updatedAt": 1797417295152
+ },
+ {
   "id": "2026-12-19-berlin-prince-charles-aos",
   "title": "AOS w/ Main Phase, DJ Fuckoff, Janis Zielinski, PAU",
   "date": "2026-12-19",
@@ -357,6 +379,28 @@
   "updatedAt": 1797257265091
  },
  {
+  "time": "",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "saleNote": "",
+  "note": "Line-up evtl. unvollständig. Preis nicht angegeben.",
+  "title": "XMAS RAVE by Technobunker",
+  "date": "2026-12-25",
+  "venue": "Hans Bunte Areal",
+  "city": "Freiburg",
+  "country": "DE",
+  "djs": [
+   "GEORGE RADSPORT"
+  ],
+  "url": "https://de.ra.co/dj/georgeradsport",
+  "id": "2026-12-25-freiburg-hans-bunte-areal",
+  "addedAt": 1797417295152,
+  "updatedAt": 1797417295152
+ },
+ {
   "id": "2026-12-26-barcelona-input-240kmh-human-error-gio",
   "title": "240 KM/H pres. HUMAN ERROR, GIØ & INÉS ISLA",
   "date": "2026-12-26",
@@ -398,6 +442,29 @@
   "note": "Preis siehe RA (aus RA-Tourdaten übernommen).",
   "addedAt": 1797323868220,
   "updatedAt": 1797323868220
+ },
+ {
+  "time": "",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "saleNote": "",
+  "note": "Preis nicht angegeben.",
+  "title": "ULTRAFAST w/ George Radsport & Charleen Herzig",
+  "date": "2026-12-26",
+  "venue": "Westhafen",
+  "city": "Leipzig",
+  "country": "DE",
+  "djs": [
+   "GEORGE RADSPORT",
+   "Charleen Herzig"
+  ],
+  "url": "https://de.ra.co/dj/georgeradsport",
+  "id": "2026-12-26-leipzig-westhafen",
+  "addedAt": 1797417295152,
+  "updatedAt": 1797417295152
  },
  {
   "id": "2026-12-27-glasgow-ovo-hydro-mills-cloudy",
@@ -604,7 +671,8 @@
    "Onlynumbers",
    "SLVL",
    "Trym",
-   "Winson"
+   "Winson",
+   "DJ Gigola"
   ],
   "labels": [],
   "flagship": false,
@@ -613,7 +681,7 @@
   "url": "https://ra.co/events/2538434",
   "note": "Großes Indoor-Festival, ca. 60 Acts; djs gekürzt. Preis siehe RA (aus RA-Tourdaten übernommen).",
   "addedAt": 1797323868220,
-  "updatedAt": 1797323868220
+  "updatedAt": 1797417295152
  },
  {
   "id": "2026-12-31-antwerpen-garage-klub-verknipt-nye",
@@ -869,6 +937,30 @@
   "updatedAt": 1797416770295
  },
  {
+  "time": "",
+  "labels": [
+   "Teletech"
+  ],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "saleNote": "",
+  "note": "Weiteres Line-up nicht geprüft. Preis nicht angegeben.",
+  "title": "Teletech: NYD Manchester",
+  "date": "2027-01-01",
+  "venue": "Hidden",
+  "city": "Manchester",
+  "country": "UK",
+  "djs": [
+   "GEORGE RADSPORT"
+  ],
+  "url": "https://de.ra.co/dj/georgeradsport",
+  "id": "2027-01-01-manchester-hidden",
+  "addedAt": 1797417295152,
+  "updatedAt": 1797417295152
+ },
+ {
   "id": "2027-01-02-barcelona-input-240kmh-zwilling-wilderich-dvaid",
   "title": "240 KM/H pres. ZWILLING, WILDERÍCH & DVAID",
   "date": "2027-01-02",
@@ -888,6 +980,30 @@
   "url": "https://ra.co/promoters/123738",
   "addedAt": 1797257265091,
   "updatedAt": 1797257265091
+ },
+ {
+  "time": "ab 23:59",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583686",
+  "saleNote": "",
+  "note": "Preis nicht angegeben.",
+  "title": "DJ Gigola / Gerardo Niva / TOCCORORO",
+  "date": "2027-01-02",
+  "venue": "Mondo Disko",
+  "city": "Madrid",
+  "country": "ES",
+  "djs": [
+   "DJ Gigola",
+   "Gerardo Niva",
+   "TOCCORORO"
+  ],
+  "url": "https://www.technoairlines.com/event/dj-gigola-gerardo-niva-tbc-mondo-2027-01-02",
+  "id": "2027-01-02-madrid-mondo-disko",
+  "addedAt": 1797417295152,
+  "updatedAt": 1797417295152
  },
  {
   "id": "2027-01-08-berlin-lokschuppen-cute-all-night-long",
@@ -1270,6 +1386,41 @@
   "note": "Ticketlink/Preis noch nicht gefunden",
   "addedAt": 1797257265091,
   "updatedAt": 1797257265091
+ },
+ {
+  "time": "ab 12:00",
+  "labels": [
+   "Intercell"
+  ],
+  "flagship": true,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2554320",
+  "saleNote": "",
+  "note": "Preis nicht angegeben.",
+  "title": "Intercell Klokgebouw 2027",
+  "date": "2027-01-30",
+  "venue": "Klokgebouw",
+  "city": "Eindhoven",
+  "country": "NL",
+  "djs": [
+   "Benwal",
+   "DJ Gigola",
+   "bebe bad",
+   "Benny Rodrigues",
+   "Sam Alfred",
+   "LAMMER",
+   "Lisa Korver",
+   "Camille Doe",
+   "Gabriel Muñoz",
+   "PETERBLUE",
+   "Dr Dubplate",
+   "Megra"
+  ],
+  "url": "https://www.technoairlines.com/event/intercell-klokgebouw-2027-klokgebouw-2027-01-30",
+  "id": "2027-01-30-eindhoven-klokgebouw",
+  "addedAt": 1797417295152,
+  "updatedAt": 1797417295152
  },
  {
   "id": "2027-02-02-berlin-der-weisse-hase-smash-hart",
@@ -2195,5 +2346,42 @@
   "note": "Funk Tribu mit A/V-Show. Preis nicht angegeben.",
   "addedAt": 1797352012703,
   "updatedAt": 1797352012703
+ },
+ {
+  "time": "",
+  "labels": [],
+  "flagship": true,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://www.dereactie.nl/",
+  "saleNote": "",
+  "note": "Eintägiges Festival. Quelle schreibt „Chris Stassy“ – vermutlich Chris Stussy (unsicher). Tickets über Paylogic, Preis nicht angegeben.",
+  "title": "DE REACTIE (Koningsdag)",
+  "date": "2027-04-27",
+  "venue": "Universiteit Twente",
+  "city": "Enschede",
+  "country": "NL",
+  "djs": [
+   "Adrián Mills",
+   "Benwal",
+   "Chris Stussy",
+   "DJ Gigola",
+   "Malugi",
+   "Aldonna",
+   "Bad Boombox",
+   "Cynthia Spiering",
+   "Davyboi",
+   "Diffrent",
+   "DYEN",
+   "I Hate Models",
+   "KLOFAMA",
+   "Iosio",
+   "BLNK",
+   "Myu:sa"
+  ],
+  "url": "https://www.technoairlines.com/festival/de-reactie-enschede-netherlands-2027",
+  "id": "2027-04-27-enschede-universiteit-twente",
+  "addedAt": 1797417295152,
+  "updatedAt": 1797417295152
  }
 ]
