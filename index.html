@@ -410,7 +410,7 @@ const ICO={
   pin:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
   ext:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>'};
 
-let FEST=[],EVENTS=[],NEWS=[],CLUBS=[],DJS_BASE=[],DJS_OWN=[],CREW={},MARKS={},META=null,LAST=0,VIEW="start",CLUBID="",LOADED=false;
+let FEST=[],EVENTS=[],NEWS=[],CLUBS=[],PROG=[],PROGEV=[],DJS_BASE=[],DJS_OWN=[],CREW={},MARKS={},META=null,LAST=0,VIEW="start",CLUBID="",LOADED=false;
 let SB=null,USER=null,ADMIN=false,PROFILE=null,ALIASES={},CREWDJS=[],CHECKED=new Set();
 LAST=+LS.get("rr_seen",0)||+LS.get("fx27seen",0)||0;
 let MY=[];
@@ -629,7 +629,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-more-start
 document.addEventListener("click",e=>{const b=e.target.closest("[data-news]");if(!b)return;const n=NEWS.find(x=>x.id===b.dataset.news);if(n&&safe(n.url))open(safe(n.url),"_blank","noopener")});
 
 /* Detail-Blatt für ein Event/Festival */
-function openItem(spec,keep){const [kind,id]=spec.split("|");const it=kind==="event"?EVENTS.find(e=>e.id===id):FEST.find(f=>f.id===id);if(!it)return;
+function openItem(spec,keep){const [kind,id]=spec.split("|");const it=kind==="event"?(EVENTS.find(e=>e.id===id)||PROGEV.find(e=>e.id===id)):FEST.find(f=>f.id===id);if(!it)return;
   $("isd").dataset.item=spec;$("isdK").textContent=kind==="event"?"Event":"Festival";
   const open=keep?!!$("isdB").querySelector(".xd[open]"):false;
   $("isdB").innerHTML=`<ul class="its">${kind==="event"?evRow(it,open):fRow(it,open)}</ul>`;if(!$("isd").open)$("isd").showModal()}
@@ -646,6 +646,11 @@ function buildClubs(){const list=[],idx=new Map();
     if(!c){const v=norm(e.venue),ci=norm(e.city);c=list.find(x=>norm(x.city)===ci&&[x.name,...(x.aliases||[])].some(n=>{const m=norm(n);return m.length>4&&(v.includes(m)||m.includes(v))}))}
     if(!c){c={id:fid(e.venue+"-"+e.city),name:e.venue,city:e.city,country:e.country,known:false,evs:[]};add(c)}
     c.evs.push(e)}
+  /* Club-Programm (data/programm.json): komplette Termine der Clubs, nur für Club-Seiten und DJ-Fenster */
+  const byId=new Map(list.map(c=>[c.id,c]));PROGEV=[];
+  for(const p of PROG){if(!p||!p.club||!p.date||String(p.date).slice(0,10)<t0)continue;const c=byId.get(p.club);if(!c)continue;
+    const d=String(p.date).slice(0,10);if(c.evs.some(e=>String(e.date).slice(0,10)===d&&(!e.prog||norm(e.title)===norm(p.title))))continue;
+    const e={...p,id:p.id||("p-"+c.id+"-"+d),title:p.title||c.name,venue:c.name,city:c.city,country:c.country,prog:true};c.evs.push(e);PROGEV.push(e)}
   for(const c of list)c.evs.sort((a,b)=>String(a.date).localeCompare(String(b.date)));
   CI=list}
 const clubById=id=>CI.find(c=>c.id===id);
@@ -702,7 +707,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-clubsave]"
 const MKOPEN=Object.assign({tix:true,int:true,war:false},LS.get("sp_mkopen",{})),MKMORE={};
 function drawMarks(){
   if(!USER){$("mlist").innerHTML='<p class="state">Melde dich an, um deine Schichten zu sehen.</p><button type="button" class="btn pri" data-act="login">Anmelden</button>';return}
-  const groups={int:[],tix:[],war:[]};for(const [k,st] of Object.entries(MARKS)){const i=k.indexOf("_"),kind=k.slice(0,i),ref=k.slice(i+1);const it=kind==="event"?EVENTS.find(e=>e.id===ref):FEST.find(f=>f.id===ref);if(it&&groups[st])groups[st].push({kind,it})}
+  const groups={int:[],tix:[],war:[]};for(const [k,st] of Object.entries(MARKS)){const i=k.indexOf("_"),kind=k.slice(0,i),ref=k.slice(i+1);const it=kind==="event"?(EVENTS.find(e=>e.id===ref)||PROGEV.find(e=>e.id===ref)):FEST.find(f=>f.id===ref);if(it&&groups[st])groups[st].push({kind,it})}
   const total=Object.values(groups).reduce((a,b)=>a+b.length,0);
   if(!total){$("mlist").innerHTML='<p class="state">Noch keine Schicht eingetragen. Tippe bei einem Event oder Festival auf das Lesezeichen.</p>';return}
   const L={tix:"Eingetragen",int:"Vorgemerkt",war:"Abgestempelt"},T={tix:"Ticket ✓",int:"Vorgemerkt",war:"Gestempelt"};
@@ -718,7 +723,7 @@ $("mlist").addEventListener("click",e=>{const b=e.target.closest("[data-mkmore]"
 function djNames(d){return [d.name,...(d.aliases||[]),...(ALIASES[norm(d.name)]||[])].map(norm).filter(Boolean)}
 const nameHit=(x,ns)=>{const a=norm(x);return ns.some(b=>a===b||(b.length>4&&a.includes(b))||(a.length>4&&b.includes(a)))};
 function djDates(d){const ns=djNames(d),t0=today(),out=[],top=+$("etop").value||2;
-  for(const e of EVENTS)if(parse(e.date)>=t0&&(e.djs||[]).some(x=>nameHit(x,ns)))out.push({date:e.date,title:e.title,city:e.city,where:[e.venue,e.city,e.country].filter(Boolean).join(" · "),link:safe(e.ticketUrl)||safe(e.url),kind:"Event",top:relevant(e,top)});
+  for(const e of [...EVENTS,...PROGEV])if(parse(e.date)>=t0&&(e.djs||[]).some(x=>nameHit(x,ns)))out.push({date:e.date,title:e.title,city:e.city,where:[e.venue,e.city,e.country].filter(Boolean).join(" · "),link:safe(e.ticketUrl)||safe(e.url),kind:e.prog?"Club":"Event",top:!e.prog&&relevant(e,top)});
   for(const f0 of FEST){const f=fView(f0);const parts=String(f.lineup||"").split(/,|·|\(|\)|:|\+/);if(!parts.some(p=>nameHit(p.replace(/\b(b2b|f2f)\b.*$/i,"").trim(),ns)))continue;if(!f.tba&&f.start&&fEnd(f)<t0)continue;
     const seg=String(f.lineup).split("·").find(p=>ns.some(n=>norm(p).includes(n)))||"";const prev=/^\s*(Vorjahr|20\d\d\s*(:|dabei))/i.test(seg)&&!/bestätigt|bisher/i.test(seg);
     out.push({date:f.tba?"9999":f.start,title:f.name,city:f.loc,where:[f.loc,f.country].filter(Boolean).join(" · ")+(prev?" · im Vorjahr dabei":""),link:safe(f.ticketUrl)||safe(f.url),kind:"Festival",tba:f.tba,exp:f.expected,top:festMine(f0).length>0||!!MARKS["festival_"+f0.id]})}
@@ -794,7 +799,7 @@ const SUPA_URL="https://iqswuiiootethdcsmskn.supabase.co",SUPA_KEY="sb_publishab
 function toast(t){const el=$("toast");el.textContent=t;el.hidden=false;clearTimeout(el._t);el._t=setTimeout(()=>el.hidden=true,3200)}
 function setMy(){MY=[...DJS_BASE,...DJS_OWN].flatMap(d=>[d.name,...(d.aliases||[]),...(ALIASES[norm(d.name)]||[])]).map(norm).filter(Boolean)}
 async function getJSON(f){try{const r=await fetch("data/"+f+"?t="+Math.floor(Date.now()/6e5),{cache:"no-cache"});if(!r.ok)throw 0;const j=await r.json();LS.set("sp_"+f,j);return j}catch(e){return LS.get("sp_"+f,null)}}
-async function loadPublic(){const [ev,fe,nw,mt,al,cd,stt,cl]=await Promise.all(["events.json","festivals.json","news.json","meta.json","aliases.json","crew-djs.json","state.json","clubs.json"].map(getJSON));
+async function loadPublic(){const [ev,fe,nw,mt,al,cd,stt,cl,pg]=await Promise.all(["events.json","festivals.json","news.json","meta.json","aliases.json","crew-djs.json","state.json","clubs.json","programm.json"].map(getJSON));PROG=Array.isArray(pg)?pg:[];
   CHECKED=new Set(((stt&&stt.checkedDjs)||[]).map(norm));CREWDJS=Array.isArray(cd)?cd:[];
   ALIASES={};if(al&&typeof al==="object")for(const [k,v] of Object.entries(al))ALIASES[norm(k)]=Array.isArray(v)?v:[];setMy();
   EVENTS=Array.isArray(ev)?ev:[];FEST=Array.isArray(fe)?fe:[];NEWS=Array.isArray(nw)?nw.sort((a,b)=>(b.at||0)-(a.at||0)):[];META=mt||null;
