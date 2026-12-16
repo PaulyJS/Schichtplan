@@ -102,5 +102,15 @@
   "zwilling.",
   "Funk Tribu",
   "DJ Gigola"
- ]
+ ],
+ "clubProgChecked": {
+  "berghain-berlin": "2026-12-16",
+  "tresor-berlin": "2026-12-16",
+  "renate-berlin": "2026-12-16",
+  "ost-berlin": "2026-12-16",
+  "ritter-butzke-berlin": "2026-12-16",
+  "golden-gate-berlin": "2026-12-16",
+  "kater-blau-berlin": "2026-12-16",
+  "rso-berlin-berlin": "2026-12-16"
+ }
 }
