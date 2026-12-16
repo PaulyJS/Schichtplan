@@ -23,8 +23,9 @@
   --fs:"Big Shoulders Stencil Display",Impact,sans-serif;--fi:"Inter",system-ui,-apple-system,sans-serif;--fm:"Space Mono",ui-monospace,monospace;--pad:max(20px,calc(50% - 360px))}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-html{background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 var(--fi);overflow-x:clip;-webkit-text-size-adjust:100%}
+html{background:var(--bg);overscroll-behavior-y:none}
+main{min-height:calc(100vh - 60px);min-height:calc(100dvh - 60px)}
+body{margin:0;overscroll-behavior-y:none;background:var(--bg);color:var(--ink);font:15px/1.45 var(--fi);overflow-x:clip;-webkit-text-size-adjust:100%}
 body.lock{overflow:hidden}
 a{color:inherit}button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
