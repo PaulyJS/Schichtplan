@@ -1,5 +1,7 @@
 # Exportiert jeden Morgen die DJ-Namen aller Nutzer und die Zahl der Vormerkungen
 # (ohne persönliche Daten) nach data/crew-djs.json und data/crew-marks.json – danach sucht die tägliche Kontrolle von Claude.
+# Außerdem die Club-Wünsche (in der App gesuchte, unbekannte Clubs) nach data/club-requests.json,
+# die die tägliche Kontrolle recherchiert und in data/clubs.json aufnimmt.
 name: Crew-DJs exportieren
 on:
   schedule:
@@ -23,9 +25,20 @@ jobs:
           curl -sf -X POST "$SUPA_URL/rest/v1/rpc/crew_marked" \
             -H "apikey: $SUPA_KEY" -H "Content-Type: application/json" -d '{}' \
             | python3 -c "import json,sys;d=json.load(sys.stdin);json.dump(d,open('data/crew-marks.json','w'),ensure_ascii=False,indent=1)"
+      - name: Club-Wünsche aus Supabase holen
+        # Nur Name, Stadt und Zeitpunkt, keine Nutzer-IDs. Fehlt die Tabelle noch (supabase-update-3.sql nicht ausgeführt), wird der Schritt übersprungen.
+        continue-on-error: true
+        env:
+          SUPA_URL: https://iqswuiiootethdcsmskn.supabase.co
+          SUPA_KEY: sb_publishable_O7Op6l26YEIB1dNyK9I22Q_4N9bxzCo
+        run: |
+          curl -sf "$SUPA_URL/rest/v1/club_requests?select=id,name,city,at&order=at.desc&limit=500" \
+            -H "apikey: $SUPA_KEY" \
+            | python3 -c "import json,sys;d=json.load(sys.stdin);json.dump(d,open('data/club-requests.json','w'),ensure_ascii=False,indent=1)"
       - name: Speichern, falls geändert
         run: |
           git config user.name "schichtplan-bot"
           git config user.email "schichtplan-bot@users.noreply.github.com"
           git add data/crew-djs.json data/crew-marks.json
-          git diff --cached --quiet || (git commit -m "Crew-DJs aktualisiert" && git push)
+          if [ -f data/club-requests.json ]; then git add data/club-requests.json; fi
+          git diff --cached --quiet || (git commit -m "Crew-DJs und Club-Wünsche aktualisiert" && git push)
