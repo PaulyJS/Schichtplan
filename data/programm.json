@@ -3335,6 +3335,32 @@
   "updatedAt": 1797425125100
  },
  {
+  "id": "p-airport-wurzburg-wurzburg-2026-12-19",
+  "club": "airport-wurzburg-wurzburg",
+  "date": "2026-12-19",
+  "time": "ab 21:00",
+  "title": "17 YEARS ABFAHRT WÜRZBURG",
+  "djs": [
+   "Mario Angelo",
+   "Klanglos",
+   "Niotech",
+   "IGDA",
+   "LILLIVEE",
+   "FAROUT",
+   "Cassa Cristano",
+   "NeO",
+   "KX CHR",
+   "Vendex",
+   "Ben Techy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2462907",
+  "url": "https://www.technoairlines.com/event/17-years-abfahrt-wurzburg-airport-wurzburg-2026-12-19",
+  "addedAt": 1797505200367,
+  "updatedAt": 1797505200367
+ },
+ {
   "id": "p-amber-s-manchester-2026-12-19",
   "club": "amber-s-manchester",
   "date": "2026-12-19",
@@ -7133,6 +7159,23 @@
   "url": "https://www.technoairlines.com/event/blank-with-benefits-merry-cricis-about-blank-2026-12-24",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-airport-wurzburg-wurzburg-2026-12-24",
+  "club": "airport-wurzburg-wurzburg",
+  "date": "2026-12-24",
+  "time": "ab 23:00",
+  "title": "Holy X-Mas Resident Night",
+  "djs": [
+   "FAROUT",
+   "Cassa Cristano"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2574716",
+  "url": "https://www.technoairlines.com/event/holy-x-mas-resident-night-airport-wurzburg-2026-12-24",
+  "addedAt": 1797505200367,
+  "updatedAt": 1797505200367
  },
  {
   "id": "p-climax-institutes-stuttgart-2026-12-24",
@@ -11119,6 +11162,26 @@
   "updatedAt": 1797504731451
  },
  {
+  "id": "p-airport-wurzburg-wurzburg-2026-12-31",
+  "club": "airport-wurzburg-wurzburg",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "NEW YEARS EVE",
+  "djs": [
+   "HOTBOI2300",
+   "Jannik van der Vegt",
+   "GEORGE RADSPORT",
+   "Dice (2)",
+   "Nyra"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611064",
+  "url": "https://www.technoairlines.com/event/new-years-eve-airport-wurzburg-2026-12-31",
+  "addedAt": 1797505200367,
+  "updatedAt": 1797505200367
+ },
+ {
   "id": "p-amber-s-manchester-2026-12-31",
   "club": "amber-s-manchester",
   "date": "2026-12-31",
@@ -14290,6 +14353,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-airport-wurzburg-wurzburg-2027-01-02",
+  "club": "airport-wurzburg-wurzburg",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "HARD IM AIR PRES. BIG K",
+  "djs": [
+   "Punisher",
+   "Solution"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583744",
+  "url": "https://www.technoairlines.com/event/hard-im-air-pres-big-k-airport-wurzburg-2027-01-02",
+  "addedAt": 1797505200367,
+  "updatedAt": 1797505200367
+ },
+ {
   "id": "p-basing-house-london-2027-01-02",
   "club": "basing-house-london",
   "date": "2027-01-02",
@@ -15040,6 +15120,28 @@
   "url": "https://www.technoairlines.com/event/powerpuff-antifa-party-about-blank-2027-01-08",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-airport-wurzburg-wurzburg-2027-01-08",
+  "club": "airport-wurzburg-wurzburg",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "AIRPORT PRESENTS. Vieze Asbak",
+  "djs": [
+   "Vieze Asbak",
+   "333CXT",
+   "GO$PEL",
+   "Cassa Cristano",
+   "FAROUT",
+   "Mario Angelo",
+   "NeO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583752",
+  "url": "https://www.technoairlines.com/event/airport-presents-vieze-asbak-airport-wurzburg-2027-01-08",
+  "addedAt": 1797505200367,
+  "updatedAt": 1797505200367
  },
  {
   "id": "p-amt-berlin-2027-01-08",
@@ -16928,6 +17030,23 @@
   "url": "https://www.technoairlines.com/event/cherry-house-disco-xoyo-xoyo-2027-01-14",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-airport-wurzburg-wurzburg-2027-01-15",
+  "club": "airport-wurzburg-wurzburg",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "AIRPORT PRESENTS. TERMINAL SCHRANZ",
+  "djs": [
+   "RYX (1)",
+   "GAAAS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611066",
+  "url": "https://www.technoairlines.com/event/airport-presents-terminal-schranz-airport-wurzburg-2027-01-15",
+  "addedAt": 1797505200367,
+  "updatedAt": 1797505200367
  },
  {
   "id": "p-amt-berlin-2027-01-15",
@@ -19242,6 +19361,23 @@
   "url": "https://www.technoairlines.com/event/128-about-blank-2027-01-22",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-airport-wurzburg-wurzburg-2027-01-22",
+  "club": "airport-wurzburg-wurzburg",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "AIRPORT PRESENTS. DVAID & WILDERÍCH",
+  "djs": [
+   "LILLIVEE",
+   "DVAID"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611071",
+  "url": "https://www.technoairlines.com/event/airport-presents-dvaid-wilderich-airport-wurzburg-2027-01-22",
+  "addedAt": 1797505200367,
+  "updatedAt": 1797505200367
  },
  {
   "id": "p-basis-utrecht-2027-01-22",
@@ -21609,6 +21745,24 @@
   "url": "https://www.technoairlines.com/event/the-wonder-pot-x-zuku-24-kitchen-street-2027-01-29",
   "addedAt": 1797504858901,
   "updatedAt": 1797504858901
+ },
+ {
+  "id": "p-airport-wurzburg-wurzburg-2027-01-29",
+  "club": "airport-wurzburg-wurzburg",
+  "date": "2027-01-29",
+  "time": "ab 22:00",
+  "title": "AIRPORT PRESENTS. JAZZY & Natte Visstick",
+  "djs": [
+   "Natte Visstick",
+   "JAZZY (2)",
+   "NeO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611072",
+  "url": "https://www.technoairlines.com/event/airport-presents-jazzy-natte-visstick-airport-wurzburg-2027-01-29",
+  "addedAt": 1797505200367,
+  "updatedAt": 1797505200367
  },
  {
   "id": "p-amber-s-manchester-2027-01-29",
