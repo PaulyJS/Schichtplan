@@ -125,6 +125,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-distrikt-leeds-2026-12-17",
+  "club": "distrikt-leeds",
+  "date": "2026-12-17",
+  "time": "ab 18:00",
+  "title": "OFFTRACK",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605207",
+  "url": "https://www.technoairlines.com/event/offtrack-distrikt-2026-12-17",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
+ },
+ {
   "id": "p-golden-gate-berlin-2026-12-17",
   "club": "golden-gate-berlin",
   "date": "2026-12-17",
@@ -944,6 +958,39 @@
   "url": "https://www.technoairlines.com/event/egg-ldn-pres-christmas-party-90s-special-egg-london-2026-12-18",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-eiger-studios-leeds-2026-12-18",
+  "club": "eiger-studios-leeds",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "Fortissimo: RIG THE HALLS 2",
+  "djs": [
+   "AAMEE",
+   "Primal",
+   "Robbo",
+   "Indigo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591556",
+  "url": "https://www.technoairlines.com/event/fortissimo-rig-the-halls-2-eiger-studios-2026-12-18",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
+ },
+ {
+  "id": "p-eiger-studios-leeds-2026-12-18-2",
+  "club": "eiger-studios-leeds",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "DJ AIRMAX & KEGFOOLVENZ",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607279",
+  "url": "https://www.technoairlines.com/event/dj-airmax-kegfoolvenz-eiger-studios-2026-12-18",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
  },
  {
   "id": "p-elipamanoke-leipzig-2026-12-18",
@@ -2985,6 +3032,24 @@
   "url": "https://www.technoairlines.com/event/kosmos-x-leider9-x-altinbas-distillery-2026-12-19",
   "addedAt": 1797504741518,
   "updatedAt": 1797504741518
+ },
+ {
+  "id": "p-distrikt-leeds-2026-12-19",
+  "club": "distrikt-leeds",
+  "date": "2026-12-19",
+  "time": "ab 18:00",
+  "title": "POTNL presents: Alec Falconer, Wax Material & More",
+  "djs": [
+   "Alec Falconer",
+   "Harry Wills",
+   "Wax Material"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587513",
+  "url": "https://www.technoairlines.com/event/potnl-presents-alec-falconer-wax-material-more-distrikt-2026-12-19",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
  },
  {
   "id": "p-doka-amsterdam-2026-12-19",
@@ -6510,6 +6575,23 @@
   "updatedAt": 1797504741518
  },
  {
+  "id": "p-distrikt-leeds-2026-12-26",
+  "club": "distrikt-leeds",
+  "date": "2026-12-26",
+  "time": "ab 18:00",
+  "title": "Cattivi",
+  "djs": [
+   "Reeshy",
+   "Jelsen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610693",
+  "url": "https://www.technoairlines.com/event/cattivi-distrikt-2026-12-26",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
+ },
+ {
   "id": "p-egg-london-london-2026-12-26",
   "club": "egg-london-london",
   "date": "2026-12-26",
@@ -7306,6 +7388,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-distrikt-leeds-2026-12-27",
+  "club": "distrikt-leeds",
+  "date": "2026-12-27",
+  "time": "ab 18:00",
+  "title": "No Boundaries CHRISTMAS SPECIAL",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2579264",
+  "url": "https://www.technoairlines.com/event/no-boundaries-christmas-special-distrikt-2026-12-27",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
+ },
+ {
   "id": "p-egg-london-london-2026-12-27-2",
   "club": "egg-london-london",
   "date": "2026-12-27",
@@ -7742,6 +7838,23 @@
   "url": "https://www.technoairlines.com/event/hard-mondays-amsterdam-hard-techno-night-club-john-doe-2026-12-28",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-eiger-studios-leeds-2026-12-28",
+  "club": "eiger-studios-leeds",
+  "date": "2026-12-28",
+  "time": "ab 17:00",
+  "title": "TransPennine Xpress Christmas Shindig",
+  "djs": [
+   "Greg Wilson",
+   "PBR Streetgang"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2553325",
+  "url": "https://www.technoairlines.com/event/transpennine-xpress-christmas-shindig-howard-assembly-room-2026-12-28",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
  },
  {
   "id": "p-fold-london-2026-12-28",
@@ -8385,6 +8498,26 @@
   "updatedAt": 1797504835547
  },
  {
+  "id": "p-beaverworks-leeds-2026-12-31",
+  "club": "beaverworks-leeds",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "Beaverworks NYE 2026 with Fish56Octagon & Disrupta",
+  "djs": [
+   "Fish56Octagon",
+   "Disrupta",
+   "JAZ IMSKY",
+   "Chimpo",
+   "Iration Steppas"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/Beaver-Works/Trouble-in-Wonderland-w-Fish56Octagon---BEAVERWORKS-NYE-2026/43122916/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/beaverworks-trouble-in-wonderland-beaverworks-2026-12-31",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
+ },
+ {
   "id": "p-bootshaus-koln-2026-12-31",
   "club": "bootshaus-koln",
   "date": "2026-12-31",
@@ -8537,6 +8670,26 @@
   "url": "https://www.technoairlines.com/event/goodbye-x-hello-distillery-2026-12-31",
   "addedAt": 1797504741518,
   "updatedAt": 1797504741518
+ },
+ {
+  "id": "p-distrikt-leeds-2026-12-31",
+  "club": "distrikt-leeds",
+  "date": "2026-12-31",
+  "time": "ab 18:00",
+  "title": "3PM present NYE with Grant Nelson",
+  "djs": [
+   "Grant Nelson",
+   "3PM RECORDS",
+   "Strike-E",
+   "Partridge",
+   "Fentonffp"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/Distrikt/3PM-Present-NYE-at-Distrikt-with-Grant-Nelson--More/43222353/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/3pm-present-nye-with-grant-nelson-distrikt-2026-12-31",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
  },
  {
   "id": "p-elipamanoke-leipzig-2026-12-31",
@@ -9422,6 +9575,26 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-the-warehouse-leeds-2026-12-31",
+  "club": "the-warehouse-leeds",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "The Warehouse: New Years Eve",
+  "djs": [
+   "M-High",
+   "Mad.Again (2)",
+   "jWave",
+   "BTAY",
+   "Harrison BDP"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/The-Warehouse/New-Years-Eve/43223185/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-warehouse-new-years-eve-the-warehouse-2026-12-31",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
+ },
+ {
   "id": "p-toekomstmuziek-amsterdam-2026-12-31",
   "club": "toekomstmuziek-amsterdam",
   "date": "2026-12-31",
@@ -9673,6 +9846,28 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-distrikt-leeds-2027-01-01",
+  "club": "distrikt-leeds",
+  "date": "2027-01-01",
+  "time": "ab 14:00",
+  "title": "Distrikt presents x Funky Beats Only: New Years Day",
+  "djs": [
+   "PARAMIDA",
+   "Ste Roberts",
+   "Ron Obvious",
+   "Julian Anthony",
+   "AZAAD",
+   "Facta",
+   "Binyamhn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2565344",
+  "url": "https://www.technoairlines.com/event/distrikt-presents-x-funky-beats-only-new-years-day-distrikt-2027-01-01",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
+ },
+ {
   "id": "p-doka-amsterdam-2027-01-01",
   "club": "doka-amsterdam",
   "date": "2027-01-01",
@@ -9704,6 +9899,22 @@
   "url": "https://www.technoairlines.com/event/london-rocks-new-years-day-party-egg-london-2027-01-01",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-eiger-studios-leeds-2027-01-01",
+  "club": "eiger-studios-leeds",
+  "date": "2027-01-01",
+  "time": "ab 18:00",
+  "title": "R.I.P. N.Y.D",
+  "djs": [
+   "Mr Ripley"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/Eiger-Studios/rip-NYD/43246746/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/r-i-p-n-y-d-eiger-studios-2027-01-01",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
  },
  {
   "id": "p-fabric-london-2027-01-01",
@@ -11172,6 +11383,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-distrikt-leeds-2027-01-08",
+  "club": "distrikt-leeds",
+  "date": "2027-01-08",
+  "time": "ab 18:00",
+  "title": "All Thingz Haus",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607921",
+  "url": "https://www.technoairlines.com/event/all-thingz-haus-distrikt-2027-01-08",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
+ },
+ {
   "id": "p-doka-amsterdam-2027-01-08",
   "club": "doka-amsterdam",
   "date": "2027-01-08",
@@ -11813,6 +12038,27 @@
   "url": "https://www.technoairlines.com/event/dont-stop-distillery-2027-01-09",
   "addedAt": 1797504741518,
   "updatedAt": 1797504741518
+ },
+ {
+  "id": "p-distrikt-leeds-2027-01-09",
+  "club": "distrikt-leeds",
+  "date": "2027-01-09",
+  "time": "ab 17:00",
+  "title": "PNR x Distrikt",
+  "djs": [
+   "Moody",
+   "Cooke",
+   "Benji",
+   "Hugo (2)",
+   "LOU (7)",
+   "Raz (IT)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610694",
+  "url": "https://www.technoairlines.com/event/pnr-x-distrikt-distrikt-2027-01-09",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
  },
  {
   "id": "p-doka-amsterdam-2027-01-09",
@@ -15079,6 +15325,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-wharf-chambers-leeds-2027-01-22",
+  "club": "wharf-chambers-leeds",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Dub Protocol",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585101",
+  "url": "https://www.technoairlines.com/event/dub-protocol-wharf-chambers-2027-01-22",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
+ },
+ {
   "id": "p-zur-klappe-berlin-2027-01-22",
   "club": "zur-klappe-berlin",
   "date": "2027-01-22",
@@ -17104,6 +17364,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-wharf-chambers-leeds-2027-01-29",
+  "club": "wharf-chambers-leeds",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "Institute of Acid 1.0",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586426",
+  "url": "https://www.technoairlines.com/event/institute-of-acid-1-0-wharf-chambers-2027-01-29",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
+ },
+ {
   "id": "p-zoom-frankfurt-am-main-2027-01-29",
   "club": "zoom-frankfurt-am-main",
   "date": "2027-01-29",
@@ -18002,6 +18276,23 @@
   "updatedAt": 1797504800905
  },
  {
+  "id": "p-the-warehouse-leeds-2027-01-30",
+  "club": "the-warehouse-leeds",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "MALUGI",
+  "djs": [
+   "MALUGI",
+   "Malugi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/The-Warehouse/Malugi/43181215/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/malugi-the-warehouse-2027-01-30",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
+ },
+ {
   "id": "p-thuishaven-amsterdam-2027-01-30",
   "club": "thuishaven-amsterdam",
   "date": "2027-01-30",
@@ -18525,6 +18816,25 @@
   "url": "https://www.technoairlines.com/event/mph-sold-out-earth-2027-02-05",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-eiger-studios-leeds-2027-02-05",
+  "club": "eiger-studios-leeds",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "Standard & Busted present: Jay Tripwire",
+  "djs": [
+   "Jay Tripwire",
+   "Isabelle Koci",
+   "Jude Lenihan",
+   "Dubstandards"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601372",
+  "url": "https://www.technoairlines.com/event/standard-busted-present-jay-tripwire-eiger-studios-2027-02-05",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
  },
  {
   "id": "p-fabric-london-2027-02-05",
@@ -19096,6 +19406,22 @@
   "updatedAt": 1797504835547
  },
  {
+  "id": "p-beaverworks-leeds-2027-02-06",
+  "club": "beaverworks-leeds",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "SUBDUB - Iration Steppas, Alpha & Omega + more",
+  "djs": [
+   "Iration Steppas"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2552744",
+  "url": "https://www.technoairlines.com/event/subdub-beaverworks-2027-02-06",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
+ },
+ {
   "id": "p-e1-london-2027-02-06",
   "club": "e1-london",
   "date": "2027-02-06",
@@ -19132,6 +19458,23 @@
   "url": "https://www.technoairlines.com/event/housaholics-birthday-e1-2027-02-06",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-eiger-studios-leeds-2027-02-06",
+  "club": "eiger-studios-leeds",
+  "date": "2027-02-06",
+  "time": "ab 23:59",
+  "title": "numa. presents: // Y.S.L // Redshift //",
+  "djs": [
+   "YSL (Young Saucy Lovers)",
+   "Redshift (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593042",
+  "url": "https://www.technoairlines.com/event/numa-presents-y-s-l-redshift-eiger-studios-2027-02-06",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
  },
  {
   "id": "p-fabric-london-2027-02-06",
@@ -19338,6 +19681,24 @@
   "url": "https://www.technoairlines.com/event/obskur-presents-the-system-magazine-london-2027-02-06",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-mint-warehouse-leeds-2027-02-06",
+  "club": "mint-warehouse-leeds",
+  "date": "2027-02-06",
+  "time": "ab 22:00",
+  "title": "Cam Stockman presents Surburbia LEEDS Tickets",
+  "djs": [
+   "Cam Stockman",
+   "Lucas Alexander",
+   "Ranger Trucco"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603103",
+  "url": "https://www.technoairlines.com/event/cam-stockman-presents-surburbia-leeds-tickets-mint-warehouse-2027-02-06",
+  "addedAt": 1797504849991,
+  "updatedAt": 1797504849991
  },
  {
   "id": "p-ms-stubnitz-hamburg-2027-02-06",
