@@ -5269,6 +5269,24 @@
   "updatedAt": 1797504719610
  },
  {
+  "id": "p-pip-den-haag-den-haag-2026-12-19",
+  "club": "pip-den-haag-den-haag",
+  "date": "2026-12-19",
+  "time": "ab 23:59",
+  "title": "TANNING IN DE PLANNING",
+  "djs": [
+   "Lorain",
+   "nik-ey",
+   "Ive Lovers"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2540598",
+  "url": "https://www.technoairlines.com/event/tanning-in-de-planning-pip-den-haag-2026-12-19",
+  "addedAt": 1797505277667,
+  "updatedAt": 1797505277667
+ },
+ {
   "id": "p-pkh-warehouse-berlin-2026-12-19",
   "club": "pkh-warehouse-berlin",
   "date": "2026-12-19",
@@ -9411,6 +9429,22 @@
   "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-26",
   "addedAt": 1797504719610,
   "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-pip-den-haag-den-haag-2026-12-26",
+  "club": "pip-den-haag-den-haag",
+  "date": "2026-12-26",
+  "time": "ab 23:59",
+  "title": "PIP presents X-MAS All Night Long with Sandrien",
+  "djs": [
+   "Sandrien"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2402466",
+  "url": "https://www.technoairlines.com/event/pip-presents-x-mas-all-night-long-with-sandrien-pip-den-haag-2026-12-26",
+  "addedAt": 1797505277667,
+  "updatedAt": 1797505277667
  },
  {
   "id": "p-radion-amsterdam-2026-12-26",
@@ -14054,6 +14088,20 @@
   "url": "https://www.technoairlines.com/event/new-years-eve-with-pimpernel-pimpernel-2027-01-01",
   "addedAt": 1797504719610,
   "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-pip-den-haag-den-haag-2027-01-01",
+  "club": "pip-den-haag-den-haag",
+  "date": "2027-01-01",
+  "time": "ab 06:00",
+  "title": "The Final After",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594921",
+  "url": "https://www.technoairlines.com/event/the-final-after-pip-den-haag-2027-01-01",
+  "addedAt": 1797505277667,
+  "updatedAt": 1797505277667
  },
  {
   "id": "p-plot-22-sheffield-2027-01-01",
