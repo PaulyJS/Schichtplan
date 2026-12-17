@@ -5513,6 +5513,25 @@
   "updatedAt": 1797504920836
  },
  {
+  "id": "p-sound-department-taranto-2026-12-19",
+  "club": "sound-department-taranto",
+  "date": "2026-12-19",
+  "time": "ab 23:59",
+  "title": "Sound Department 19 DEC W/LING LING and Quelza",
+  "djs": [
+   "Frau LingLing",
+   "SELICATO",
+   "Quelza",
+   "Fisherman"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591124",
+  "url": "https://www.technoairlines.com/event/sound-department-19-dec-w-ling-ling-and-quelza-sound-department-2026-12-19",
+  "addedAt": 1797505269236,
+  "updatedAt": 1797505269236
+ },
+ {
   "id": "p-stage-radio-manchester-2026-12-19",
   "club": "stage-radio-manchester",
   "date": "2026-12-19",
@@ -8101,6 +8120,25 @@
   "url": "https://www.technoairlines.com/event/kyra-khaldi-sam-girling-b2b-julian-anthony-shelter-2026-12-25",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-sound-department-taranto-2026-12-25",
+  "club": "sound-department-taranto",
+  "date": "2026-12-25",
+  "time": "ab 23:59",
+  "title": "SOUND DEPT 25 DEC W/ Rebekah and Freddy K",
+  "djs": [
+   "Rebekah",
+   "Freddy K",
+   "Cosimo Colella",
+   "YORG"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593502",
+  "url": "https://www.technoairlines.com/event/sound-dept-25-dec-w-rebekah-and-freddy-k-sound-department-2026-12-25",
+  "addedAt": 1797505269236,
+  "updatedAt": 1797505269236
  },
  {
   "id": "p-tanzhaus-west-frankfurt-am-main-2026-12-25",
@@ -12671,6 +12709,27 @@
   "url": "https://www.technoairlines.com/event/haptic-x-sneaks-all-stars-hogmanay-sneaky-petes-2026-12-31",
   "addedAt": 1797504920836,
   "updatedAt": 1797504920836
+ },
+ {
+  "id": "p-sound-department-taranto-2026-12-31",
+  "club": "sound-department-taranto",
+  "date": "2026-12-31",
+  "time": "ab 23:59",
+  "title": "Sound Department NYE W/Vieze Asbak,Colin Benders AND Marcel Dettmann",
+  "djs": [
+   "Vieze Asbak",
+   "SELICATO",
+   "Colin Benders",
+   "Marcel Dettmann",
+   "Fisherman",
+   "Attimi Adatti"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597904",
+  "url": "https://www.technoairlines.com/event/sound-department-nye-w-vieze-asbakcolin-benders-and-marcel-dettmann-sound-department-2026-12-31",
+  "addedAt": 1797505269236,
+  "updatedAt": 1797505269236
  },
  {
   "id": "p-soup-manchester-2026-12-31",
