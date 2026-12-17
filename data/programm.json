@@ -260,6 +260,41 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-stage-radio-manchester-2026-12-17",
+  "club": "stage-radio-manchester",
+  "date": "2026-12-17",
+  "time": "ab 23:00",
+  "title": "TWOFOLD presents The Christmas Party",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2559081",
+  "url": "https://www.technoairlines.com/event/twofold-presents-the-christmas-party-stage-radio-2026-12-17",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-the-dba-manchester-2026-12-17",
+  "club": "the-dba-manchester",
+  "date": "2026-12-17",
+  "time": "ab 19:00",
+  "title": "Koti 2nd birthday parti",
+  "djs": [
+   "Qoqnut",
+   "bundy",
+   "wnwrd",
+   "RUBY RAWR",
+   "Sportsdyke",
+   "RYLO (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601524",
+  "url": "https://www.technoairlines.com/event/koti-2nd-birthday-parti-the-dba-2026-12-17",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-the-steel-yard-london-2026-12-17",
   "club": "the-steel-yard-london",
   "date": "2026-12-17",
@@ -1096,6 +1131,24 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-hidden-manchester-2026-12-18",
+  "club": "hidden-manchester",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Hidden x Juke Joint: DJ Godfather",
+  "djs": [
+   "DJ Godfather",
+   "Syntax (2)",
+   "Hanz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Hidden/Hidden-x-Juke-Joint-DJ-Godfather--More/43019310/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/hidden-x-juke-joint-dj-godfather-hidden-2026-12-18",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-hoppetosse-berlin-2026-12-18",
   "club": "hoppetosse-berlin",
   "date": "2026-12-18",
@@ -1154,6 +1207,39 @@
   "url": "https://www.technoairlines.com/event/jaki-presents-public-amusement-jaki-2026-12-18",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-joshua-brooks-manchester-2026-12-18",
+  "club": "joshua-brooks-manchester",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Lee Burridge: Extended Set",
+  "djs": [
+   "Lee Burridge"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Joshua-Brooks/Lee-Burridge-Extended-Set--Joshua-Brooks-Manchester/42802451/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/lee-burridge-extended-set-joshua-brooks-2026-12-18",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-joshua-brooks-manchester-2026-12-18-2",
+  "club": "joshua-brooks-manchester",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Lee Burridge: Extended Set - Joshua Brooks Manchester",
+  "djs": [
+   "Lee Burridge",
+   "Prudance"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Joshua-Brooks/Lee-Burridge-Extended-Set--Joshua-Brooks-Manchester/42802451/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/lee-burridge-extended-set-joshua-brooks-manchester-joshua-brooks-2026-12-18",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-kater-blau-berlin-2026-12-18",
@@ -1654,6 +1740,62 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-soup-manchester-2026-12-18",
+  "club": "soup-manchester",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "MAS: 3rd Birthday with Or:la, Frank Haag[mcr debut], Bobby Scallop + Fenton Haslam",
+  "djs": [
+   "Or:la",
+   "Frank Haag",
+   "Bobby Scallop",
+   "Fenton Haslam"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2533175",
+  "url": "https://www.technoairlines.com/event/mas-3rd-birthday-with-orla-frank-haagmcr-debut-bobby-scallop-f-soup-2026-12-18",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-stage-radio-manchester-2026-12-18",
+  "club": "stage-radio-manchester",
+  "date": "2026-12-18",
+  "time": "ab 18:00",
+  "title": "BYE-BUSH-KA",
+  "djs": [
+   "BAY-BUSH-KA",
+   "April (UK)",
+   "Alex Milo",
+   "Will Druid",
+   "Elianne"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2553583",
+  "url": "https://www.technoairlines.com/event/bye-bush-ka-stage-radio-2026-12-18",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-stage-radio-manchester-2026-12-18-2",
+  "club": "stage-radio-manchester",
+  "date": "2026-12-18",
+  "time": "ab 22:30",
+  "title": "Beatnik Collective // Dale Mussington, Connect Music, Residents",
+  "djs": [
+   "Dale Mussington",
+   "Frenchy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2553760",
+  "url": "https://www.technoairlines.com/event/beatnik-collective-dale-mussington-connect-music-residents-stage-radio-2026-12-18",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-studionotte-mailand-2026-12-18",
   "club": "studionotte-mailand",
   "date": "2026-12-18",
@@ -1740,6 +1882,25 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-the-dba-manchester-2026-12-18",
+  "club": "the-dba-manchester",
+  "date": "2026-12-18",
+  "time": "ab 23:59",
+  "title": "FILTH XXXMAS",
+  "djs": [
+   "Connor (UK)",
+   "Jarvis Bitcoin",
+   "Kuriboh",
+   "quarter ohm"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2552692",
+  "url": "https://www.technoairlines.com/event/filth-xxxmas-the-dba-2026-12-18",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-the-glove-that-fits-london-2026-12-18",
   "club": "the-glove-that-fits-london",
   "date": "2026-12-18",
@@ -1757,6 +1918,22 @@
   "url": "https://www.technoairlines.com/event/arize-chrome-edition-the-glove-that-fits-2026-12-18",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-the-loft-manchester-2026-12-18",
+  "club": "the-loft-manchester",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "The Loft: Dungeon Meat (All Night Long)",
+  "djs": [
+   "Dungeon Meat"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Dungeon-Meat-All-Night-Long/42793327/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-loft-dungeon-meat-all-night-long-the-loft-2026-12-18",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-tokonoma-club-frankfurt-am-main-2026-12-18",
@@ -2051,6 +2228,24 @@
   "url": "https://aedenberlin.com",
   "addedAt": 1797425125100,
   "updatedAt": 1797425125100
+ },
+ {
+  "id": "p-amber-s-manchester-2026-12-19",
+  "club": "amber-s-manchester",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Amber's presents: FREAKENSTEIN & Anz",
+  "djs": [
+   "Anz",
+   "FREAKENSTEIN",
+   "Tristan da Cunha"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583997",
+  "url": "https://www.technoairlines.com/event/ambers-presents-freakenstein-anz-ambers-2026-12-19",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-amnesia-milano-mailand-2026-12-19",
@@ -2777,6 +2972,24 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-hidden-manchester-2026-12-19",
+  "club": "hidden-manchester",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "THE TONE THEORY: DJ Pipe",
+  "djs": [
+   "DJ Pipe",
+   "Isabelle Koci",
+   "Quidders"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578503",
+  "url": "https://www.technoairlines.com/event/the-tone-theory-dj-pipe-hidden-2026-12-19",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-hoppetosse-berlin-2026-12-19",
   "club": "hoppetosse-berlin",
   "date": "2026-12-19",
@@ -2829,6 +3042,22 @@
   "url": "https://www.technoairlines.com/event/korsi-feiert-yalda-wintersonnenwende-jaki-2026-12-19",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-joshua-brooks-manchester-2026-12-19",
+  "club": "joshua-brooks-manchester",
+  "date": "2026-12-19",
+  "time": "ab 16:00",
+  "title": "Day Time Disco: Dave 'Love' Lee - Joshua Brooks Manchester",
+  "djs": [
+   "Dave Lee"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Joshua-Brooks/Day-Time-Disco-Dave-Love-Lee--Joshua-Brooks-Manchester/42801430/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/day-time-disco-dave-love-lee-joshua-brooks-manchester-joshua-brooks-2026-12-19",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-kater-blau-berlin-2026-12-19",
@@ -3473,6 +3702,38 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-stage-radio-manchester-2026-12-19",
+  "club": "stage-radio-manchester",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Pura Vida presents: Sam Bangura, j:me",
+  "djs": [
+   "Sam Bangura",
+   "j:me",
+   "Theo Cave (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572812",
+  "url": "https://www.technoairlines.com/event/pura-vida-presents-sam-bangura-stage-radio-2026-12-19",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-stage-radio-manchester-2026-12-19-2",
+  "club": "stage-radio-manchester",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Max Waterhouse & Friends: All Night Long",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Stage-And-Radio/Max-Waterhouse--Friends--All-Night-Long/43169719/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/max-waterhouse-friends-all-night-long-stage-radio-2026-12-19",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-studionotte-mailand-2026-12-19",
   "club": "studionotte-mailand",
   "date": "2026-12-19",
@@ -3560,6 +3821,25 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-the-dba-manchester-2026-12-19",
+  "club": "the-dba-manchester",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "RATRACE006 - LCN, Izzy Bolt, BBYBONG, T3NEYEZ + RESIDENTS",
+  "djs": [
+   "LCN",
+   "Izzy Bolt",
+   "FOULMOUTH",
+   "petra bomb"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593000",
+  "url": "https://www.technoairlines.com/event/ratrace006-lcn-izzy-bolt-bbybong-t3neyez-residents-the-dba-2026-12-19",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-the-glove-that-fits-london-2026-12-19",
   "club": "the-glove-that-fits-london",
   "date": "2026-12-19",
@@ -3589,6 +3869,22 @@
   "url": "https://www.technoairlines.com/event/merchant-x-dj-tracksuit-all-night-long-the-glove-that-fits-2026-12-19",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-the-loft-manchester-2026-12-19",
+  "club": "the-loft-manchester",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Animal Crossing: The Ghost (All Night Long)",
+  "djs": [
+   "The Ghost"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/Animal-Crossing-The-Ghost-All-Night-Long/43160517/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/animal-crossing-the-ghost-all-night-long-the-loft-2026-12-19",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-the-other-side-amsterdam-2026-12-19",
@@ -5787,6 +6083,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-joshua-brooks-manchester-2026-12-26",
+  "club": "joshua-brooks-manchester",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "Solardo: Boxing Day",
+  "djs": [
+   "Solardo",
+   "Dan Costello"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Joshua-Brooks/Solardo-Boxing-Day--Joshua-Brooks-Manchester/43249636/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/solardo-boxing-day-joshua-brooks-2026-12-26",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-koko-london-2026-12-26",
   "club": "koko-london",
   "date": "2026-12-26",
@@ -6151,6 +6464,22 @@
   "url": "https://www.technoairlines.com/event/disco-felina-natalizia-tempio-del-futuro-perduto-2026-12-26",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-the-loft-manchester-2026-12-26",
+  "club": "the-loft-manchester",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "The Loft x Suburbia: Cam Stockman (All Night Long)",
+  "djs": [
+   "Cam Stockman"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-x-Suburbia-Cam-Stockman-All-Night-Long/43181412/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-loft-x-suburbia-cam-stockman-all-night-long-the-loft-2026-12-26",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-the-other-side-amsterdam-2026-12-26",
@@ -6626,6 +6955,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-the-loft-manchester-2026-12-27",
+  "club": "the-loft-manchester",
+  "date": "2026-12-27",
+  "time": "ab 15:00",
+  "title": "Beeyou Xmas Gathering - Manchester",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/Beeyou-Xmas-Gathering---Manchester/43181474/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/beeyou-xmas-gathering-manchester-the-loft-2026-12-27",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-thuishaven-amsterdam-2026-12-27",
   "club": "thuishaven-amsterdam",
   "date": "2026-12-27",
@@ -7031,6 +7374,23 @@
   "updatedAt": 1797504719610
  },
  {
+  "id": "p-the-dba-manchester-2026-12-29",
+  "club": "the-dba-manchester",
+  "date": "2026-12-29",
+  "time": "ab 22:00",
+  "title": "STUD",
+  "djs": [
+   "Danny Roach",
+   "Nick Charles"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584905",
+  "url": "https://www.technoairlines.com/event/stud-the-dba-2026-12-29",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-tresor-berlin-2026-12-29",
   "club": "tresor-berlin",
   "date": "2026-12-29",
@@ -7258,6 +7618,20 @@
   "url": "https://www.technoairlines.com/event/heat-new-years-eve-adam-riese-2026-12-31",
   "addedAt": 1797504731451,
   "updatedAt": 1797504731451
+ },
+ {
+  "id": "p-amber-s-manchester-2026-12-31",
+  "club": "amber-s-manchester",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "NYE at Amber's",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2563036",
+  "url": "https://www.technoairlines.com/event/nye-at-ambers-ambers-2026-12-31",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-baalsaal-hamburg-2026-12-31",
@@ -7636,6 +8010,23 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-joshua-brooks-manchester-2026-12-31",
+  "club": "joshua-brooks-manchester",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "New Year's Eve: Inner City (DJ Set) - Joshua Brooks Manchester",
+  "djs": [
+   "Inner City",
+   "Miruna Ghica"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Joshua-Brooks/New-Years-Eve-Inner-City-DJ-Set--Joshua-Brooks-Manchester/43147769/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/new-years-eve-joshua-brooks-2026-12-31",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-kater-blau-berlin-2026-12-31",
   "club": "kater-blau-berlin",
   "date": "2026-12-31",
@@ -8008,6 +8399,47 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-soup-manchester-2026-12-31",
+  "club": "soup-manchester",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "Soup NYE",
+  "djs": [
+   "Mikey D.O.N",
+   "Kusasa",
+   "Keltoi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580557",
+  "url": "https://www.technoairlines.com/event/soup-nye-soup-2026-12-31",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-stage-radio-manchester-2026-12-31",
+  "club": "stage-radio-manchester",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "Hit & Run: 'Friends & Fam' NYE",
+  "djs": [
+   "Breakfake",
+   "Chimpo",
+   "Felixculpah",
+   "Joe Mac",
+   "Rich Reason",
+   "SL8R",
+   "DJ YAMi",
+   "T-Man (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610109",
+  "url": "https://www.technoairlines.com/event/hit-run-friends-fam-nye-stage-radio-2026-12-31",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-tanzhaus-west-frankfurt-am-main-2026-12-31",
   "club": "tanzhaus-west-frankfurt-am-main",
   "date": "2026-12-31",
@@ -8060,6 +8492,29 @@
   "url": "https://www.technoairlines.com/event/9-anni-tempio-9-years-tempio-tempio%e4%b9%9d%e5%91%a8%e5%b9%b4-capodanno-nye-%e5%85%83%e6%97%a6-tempio-del-futuro-perduto-2026-12-31",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-the-dba-manchester-2026-12-31",
+  "club": "the-dba-manchester",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "NEW QUEERS EVE 2026",
+  "djs": [
+   "ASHTYLR",
+   "Atiké",
+   "atalaya",
+   "Awedinary",
+   "MICHAELBRAILEY",
+   "Rúadh",
+   "RHI (1)",
+   "Shelle.y"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2542028",
+  "url": "https://www.technoairlines.com/event/new-queers-eve-2026-the-dba-2026-12-31",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-the-other-side-amsterdam-2026-12-31",
@@ -8818,6 +9273,20 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-stage-radio-manchester-2027-01-01",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-01",
+  "time": "ab 23:00",
+  "title": "ROLL ON THE NEW YEAR",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606466",
+  "url": "https://www.technoairlines.com/event/roll-on-the-new-year-stage-radio-2027-01-01",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-sudpol-hamburg-2027-01-01",
   "club": "sudpol-hamburg",
   "date": "2027-01-01",
@@ -8888,6 +9357,30 @@
   "url": "https://www.technoairlines.com/event/9-anni-tempio-9-years-tempio-tempio%e4%b9%9d%e5%91%a8%e5%b9%b4-giorno-2-day-2-%e7%ac%ac2%e5%a4%a9-tempio-del-futuro-perduto-2027-01-01",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-the-dba-manchester-2027-01-01",
+  "club": "the-dba-manchester",
+  "date": "2027-01-01",
+  "time": "ab 14:00",
+  "title": "Meat Free NYD Party 2027",
+  "djs": [
+   "aalice",
+   "AOIFE",
+   "Blasha & Allatt",
+   "Bucko",
+   "Rúadh",
+   "Decka",
+   "Kabay",
+   "R.M.K",
+   "Sanna Mun"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572519",
+  "url": "https://www.technoairlines.com/event/meat-free-nyd-party-2027-the-dba-2027-01-01",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-the-steel-yard-london-2027-01-01",
@@ -9378,6 +9871,20 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-stage-radio-manchester-2027-01-02",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Ben Murphy, TZ Manchester",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602946",
+  "url": "https://www.technoairlines.com/event/ben-murphy-tz-manchester-stage-radio-2027-01-02",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-tempio-del-futuro-perduto-mailand-2027-01-02",
   "club": "tempio-del-futuro-perduto-mailand",
   "date": "2027-01-02",
@@ -9770,6 +10277,23 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-joshua-brooks-manchester-2027-01-08",
+  "club": "joshua-brooks-manchester",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "Alex Culross, Jordan Villa & Menaceri [Free Party]",
+  "djs": [
+   "Alex Culross",
+   "Jordan Villa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602371",
+  "url": "https://www.technoairlines.com/event/alex-culross-jordan-villa-menaceri-free-party-joshua-brooks-2027-01-08",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-kater-blau-berlin-2027-01-08",
   "club": "kater-blau-berlin",
   "date": "2027-01-08",
@@ -10024,6 +10548,20 @@
   "url": "https://www.technoairlines.com/event/sissis-friday-w-jangala-sissis-amsterdam-2027-01-08",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-the-dba-manchester-2027-01-08",
+  "club": "the-dba-manchester",
+  "date": "2027-01-08",
+  "time": "ab 21:00",
+  "title": "DBA x Hotline",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2579099",
+  "url": "https://www.technoairlines.com/event/dba-x-hotline-the-dba-2027-01-08",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-tresor-berlin-2027-01-08",
@@ -10413,6 +10951,23 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-joshua-brooks-manchester-2027-01-09",
+  "club": "joshua-brooks-manchester",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "ODF, Strike-E & Residents [Free Party]",
+  "djs": [
+   "ODF (1)",
+   "Strike-E"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602375",
+  "url": "https://www.technoairlines.com/event/odf-strike-e-residents-free-party-joshua-brooks-2027-01-09",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-kater-blau-berlin-2027-01-09",
   "club": "kater-blau-berlin",
   "date": "2027-01-09",
@@ -10654,6 +11209,20 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-stage-radio-manchester-2027-01-09",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Rollaz Recordz",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578059",
+  "url": "https://www.technoairlines.com/event/rollaz-recordz-stage-radio-2027-01-09",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-studionotte-mailand-2027-01-09",
   "club": "studionotte-mailand",
   "date": "2027-01-09",
@@ -10684,6 +11253,20 @@
   "url": "https://www.technoairlines.com/event/notte-schranz-pet-duo-psykedelia-industrial-romantico-tempio-del-futuro-perduto-2027-01-09",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-the-dba-manchester-2027-01-09",
+  "club": "the-dba-manchester",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "Tenz: THE RED ROOM PARTY TO REMEMBER",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595311",
+  "url": "https://www.technoairlines.com/event/tenz-the-red-room-party-to-remember-the-dba-2027-01-09",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-tresor-berlin-2027-01-09",
@@ -11298,6 +11881,24 @@
   "url": "https://www.technoairlines.com/event/jaki-presents-anna-ramon-jaki-2027-01-15",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-joshua-brooks-manchester-2027-01-15",
+  "club": "joshua-brooks-manchester",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "Jesse Maas, Amy Os & Bailey [Free Party]",
+  "djs": [
+   "Jesse Maas",
+   "Amy Os",
+   "Bailey (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602377",
+  "url": "https://www.technoairlines.com/event/jesse-maas-amy-os-bailey-free-party-joshua-brooks-2027-01-15",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-kater-blau-berlin-2027-01-15",
@@ -11939,6 +12540,20 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-joshua-brooks-manchester-2027-01-16",
+  "club": "joshua-brooks-manchester",
+  "date": "2027-01-16",
+  "time": "ab 22:00",
+  "title": "101 Jams + Special Guests",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602373",
+  "url": "https://www.technoairlines.com/event/101-jams-special-guests-joshua-brooks-2027-01-16",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-kater-blau-berlin-2027-01-16",
   "club": "kater-blau-berlin",
   "date": "2027-01-16",
@@ -12158,6 +12773,34 @@
   "url": "https://www.technoairlines.com/event/emma-2000-jesse-maas-george-smeddles-shelter-2027-01-16",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-soup-manchester-2027-01-16",
+  "club": "soup-manchester",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Big Squeeze (MANCHESTER)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607563",
+  "url": "https://www.technoairlines.com/event/big-squeeze-manchester-soup-2027-01-16",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-stage-radio-manchester-2027-01-16",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "RØMA",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2562346",
+  "url": "https://www.technoairlines.com/event/roma-stage-radio-2027-01-16",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-tanzhaus-west-frankfurt-am-main-2027-01-16",
@@ -12558,6 +13201,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-stage-radio-manchester-2027-01-21",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-21",
+  "time": "ab 23:00",
+  "title": "Perspective",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587532",
+  "url": "https://www.technoairlines.com/event/perspective-stage-radio-2027-01-21",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-xoyo-london-2027-01-21",
   "club": "xoyo-london",
   "date": "2027-01-21",
@@ -12788,6 +13445,22 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-hidden-manchester-2027-01-22",
+  "club": "hidden-manchester",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Warehouse Rave: Gabriel Muñoz + Support",
+  "djs": [
+   "Gabriel Muñoz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604977",
+  "url": "https://www.technoairlines.com/event/warehouse-rave-gabriel-munoz-support-hidden-2027-01-22",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-humboldthain-club-berlin-2027-01-22",
   "club": "humboldthain-club-berlin",
   "date": "2027-01-22",
@@ -12803,6 +13476,22 @@
   "url": "https://www.technoairlines.com/event/synpathy-x-seazed-bounce-groove-house-trance-night-2-floors-humboldthain-club-2027-01-22",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-joshua-brooks-manchester-2027-01-22",
+  "club": "joshua-brooks-manchester",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "Easttown, Inflair & Emzie [Free Party]",
+  "djs": [
+   "Easttown"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602374",
+  "url": "https://www.technoairlines.com/event/easttown-inflair-emzie-free-party-joshua-brooks-2027-01-22",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-kater-blau-berlin-2027-01-22",
@@ -13034,6 +13723,41 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-soup-manchester-2027-01-22",
+  "club": "soup-manchester",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Bait label night",
+  "djs": [
+   "Geiom",
+   "Beatrice M.",
+   "Soa420",
+   "Slimy Ape"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2534968",
+  "url": "https://www.technoairlines.com/event/bait-label-night-soup-2027-01-22",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-stage-radio-manchester-2027-01-22",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Elenco Records w/ Ethan McNamara + more",
+  "djs": [
+   "Ethan McNamara"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603238",
+  "url": "https://www.technoairlines.com/event/elenco-records-w-ethan-mcnamara-more-stage-radio-2027-01-22",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-sudpol-hamburg-2027-01-22",
   "club": "sudpol-hamburg",
   "date": "2027-01-22",
@@ -13055,6 +13779,22 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-the-dba-manchester-2027-01-22",
+  "club": "the-dba-manchester",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "DUBSTATE: imad:re All Night Long (with special guests)",
+  "djs": [
+   "imad:re"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608065",
+  "url": "https://www.technoairlines.com/event/dubstate-imadre-all-night-long-with-special-guests-the-dba-2027-01-22",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-the-glove-that-fits-london-2027-01-22",
   "club": "the-glove-that-fits-london",
   "date": "2027-01-22",
@@ -13071,6 +13811,22 @@
   "url": "https://www.technoairlines.com/event/capeesh-tia-cousins-rosie-ama-the-glove-that-fits-2027-01-22",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-the-loft-manchester-2027-01-22",
+  "club": "the-loft-manchester",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "The Loft: Lewis Carroll (All Night Long)",
+  "djs": [
+   "Lewis Carroll"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Lewis-Carroll-All-Night-Long/42977479/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-loft-lewis-carroll-all-night-long-the-loft-2027-01-22",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-tresor-berlin-2027-01-22",
@@ -13195,6 +13951,20 @@
   "url": "https://www.technoairlines.com/event/blank-winter-holidays-30-stunden-nonstop-about-blank-2027-01-23",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-amber-s-manchester-2027-01-23",
+  "club": "amber-s-manchester",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Saturdays: House - Techno - Electro",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610954",
+  "url": "https://www.technoairlines.com/event/saturdays-house-techno-electro-ambers-2027-01-23",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-artheater-koln-2027-01-23",
@@ -13560,6 +14330,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-joshua-brooks-manchester-2027-01-23",
+  "club": "joshua-brooks-manchester",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "Emily Nash, Samantha Neal & Elvoa [Free Party]",
+  "djs": [
+   "Emily Nash"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602376",
+  "url": "https://www.technoairlines.com/event/emily-nash-samantha-neal-elvoa-free-party-joshua-brooks-2027-01-23",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-kater-blau-berlin-2027-01-23",
   "club": "kater-blau-berlin",
   "date": "2027-01-23",
@@ -13781,6 +14567,38 @@
   "url": "https://www.technoairlines.com/event/tonno-disko-friends-sissis-amsterdam-2027-01-23",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-the-loft-manchester-2027-01-23",
+  "club": "the-loft-manchester",
+  "date": "2027-01-23",
+  "time": "ab 15:00",
+  "title": "The Loft: Lewis Carroll (All Day Long)",
+  "djs": [
+   "Lewis Carroll"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Lewis-Carroll-All-Day-Long/43031787/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-loft-lewis-carroll-all-day-long-the-loft-2027-01-23",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-the-loft-manchester-2027-01-23-2",
+  "club": "the-loft-manchester",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Tesselate x The Loft: The Trip (All Night Long)",
+  "djs": [
+   "The Trip"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/Tesselate-x-The-Loft-The-Trip-All-Night-Long/43169480/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/tesselate-x-the-loft-the-trip-all-night-long-the-loft-2027-01-23",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-the-steel-yard-london-2027-01-23",
@@ -14032,6 +14850,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-stage-radio-manchester-2027-01-27",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-27",
+  "time": "ab 23:00",
+  "title": "Frequent Flavas",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2546597",
+  "url": "https://www.technoairlines.com/event/frequent-flavas-stage-radio-2027-01-27",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-tresor-berlin-2027-01-27",
   "club": "tresor-berlin",
   "date": "2027-01-27",
@@ -14122,6 +14954,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-the-loft-manchester-2027-01-28",
+  "club": "the-loft-manchester",
+  "date": "2027-01-28",
+  "time": "ab 23:00",
+  "title": "The Loft: Ozzie Guven (All Night Long)",
+  "djs": [
+   "Ozzie Guven"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Ozzie-Guven-All-Night-Long/43218307/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-loft-ozzie-guven-all-night-long-the-loft-2027-01-28",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-xoyo-london-2027-01-28",
   "club": "xoyo-london",
   "date": "2027-01-28",
@@ -14136,6 +14984,28 @@
   "url": "https://www.technoairlines.com/event/cherry-house-disco-xoyo-xoyo-2027-01-28",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-amber-s-manchester-2027-01-29",
+  "club": "amber-s-manchester",
+  "date": "2027-01-29",
+  "time": "ab 22:00",
+  "title": "Amber's presents: Dillinja, Kahn & Neek VS Gorgon Sound & Mixtress",
+  "djs": [
+   "Dillinja",
+   "Kahn",
+   "Neek",
+   "Gorgon Sound",
+   "mixtress",
+   "OS:MAN",
+   "Sweetly"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Amber%27s/Brainiac--Motive-Hunter-presents-Dillinja-Kahn--Neek--More/43233401/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/ambers-presents-dillinja-kahn-neek-vs-gorgon-sound-mixtress-ambers-2027-01-29",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-apollo-club-mailand-2027-01-29",
@@ -14439,6 +15309,24 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-hidden-manchester-2027-01-29",
+  "club": "hidden-manchester",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "DJ Fuckoff, Skalah x Strategy, Syntax, Big Tone Soundsystem presented by F4B and Hidden",
+  "djs": [
+   "DJ Fuckoff",
+   "SKALAH (UK)",
+   "Syntax (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609937",
+  "url": "https://www.technoairlines.com/event/dj-fuckoff-skalah-x-strategy-syntax-big-tone-soundsystem-presented-hidden-2027-01-29",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-hoppetosse-berlin-2027-01-29",
   "club": "hoppetosse-berlin",
   "date": "2027-01-29",
@@ -14690,6 +15578,34 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-soup-manchester-2027-01-29",
+  "club": "soup-manchester",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Twinspinsz & Kamo 𝜗𝜚⋆₊˚ Special Guest & Friends",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2574346",
+  "url": "https://www.technoairlines.com/event/twinspinsz-kamo-%f0%9d%9c%97%f0%9d%9c%9a%e2%8b%86%e2%82%8a%cb%9a-special-guest-friends-soup-2027-01-29",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-stage-radio-manchester-2027-01-29",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Modular: presents Dungeon (Techno/Acid/Electronic)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564551",
+  "url": "https://www.technoairlines.com/event/modular-presents-dungeon-techno-acid-electronic-stage-radio-2027-01-29",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-the-cause-london-2027-01-29",
   "club": "the-cause-london",
   "date": "2027-01-29",
@@ -14708,6 +15624,24 @@
   "url": "https://www.technoairlines.com/event/coco-bryce-b2b-sully-b2b-tim-reaper-b2b-dwarde-w-blackeye-mc-the-cause-2027-01-29",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-the-loft-manchester-2027-01-29",
+  "club": "the-loft-manchester",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "The Loft: Sam Alfred, BELLA & b.lo",
+  "djs": [
+   "Sam Alfred",
+   "BELLA (NL)",
+   "b.lo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Sam-Alfred-BELLA--blo/43174958/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-loft-sam-alfred-bella-b-lo-the-loft-2027-01-29",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-the-other-side-amsterdam-2027-01-29",
@@ -14878,6 +15812,27 @@
   "url": "https://www.technoairlines.com/event/heat-x-vendex-adam-riese-2027-01-30",
   "addedAt": 1797504731451,
   "updatedAt": 1797504731451
+ },
+ {
+  "id": "p-amber-s-manchester-2027-01-30",
+  "club": "amber-s-manchester",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "Alien Communications: Manchester",
+  "djs": [
+   "Alien Communications",
+   "DJ MELL G",
+   "Hamish & Toby",
+   "Harry McCanna",
+   "Loa Szala",
+   "Radioactive Man"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593530",
+  "url": "https://www.technoairlines.com/event/alien-communications-manchester-ambers-2027-01-30",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-artheater-koln-2027-01-30",
@@ -15556,6 +16511,20 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-stage-radio-manchester-2027-01-30",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "No Signal",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599973",
+  "url": "https://www.technoairlines.com/event/no-signal-stage-radio-2027-01-30",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-the-cause-london-2027-01-30",
   "club": "the-cause-london",
   "date": "2027-01-30",
@@ -15568,6 +16537,55 @@
   "url": "https://www.technoairlines.com/event/modern-funktion-birthday-daytime-the-cause-2027-01-30",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-the-dba-manchester-2027-01-30",
+  "club": "the-dba-manchester",
+  "date": "2027-01-30",
+  "time": "ab 14:00",
+  "title": "Donkin' Nora",
+  "djs": [
+   "Wor Lass",
+   "DJ Elsie"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606984",
+  "url": "https://www.technoairlines.com/event/donkin-nora-the-dba-2027-01-30",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-the-dba-manchester-2027-01-30-2",
+  "club": "the-dba-manchester",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "Metaghost (Vol. 8)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2484943",
+  "url": "https://www.technoairlines.com/event/vol-8-cyberpunk-the-dba-2027-01-30",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-the-loft-manchester-2027-01-30",
+  "club": "the-loft-manchester",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "The Loft: Main Phase b2b re:ni & Clemency",
+  "djs": [
+   "Main Phase",
+   "re:ni",
+   "Clemency"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Main-Phase-b2b-reni--Clemency/43197095/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-loft-main-phase-b2b-reni-clemency-the-loft-2027-01-30",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-thuishaven-amsterdam-2027-01-30",
@@ -15825,6 +16843,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-the-loft-manchester-2027-01-31",
+  "club": "the-loft-manchester",
+  "date": "2027-01-31",
+  "time": "ab 16:00",
+  "title": "The Loft: Obskür + Friends",
+  "djs": [
+   "Obskür"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Obskr--Friends/43256494/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-loft-obskur-friends-the-loft-2027-01-31",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-thuishaven-amsterdam-2027-01-31",
   "club": "thuishaven-amsterdam",
   "date": "2027-01-31",
@@ -15951,6 +16985,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-the-loft-manchester-2027-02-04",
+  "club": "the-loft-manchester",
+  "date": "2027-02-04",
+  "time": "ab 23:00",
+  "title": "The Loft: RUZE (All Night Long)",
+  "djs": [
+   "RUZE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Ruze-All-Night-Long/43245452/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-loft-ruze-all-night-long-the-loft-2027-02-04",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-xoyo-london-2027-02-04",
   "club": "xoyo-london",
   "date": "2027-02-04",
@@ -15979,6 +17029,22 @@
   "url": "https://www.technoairlines.com/event/%e2%98%85-lowkey-stars-%e2%98%86-about-blank-2027-02-05",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-amber-s-manchester-2027-02-05",
+  "club": "amber-s-manchester",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "DJ BORING [Radio Silence Album Tour]",
+  "djs": [
+   "DJ BORING"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578963",
+  "url": "https://www.technoairlines.com/event/dj-boring-radio-silence-album-tour-ambers-2027-02-05",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-distillery-leipzig-2027-02-05",
@@ -16120,6 +17186,31 @@
   "url": "https://www.technoairlines.com/event/gooey-vinyl-edition-jana-falcon-johannes-albert-siggatunez-hafenklang-2027-02-05",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-hidden-manchester-2027-02-05",
+  "club": "hidden-manchester",
+  "date": "2027-02-05",
+  "time": "ab 22:00",
+  "title": "Hit & Run: Ivy Lab FAREWELL TOUR",
+  "djs": [
+   "Ivy Lab",
+   "Chunky",
+   "Strategy",
+   "Commodo",
+   "Rich Reason",
+   "Machinedrum",
+   "J:Kenzo",
+   "Mystic State",
+   "Felixculpah",
+   "contactghost"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Hidden/HIT--RUN-Ivy-Lab-Farewell-Tour--15-years-of-Artikal/43169464/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/hit-run-ivy-lab-farewell-tour-hidden-2027-02-05",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-kitkatclub-berlin-2027-02-05",
@@ -16315,6 +17406,20 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-stage-radio-manchester-2027-02-05",
+  "club": "stage-radio-manchester",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "ComeWithMe Rebrand Pt1",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599220",
+  "url": "https://www.technoairlines.com/event/comewithme-rebrand-pt1-stage-radio-2027-02-05",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-the-glove-that-fits-london-2027-02-05",
   "club": "the-glove-that-fits-london",
   "date": "2027-02-05",
@@ -16331,6 +17436,24 @@
   "url": "https://www.technoairlines.com/event/children-of-tomorrow-presents-nara-arnaud-le-texier-antonio-de-ange-the-glove-that-fits-2027-02-05",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-the-loft-manchester-2027-02-05",
+  "club": "the-loft-manchester",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "Shortcut: Sweely, Nuts (Live) & Sleepy Jean",
+  "djs": [
+   "Sweely",
+   "NUTS (2)",
+   "Sleepy Jean"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603029",
+  "url": "https://www.technoairlines.com/event/shortcut-sweely-nuts-live-sleepy-jean-the-loft-2027-02-05",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-the-steel-yard-london-2027-02-05",
@@ -16441,6 +17564,22 @@
   "url": "https://www.technoairlines.com/event/journey-to-brick-lane-93-feet-east-2027-02-06",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-amber-s-manchester-2027-02-06",
+  "club": "amber-s-manchester",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "WHP x Ghosts of Garage presents: Osmosis Jones",
+  "djs": [
+   "Osmosis Jones"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602915",
+  "url": "https://www.technoairlines.com/event/whp-x-ghosts-of-garage-presents-osmosis-jones-ambers-2027-02-06",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-e1-london-2027-02-06",
@@ -16554,6 +17693,22 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-hidden-manchester-2027-02-06",
+  "club": "hidden-manchester",
+  "date": "2027-02-06",
+  "time": "ab 22:00",
+  "title": "HAAi (4 Hour Set) + Support",
+  "djs": [
+   "HAAi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Hidden/HAAi-4-Hour-Set--Support/43197093/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/haai-4-hour-set-support-hidden-2027-02-06",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
   "id": "p-hoppetosse-berlin-2027-02-06",
   "club": "hoppetosse-berlin",
   "date": "2027-02-06",
@@ -16571,6 +17726,24 @@
   "url": "https://www.technoairlines.com/event/musek-vol-viii-hoppetosse-2027-02-06",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-joshua-brooks-manchester-2027-02-06",
+  "club": "joshua-brooks-manchester",
+  "date": "2027-02-06",
+  "time": "ab 16:00",
+  "title": "Tonno Disko & Friends - Day Time Disco - Joshua Brooks Manchester",
+  "djs": [
+   "Tonno Disko",
+   "Jamie 3:26",
+   "Young Pulse"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Joshua-Brooks/Day-Time-Disco-Tonno-Disko--Friends/43228161/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/tonno-disko-friends-day-time-disco-joshua-brooks-manchester-joshua-brooks-2027-02-06",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-koko-london-2027-02-06",
@@ -16803,6 +17976,40 @@
   "url": "https://www.technoairlines.com/event/critical-music-xxv-the-cause-2027-02-06",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-the-dba-manchester-2027-02-06",
+  "club": "the-dba-manchester",
+  "date": "2027-02-06",
+  "time": "ab 22:00",
+  "title": "DUNN UP",
+  "djs": [
+   "Girlfriend",
+   "Dan Louder",
+   "Danny Roach"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604798",
+  "url": "https://www.technoairlines.com/event/dunn-up-the-dba-2027-02-06",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-the-loft-manchester-2027-02-06",
+  "club": "the-loft-manchester",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "The Loft: Chaos In The CBD & Tia Radkiewicz",
+  "djs": [
+   "Chaos In The CBD"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Chaos-In-The-CBD--Tia-Radkiewicz/43176237/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-loft-chaos-in-the-cbd-tia-radkiewicz-the-loft-2027-02-06",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-thuishaven-amsterdam-2027-02-06",
@@ -17088,6 +18295,22 @@
   "url": "https://www.technoairlines.com/event/london-concrete-ormside-projects-2027-02-11",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-the-loft-manchester-2027-02-11",
+  "club": "the-loft-manchester",
+  "date": "2027-02-11",
+  "time": "ab 23:00",
+  "title": "The Loft: Julian Anthony (All Night Long)",
+  "djs": [
+   "Julian Anthony"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Julian-Anthony-All-Night-Long/43251663/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-loft-julian-anthony-all-night-long-the-loft-2027-02-11",
+  "addedAt": 1797504786683,
+  "updatedAt": 1797504786683
  },
  {
   "id": "p-venue-mot-london-2027-02-11",
