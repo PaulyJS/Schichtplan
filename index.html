@@ -832,7 +832,8 @@ async function loadPublic(){const [ev,fe,nw,mt,al,cd,stt,cl,pg]=await Promise.al
   CHECKED=new Set(((stt&&stt.checkedDjs)||[]).map(norm));CREWDJS=Array.isArray(cd)?cd:[];
   ALIASES={};if(al&&typeof al==="object")for(const [k,v] of Object.entries(al))ALIASES[norm(k)]=Array.isArray(v)?v:[];setMy();
   EVENTS=Array.isArray(ev)?ev:[];FEST=Array.isArray(fe)?fe:[];NEWS=Array.isArray(nw)?nw.sort((a,b)=>(b.at||0)-(a.at||0)):[];META=mt||null;
-  CLUBS=Array.isArray(cl)?cl:(cl&&Array.isArray(cl.clubs)?cl.clubs:[]);LOADED=true}
+  CLUBS=Array.isArray(cl)?cl:(cl&&Array.isArray(cl.clubs)?cl.clubs:[]);LOADED=true;LOADED_AT=Date.now()}
+let LOADED_AT=0;
 async function loadUserData(){if(!SB)return;
   const dj=await SB.from("djs").select("id,owner,name,aliases");if(!dj.error){DJS_BASE=[];DJS_OWN=dj.data}
   MARKS={};CREW={};
@@ -871,6 +872,17 @@ const tmo=setTimeout(()=>{if(!LOADED)for(const s of ["eS","fS"]){$(s).hidden=fal
     SB.auth.onAuthStateChange(async(ev,ses)=>{const u=ses?.user||null;if((u?.id||null)===(USER?.id||null)&&ev!=="SIGNED_IN")return;USER=u;await loadUserData();drawAll()});
     await loadUserData();drawAll()}catch(e){drawAcct()}
   setInterval(async()=>{if(document.hidden)return;await loadPublic();drawAll()},15*60*1000);
+  /* App-Version merken: Fingerabdruck der index.html, frisch vom Server (am Browser- und GitHub-Cache vorbei) */
+  const appHash=async()=>{try{const r=await fetch("./index.html?v="+Date.now(),{cache:"no-store"});if(!r.ok)return null;const t=await r.text();let h=5381;for(let i=0;i<t.length;i++)h=(h*33^t.charCodeAt(i))>>>0;return t.length+"-"+h}catch(e){return null}};
+  let APP_VER=await appHash();
+  /* Beim Zurückkehren in die App (iPhone holt sie oft nur aus dem Speicher, ohne neu zu starten):
+     neue App-Version -> einmal neu laden; sonst Daten neu holen, wenn sie älter als 1 Minute sind */
+  let resuming=false;
+  const onResume=async()=>{if(document.hidden||resuming)return;resuming=true;
+    try{const v=await appHash();if(v&&APP_VER&&v!==APP_VER){location.reload();return}if(v&&!APP_VER)APP_VER=v;
+      if(Date.now()-LOADED_AT>60*1000){await loadPublic();drawAll()}}catch(e){}
+    resuming=false};
+  document.addEventListener("visibilitychange",onResume);addEventListener("pageshow",e=>{if(e.persisted)onResume()});addEventListener("focus",onResume);
   if("serviceWorker" in navigator){
     /* Neue Version: sobald ein neuer Service Worker übernimmt, einmal neu laden */
     const hadCtl=!!navigator.serviceWorker.controller;let reloaded=false;
