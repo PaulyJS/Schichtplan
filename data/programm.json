@@ -5812,6 +5812,22 @@
   "updatedAt": 1797504948880
  },
  {
+  "id": "p-z-bau-nurnberg-2026-12-19",
+  "club": "z-bau-nurnberg",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "STRUNK WARS vol.3",
+  "djs": [
+   "DYNASTY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607545",
+  "url": "https://www.technoairlines.com/event/strunk-wars-vol-3-z-bau-2026-12-19",
+  "addedAt": 1797505000003,
+  "updatedAt": 1797505000003
+ },
+ {
   "id": "p-about-blank-berlin-2026-12-20",
   "club": "about-blank-berlin",
   "date": "2026-12-20",
@@ -7911,6 +7927,24 @@
   "url": "https://www.technoairlines.com/event/damonenball-der-weise-hase-2026-12-26",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-die-rakete-nurnberg-2026-12-26",
+  "club": "die-rakete-nurnberg",
+  "date": "2026-12-26",
+  "time": "ab 16:00",
+  "title": "Feiern wie früher - nur früher! Der DAY RAVE mit Anna Reusch & Thomas Schumacher",
+  "djs": [
+   "Anna Reusch",
+   "Thomas Schumacher",
+   "Sylvie Miles"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2496854",
+  "url": "https://www.technoairlines.com/event/feiern-wie-fruher-nur-fruher-der-day-rave-mit-anna-reusch-thomas-die-rakete-2026-12-26",
+  "addedAt": 1797505000003,
+  "updatedAt": 1797505000003
  },
  {
   "id": "p-distillery-leipzig-2026-12-26",
@@ -13042,6 +13076,23 @@
   "url": "https://www.technoairlines.com/event/xoyo-presents-new-years-day-xoyo-2027-01-01",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-z-bau-nurnberg-2027-01-01",
+  "club": "z-bau-nurnberg",
+  "date": "2027-01-01",
+  "time": "ab 01:00",
+  "title": "Silvester",
+  "djs": [
+   "CNTRL",
+   "xoxo (DE)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606018",
+  "url": "https://www.technoairlines.com/event/silvester-z-bau-2027-01-01",
+  "addedAt": 1797505000003,
+  "updatedAt": 1797505000003
  },
  {
   "id": "p-zenner-berlin-2027-01-01",
@@ -18613,6 +18664,22 @@
   "updatedAt": 1797504849991
  },
  {
+  "id": "p-z-bau-nurnberg-2027-01-22",
+  "club": "z-bau-nurnberg",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "KINKY RAW NÜRNBERG",
+  "djs": [
+   "maniaclina"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572482",
+  "url": "https://www.technoairlines.com/event/kinky-raw-nurnberg-z-bau-2027-01-22",
+  "addedAt": 1797505000003,
+  "updatedAt": 1797505000003
+ },
+ {
   "id": "p-zur-klappe-berlin-2027-01-22",
   "club": "zur-klappe-berlin",
   "date": "2027-01-22",
@@ -20201,6 +20268,25 @@
   "url": "https://www.technoairlines.com/event/anna-reusch-das-zimmer-2027-01-29",
   "addedAt": 1797504968777,
   "updatedAt": 1797504968777
+ },
+ {
+  "id": "p-die-rakete-nurnberg-2027-01-29",
+  "club": "die-rakete-nurnberg",
+  "date": "2027-01-29",
+  "time": "ab 20:30",
+  "title": "KINKY ON Tour Nürnberg",
+  "djs": [
+   "MILLA LOU",
+   "Alex Benz",
+   "Theo Gramal",
+   "Acid Foxy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2519721",
+  "url": "https://www.technoairlines.com/event/kinky-on-tour-nurnberg-die-rakete-2027-01-22",
+  "addedAt": 1797505000003,
+  "updatedAt": 1797505000003
  },
  {
   "id": "p-distillery-leipzig-2027-01-29",
