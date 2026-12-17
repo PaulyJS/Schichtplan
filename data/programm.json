@@ -52,6 +52,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-club-john-doe-amsterdam-2026-12-17",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-17",
+  "time": "ab 23:00",
+  "title": "Amsterdam Techno Sessions w/ Flits (Vulged - KSR - Vault Records)",
+  "djs": [
+   "Flits",
+   "Marco Ramos"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571259",
+  "url": "https://www.technoairlines.com/event/amsterdam-techno-sessions-club-john-doe-2026-12-17",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-crack-bellmer-berlin-2026-12-17",
   "club": "crack-bellmer-berlin",
   "date": "2026-12-17",
@@ -339,6 +356,24 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-bret-amsterdam-2026-12-18",
+  "club": "bret-amsterdam",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "Maat Sound",
+  "djs": [
+   "Morgan",
+   "Hannecart",
+   "Vinz Sosa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587447",
+  "url": "https://www.technoairlines.com/event/maat-sound-bret-2026-12-18",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-bulbul-berlin-berlin-2026-12-18",
   "club": "bulbul-berlin-berlin",
   "date": "2026-12-18",
@@ -374,6 +409,42 @@
   "url": "https://www.technoairlines.com/event/rye-lanez-radio-xmas-party-with-blumitsu-more-club-cheek-2026-12-18",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2026-12-18",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "ANTI FAME: Sound Over Status",
+  "djs": [
+   "Alex Sharp"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601418",
+  "url": "https://www.technoairlines.com/event/anti-fame-sound-over-status-club-john-doe-2026-12-18",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-raum-amsterdam-2026-12-18",
+  "club": "club-raum-amsterdam",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Interfering Grounds x Refractor",
+  "djs": [
+   "A Strange Wedding",
+   "Beatrice M.",
+   "BLUME",
+   "Convoluted Mental Mirror",
+   "Gan D"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2563026",
+  "url": "https://www.technoairlines.com/event/interfering-grounds-x-refractor-club-raum-2026-12-18",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-colour-factory-london-2026-12-18",
@@ -437,6 +508,23 @@
   "url": "https://www.technoairlines.com/event/techno-leck-eier-der-weise-hase-2026-12-18",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-doka-amsterdam-2026-12-18",
+  "club": "doka-amsterdam",
+  "date": "2026-12-18",
+  "time": "ab 23:59",
+  "title": "Doka Studio with Stella Zekri - Eileen",
+  "djs": [
+   "Stella Zekri",
+   "Eileen (NL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592630",
+  "url": "https://www.technoairlines.com/event/doka-studio-with-stella-zekri-eileen-doka-2026-12-18",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-e1-london-2026-12-18",
@@ -543,6 +631,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-garage-noord-amsterdam-2026-12-18",
+  "club": "garage-noord-amsterdam",
+  "date": "2026-12-18",
+  "time": "ab 23:30",
+  "title": "South of North w/pebblle, Magic Pony Productions, Vladimir Ivkovic, Fry Ry & Marathon Man",
+  "djs": [
+   "Vladimir Ivkovic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596406",
+  "url": "https://www.technoairlines.com/event/south-of-north-w-pebblle-magic-pony-productions-vladimir-ivkovic-fr-garage-noord-2026-12-18",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-golden-gate-berlin-2026-12-18",
   "club": "golden-gate-berlin",
   "date": "2026-12-18",
@@ -565,6 +669,23 @@
   "url": "https://goldengate-berlin.de/",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-het-sieraad-amsterdam-2026-12-18",
+  "club": "het-sieraad-amsterdam",
+  "date": "2026-12-18",
+  "time": "ab 20:00",
+  "title": "Beswerda b2b special guest - Tonco - Nina Malay",
+  "djs": [
+   "Beswerda",
+   "Tonco"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591459",
+  "url": "https://www.technoairlines.com/event/beswerda-b2b-special-guest-tonco-nina-malay-het-sieraad-2026-12-18",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-hoppetosse-berlin-2026-12-18",
@@ -641,6 +762,23 @@
   "url": "https://www.technoairlines.com/event/koko-electronic-the-compozers-koko-2026-12-18",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-lofi-amsterdam-2026-12-18",
+  "club": "lofi-amsterdam",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Antal & Hunee [all night long] - sold out",
+  "djs": [
+   "Antal",
+   "Hunee"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577396",
+  "url": "https://www.technoairlines.com/event/hunee-antal-all-night-long-lofi-2026-12-18",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2026-12-18",
@@ -797,6 +935,55 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-panama-amsterdam-2026-12-18",
+  "club": "panama-amsterdam",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "TECHNO AGENCY × TENET x AMSTERDAM",
+  "djs": [
+   "Philip Ackowsky",
+   "Hoani Teano",
+   "inKKiss",
+   "MDM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587844",
+  "url": "https://www.technoairlines.com/event/techno-agency-x-tenet-x-amsterdam-panama-2026-12-18",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-panama-amsterdam-2026-12-18-2",
+  "club": "panama-amsterdam",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Desi Early Christmas Party",
+  "djs": [
+   "DJ Don"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610536",
+  "url": "https://www.technoairlines.com/event/desi-early-christmas-party-panama-2026-12-18",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-parallel-amsterdam-2026-12-18",
+  "club": "parallel-amsterdam",
+  "date": "2026-12-18",
+  "time": "ab 19:30",
+  "title": "Ambrosia",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603070",
+  "url": "https://www.technoairlines.com/event/ambrosia-parallel-2026-12-18",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-phonox-london-2026-12-18",
   "club": "phonox-london",
   "date": "2026-12-18",
@@ -833,6 +1020,29 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-radion-amsterdam-2026-12-18",
+  "club": "radion-amsterdam",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "PAX-ROMANA: SATURNALIA III",
+  "djs": [
+   "Decoder",
+   "Elisa Batti",
+   "Mystral",
+   "Unai Trotti",
+   "UNAI",
+   "Valody",
+   "Varuna Agosti",
+   "Virginia"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573902",
+  "url": "https://www.technoairlines.com/event/pax-romana-saturnalia-iii-radion-2026-12-18",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-ritter-butzke-berlin-2026-12-18",
   "club": "ritter-butzke-berlin",
   "date": "2026-12-18",
@@ -847,6 +1057,39 @@
   "url": "https://club.ritterbutzke.com/event/181226-DeborahDeLuca",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-shelter-amsterdam-2026-12-18",
+  "club": "shelter-amsterdam",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Dennis Quin B2B Job de Jong (all night)",
+  "djs": [
+   "Dennis Quin",
+   "Job de Jong"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572543",
+  "url": "https://www.technoairlines.com/event/dennis-quin-b2b-job-de-jong-all-night-shelter-2026-12-18",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-sissis-amsterdam-2026-12-18",
+  "club": "sissis-amsterdam",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Sissi's Friday with The Flexican (All night long)",
+  "djs": [
+   "The Flexican"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598099",
+  "url": "https://www.technoairlines.com/event/sissis-friday-with-the-flexican-all-night-long-sissis-amsterdam-2026-12-18",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-the-cause-london-2026-12-18",
@@ -1183,6 +1426,20 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-bret-amsterdam-2026-12-19",
+  "club": "bret-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "BRET regulars",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609847",
+  "url": "https://www.technoairlines.com/event/bret-regulars-bret-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-bulbul-berlin-berlin-2026-12-19",
   "club": "bulbul-berlin-berlin",
   "date": "2026-12-19",
@@ -1219,6 +1476,43 @@
   "url": "https://www.technoairlines.com/event/jamboree-4th-birthday-with-lora-mipsum-yela-jenson-robbo-club-cheek-2026-12-19",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2026-12-19",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Amsterdam Techno Sessions w/ Juan Sanchez (Format Records)",
+  "djs": [
+   "Juan Sanchez",
+   "Marco Ramos"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571270",
+  "url": "https://www.technoairlines.com/event/amsterdam-techno-sessions-club-john-doe-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-raum-amsterdam-2026-12-19",
+  "club": "club-raum-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Beste Hira, DJ Nobu, Mila Haj Kasem, Naone, PLO Man",
+  "djs": [
+   "Beste Hira",
+   "DJ Nobu",
+   "Mila Haj Kasem",
+   "Naone",
+   "PLO Man"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2562989",
+  "url": "https://www.technoairlines.com/event/beste-hira-dj-nobu-mila-haj-kasem-naone-plo-man-club-raum-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-colour-factory-london-2026-12-19",
@@ -1303,6 +1597,23 @@
   "url": "https://www.technoairlines.com/event/pornoparty-the-final-i-nico-brix-birthday-der-weise-hase-2026-12-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-doka-amsterdam-2026-12-19",
+  "club": "doka-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 23:59",
+  "title": "Doka Studio with Orpheu The Wizard - Actress",
+  "djs": [
+   "Orpheu The Wizard",
+   "Actress"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592632",
+  "url": "https://www.technoairlines.com/event/doka-studio-with-orpheu-the-wizard-actress-doka-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-e1-london-2026-12-19",
@@ -1424,6 +1735,24 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-garage-noord-amsterdam-2026-12-19",
+  "club": "garage-noord-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 23:30",
+  "title": "Femme Bass Mafia w/silver pearl, Yushh, Soa420 b2b Dangermami",
+  "djs": [
+   "Yushh",
+   "Soa420",
+   "Dangermami"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596408",
+  "url": "https://www.technoairlines.com/event/femme-bass-mafia-w-silver-pearl-yushh-soa420-b2b-dangermami-garage-noord-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-golden-gate-berlin-2026-12-19",
   "club": "golden-gate-berlin",
   "date": "2026-12-19",
@@ -1442,6 +1771,22 @@
   "url": "https://goldengate-berlin.de/",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-het-sieraad-amsterdam-2026-12-19",
+  "club": "het-sieraad-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 16:00",
+  "title": "Âme DJ (all day long)",
+  "djs": [
+   "Âme"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560714",
+  "url": "https://www.technoairlines.com/event/ame-dj-all-day-long-het-sieraad-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-hoppetosse-berlin-2026-12-19",
@@ -1595,6 +1940,29 @@
   "updatedAt": 1797425109745
  },
  {
+  "id": "p-lofi-amsterdam-2026-12-19",
+  "club": "lofi-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Winterbloesem",
+  "djs": [
+   "36framez",
+   "Benny Rodrigues",
+   "Bitter Babe",
+   "Diffrent",
+   "Doppelgang",
+   "Mixolydian",
+   "Olive Anguz",
+   "Kara Okay"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571790",
+  "url": "https://www.technoairlines.com/event/winterbloesem-lofi-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2026-12-19",
   "club": "lokschuppen-berlin-berlin",
   "date": "2026-12-19",
@@ -1637,6 +2005,20 @@
   "url": "https://www.technoairlines.com/event/bhalabasa-weihnachtsfeier-m-bia-2026-12-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-melkweg-amsterdam-2026-12-19",
+  "club": "melkweg-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 23:30",
+  "title": "RAVING CHARLIE: Hard Techno / Rave",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2498447",
+  "url": "https://www.technoairlines.com/event/raving-charlie-hard-techno-rave-melkweg-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-ministry-of-sound-london-2026-12-19",
@@ -1755,6 +2137,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-panama-amsterdam-2026-12-19",
+  "club": "panama-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "BASS3 x Panama AMSTERDAM",
+  "djs": [
+   "Simon Kidzoo",
+   "Kel Mozy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2531259",
+  "url": "https://www.technoairlines.com/event/bass3-x-panama-amsterdam-panama-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-panke-berlin-2026-12-19",
   "club": "panke-berlin",
   "date": "2026-12-19",
@@ -1842,6 +2241,66 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-radion-amsterdam-2026-12-19",
+  "club": "radion-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "RADION Invites SPANDAU20",
+  "djs": [
+   "Elli Acula",
+   "FJAAK",
+   "I-RO",
+   "STERAC"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584843",
+  "url": "https://www.technoairlines.com/event/radion-invites-spandau20-radion-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-shelter-amsterdam-2026-12-19",
+  "club": "shelter-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Shelter presents: CLUB.RECORD | S-candalo, DJ Spit, ESTRELLA, Vasco, Victor",
+  "djs": [
+   "ESTRELLA",
+   "Vasco",
+   "DJ Spit",
+   "Victor (DE)",
+   "S-candalo",
+   "Kevin Lo",
+   "Pelanoir"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572545",
+  "url": "https://www.technoairlines.com/event/shelter-club-record-shelter-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-sissis-amsterdam-2026-12-19",
+  "club": "sissis-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Sissi's Saturday with JAEL b2b TINS, AEMS b2b Maysa Chahbari & Studio 7",
+  "djs": [
+   "JAEL",
+   "TINS",
+   "AEMS",
+   "Maysa Chahbari"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598122",
+  "url": "https://www.technoairlines.com/event/sissis-saturday-with-jael-b2b-tins-aems-b2b-maysa-chahbari-studio-sissis-amsterdam-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-the-cause-london-2026-12-19",
   "club": "the-cause-london",
   "date": "2026-12-19",
@@ -1887,6 +2346,36 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-the-other-side-amsterdam-2026-12-19",
+  "club": "the-other-side-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 15:00",
+  "title": "THE OTHER SIDE FUNDRAISER",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601582",
+  "url": "https://www.technoairlines.com/event/the-other-side-fundraiser-the-other-side-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-the-other-side-amsterdam-2026-12-19-2",
+  "club": "the-other-side-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "3000Grad at The Otherside",
+  "djs": [
+   "WOODKIN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2543822",
+  "url": "https://www.technoairlines.com/event/3000grad-at-the-otherside-the-other-side-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-the-steel-yard-london-2026-12-19",
   "club": "the-steel-yard-london",
   "date": "2026-12-19",
@@ -1906,6 +2395,26 @@
   "url": "https://www.technoairlines.com/event/back-2-back-sessions-christmas-sessions-the-steel-yard-2026-12-19",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-thuishaven-amsterdam-2026-12-19",
+  "club": "thuishaven-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 13:00",
+  "title": "19 DEC - Thuishaven with Michel de Hey 10HRS",
+  "djs": [
+   "Michel de Hey",
+   "Bumpr",
+   "WNSTN",
+   "Mattisou",
+   "Remmert"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2554621",
+  "url": "https://www.technoairlines.com/event/19-dec-thuishaven-with-michel-de-hey-10hrs-thuishaven-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-tresor-berlin-2026-12-19",
@@ -2032,6 +2541,26 @@
   "updatedAt": 1797425109745
  },
  {
+  "id": "p-warehouse-elementenstraat-amsterdam-2026-12-19",
+  "club": "warehouse-elementenstraat-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "VYBZ with Paco Osuna",
+  "djs": [
+   "Paco Osuna",
+   "Philou Louzolo",
+   "Rayzir",
+   "Rendher",
+   "Sirolf (NL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581984",
+  "url": "https://www.technoairlines.com/event/vybz-with-paco-osuna-warehouse-elementenstraat-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-weekend-club-berlin-2026-12-19",
   "club": "weekend-club-berlin",
   "date": "2026-12-19",
@@ -2048,6 +2577,20 @@
   "url": "https://www.technoairlines.com/event/noire-take-me-higher-with-julian-fijma-weekend-club-2026-12-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-westweelde-amsterdam-2026-12-19",
+  "club": "westweelde-amsterdam",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Fun House X-mas edition 2026",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2559841",
+  "url": "https://www.technoairlines.com/event/fun-house-x-mas-edition-2026-westweelde-2026-12-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-xoyo-london-2026-12-19-2",
@@ -2084,6 +2627,79 @@
   "url": "https://www.technoairlines.com/event/gluhweingarten-x-chouchou-friends-about-blank-2026-12-20",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-bret-amsterdam-2026-12-20",
+  "club": "bret-amsterdam",
+  "date": "2026-12-20",
+  "time": "ab 15:00",
+  "title": "DEEP TISSUE X BRET",
+  "djs": [
+   "Edson César",
+   "Chico Rose",
+   "FAVELOUS",
+   "Joëlla Jackson",
+   "Maqossa",
+   "Lissy Lübeck",
+   "Paisley Jensen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572630",
+  "url": "https://www.technoairlines.com/event/deep-tissue-x-bret-bret-2026-12-20",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2026-12-20",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-20",
+  "time": "ab 23:00",
+  "title": "No Sundays Without Techno",
+  "djs": [
+   "Alex Sharp"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598299",
+  "url": "https://www.technoairlines.com/event/no-sundays-without-techno-club-john-doe-2026-12-20",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-raum-amsterdam-2026-12-20",
+  "club": "club-raum-amsterdam",
+  "date": "2026-12-20",
+  "time": "ab 15:00",
+  "title": "KI/KI, SPFDJ, Mary Lake",
+  "djs": [
+   "KI/KI",
+   "SPFDJ",
+   "Mary Lake"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602116",
+  "url": "https://www.technoairlines.com/event/ki-ki-spfdj-mary-lake-club-raum-2026-12-20",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-doka-amsterdam-2026-12-20",
+  "club": "doka-amsterdam",
+  "date": "2026-12-20",
+  "time": "ab 17:00",
+  "title": "Ciranda Sundays",
+  "djs": [
+   "Danilo Plessow",
+   "Mendel"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2576090",
+  "url": "https://www.technoairlines.com/event/ciranda-sundays-x-doka-studio-with-danilo-plessow-mendel-doka-2026-12-20",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-drumsheds-london-2026-12-20",
@@ -2204,6 +2820,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-panama-amsterdam-2026-12-20",
+  "club": "panama-amsterdam",
+  "date": "2026-12-20",
+  "time": "ab 21:00",
+  "title": "Radio Javan Party",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610537",
+  "url": "https://www.technoairlines.com/event/radio-javan-party-panama-2026-12-20",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-the-glove-that-fits-london-2026-12-20",
   "club": "the-glove-that-fits-london",
   "date": "2026-12-20",
@@ -2226,6 +2856,49 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-thuishaven-amsterdam-2026-12-20",
+  "club": "thuishaven-amsterdam",
+  "date": "2026-12-20",
+  "time": "ab 13:00",
+  "title": "20 DEC - Thuishaven with Mall Grab / Milion / Lucky Done Gone SOLD OUT",
+  "djs": [
+   "Mall Grab",
+   "Milion",
+   "Lucky Done Gone",
+   "Tsepo",
+   "La La",
+   "OLIVIA LENSEN",
+   "Rozie",
+   "ESTRELLA",
+   "M-High",
+   "Suze Ijó",
+   "Natalie Robinson",
+   "Hervé"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2548696",
+  "url": "https://www.technoairlines.com/event/20-dec-thuishaven-with-mall-grab-milion-lucky-done-gone-thuishaven-2026-12-20",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2026-12-21",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-21",
+  "time": "ab 23:00",
+  "title": "Hard Mondays Amsterdam - HARD TECHNO NIGHT",
+  "djs": [
+   "NO1ELSE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571119",
+  "url": "https://www.technoairlines.com/event/hard-mondays-amsterdam-hard-techno-night-club-john-doe-2026-12-21",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-kitkatclub-berlin-2026-12-21",
   "club": "kitkatclub-berlin",
   "date": "2026-12-21",
@@ -2242,6 +2915,20 @@
   "url": "https://www.technoairlines.com/event/electric-monday-christmas-party-kitkat-club-kitkatclub-2026-12-21",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-melkweg-amsterdam-2026-12-21",
+  "club": "melkweg-amsterdam",
+  "date": "2026-12-21",
+  "time": "ab 23:00",
+  "title": "Cheeky Monday X Junglism",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593123",
+  "url": "https://www.technoairlines.com/event/cheeky-monday-x-junglism-melkweg-2026-12-21",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-tresor-berlin-2026-12-21",
@@ -2295,6 +2982,24 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-club-john-doe-amsterdam-2026-12-22",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-22",
+  "time": "ab 23:00",
+  "title": "[PHANTOM GROUP] KLUBNACHT x SUKA INVITES",
+  "djs": [
+   "DRTY",
+   "SUKA",
+   "ZENA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556782",
+  "url": "https://www.technoairlines.com/event/phantom-group-klubnacht-club-john-doe-2026-12-22",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2026-12-22",
   "club": "der-weisse-hase-berlin",
   "date": "2026-12-22",
@@ -2311,6 +3016,22 @@
   "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-der-weise-hase-2026-12-22",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-melkweg-amsterdam-2026-12-22",
+  "club": "melkweg-amsterdam",
+  "date": "2026-12-22",
+  "time": "ab 23:30",
+  "title": "Techno Tuesday Amsterdam, Dexon, Alix, JP aka Lonestriker",
+  "djs": [
+   "Dexon"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2558688",
+  "url": "https://www.technoairlines.com/event/techno-tuesday-amsterdam-dexon-alix-jp-aka-lonestriker-melkweg-2026-12-22",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-oxi-berlin-2026-12-22",
@@ -2420,6 +3141,22 @@
   "url": "https://www.technoairlines.com/event/blank-with-benefits-merry-cricis-about-blank-2026-12-24",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2026-12-24",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-24",
+  "time": "ab 23:00",
+  "title": "Amsterdam Techno Sessions - OPEN TILL CLOSED with Marco Ramos (ANAØH-ILLEGAL ALIEN RECORDS)",
+  "djs": [
+   "Marco Ramos"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571261",
+  "url": "https://www.technoairlines.com/event/amsterdam-techno-sessions-club-john-doe-2026-12-24",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-crack-bellmer-berlin-2026-12-24",
@@ -2554,6 +3291,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-garage-noord-amsterdam-2026-12-25",
+  "club": "garage-noord-amsterdam",
+  "date": "2026-12-25",
+  "time": "ab 23:30",
+  "title": "Yalda with Jooon",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596410",
+  "url": "https://www.technoairlines.com/event/yalda-with-jooon-garage-noord-2026-12-25",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-humboldthain-club-berlin-2026-12-25",
   "club": "humboldthain-club-berlin",
   "date": "2026-12-25",
@@ -2655,6 +3406,26 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-shelter-amsterdam-2026-12-25",
+  "club": "shelter-amsterdam",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "Kyra Khaldi, Sam Girling B2B Julian Anthony",
+  "djs": [
+   "Kyra Khaldi",
+   "Sam Girling",
+   "Julian Anthony (US)",
+   "lizz.e",
+   "Tykov"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572548",
+  "url": "https://www.technoairlines.com/event/kyra-khaldi-sam-girling-b2b-julian-anthony-shelter-2026-12-25",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-void-club-hall-berlin-2026-12-25",
   "club": "void-club-hall-berlin",
   "date": "2026-12-25",
@@ -2744,6 +3515,45 @@
   "url": "https://www.technoairlines.com/event/fresh-faces-free-entry-bulbul-berlin-2026-12-26",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2026-12-26",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Amsterdam Nights: Hard Techno Rave w/ Ristore [USA], ADRIELY [Bra], Nekso & Djaygo",
+  "djs": [
+   "Ristore",
+   "ADRIELY",
+   "Djaygo T"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2553865",
+  "url": "https://www.technoairlines.com/event/amsterdam-nights-hard-techno-rave-club-john-doe-2026-12-26",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-raum-amsterdam-2026-12-26",
+  "club": "club-raum-amsterdam",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Love On The Rocks",
+  "djs": [
+   "Afra",
+   "Doudou MD",
+   "Dr. Rubinstein",
+   "Giammarco Orsini",
+   "hawi",
+   "PARAMIDA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593797",
+  "url": "https://www.technoairlines.com/event/love-on-the-rocks-club-raum-2026-12-26",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-colour-factory-london-2026-12-26",
@@ -2841,6 +3651,20 @@
   "url": "https://www.technoairlines.com/event/egg-ldn-pres-2026-closing-party-pt1-egg-london-2026-12-26",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-garage-noord-amsterdam-2026-12-26",
+  "club": "garage-noord-amsterdam",
+  "date": "2026-12-26",
+  "time": "ab 23:30",
+  "title": "Wedergeboorte & Kerstdiner door Pacific Ondergronds en KRUISPUNT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596411",
+  "url": "https://www.technoairlines.com/event/wedergeboorte-kerstdiner-door-pacific-ondergronds-en-kruispunt-garage-noord-2026-12-26",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-humboldthain-club-berlin-2026-12-26",
@@ -3037,6 +3861,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-panama-amsterdam-2026-12-26",
+  "club": "panama-amsterdam",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Persian Christman Edition Party",
+  "djs": [
+   "DJ Jordan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610540",
+  "url": "https://www.technoairlines.com/event/persian-christman-edition-party-panama-2026-12-26",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-phonox-london-2026-12-26",
   "club": "phonox-london",
   "date": "2026-12-26",
@@ -3052,6 +3892,83 @@
   "url": "https://www.technoairlines.com/event/denis-sulta-oflynn-closing-party-phonox-2026-12-26",
   "addedAt": 1797504582792,
   "updatedAt": 1797504582792
+ },
+ {
+  "id": "p-radion-amsterdam-2026-12-26",
+  "club": "radion-amsterdam",
+  "date": "2026-12-26",
+  "time": "ab 21:30",
+  "title": "RADION Invites Vulged",
+  "djs": [
+   "Beau Didier",
+   "Isaiah (NL)",
+   "Marie-Julie",
+   "Paula Koski",
+   "Phara"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584835",
+  "url": "https://www.technoairlines.com/event/radion-invites-vulged-radion-2026-12-26",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-shelter-amsterdam-2026-12-26",
+  "club": "shelter-amsterdam",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "10SERIES by Shelter: Midas Field curates",
+  "djs": [
+   "D Stone",
+   "Emmz",
+   "Midas Field",
+   "Running Hot"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573428",
+  "url": "https://www.technoairlines.com/event/10series-by-shelter-midas-field-curates-shelter-2026-12-26",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-sissis-amsterdam-2026-12-26",
+  "club": "sissis-amsterdam",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Passion DEEZ & Friends: Cinnaman, Rachel Green & Dengdeng",
+  "djs": [
+   "Passion DEEZ",
+   "Cinnaman",
+   "Rachel Green",
+   "Dengdeng"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597871",
+  "url": "https://www.technoairlines.com/event/passion-deez-friends-cinnaman-rachel-green-dengdeng-sissis-amsterdam-2026-12-26",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-the-other-side-amsterdam-2026-12-26",
+  "club": "the-other-side-amsterdam",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "Kein Berlijn / The Otherside of X.mas / Fantasy Voyage",
+  "djs": [
+   "Secret Cinema",
+   "Cote de Boeuf and the Elegant 1",
+   "Deus Ex Machina (DEM)",
+   "Guz Thinks"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584964",
+  "url": "https://www.technoairlines.com/event/kein-berlijn-the-otherside-of-x-mas-fantasy-voyage-the-other-side-2026-12-26",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-the-steel-yard-london-2026-12-26",
@@ -3160,6 +4077,38 @@
   "url": "https://www.technoairlines.com/event/vinyl-euphoriapsy-phorianeedle-damage-basing-house-2026-12-27",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-bret-amsterdam-2026-12-27",
+  "club": "bret-amsterdam",
+  "date": "2026-12-27",
+  "time": "ab 16:00",
+  "title": "Peek A Boo",
+  "djs": [
+   "VITO (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581497",
+  "url": "https://www.technoairlines.com/event/peek-a-boo-bret-2026-12-27",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2026-12-27",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-27",
+  "time": "ab 23:00",
+  "title": "No Sundays Without Techno",
+  "djs": [
+   "Alex Sharp"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598303",
+  "url": "https://www.technoairlines.com/event/no-sundays-without-techno-club-john-doe-2026-12-27",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-crack-bellmer-berlin-2026-12-27",
@@ -3299,6 +4248,26 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-lofi-amsterdam-2026-12-27",
+  "club": "lofi-amsterdam",
+  "date": "2026-12-27",
+  "time": "ab 22:00",
+  "title": "FSTM with Moodymann",
+  "djs": [
+   "Fafi Abdel Nour",
+   "ISAbella",
+   "Gabrielle Kwarteng",
+   "Moodymann",
+   "Vuur"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575936",
+  "url": "https://www.technoairlines.com/event/fstm-with-moodymann-lofi-2026-12-27",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2026-12-27",
   "club": "lokschuppen-berlin-berlin",
   "date": "2026-12-27",
@@ -3343,6 +4312,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-panama-amsterdam-2026-12-27",
+  "club": "panama-amsterdam",
+  "date": "2026-12-27",
+  "time": "ab 23:00",
+  "title": "Persian Afterparty",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610542",
+  "url": "https://www.technoairlines.com/event/persian-afterparty-panama-2026-12-27",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-radial-london-2026-12-27",
   "club": "radial-london",
   "date": "2026-12-27",
@@ -3359,6 +4342,30 @@
   "url": "https://www.technoairlines.com/event/travs-presents-end-of-year-party-2026-radial-2026-12-27",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-thuishaven-amsterdam-2026-12-27",
+  "club": "thuishaven-amsterdam",
+  "date": "2026-12-27",
+  "time": "ab 13:00",
+  "title": "27 DEC - Thuishaven with Prunk / Benny Rodrigues / Boss Priester",
+  "djs": [
+   "Prunk",
+   "Benny Rodrigues",
+   "Boss Priester",
+   "Demi Riquisimo",
+   "Kamma",
+   "dj sweet6teen",
+   "Emvae",
+   "Fabio Santos",
+   "lizz.e"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560195",
+  "url": "https://www.technoairlines.com/event/thuishaven-with-prunk-benny-rodrigues-boss-priester-thuishaven-2026-12-27",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-vespers-club-london-2026-12-27",
@@ -3427,6 +4434,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-club-john-doe-amsterdam-2026-12-28",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-28",
+  "time": "ab 23:00",
+  "title": "HARD MONDAYS AMSTERDAM - HARD TECHNO NIGHT",
+  "djs": [
+   "NO1ELSE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571133",
+  "url": "https://www.technoairlines.com/event/hard-mondays-amsterdam-hard-techno-night-club-john-doe-2026-12-28",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-fold-london-2026-12-28",
   "club": "fold-london",
   "date": "2026-12-28",
@@ -3460,6 +4483,22 @@
   "url": "https://www.technoairlines.com/event/electric-monday-on-2-floors-kitkat-cruising-into-2027-kitkatclub-2026-12-28",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-melkweg-amsterdam-2026-12-28",
+  "club": "melkweg-amsterdam",
+  "date": "2026-12-28",
+  "time": "ab 23:00",
+  "title": "Cheeky Monday: Jessee",
+  "djs": [
+   "Jessee"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593125",
+  "url": "https://www.technoairlines.com/event/cheeky-monday-jessee-melkweg-2026-12-28",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-ministry-of-sound-london-2026-12-28",
@@ -3516,6 +4555,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-club-john-doe-amsterdam-2026-12-29",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-29",
+  "time": "ab 23:00",
+  "title": "[PHANTOM GROUP] KLUBNACHT w Jøel / JØNJÕN B2B Makarov / KRYSS B2B LARAKOS / AND MORE",
+  "djs": [
+   "Jøel",
+   "Makarov"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556788",
+  "url": "https://www.technoairlines.com/event/phantom-group-klubnacht-club-john-doe-2026-12-29",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-crack-bellmer-berlin-2026-12-29",
   "club": "crack-bellmer-berlin",
   "date": "2026-12-29",
@@ -3552,6 +4608,24 @@
   "url": "https://www.technoairlines.com/event/out-of-time-hoppetosse-2026-12-29",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-melkweg-amsterdam-2026-12-29",
+  "club": "melkweg-amsterdam",
+  "date": "2026-12-29",
+  "time": "ab 23:30",
+  "title": "Techno Tuesday Amsterdam, Inez Akker, Dexon, A.R.T",
+  "djs": [
+   "Inez Akker",
+   "Dexon",
+   "A.R.T."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2558692",
+  "url": "https://www.technoairlines.com/event/techno-tuesday-amsterdam-inez-akker-dexon-a-r-t-melkweg-2026-12-29",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-oxi-berlin-2026-12-29",
@@ -3596,6 +4670,23 @@
   "url": "https://tresorberlin.com/event/20261229-tresor-invites-richie-hawtin-minus/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2026-12-30",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-30",
+  "time": "ab 23:00",
+  "title": "RAVELAND: Hard Groove & Hypnotic Techno w/ Mischa Duncan, Altimetria & RUL3",
+  "djs": [
+   "Mischa Duncan",
+   "RUL3"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2522135",
+  "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2026-12-30",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-crack-bellmer-berlin-2026-12-30",
@@ -3765,6 +4856,25 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-club-john-doe-amsterdam-2026-12-31",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-31",
+  "time": "ab 21:30",
+  "title": "CLUB John Doe PRESENTS: DMS1N3RGY INVITES: NEW YEAR'S EVE 2026 - HARD TECHNO RAVE",
+  "djs": [
+   "DMS1N3RGY",
+   "Gaya Carmeli",
+   "V-TEC",
+   "Kento"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602647",
+  "url": "https://www.technoairlines.com/event/club-john-doe-presents-dms1n3rgy-invites-new-years-eve-2026-hard-club-john-doe-2026-12-31",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2026-12-31",
   "club": "der-weisse-hase-berlin",
   "date": "2026-12-31",
@@ -3790,6 +4900,46 @@
   "url": "https://www.technoairlines.com/event/nye-in-27-rave-the-rabbit-der-weise-hase-2026-12-31",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-gashouder-amsterdam-2026-12-31",
+  "club": "gashouder-amsterdam",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "Gashouder presents: New Year [Sold Out]",
+  "djs": [
+   "Benny Rodrigues",
+   "CARISTA",
+   "Dam Swindle",
+   "Lucky Done Gone",
+   "SEF",
+   "Tonno Disko"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556817",
+  "url": "https://www.technoairlines.com/event/gashouder-presents-new-year-gashouder-2026-12-31",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-het-sieraad-amsterdam-2026-12-31",
+  "club": "het-sieraad-amsterdam",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "NYE: Olivier Weiter b2b Miss Melera",
+  "djs": [
+   "Olivier Weiter",
+   "Miss Melera",
+   "Vero (NL)",
+   "Jochem Hamerling"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571502",
+  "url": "https://www.technoairlines.com/event/nye-olivier-weiter-b2b-miss-melera-het-sieraad-2026-12-31",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-humboldthain-club-berlin-2026-12-31",
@@ -3865,6 +5015,30 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-lofi-amsterdam-2026-12-31",
+  "club": "lofi-amsterdam",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "PALET × Lofi • New Year's Eve - sold out",
+  "djs": [
+   "BELLA (NL)",
+   "TSHA",
+   "Benny2",
+   "Boris Coelman",
+   "Laura Meester",
+   "Elias Mazian",
+   "OG Karin",
+   "The Flexican",
+   "TINS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582432",
+  "url": "https://www.technoairlines.com/event/palet-x-lofi-new-years-eve-lofi-2026-12-31",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-m-bia-berlin-2026-12-31",
   "club": "m-bia-berlin",
   "date": "2026-12-31",
@@ -3929,6 +5103,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-panama-amsterdam-2026-12-31",
+  "club": "panama-amsterdam",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "We All Love 90's 00's 10's",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610543",
+  "url": "https://www.technoairlines.com/event/we-all-love-90s-00s-10s-panama-2026-12-31",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-pkh-warehouse-berlin-2026-12-31",
   "club": "pkh-warehouse-berlin",
   "date": "2026-12-31",
@@ -3968,6 +5156,33 @@
   "url": "https://www.technoairlines.com/event/home-again-x-koffain-nye-prince-charles-coco-boule-prince-charles-2026-12-31",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-radion-amsterdam-2026-12-31",
+  "club": "radion-amsterdam",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "DJ Bone presents: FURTHER NYE 2026",
+  "djs": [
+   "1morning",
+   "DJ Bone",
+   "Nuno dos Santos",
+   "Remy Unger",
+   "Waajeed",
+   "jamea.",
+   "softchaos",
+   "we1sman",
+   "Azucy",
+   "DAIYAH",
+   "Ellis A",
+   "Je Buurvrouw"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573279",
+  "url": "https://www.technoairlines.com/event/dj-bone-presents-further-nye-2026-radion-2026-12-31",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-renate-berlin-2026-12-31",
@@ -4026,6 +5241,57 @@
   "url": "https://www.renate.cc",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-shelter-amsterdam-2026-12-31",
+  "club": "shelter-amsterdam",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "Shelter: New Years Eve",
+  "djs": [
+   "PHIA",
+   "Emvae",
+   "Laura Meester",
+   "Tsepo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572555",
+  "url": "https://www.technoairlines.com/event/shelter-new-years-eve-shelter-2026-12-31",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-the-other-side-amsterdam-2026-12-31",
+  "club": "the-other-side-amsterdam",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "Happy Feelings NYE Amsterdam - THE OTHER SIDE W/ Mr. Belt & Wezol & More",
+  "djs": [
+   "Mr. Belt & Wezol",
+   "Unregular",
+   "Rozie"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2549654",
+  "url": "https://www.technoairlines.com/event/happy-feelings-nye-amsterdam-the-other-side-w-mr-belt-wezol-mo-the-other-side-2026-12-31",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-toekomstmuziek-amsterdam-2026-12-31",
+  "club": "toekomstmuziek-amsterdam",
+  "date": "2026-12-31",
+  "time": "ab 19:00",
+  "title": "HNDRD FataMorganisch",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577975",
+  "url": "https://www.technoairlines.com/event/hndrd-fatamorganisch-toekomstmuziek-2026-12-31",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-tresor-berlin-2026-12-31",
@@ -4196,6 +5462,47 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-bret-amsterdam-2027-01-01",
+  "club": "bret-amsterdam",
+  "date": "2027-01-01",
+  "time": "ab 04:00",
+  "title": "PALET New Years Morning",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605844",
+  "url": "https://www.technoairlines.com/event/palet-new-years-morning-bret-2027-01-01",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-raum-amsterdam-2027-01-01",
+  "club": "club-raum-amsterdam",
+  "date": "2027-01-01",
+  "time": "ab 01:00",
+  "title": "ONWARD 48H",
+  "djs": [
+   "36framez",
+   "Amanda Mussi",
+   "AMORAL",
+   "Andy Martin",
+   "BASHKKA",
+   "Byron Yeates",
+   "Delano Legito",
+   "Substance",
+   "Doppelgang",
+   "Fafi Abdel Nour",
+   "Faustin",
+   "Human Space Machine"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578018",
+  "url": "https://www.technoairlines.com/event/onward-48h-club-raum-2027-01-01",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-colour-factory-london-2027-01-01",
   "club": "colour-factory-london",
   "date": "2027-01-01",
@@ -4208,6 +5515,25 @@
   "url": "https://www.technoairlines.com/event/half-baked-x-art-of-dark-nyd-2027-after-party-colour-factory-2027-01-01",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-doka-amsterdam-2027-01-01",
+  "club": "doka-amsterdam",
+  "date": "2027-01-01",
+  "time": "ab 00:30",
+  "title": "Doka Studio x Handy Records with MADVILLA - Emmz - Bevan - DJ Pointless [NYE]",
+  "djs": [
+   "MADVILLA",
+   "Emmz",
+   "Bevan",
+   "DJ Pointless"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587010",
+  "url": "https://www.technoairlines.com/event/doka-studio-x-handy-records-with-madvilla-emmz-bevan-dj-pointles-doka-2027-01-01",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-egg-london-london-2027-01-01",
@@ -4362,6 +5688,33 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-lofi-amsterdam-2027-01-01",
+  "club": "lofi-amsterdam",
+  "date": "2027-01-01",
+  "time": "ab 15:00",
+  "title": "Ratherlost - New Year's Day",
+  "djs": [
+   "Aaron J",
+   "Bambi (FR)",
+   "Buttechno",
+   "Caim",
+   "Cobahn",
+   "Eric Cloutier",
+   "Haruka",
+   "Marie Pravda",
+   "ORBE",
+   "Psyk",
+   "Rene Wise",
+   "Rødhåd"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2574780",
+  "url": "https://www.technoairlines.com/event/ratherlost-new-years-day-lofi-2027-01-01",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-m-bia-berlin-2027-01-01",
   "club": "m-bia-berlin",
   "date": "2027-01-01",
@@ -4448,6 +5801,66 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-radion-amsterdam-2027-01-01",
+  "club": "radion-amsterdam",
+  "date": "2027-01-01",
+  "time": "ab 09:00",
+  "title": "Breakfast Club: The (Final) First Dance",
+  "djs": [
+   "Andy (NL)",
+   "Charmaine",
+   "Dave Huismans",
+   "Delano Legito",
+   "Sandrien",
+   "DjRUM",
+   "Eversines",
+   "Marie K (1)",
+   "Leesmion",
+   "Lil Lawaw",
+   "DTM Funk",
+   "Pieter Jansen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578041",
+  "url": "https://www.technoairlines.com/event/breakfast-club-the-final-first-dance-radion-2027-01-01",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-shelter-amsterdam-2027-01-01",
+  "club": "shelter-amsterdam",
+  "date": "2027-01-01",
+  "time": "ab 23:00",
+  "title": "BiBi: Hunee b2b Ryan Elliott, Tonno Disko",
+  "djs": [
+   "Hunee",
+   "Ryan Elliott",
+   "Tonno Disko",
+   "Eileen (NL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586400",
+  "url": "https://www.technoairlines.com/event/bibi-shelter-2027-01-01",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-sissis-amsterdam-2027-01-01",
+  "club": "sissis-amsterdam",
+  "date": "2027-01-01",
+  "time": "ab 00:30",
+  "title": "Sissi's NYE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578425",
+  "url": "https://www.technoairlines.com/event/sissis-nye-sissis-amsterdam-2027-01-01",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-the-steel-yard-london-2027-01-01",
   "club": "the-steel-yard-london",
   "date": "2027-01-01",
@@ -4494,6 +5907,22 @@
   "url": "https://www.technoairlines.com/event/legacy-new-years-day-special-the-steel-yard-2027-01-01",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-thuishaven-amsterdam-2027-01-01",
+  "club": "thuishaven-amsterdam",
+  "date": "2027-01-01",
+  "time": "ab 14:00",
+  "title": "01 JAN - De Thuishaven Nieuwjaarsdans with Tjade & Friends",
+  "djs": [
+   "Tjade"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556918",
+  "url": "https://www.technoairlines.com/event/de-thuishaven-nieuwjaarsdans-with-tjade-friends-thuishaven-2027-01-01",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-tresor-berlin-2027-01-01",
@@ -4804,6 +6233,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-panama-amsterdam-2027-01-02",
+  "club": "panama-amsterdam",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "RAVING CHARLIE: The New Years Rave",
+  "djs": [
+   "Vonderau",
+   "Destt"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2532809",
+  "url": "https://www.technoairlines.com/event/raving-charlie-the-new-years-rave-panama-2027-01-02",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-phonox-london-2027-01-02",
   "club": "phonox-london",
   "date": "2027-01-02",
@@ -4821,6 +6267,51 @@
   "url": "https://www.technoairlines.com/event/toy-tonics-cody-currie-young-pulse-kapote-maria-hanlon-phonox-2027-01-02",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-radion-amsterdam-2027-01-02",
+  "club": "radion-amsterdam",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "RADION Invites: Labyrinth x Vault Sessions x AURA",
+  "djs": [
+   "Alexia Glensy",
+   "Anabel Arroyo",
+   "Hashashin",
+   "Lobster",
+   "MARRØN",
+   "Ø [Phase]",
+   "PHIA",
+   "Reka Zalan",
+   "Connor Wall",
+   "Client"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585626",
+  "url": "https://www.technoairlines.com/event/radion-invites-labyrinth-x-vault-sessions-x-aura-radion-2027-01-02",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-shelter-amsterdam-2027-01-02",
+  "club": "shelter-amsterdam",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Merel Helderman b2b Tommy Chikara b2b Kyra Khaldi (all night)",
+  "djs": [
+   "Merel Helderman",
+   "Tommy Chikara",
+   "Kyra Khaldi",
+   "Dan Dusty",
+   "Hisham"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594697",
+  "url": "https://www.technoairlines.com/event/merel-helderman-b2b-tommy-chikara-b2b-kyra-khaldi-all-night-shelter-2027-01-02",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-tresor-berlin-2027-01-02",
@@ -4862,6 +6353,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-panama-amsterdam-2027-01-03",
+  "club": "panama-amsterdam",
+  "date": "2027-01-03",
+  "time": "ab 15:00",
+  "title": "We Want The Funk",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610544",
+  "url": "https://www.technoairlines.com/event/we-want-the-funk-panama-2027-01-03",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2027-01-05",
   "club": "der-weisse-hase-berlin",
   "date": "2027-01-05",
@@ -4877,6 +6382,34 @@
   "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-free-entry-until-midnight-der-weise-hase-2027-01-05",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-melkweg-amsterdam-2027-01-05",
+  "club": "melkweg-amsterdam",
+  "date": "2027-01-05",
+  "time": "ab 23:59",
+  "title": "NO Techno Tuesday Amsterdam on 5th JANUARY 2027",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596014",
+  "url": "https://www.technoairlines.com/event/no-techno-tuesday-amsterdam-on-5th-january-2027-melkweg-2027-01-05",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-01-06",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-06",
+  "time": "ab 23:00",
+  "title": "RAVELAND: Hard Techno & Hard Bounce",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2522138",
+  "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2027-01-06",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-06",
@@ -5006,6 +6539,23 @@
   "url": "https://www.technoairlines.com/event/simbiosis-with-alfalfa-v-dietz-larisaa-juan-diego-drouet-crack-bellmer-2027-01-08",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-doka-amsterdam-2027-01-08",
+  "club": "doka-amsterdam",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "Doka Studio with DTM Funk - Coco Coquelicot",
+  "djs": [
+   "DTM Funk",
+   "Coco Coquelicot"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609791",
+  "url": "https://www.technoairlines.com/event/doka-studio-with-dtm-funk-coco-coquelicot-doka-2027-01-08",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-fabric-london-2027-01-08",
@@ -5202,6 +6752,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-panama-amsterdam-2027-01-08",
+  "club": "panama-amsterdam",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Tram 10 - Techno",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610545",
+  "url": "https://www.technoairlines.com/event/tram-10-techno-panama-2027-01-08",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-phonox-london-2027-01-08",
   "club": "phonox-london",
   "date": "2027-01-08",
@@ -5219,6 +6783,39 @@
   "url": "https://www.technoairlines.com/event/1985-music-residency-four-fridays-in-january-opening-party-phonox-2027-01-08",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-shelter-amsterdam-2027-01-08",
+  "club": "shelter-amsterdam",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Caleb Laurenson, Emma B, Mat Eclair",
+  "djs": [
+   "Caleb Laurenson",
+   "Emma B",
+   "Mat Eclair",
+   "Sasha GiGi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594702",
+  "url": "https://www.technoairlines.com/event/caleb-laurenson-emma-b-mat-eclair-shelter-2027-01-08",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-sissis-amsterdam-2027-01-08",
+  "club": "sissis-amsterdam",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Sissi's Friday w/ Jangala",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609459",
+  "url": "https://www.technoairlines.com/event/sissis-friday-w-jangala-sissis-amsterdam-2027-01-08",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-tresor-berlin-2027-01-08",
@@ -5310,6 +6907,20 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-club-john-doe-amsterdam-2027-01-09",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Amsterdam Nights: Hard Techno Rave",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2570442",
+  "url": "https://www.technoairlines.com/event/amsterdam-nights-hard-techno-rave-club-john-doe-2027-01-09",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-colours-hoxton-london-2027-01-09",
   "club": "colours-hoxton-london",
   "date": "2027-01-09",
@@ -5350,6 +6961,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-doka-amsterdam-2027-01-09",
+  "club": "doka-amsterdam",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Doka Studio with Malou - David Vunk",
+  "djs": [
+   "Malou (NL)",
+   "David Vunk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593880",
+  "url": "https://www.technoairlines.com/event/doka-studio-with-malou-david-vunk-doka-2027-01-09",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-fabric-london-2027-01-09",
   "club": "fabric-london",
   "date": "2027-01-09",
@@ -5385,6 +7013,22 @@
   "url": "https://www.technoairlines.com/event/fabric-demi-riquisimo-roi-perez-lulah-francs-ady-toledano-niks-h-fabric-2027-01-09",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-het-sieraad-amsterdam-2027-01-09",
+  "club": "het-sieraad-amsterdam",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Collé - All night long",
+  "djs": [
+   "Collé"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601374",
+  "url": "https://www.technoairlines.com/event/colle-all-night-long-het-sieraad-2027-01-09",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-kater-blau-berlin-2027-01-09",
@@ -5522,6 +7166,63 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-panama-amsterdam-2027-01-09",
+  "club": "panama-amsterdam",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "RAVING CHARLIE: Hard Techno / Rave",
+  "djs": [
+   "DJ Crystal Bitch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592852",
+  "url": "https://www.technoairlines.com/event/raving-charlie-hard-techno-rave-panama-2027-01-09",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-radion-amsterdam-2027-01-09",
+  "club": "radion-amsterdam",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Frenzy",
+  "djs": [
+   "Akua",
+   "JSPRV35",
+   "Remco Beekwilder",
+   "Valody",
+   "VNTM",
+   "SAMA (NL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587512",
+  "url": "https://www.technoairlines.com/event/frenzy-radion-2027-01-09",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-shelter-amsterdam-2027-01-09",
+  "club": "shelter-amsterdam",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "BELLA, Danielle, Sophie Mcallister",
+  "djs": [
+   "BELLA (NL)",
+   "Danielle (UK)",
+   "Sophie McAlister",
+   "Labouts",
+   "Mery"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594710",
+  "url": "https://www.technoairlines.com/event/bella-danielle-sophie-mcallister-shelter-2027-01-09",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-tresor-berlin-2027-01-09",
   "club": "tresor-berlin",
   "date": "2027-01-09",
@@ -5558,6 +7259,26 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-club-raum-amsterdam-2027-01-10",
+  "club": "club-raum-amsterdam",
+  "date": "2027-01-10",
+  "time": "ab 13:00",
+  "title": "amore",
+  "djs": [
+   "Aedis",
+   "Fais Le Beau",
+   "Iggy P",
+   "Mia Cecille",
+   "Vuur"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599109",
+  "url": "https://www.technoairlines.com/event/amore-club-raum-2027-01-10",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2027-01-10",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-01-10",
@@ -5587,6 +7308,37 @@
   "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-free-entry-until-midnight-der-weise-hase-2027-01-12",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-melkweg-amsterdam-2027-01-12",
+  "club": "melkweg-amsterdam",
+  "date": "2027-01-12",
+  "time": "ab 23:30",
+  "title": "Techno Tuesday Amsterdam, Dexon, The Baptist, Unbekannt",
+  "djs": [
+   "Dexon",
+   "Unbekannt"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596015",
+  "url": "https://www.technoairlines.com/event/techno-tuesday-amsterdam-dexon-the-baptist-unbekannt-melkweg-2027-01-12",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-01-13",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-13",
+  "time": "ab 23:00",
+  "title": "RAVELAND: Hard Techno & Hard Bounce",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597413",
+  "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2027-01-13",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-13",
@@ -5805,6 +7557,41 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-club-raum-amsterdam-2027-01-15",
+  "club": "club-raum-amsterdam",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Eric Cloutier, GNMR, Namer",
+  "djs": [
+   "Eric Cloutier",
+   "GNMR",
+   "LazerGazer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599112",
+  "url": "https://www.technoairlines.com/event/eric-cloutier-gnmr-namer-club-raum-2027-01-15",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-doka-amsterdam-2027-01-15",
+  "club": "doka-amsterdam",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "Doka Studio x Namazu with Cosmo - Rolmar - Nick F",
+  "djs": [
+   "Rolmar",
+   "Nick F"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593891",
+  "url": "https://www.technoairlines.com/event/doka-studio-x-namazu-with-cosmo-rolmar-doka-2027-01-15",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-fabric-london-2027-01-15",
   "club": "fabric-london",
   "date": "2027-01-15",
@@ -6010,6 +7797,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-panama-amsterdam-2027-01-15",
+  "club": "panama-amsterdam",
+  "date": "2027-01-15",
+  "time": "ab 21:00",
+  "title": "H.E.A.T",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610546",
+  "url": "https://www.technoairlines.com/event/h-e-a-t-panama-2027-01-15",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-phonox-london-2027-01-15",
   "club": "phonox-london",
   "date": "2027-01-15",
@@ -6045,6 +7846,62 @@
   "url": "https://www.technoairlines.com/event/its-mutual-radial-2027-01-15",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-radion-amsterdam-2027-01-15",
+  "club": "radion-amsterdam",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "RADION x ACTA New Years Gathering",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598090",
+  "url": "https://www.technoairlines.com/event/radion-x-acta-new-years-gathering-radion-2027-01-15",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-shelter-amsterdam-2027-01-15",
+  "club": "shelter-amsterdam",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "A For Alpha, Cromby b2b Retromigration, Wallace",
+  "djs": [
+   "A For Alpha",
+   "Cromby",
+   "Retromigration",
+   "Wallace",
+   "Lorain",
+   "Ka Nalu",
+   "Mallie",
+   "nik-ey"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594716",
+  "url": "https://www.technoairlines.com/event/a-for-alpha-cromby-b2b-retromigration-wallace-shelter-2027-01-15",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-sissis-amsterdam-2027-01-15",
+  "club": "sissis-amsterdam",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Sissi's Friday with Job de Jong, Shanne, Garnett & Bass Toast",
+  "djs": [
+   "Job de Jong",
+   "Shanne",
+   "Garnett",
+   "Bass Toast"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580719",
+  "url": "https://www.technoairlines.com/event/sissis-friday-with-job-de-jong-shanne-garnett-bass-toast-sissis-amsterdam-2027-01-15",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-the-glove-that-fits-london-2027-01-15",
@@ -6169,6 +8026,24 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-club-raum-amsterdam-2027-01-16",
+  "club": "club-raum-amsterdam",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "BLANKA, I-RO, Nørbak",
+  "djs": [
+   "BLANKA",
+   "I-RO",
+   "Nørbak"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599115",
+  "url": "https://www.technoairlines.com/event/blanka-i-ro-norbak-club-raum-2027-01-16",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-colour-factory-london-2027-01-16",
   "club": "colour-factory-london",
   "date": "2027-01-16",
@@ -6184,6 +8059,23 @@
   "url": "https://www.technoairlines.com/event/bubbledee-house-music-haven-in-hackney-wick-at-colour-factory-loft-colour-factory-2027-01-16",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-doka-amsterdam-2027-01-16",
+  "club": "doka-amsterdam",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "Doka Studio with Kennedy - Nedda Sou",
+  "djs": [
+   "Kennedy",
+   "Nedda Sou"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593898",
+  "url": "https://www.technoairlines.com/event/doka-studio-with-kennedy-nedda-sou-doka-2027-01-16",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-egg-london-london-2027-01-16",
@@ -6265,6 +8157,22 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-lofi-amsterdam-2027-01-16",
+  "club": "lofi-amsterdam",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "CARISTA [all night long]",
+  "djs": [
+   "CARISTA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605221",
+  "url": "https://www.technoairlines.com/event/carista-all-night-long-lofi-2027-01-16",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-ministry-of-sound-london-2027-01-16",
   "club": "ministry-of-sound-london",
   "date": "2027-01-16",
@@ -6337,6 +8245,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-panama-amsterdam-2027-01-16",
+  "club": "panama-amsterdam",
+  "date": "2027-01-16",
+  "time": "ab 22:00",
+  "title": "Steve Levi Live In Amsterdam",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610549",
+  "url": "https://www.technoairlines.com/event/steve-levi-live-in-amsterdam-panama-2027-01-16",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-phonox-london-2027-01-16",
   "club": "phonox-london",
   "date": "2027-01-16",
@@ -6390,6 +8312,25 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-radion-amsterdam-2027-01-16",
+  "club": "radion-amsterdam",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "RADION Invites TRANSITION",
+  "djs": [
+   "Beste Hira",
+   "Disguised",
+   "Julia Maria",
+   "Regent"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590126",
+  "url": "https://www.technoairlines.com/event/radion-invites-transition-radion-2027-01-16",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-ritter-butzke-berlin-2027-01-16",
   "club": "ritter-butzke-berlin",
   "date": "2027-01-16",
@@ -6409,6 +8350,26 @@
   "url": "https://club.ritterbutzke.com/event/160127-EchosofUtopiaw-AlexWann-SuperFlu-SahraBass-Merzzy-CoralNegro-StanStary",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-shelter-amsterdam-2027-01-16",
+  "club": "shelter-amsterdam",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Emma 2000, Jesse Maas, George Smeddles",
+  "djs": [
+   "Emma 2000",
+   "George Smeddles",
+   "Jesse Maas",
+   "Luigi",
+   "Naïko"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594722",
+  "url": "https://www.technoairlines.com/event/emma-2000-jesse-maas-george-smeddles-shelter-2027-01-16",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-the-glove-that-fits-london-2027-01-16",
@@ -6432,6 +8393,54 @@
   "url": "https://www.technoairlines.com/event/tits-off-boots-the-glove-that-fits-2027-01-16",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-the-other-side-amsterdam-2027-01-16",
+  "club": "the-other-side-amsterdam",
+  "date": "2027-01-16",
+  "time": "ab 18:00",
+  "title": "Closer presents Budakid Huminal Tim Herfst",
+  "djs": [
+   "Budakid",
+   "Huminal",
+   "Timothy Fall"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2491857",
+  "url": "https://www.technoairlines.com/event/closer-presents-budakid-huminal-tim-herfst-the-other-side-2027-01-16",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-thuishaven-amsterdam-2027-01-16",
+  "club": "thuishaven-amsterdam",
+  "date": "2027-01-16",
+  "time": "ab 13:00",
+  "title": "16 JAN - Thuishaven with IOSIO SOLD OUT",
+  "djs": [
+   "IOSIO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556934",
+  "url": "https://www.technoairlines.com/event/thuishaven-with-iosio-sold-out-thuishaven-2027-01-16",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-toekomstmuziek-amsterdam-2027-01-16",
+  "club": "toekomstmuziek-amsterdam",
+  "date": "2027-01-16",
+  "time": "ab 21:00",
+  "title": "Entropía by Bandout",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594184",
+  "url": "https://www.technoairlines.com/event/entropia-toekomstmuziek-2027-01-16",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-tresor-berlin-2027-01-16",
@@ -6521,6 +8530,25 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-thuishaven-amsterdam-2027-01-17",
+  "club": "thuishaven-amsterdam",
+  "date": "2027-01-17",
+  "time": "ab 13:00",
+  "title": "17 JAN - Thuishaven with DIØN b2b Alignment 5HRS",
+  "djs": [
+   "DIØN",
+   "Alignment",
+   "Alex Farell",
+   "N00M1"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591370",
+  "url": "https://www.technoairlines.com/event/thuishaven-with-dion-b2b-alignment-5hrs-thuishaven-2027-01-17",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2027-01-19",
   "club": "der-weisse-hase-berlin",
   "date": "2027-01-19",
@@ -6537,6 +8565,37 @@
   "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-free-entry-until-midnight-der-weise-hase-2027-01-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-melkweg-amsterdam-2027-01-19",
+  "club": "melkweg-amsterdam",
+  "date": "2027-01-19",
+  "time": "ab 23:30",
+  "title": "Techno Tuesday Amsterdam, Juan Sanchez, Dexon",
+  "djs": [
+   "Juan Sanchez",
+   "Dexon"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596016",
+  "url": "https://www.technoairlines.com/event/techno-tuesday-amsterdam-juan-sanchez-dexon-melkweg-2027-01-19",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-01-20",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-20",
+  "time": "ab 23:00",
+  "title": "RAVELAND: Hard Techno & Hard Bounce",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602087",
+  "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2027-01-20",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-20",
@@ -6718,6 +8777,22 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-club-raum-amsterdam-2027-01-22",
+  "club": "club-raum-amsterdam",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Altinbas All Night Long",
+  "djs": [
+   "Altinbas"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599119",
+  "url": "https://www.technoairlines.com/event/altinbas-all-night-long-club-raum-2027-01-22",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-crack-bellmer-berlin-2027-01-22",
   "club": "crack-bellmer-berlin",
   "date": "2027-01-22",
@@ -6734,6 +8809,23 @@
   "url": "https://www.technoairlines.com/event/mokados-release-party-bonnie-spacey-franz-matthews-crack-bellmer-2027-01-22",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-doka-amsterdam-2027-01-22",
+  "club": "doka-amsterdam",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Doka Studio with Retromigration - Aurelius",
+  "djs": [
+   "Retromigration",
+   "Aurelius"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594512",
+  "url": "https://www.technoairlines.com/event/doka-studio-with-retromigration-aurelius-doka-2027-01-22",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-electric-brixton-london-2027-01-22",
@@ -6867,6 +8959,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-lofi-amsterdam-2027-01-22",
+  "club": "lofi-amsterdam",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Anfisa Letyago [all night long]",
+  "djs": [
+   "Anfisa Letyago"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2562555",
+  "url": "https://www.technoairlines.com/event/anfisa-letyago-all-night-long-lofi-2027-01-22",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2027-01-22",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-01-22",
@@ -6996,6 +9104,24 @@
   "url": "https://www.technoairlines.com/event/1985-music-residency-four-fridays-in-january-penultimate-party-phonox-2027-01-22",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-shelter-amsterdam-2027-01-22",
+  "club": "shelter-amsterdam",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Curated by Simone de Kunovich b2b ISAbella (all night)",
+  "djs": [
+   "Simone de Kunovich",
+   "ISAbella",
+   "Jordino"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594726",
+  "url": "https://www.technoairlines.com/event/curated-by-simone-de-kunovich-b2b-isabella-all-night-shelter-2027-01-22",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-the-glove-that-fits-london-2027-01-22",
@@ -7148,6 +9274,44 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-club-john-doe-amsterdam-2027-01-23",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Amsterdam Nights: Hard Techno Rave w/ Lau.tastic [UK], Rini Berlini, Sashe",
+  "djs": [
+   "Lau.tastic",
+   "Rini Berlini",
+   "SASHE (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2570453",
+  "url": "https://www.technoairlines.com/event/amsterdam-nights-hard-techno-rave-club-john-doe-2027-01-23",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-raum-amsterdam-2027-01-23",
+  "club": "club-raum-amsterdam",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "QEONE 5YRS",
+  "djs": [
+   "Introspekt",
+   "Kessler",
+   "Muallem",
+   "Polygonia",
+   "Xiaolin"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599123",
+  "url": "https://www.technoairlines.com/event/qeone-5yrs-club-raum-2027-01-23",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-colour-factory-london-2027-01-23",
   "club": "colour-factory-london",
   "date": "2027-01-23",
@@ -7178,6 +9342,22 @@
   "url": "https://www.technoairlines.com/event/ray-keith-all-night-long-colour-factory-2027-01-23",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-doka-amsterdam-2027-01-23",
+  "club": "doka-amsterdam",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Doka Studio with Daan Donk (all night long)",
+  "djs": [
+   "Daan Donk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600302",
+  "url": "https://www.technoairlines.com/event/doka-studio-with-daan-donk-all-night-long-doka-2027-01-23",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-e1-london-2027-01-23",
@@ -7264,6 +9444,27 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-het-sieraad-amsterdam-2027-01-23",
+  "club": "het-sieraad-amsterdam",
+  "date": "2027-01-23",
+  "time": "ab 16:00",
+  "title": "Joachim Pastor, Joris Delacroix, Teho present: PACT",
+  "djs": [
+   "Joachim Pastor",
+   "Joris Delacroix",
+   "Teho",
+   "Darlow",
+   "Robby East",
+   "Susan Right"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2458675",
+  "url": "https://www.technoairlines.com/event/joachim-pastor-joris-delacroix-teho-present-pact-het-sieraad-2027-01-23",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-hoppetosse-berlin-2027-01-23",
   "club": "hoppetosse-berlin",
   "date": "2027-01-23",
@@ -7339,6 +9540,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-lofi-amsterdam-2027-01-23",
+  "club": "lofi-amsterdam",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Kerri Chandler [Extended Set] Amsterdam",
+  "djs": [
+   "Kerri Chandler",
+   "Makèz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600664",
+  "url": "https://www.technoairlines.com/event/kerri-chandler-extended-set-amsterdam-lofi-2027-01-23",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-ministry-of-sound-london-2027-01-23",
   "club": "ministry-of-sound-london",
   "date": "2027-01-23",
@@ -7409,6 +9627,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-panama-amsterdam-2027-01-23",
+  "club": "panama-amsterdam",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "RAVING CHARLIE: Hard Techno / Rave",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2532813",
+  "url": "https://www.technoairlines.com/event/raving-charlie-hard-techno-rave-panama-2027-01-23",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-phonox-london-2027-01-23",
   "club": "phonox-london",
   "date": "2027-01-23",
@@ -7444,6 +9676,43 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-shelter-amsterdam-2027-01-23",
+  "club": "shelter-amsterdam",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Curated by Philou Louzolo",
+  "djs": [
+   "Elias Mazian",
+   "lizz.e",
+   "Philou Louzolo",
+   "Jackie Ong",
+   "Mixolydian"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594731",
+  "url": "https://www.technoairlines.com/event/curated-by-philou-louzolo-shelter-2027-01-23",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-sissis-amsterdam-2027-01-23",
+  "club": "sissis-amsterdam",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Tonno Disko & Friends",
+  "djs": [
+   "Tonno Disko",
+   "LEV (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580728",
+  "url": "https://www.technoairlines.com/event/tonno-disko-friends-sissis-amsterdam-2027-01-23",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-the-steel-yard-london-2027-01-23",
   "club": "the-steel-yard-london",
   "date": "2027-01-23",
@@ -7465,6 +9734,32 @@
   "url": "https://www.technoairlines.com/event/necropolis-festival-4-years-anniversary-winter-ball-the-steel-yard-2027-01-23",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-toekomstmuziek-amsterdam-2027-01-23",
+  "club": "toekomstmuziek-amsterdam",
+  "date": "2027-01-23",
+  "time": "ab 17:00",
+  "title": "SevenEight x Sonant VOL.3",
+  "djs": [
+   "MYRA (NL)",
+   "rebrånded",
+   "Robert De Neer",
+   "Caelestis",
+   "Sanne Dammers",
+   "Lidia Lo",
+   "Mr Gangini",
+   "Pneumatic",
+   "TIFLO",
+   "HOTBOX COLLECTIVE",
+   "Micky Loose"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2579793",
+  "url": "https://www.technoairlines.com/event/seveneight-x-sonant-vol-3-toekomstmuziek-2027-01-23",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-tresor-berlin-2027-01-23",
@@ -7601,6 +9896,38 @@
   "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-free-entry-until-midnight-der-weise-hase-2027-01-26",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-melkweg-amsterdam-2027-01-26",
+  "club": "melkweg-amsterdam",
+  "date": "2027-01-26",
+  "time": "ab 23:30",
+  "title": "Techno Tuesday Amsterdam, Jayzo, Azin, Dexon",
+  "djs": [
+   "Jayzo",
+   "Azin",
+   "Dexon"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596017",
+  "url": "https://www.technoairlines.com/event/techno-tuesday-amsterdam-jayzo-azin-dexon-melkweg-2027-01-26",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-01-27",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-27",
+  "time": "ab 23:00",
+  "title": "RAVELAND: Hard Techno Rave",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602088",
+  "url": "https://www.technoairlines.com/event/raveland-hard-techno-rave-club-john-doe-2027-01-27",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-27",
@@ -7753,6 +10080,22 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-bret-amsterdam-2027-01-29",
+  "club": "bret-amsterdam",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Shonky (All Night Long)",
+  "djs": [
+   "Shonky"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589383",
+  "url": "https://www.technoairlines.com/event/shonky-all-night-long-bret-2027-01-29",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-club-cheek-london-2027-01-29",
   "club": "club-cheek-london",
   "date": "2027-01-29",
@@ -7765,6 +10108,22 @@
   "url": "https://www.technoairlines.com/event/steptwice-demuja-presents-dubmuja-club-cheek-2027-01-29",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-club-raum-amsterdam-2027-01-29",
+  "club": "club-raum-amsterdam",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Alex Kassian All Night Long",
+  "djs": [
+   "Alex Kassian"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599124",
+  "url": "https://www.technoairlines.com/event/alex-kassian-all-night-long-club-raum-2027-01-29",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-colour-factory-london-2027-01-29",
@@ -8005,6 +10364,34 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-panama-amsterdam-2027-01-29",
+  "club": "panama-amsterdam",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "WOR$T GIRLS IN THE WORLD RAVE - Room 2",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610555",
+  "url": "https://www.technoairlines.com/event/wort-girls-in-the-world-rave-room-2-panama-2027-01-29",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-panama-amsterdam-2027-01-29-2",
+  "club": "panama-amsterdam",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Devil's House: The Body Club Night",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610553",
+  "url": "https://www.technoairlines.com/event/devils-house-the-body-club-night-panama-2027-01-29",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-phonox-london-2027-01-29",
   "club": "phonox-london",
   "date": "2027-01-29",
@@ -8043,6 +10430,49 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-radion-amsterdam-2027-01-29",
+  "club": "radion-amsterdam",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "POING & The Planet",
+  "djs": [
+   "Valida",
+   "Surusinghe",
+   "x3butterfly",
+   "Bitter Babe",
+   "Oleksii Podat",
+   "Zeynep",
+   "Faustin",
+   "angelboy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602888",
+  "url": "https://www.technoairlines.com/event/poing-the-planet-radion-2027-01-29",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-shelter-amsterdam-2027-01-29",
+  "club": "shelter-amsterdam",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Overbruggen",
+  "djs": [
+   "Jessie Dols",
+   "Lucky Done Gone",
+   "Paige Tomlinson",
+   "S3PPA",
+   "Mike Momburg"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594745",
+  "url": "https://www.technoairlines.com/event/overbruggen-shelter-2027-01-29",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-the-cause-london-2027-01-29",
   "club": "the-cause-london",
   "date": "2027-01-29",
@@ -8061,6 +10491,22 @@
   "url": "https://www.technoairlines.com/event/coco-bryce-b2b-sully-b2b-tim-reaper-b2b-dwarde-w-blackeye-mc-the-cause-2027-01-29",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-the-other-side-amsterdam-2027-01-29",
+  "club": "the-other-side-amsterdam",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Horse Meat Disco",
+  "djs": [
+   "Horse Meat Disco"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592390",
+  "url": "https://www.technoairlines.com/event/horse-meat-disco-the-other-side-2027-01-29",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-tresor-berlin-2027-01-29",
@@ -8200,6 +10646,22 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-bret-amsterdam-2027-01-30",
+  "club": "bret-amsterdam",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Mr. Belt & Wezol PRESENT THE CUCKOO'S NEST",
+  "djs": [
+   "Mr. Belt & Wezol"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603789",
+  "url": "https://www.technoairlines.com/event/mr-belt-wezol-present-the-cuckoos-nest-bret-2027-01-30",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-club-cheek-london-2027-01-30",
   "club": "club-cheek-london",
   "date": "2027-01-30",
@@ -8219,6 +10681,24 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-club-raum-amsterdam-2027-01-30",
+  "club": "club-raum-amsterdam",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Garçon, Nera, Woody92",
+  "djs": [
+   "Garçon",
+   "Nera (NL)",
+   "Woody92"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599125",
+  "url": "https://www.technoairlines.com/event/garcon-nera-woody92-club-raum-2027-01-30",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-colour-factory-london-2027-01-30",
   "club": "colour-factory-london",
   "date": "2027-01-30",
@@ -8233,6 +10713,22 @@
   "url": "https://www.technoairlines.com/event/diffrent-colour-factory-colour-factory-2027-01-30",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-doka-amsterdam-2027-01-30",
+  "club": "doka-amsterdam",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "Doka Studio with The Trip (all night long)",
+  "djs": [
+   "The Trip"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603913",
+  "url": "https://www.technoairlines.com/event/doka-studio-with-the-trip-all-night-long-doka-2027-01-30",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-e1-london-2027-01-30",
@@ -8356,6 +10852,44 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-het-sieraad-amsterdam-2027-01-30",
+  "club": "het-sieraad-amsterdam",
+  "date": "2027-01-30",
+  "time": "ab 15:00",
+  "title": "Patrice Bäumel (3HRS) - Jonathan Kaspar (3HRS) - Luna Ludmila",
+  "djs": [
+   "Patrice Bäumel",
+   "Jonathan Kaspar",
+   "Luna Ludmila",
+   "Nuno dos Santos",
+   "Remy Unger"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560026",
+  "url": "https://www.technoairlines.com/event/patrice-baumel-3hrs-jonathan-kaspar-3hrs-luna-ludmila-het-sieraad-2027-01-30",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-het-sieraad-amsterdam-2027-01-30-2",
+  "club": "het-sieraad-amsterdam",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "AAT - Capron - Michel de Hey",
+  "djs": [
+   "AAT (NL)",
+   "Capron",
+   "Michel de Hey"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599156",
+  "url": "https://www.technoairlines.com/event/aat-capron-michel-de-hey-het-sieraad-2027-01-30",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-humboldthain-club-berlin-2027-01-30",
   "club": "humboldthain-club-berlin",
   "date": "2027-01-30",
@@ -8377,6 +10911,40 @@
   "url": "https://www.technoairlines.com/event/ehrlich-%e2%99%9e-humboldthain-club-2027-01-30",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lofi-amsterdam-2027-01-30",
+  "club": "lofi-amsterdam",
+  "date": "2027-01-30",
+  "time": "ab 14:00",
+  "title": "999999999",
+  "djs": [
+   "999999999"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608735",
+  "url": "https://www.technoairlines.com/event/999999999-lofi-2027-01-30",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-lofi-amsterdam-2027-01-30-2",
+  "club": "lofi-amsterdam",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Cooking with Palms Trax",
+  "djs": [
+   "mad miran",
+   "Skee Mask",
+   "Palms Trax"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595520",
+  "url": "https://www.technoairlines.com/event/cooking-with-palms-trax-lofi-2027-01-30",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-30",
@@ -8405,6 +10973,20 @@
   "url": "https://www.technoairlines.com/event/forward-motion-4th-birthday-magazine-london-2027-01-30",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-melkweg-amsterdam-2027-01-30",
+  "club": "melkweg-amsterdam",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Blendsworld",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573317",
+  "url": "https://www.technoairlines.com/event/blendsworld-melkweg-2027-01-30",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-ministry-of-sound-london-2027-01-30",
@@ -8528,6 +11110,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-panama-amsterdam-2027-01-30",
+  "club": "panama-amsterdam",
+  "date": "2027-01-30",
+  "time": "ab 21:00",
+  "title": "We All Love 90's 00's 10's",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610557",
+  "url": "https://www.technoairlines.com/event/we-all-love-90s-00s-10s-panama-2027-01-30",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-phonox-london-2027-01-30",
   "club": "phonox-london",
   "date": "2027-01-30",
@@ -8561,6 +11157,47 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-radion-amsterdam-2027-01-30",
+  "club": "radion-amsterdam",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "RADION Resident Night",
+  "djs": [
+   "BIANKA",
+   "Flits",
+   "Justine Perry",
+   "Matrixxman",
+   "Mees Javois",
+   "Red Rooms"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600792",
+  "url": "https://www.technoairlines.com/event/radion-resident-night-radion-2027-01-30",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-shelter-amsterdam-2027-01-30",
+  "club": "shelter-amsterdam",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Cam Stockman presents: Suburbia",
+  "djs": [
+   "Cam Stockman",
+   "Eline",
+   "Hidde van Wee",
+   "Lucas Alexander",
+   "Sonan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594750",
+  "url": "https://www.technoairlines.com/event/suburbia-shelter-2027-01-30",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-the-cause-london-2027-01-30",
   "club": "the-cause-london",
   "date": "2027-01-30",
@@ -8573,6 +11210,22 @@
   "url": "https://www.technoairlines.com/event/modern-funktion-birthday-daytime-the-cause-2027-01-30",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-thuishaven-amsterdam-2027-01-30",
+  "club": "thuishaven-amsterdam",
+  "date": "2027-01-30",
+  "time": "ab 13:00",
+  "title": "30 JAN - Thuishaven with Enzo Siragusa 10HRS",
+  "djs": [
+   "Enzo Siragusa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582811",
+  "url": "https://www.technoairlines.com/event/thuishaven-with-enzo-siragusa-10hrs-thuishaven-2027-01-30",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-tresor-berlin-2027-01-30",
@@ -8712,6 +11365,25 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-lofi-amsterdam-2027-01-31",
+  "club": "lofi-amsterdam",
+  "date": "2027-01-31",
+  "time": "ab 14:00",
+  "title": "Agrio Club",
+  "djs": [
+   "A For Alpha",
+   "CC:DISCO!",
+   "Tjade",
+   "Tsepo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598006",
+  "url": "https://www.technoairlines.com/event/agrio-club-lofi-2027-01-31",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2027-01-31",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-01-31",
@@ -8762,6 +11434,36 @@
   "url": "https://www.technoairlines.com/event/sayonara-the-glove-that-fits-2027-01-31",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-thuishaven-amsterdam-2027-01-31",
+  "club": "thuishaven-amsterdam",
+  "date": "2027-01-31",
+  "time": "ab 13:00",
+  "title": "31 JAN - Thuishaven with Morgan Seatree 5HRS",
+  "djs": [
+   "Morgan Seatree"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587345",
+  "url": "https://www.technoairlines.com/event/thuishaven-with-morgan-seatree-5hrs-thuishaven-2027-01-31",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-02-03",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-02-03",
+  "time": "ab 23:00",
+  "title": "RAVELAND: Hard Techno & Hard Bounce",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602448",
+  "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2027-02-03",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-02-03",
@@ -8940,6 +11642,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-lofi-amsterdam-2027-02-05",
+  "club": "lofi-amsterdam",
+  "date": "2027-02-05",
+  "time": "ab 20:00",
+  "title": "Contrarium live AV performance [seated]",
+  "djs": [
+   "Wata Igarashi",
+   "Wallis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588353",
+  "url": "https://www.technoairlines.com/event/contrarium-live-av-performance-seated-lofi-2027-02-05",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2027-02-05",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-02-05",
@@ -8952,6 +11671,22 @@
   "url": "https://www.technoairlines.com/event/intense-lokschuppen-berlin-2027-02-05",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-melkweg-amsterdam-2027-02-05",
+  "club": "melkweg-amsterdam",
+  "date": "2027-02-05",
+  "time": "ab 23:59",
+  "title": "Dusky",
+  "djs": [
+   "Dusky"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571464",
+  "url": "https://www.technoairlines.com/event/dusky-melkweg-2027-02-05",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-ormside-projects-london-2027-02-05",
@@ -9040,6 +11775,49 @@
   "url": "https://www.technoairlines.com/event/the-trip-residency-4-weeks-in-february-phonox-2027-02-05",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-radion-amsterdam-2027-02-05",
+  "club": "radion-amsterdam",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "Vault Sessions 12YRS WKNDR",
+  "djs": [
+   "Adriana Lopez",
+   "BENZA",
+   "Fergus Sweetland",
+   "Mara Menace",
+   "Oscar Mulero",
+   "VSC (Vault Sessions Collective)",
+   "Blasha & Allatt",
+   "FENIM0RE",
+   "Hyden",
+   "Jack Fresia",
+   "Jelena",
+   "KUSS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575665",
+  "url": "https://www.technoairlines.com/event/vault-sessions-12yrs-wkndr-radion-2027-02-05",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-sissis-amsterdam-2027-02-05",
+  "club": "sissis-amsterdam",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "Sissi's Friday with LAMSI",
+  "djs": [
+   "LAMSI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598167",
+  "url": "https://www.technoairlines.com/event/sissis-friday-with-lamsi-sissis-amsterdam-2027-02-05",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-the-glove-that-fits-london-2027-02-05",
@@ -9248,6 +12026,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-het-sieraad-amsterdam-2027-02-06",
+  "club": "het-sieraad-amsterdam",
+  "date": "2027-02-06",
+  "time": "ab 16:00",
+  "title": "Housequake All Day Long",
+  "djs": [
+   "Housequake"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2535401",
+  "url": "https://www.technoairlines.com/event/housequake-all-day-long-het-sieraad-2027-02-06",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-hoppetosse-berlin-2027-02-06",
   "club": "hoppetosse-berlin",
   "date": "2027-02-06",
@@ -9281,6 +12075,22 @@
   "url": "https://www.technoairlines.com/event/for-all-of-us-technimatic-koko-2027-02-06",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-lofi-amsterdam-2027-02-06",
+  "club": "lofi-amsterdam",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Contrarium x DVS1 [all night long]",
+  "djs": [
+   "DVS1"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593832",
+  "url": "https://www.technoairlines.com/event/contrarium-x-dvs1-all-night-long-lofi-2027-02-06",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-magazine-london-london-2027-02-06",
@@ -9343,6 +12153,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-panama-amsterdam-2027-02-06",
+  "club": "panama-amsterdam",
+  "date": "2027-02-06",
+  "time": "ab 22:00",
+  "title": "Bear Necessity",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610564",
+  "url": "https://www.technoairlines.com/event/bear-necessity-panama-2027-02-06",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-phonox-london-2027-02-06",
   "club": "phonox-london",
   "date": "2027-02-06",
@@ -9387,6 +12211,30 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-sissis-amsterdam-2027-02-06",
+  "club": "sissis-amsterdam",
+  "date": "2027-02-06",
+  "time": "ab 22:00",
+  "title": "De Binnenstad",
+  "djs": [
+   "Michel de Hey",
+   "AUTOFLOWER",
+   "OLIVIA LENSEN",
+   "Lasse Top",
+   "CVNTS",
+   "Gabriel Muñoz",
+   "Kim April",
+   "Julian Wijn",
+   "Marijn Jansen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604709",
+  "url": "https://www.technoairlines.com/event/de-binnenstad-sissis-amsterdam-2027-02-06",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-the-cause-london-2027-02-06",
   "club": "the-cause-london",
   "date": "2027-02-06",
@@ -9412,6 +12260,29 @@
   "url": "https://www.technoairlines.com/event/critical-music-xxv-the-cause-2027-02-06",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-thuishaven-amsterdam-2027-02-06",
+  "club": "thuishaven-amsterdam",
+  "date": "2027-02-06",
+  "time": "ab 13:00",
+  "title": "06 FEB - Thuishaven with Dennis Quin / Eliza Rose / Burnski",
+  "djs": [
+   "Burnski",
+   "Caleb Laurenson",
+   "Dennis Quin",
+   "Eliza Rose",
+   "La La",
+   "Jesse Maas",
+   "Mat Eclair",
+   "Stefan Meser"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606955",
+  "url": "https://www.technoairlines.com/event/thuishaven-with-caleb-laurenson-eliza-rose-burnski-thuishaven-2027-02-06",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-venue-mot-london-2027-02-06",
@@ -9477,6 +12348,26 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-lofi-amsterdam-2027-02-07",
+  "club": "lofi-amsterdam",
+  "date": "2027-02-07",
+  "time": "ab 14:00",
+  "title": "Contrarium Club show",
+  "djs": [
+   "BSS-AMS",
+   "Benny Rodrigues",
+   "HAAi",
+   "Young Marco",
+   "Makam"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599559",
+  "url": "https://www.technoairlines.com/event/contrarium-club-show-lofi-2027-02-07",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2027-02-07",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-02-07",
@@ -9508,6 +12399,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-thuishaven-amsterdam-2027-02-07",
+  "club": "thuishaven-amsterdam",
+  "date": "2027-02-07",
+  "time": "ab 13:00",
+  "title": "07 FEB - Thuishaven with DART B2B Kyle Starkey 5HRS SOLD OUT",
+  "djs": [
+   "DART",
+   "Kyle Starkey"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2563028",
+  "url": "https://www.technoairlines.com/event/07-feb-thuishaven-with-dart-b2b-kyle-starkey-5hrs-sold-out-thuishaven-2027-02-07",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2027-02-09",
   "club": "der-weisse-hase-berlin",
   "date": "2027-02-09",
@@ -9522,6 +12430,20 @@
   "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-der-weise-hase-2027-02-09",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-02-10",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-02-10",
+  "time": "ab 23:00",
+  "title": "RAVELAND: Hard Techno Rave",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602449",
+  "url": "https://www.technoairlines.com/event/raveland-hard-techno-rave-club-john-doe-2027-02-10",
+  "addedAt": 1797504644928,
+  "updatedAt": 1797504644928
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-02-10",
