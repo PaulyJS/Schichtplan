@@ -3671,6 +3671,20 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-bolgia-bergamo-2026-12-19",
+  "club": "bolgia-bergamo",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "NICO MORENO",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603835",
+  "url": "https://www.technoairlines.com/event/nico-moreno-bolgia-2026-12-19",
+  "addedAt": 1797505214721,
+  "updatedAt": 1797505214721
+ },
+ {
   "id": "p-bret-amsterdam-2026-12-19",
   "club": "bret-amsterdam",
   "date": "2026-12-19",
@@ -8301,6 +8315,20 @@
   "url": "https://berghain.berlin/en/event/80757/",
   "addedAt": 1797424925451,
   "updatedAt": 1797424925451
+ },
+ {
+  "id": "p-bolgia-bergamo-2026-12-26",
+  "club": "bolgia-bergamo",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Dylan's 33rd Birthday: Hard Dance Legends",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607540",
+  "url": "https://www.technoairlines.com/event/dylans-33rd-birthday-hard-dance-legends-bolgia-2026-12-26",
+  "addedAt": 1797505214721,
+  "updatedAt": 1797505214721
  },
  {
   "id": "p-bulbul-berlin-berlin-2026-12-26",
