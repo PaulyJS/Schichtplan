@@ -2449,5 +2449,34 @@
   "id": "2027-04-27-enschede-universiteit-twente",
   "addedAt": 1797417295152,
   "updatedAt": 1797417295152
+ },
+ {
+  "id": "2027-01-16-berlin-lokschuppen",
+  "title": "LOKSCHUPPEN KLUBNACHT x ELEKTRA",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "venue": "Lokschuppen",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "t e s t p r e s s",
+   "Charlie Sparks",
+   "DJ GUESTLIST",
+   "KNTRLVRLST",
+   "Krash Cora",
+   "alemiko",
+   "Eva",
+   "Aseptic"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577249",
+  "url": "https://www.technoairlines.com/event/lokschuppen-klubnacht-lokschuppen-berlin-2027-01-16",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797488490017,
+  "updatedAt": 1797488490017
  }
 ]
