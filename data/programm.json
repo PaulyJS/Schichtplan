@@ -231,6 +231,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-volt-mailand-2026-12-17",
+  "club": "volt-mailand",
+  "date": "2026-12-17",
+  "time": "ab 23:30",
+  "title": "BAMBOUNOU + Dukwa",
+  "djs": [
+   "Bambounou",
+   "Dukwa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581762",
+  "url": "https://www.technoairlines.com/event/bambounou-dukwa-volt-2026-12-17",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-xoyo-london-2026-12-17",
   "club": "xoyo-london",
   "date": "2026-12-17",
@@ -332,6 +349,25 @@
   "url": "https://www.technoairlines.com/event/inra-rec-label-night-amt-2026-12-18",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-apollo-club-mailand-2026-12-18",
+  "club": "apollo-club-mailand",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "TUTTI FRUTTI W/LILY'S GROOVE",
+  "djs": [
+   "Carloalberto",
+   "Filippo Castiglioni",
+   "Larry Masmero",
+   "Marais"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608301",
+  "url": "https://www.technoairlines.com/event/tutti-frutti-w-lilys-groove-apollo-club-2026-12-18",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-basing-house-london-2026-12-18",
@@ -527,6 +563,25 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-duro-mailand-2026-12-18",
+  "club": "duro-mailand",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "SOTTOSUONO x DURO: Mathew Jonson (Live)",
+  "djs": [
+   "Mathew Jonson",
+   "SOMNE",
+   "Brioski",
+   "Marcello (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588827",
+  "url": "https://www.technoairlines.com/event/sos-mathew-jonson-live-duro-2026-12-18",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-e1-london-2026-12-18",
   "club": "e1-london",
   "date": "2026-12-18",
@@ -645,6 +700,24 @@
   "url": "https://www.technoairlines.com/event/south-of-north-w-pebblle-magic-pony-productions-vladimir-ivkovic-fr-garage-noord-2026-12-18",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-gate-milano-mailand-2026-12-18",
+  "club": "gate-milano-mailand",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Ben Klock & Ignez",
+  "djs": [
+   "Ben Klock",
+   "Ignez",
+   "ARMANDO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.awin1.com/cread.php?awinmid=9567&awinaffid=3139666&ued=https%3A%2F%2Fwww.ticketone.it%2Ftickets.html%3Faffiliate%3DIZX%26fun%3Devdetail%26doc%3Devdetailb%26key%3D4203644%2421947311%26utm_source%3DIZX%26utm_medium%3Ddp%26utm_campaign%3Dawin",
+  "url": "https://www.technoairlines.com/event/ben-klock-ignez-gate-milano-2026-12-18",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-golden-gate-berlin-2026-12-18",
@@ -1092,6 +1165,44 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-studionotte-mailand-2026-12-18",
+  "club": "studionotte-mailand",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "UFeel x Resolute XMAS EDITION",
+  "djs": [
+   "Doudou MD",
+   "Vithz",
+   "Ferrari",
+   "Phraba",
+   "N0BLE R0T"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609285",
+  "url": "https://www.technoairlines.com/event/ufeel-x-resolute-xmas-edition-studionotte-2026-12-17",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2026-12-18",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Oriental Techno Club - 東極玄音寺: Yunhee, Zenyee, ZHAZHA WANG",
+  "djs": [
+   "Yunhee",
+   "Zenyee",
+   "ZHAZHA WANG"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590977",
+  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-yunhee-zenyee-zhazha-wang-tempio-del-futuro-perduto-2026-12-18",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-the-cause-london-2026-12-18",
   "club": "the-cause-london",
   "date": "2026-12-18",
@@ -1158,6 +1269,24 @@
   "updatedAt": 1797424976674
  },
  {
+  "id": "p-tunnel-mailand-2026-12-18",
+  "club": "tunnel-mailand",
+  "date": "2026-12-18",
+  "time": "ab 23:30",
+  "title": "UNDERPASS - Joëlla Jackson",
+  "djs": [
+   "Joëlla Jackson",
+   "Alexander M (IT)",
+   "Andrea celano"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608773",
+  "url": "https://www.technoairlines.com/event/underpass-joella-jackson-tunnel-2026-12-18",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-venue-mot-london-2026-12-18",
   "club": "venue-mot-london",
   "date": "2026-12-18",
@@ -1221,6 +1350,23 @@
   "url": "https://www.void-club.de",
   "addedAt": 1797425109745,
   "updatedAt": 1797425109745
+ },
+ {
+  "id": "p-volt-mailand-2026-12-18",
+  "club": "volt-mailand",
+  "date": "2026-12-18",
+  "time": "ab 23:59",
+  "title": "REZNIK + Kekura",
+  "djs": [
+   "Reznik",
+   "KEKURA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581764",
+  "url": "https://www.technoairlines.com/event/reznik-kekura-volt-2026-12-18",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-weekend-club-berlin-2026-12-18",
@@ -1344,6 +1490,22 @@
   "updatedAt": 1797425125100
  },
  {
+  "id": "p-amnesia-milano-mailand-2026-12-19",
+  "club": "amnesia-milano-mailand",
+  "date": "2026-12-19",
+  "time": "ab 23:30",
+  "title": "Jamback, Not From Here",
+  "djs": [
+   "Jamback"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2562148",
+  "url": "https://www.technoairlines.com/event/jamback-not-from-here-amnesia-milano-2026-12-19",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-amt-berlin-2026-12-19",
   "club": "amt-berlin",
   "date": "2026-12-19",
@@ -1356,6 +1518,24 @@
   "url": "https://www.technoairlines.com/event/limax-naked-electronic-dance-amt-2026-12-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-arca-mailand-2026-12-19",
+  "club": "arca-mailand",
+  "date": "2026-12-19",
+  "time": "ab 23:59",
+  "title": "Take It Easy pres. House of Dirty with Shy One",
+  "djs": [
+   "Shy One",
+   "Dirty Channels",
+   "Love Connection"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601331",
+  "url": "https://www.technoairlines.com/event/take-it-easy-pres-house-of-dirty-with-shy-one-arca-2026-12-19",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-basing-house-london-2026-12-19",
@@ -1459,6 +1639,26 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-circolo-amelia-mailand-2026-12-19",
+  "club": "circolo-amelia-mailand",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Outcast x Neon_Amelia // Karine & Shakolin - Lumiere & Alexia Glensy - Danae & Lorenzo Aribone",
+  "djs": [
+   "Karine",
+   "Shakolin",
+   "Lumiere",
+   "Alexia Glensy",
+   "Danae"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606889",
+  "url": "https://www.technoairlines.com/event/outcast-x-neon_amelia-karine-shakolin-lumiere-alexia-glensy-circolo-amelia-2026-12-19",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-club-cheek-london-2026-12-19",
   "club": "club-cheek-london",
   "date": "2026-12-19",
@@ -1476,6 +1676,26 @@
   "url": "https://www.technoairlines.com/event/jamboree-4th-birthday-with-lora-mipsum-yela-jenson-robbo-club-cheek-2026-12-19",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-club-dept-184-mailand-2026-12-19",
+  "club": "club-dept-184-mailand",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Technocrazia",
+  "djs": [
+   "Alex Brasile",
+   "Vittorio Di Mango",
+   "ALXV",
+   "Stefano Lot",
+   "Mark Wark"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590805",
+  "url": "https://www.technoairlines.com/event/technocrazia-club-dept-184-2026-12-19",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-club-john-doe-amsterdam-2026-12-19",
@@ -2301,6 +2521,41 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-studionotte-mailand-2026-12-19",
+  "club": "studionotte-mailand",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Milano Electronic Xmas (Free Entry until 12:30AM)",
+  "djs": [
+   "KARBONI",
+   "Pitchup Collective",
+   "Taglialatela",
+   "Ilya Blinkov",
+   "Dr.Cape",
+   "Kito"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608293",
+  "url": "https://www.technoairlines.com/event/milano-electronic-xmas-free-entry-until-1230am-studionotte-2026-12-19",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2026-12-19",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Educazione Techno Sessuale di Natale",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590979",
+  "url": "https://www.technoairlines.com/event/educazione-techno-sessuale-di-natale-tempio-del-futuro-perduto-2026-12-19",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-the-cause-london-2026-12-19",
   "club": "the-cause-london",
   "date": "2026-12-19",
@@ -2438,6 +2693,22 @@
   "updatedAt": 1797424976674
  },
  {
+  "id": "p-tunnel-mailand-2026-12-19",
+  "club": "tunnel-mailand",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Tunnel CLUB- After hours",
+  "djs": [
+   "Sofia T"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601487",
+  "url": "https://www.technoairlines.com/event/tunnel-club-after-hours-tunnel-2026-12-19",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-venue-mot-london-2026-12-19",
   "club": "venue-mot-london",
   "date": "2026-12-19",
@@ -2539,6 +2810,23 @@
   "url": "https://www.void-club.de",
   "addedAt": 1797425109745,
   "updatedAt": 1797425109745
+ },
+ {
+  "id": "p-volt-mailand-2026-12-19",
+  "club": "volt-mailand",
+  "date": "2026-12-19",
+  "time": "ab 23:59",
+  "title": "BRINA KNAUSS + Ivory",
+  "djs": [
+   "Brina Knauss",
+   "Ivory"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581767",
+  "url": "https://www.technoairlines.com/event/brina-knauss-ivory-volt-2026-12-19",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-warehouse-elementenstraat-amsterdam-2026-12-19",
@@ -2651,6 +2939,27 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-circolo-amelia-mailand-2026-12-20",
+  "club": "circolo-amelia-mailand",
+  "date": "2026-12-20",
+  "time": "ab 10:00",
+  "title": "AFTER FORTUNA",
+  "djs": [
+   "Teeo Kristo",
+   "Ragliaz",
+   "Münich",
+   "Diamantha",
+   "Gamma Vibes",
+   "Hiroko Hacci"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606773",
+  "url": "https://www.technoairlines.com/event/after-fortuna-circolo-amelia-2026-12-20",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-club-john-doe-amsterdam-2026-12-20",
   "club": "club-john-doe-amsterdam",
   "date": "2026-12-20",
@@ -2727,6 +3036,23 @@
   "url": "https://www.technoairlines.com/event/drumsheds-aw26-season-closing-with-carl-cox-drumsheds-2026-12-20",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-duro-mailand-2026-12-20",
+  "club": "duro-mailand",
+  "date": "2026-12-20",
+  "time": "ab 16:00",
+  "title": "MAGIC SUNDAY - Derrik May",
+  "djs": [
+   "Derrick May",
+   "The Robinson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590502",
+  "url": "https://www.technoairlines.com/event/magic-sunday-derrik-may-duro-2026-12-20",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-fabric-london-2026-12-20",
@@ -2818,6 +3144,25 @@
   "url": "https://www.technoairlines.com/event/wieder-boiler-room-setup-marketplace-lokschuppen-berlin-2026-12-20",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-masada-mailand-2026-12-20",
+  "club": "masada-mailand",
+  "date": "2026-12-20",
+  "time": "ab 08:00",
+  "title": "Outcast x Neon_Masada // Francesco Farfa - Franco Falsini - Alex Dima",
+  "djs": [
+   "Francesco Farfa",
+   "Alex Dima",
+   "Uabos",
+   "San Pedro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606899",
+  "url": "https://www.technoairlines.com/event/outcast-x-neon_masada-francesco-farfa-franco-falsini-alex-dima-masada-2026-12-20",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-panama-amsterdam-2026-12-20",
@@ -3232,6 +3577,55 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-amnesia-milano-mailand-2026-12-25",
+  "club": "amnesia-milano-mailand",
+  "date": "2026-12-25",
+  "time": "ab 23:30",
+  "title": "ILARIO ALICANTE - all night long",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589095",
+  "url": "https://www.technoairlines.com/event/ilario-alicante-all-night-long-amnesia-milano-2026-12-25",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-apollo-club-mailand-2026-12-25",
+  "club": "apollo-club-mailand",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "Apollo Xmas Party W/ Ape & Sala Radio",
+  "djs": [
+   "BOPINTROUBLE",
+   "Sanz7",
+   "Soundre"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608364",
+  "url": "https://www.technoairlines.com/event/apollo-xmas-party-w-ape-sala-radio-apollo-club-2026-12-25",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-arca-mailand-2026-12-25",
+  "club": "arca-mailand",
+  "date": "2026-12-25",
+  "time": "ab 18:00",
+  "title": "Take It Easy Xmas Party",
+  "djs": [
+   "Eternal Love",
+   "Tayga"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608417",
+  "url": "https://www.technoairlines.com/event/take-it-easy-xmas-party-arca-2026-12-25",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-berghain-berlin-2026-12-25",
   "club": "berghain-berlin",
   "date": "2026-12-25",
@@ -3303,6 +3697,20 @@
   "url": "https://www.technoairlines.com/event/yalda-with-jooon-garage-noord-2026-12-25",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-gate-milano-mailand-2026-12-25",
+  "club": "gate-milano-mailand",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "Afro Rave",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606225",
+  "url": "https://www.technoairlines.com/event/afro-rave-gate-milano-2026-12-25",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-humboldthain-club-berlin-2026-12-25",
@@ -3424,6 +3832,24 @@
   "url": "https://www.technoairlines.com/event/kyra-khaldi-sam-girling-b2b-julian-anthony-shelter-2026-12-25",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2026-12-25",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "Oriental Techno Club - 東極玄音寺: An Chen, Morva, Shū",
+  "djs": [
+   "An Chen",
+   "Morva",
+   "SHŪ (1)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590978",
+  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-an-chen-morva-shu-tempio-del-futuro-perduto-2026-12-25",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-void-club-hall-berlin-2026-12-25",
@@ -3667,6 +4093,23 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-gate-milano-mailand-2026-12-26",
+  "club": "gate-milano-mailand",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Angerfist",
+  "djs": [
+   "Angerfist",
+   "Gianni Di Bernardo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.awin1.com/cread.php?awinmid=9567&awinaffid=3139666&ued=https%3A%2F%2Fwww.ticketone.it%2Ftickets.html%3Faffiliate%3DIZX%26fun%3Devdetail%26doc%3Devdetailb%26key%3D4271068%2422324532%26utm_source%3DIZX%26utm_medium%3Ddp%26utm_campaign%3Dawin",
+  "url": "https://www.technoairlines.com/event/angerfist-gate-milano-2026-12-26",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-humboldthain-club-berlin-2026-12-26",
   "club": "humboldthain-club-berlin",
   "date": "2026-12-26",
@@ -3783,6 +4226,25 @@
   "url": "https://www.technoairlines.com/event/nebula-x-inception-x-mas-special-m-bia-2026-12-26",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-masada-mailand-2026-12-26",
+  "club": "masada-mailand",
+  "date": "2026-12-26",
+  "time": "ab 13:00",
+  "title": "PENNYROYAL > Masada > Oriana + Enrica Falqui",
+  "djs": [
+   "Simone Adinolfi",
+   "Ricky Leo",
+   "Enrica Falqui",
+   "Oriana"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600503",
+  "url": "https://www.technoairlines.com/event/pennyroyal-masada-oriana-enrica-falqui-masada-2026-12-26",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-ministry-of-sound-london-2026-12-26",
@@ -3950,6 +4412,24 @@
   "url": "https://www.technoairlines.com/event/passion-deez-friends-cinnaman-rachel-green-dengdeng-sissis-amsterdam-2026-12-26",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2026-12-26",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "DISCO FELINA NATALIZIA",
+  "djs": [
+   "Futuro Tropicale",
+   "Naydiaa",
+   "Iacopo Carli"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590992",
+  "url": "https://www.technoairlines.com/event/disco-felina-natalizia-tempio-del-futuro-perduto-2026-12-26",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-the-other-side-amsterdam-2026-12-26",
@@ -4856,6 +5336,27 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-circolo-amelia-mailand-2026-12-31",
+  "club": "circolo-amelia-mailand",
+  "date": "2026-12-31",
+  "time": "ab 23:30",
+  "title": "Closer New Year",
+  "djs": [
+   "Connor Wall",
+   "Kameliia",
+   "Olivia Mendez",
+   "Spad",
+   "Inner Lakes",
+   "San Pedro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601029",
+  "url": "https://www.technoairlines.com/event/closer-new-year-circolo-amelia-2026-12-31",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-club-john-doe-amsterdam-2026-12-31",
   "club": "club-john-doe-amsterdam",
   "date": "2026-12-31",
@@ -5260,6 +5761,33 @@
   "url": "https://www.technoairlines.com/event/shelter-new-years-eve-shelter-2026-12-31",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2026-12-31",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Capodanno - Nye - 元旦)",
+  "djs": [
+   "Shaleen",
+   "Nadia Struiwigh",
+   "Elisa Bee",
+   "Berlin Bunny",
+   "Eyesdice",
+   "Younger Than Me",
+   "Tania Kim",
+   "PSYKEDELIA",
+   "Industrial Romantico",
+   "Marthial",
+   "Acidalia",
+   "Alimac"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2530363",
+  "url": "https://www.technoairlines.com/event/9-anni-tempio-9-years-tempio-tempio%e4%b9%9d%e5%91%a8%e5%b9%b4-capodanno-nye-%e5%85%83%e6%97%a6-tempio-del-futuro-perduto-2026-12-31",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-the-other-side-amsterdam-2026-12-31",
@@ -5729,6 +6257,28 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-masada-mailand-2027-01-01",
+  "club": "masada-mailand",
+  "date": "2027-01-01",
+  "time": "ab 08:00",
+  "title": "Closer New Year's Day",
+  "djs": [
+   "akin.souls",
+   "Functional Disorder",
+   "Gianmarco Gazzillo",
+   "Ikaar",
+   "Nastia Reigel",
+   "Rorschack",
+   "Yamila"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601033",
+  "url": "https://www.technoairlines.com/event/closer-new-years-day-masada-2027-01-01",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-ministry-of-sound-london-2027-01-01",
   "club": "ministry-of-sound-london",
   "date": "2027-01-01",
@@ -5859,6 +6409,51 @@
   "url": "https://www.technoairlines.com/event/sissis-nye-sissis-amsterdam-2027-01-01",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-01",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-01",
+  "time": "ab 04:00",
+  "title": "Capodanno - Nye - 元旦: Ticket Mattina - Morning Ticket - 早场票",
+  "djs": [
+   "Shaleen",
+   "Nadia Struiwigh",
+   "Elisa Bee",
+   "Berlin Bunny",
+   "Eyesdice",
+   "Younger Than Me",
+   "Tania Kim",
+   "PSYKEDELIA",
+   "Industrial Romantico",
+   "Marthial",
+   "Acidalia",
+   "Alimac"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2530367",
+  "url": "https://www.technoairlines.com/event/capodanno-nye-%e5%85%83%e6%97%a6-ticket-mattina-morning-ticket-%e6%97%a9%e5%9c%ba%e7%a5%a8-tempio-del-futuro-perduto-2027-01-01",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-01-2",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-01",
+  "time": "ab 23:00",
+  "title": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Giorno 2 - Day 2 - 第2天)",
+  "djs": [
+   "DRUM THE SYSTEM live",
+   "MTMA (2)",
+   "Antikorpo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2530368",
+  "url": "https://www.technoairlines.com/event/9-anni-tempio-9-years-tempio-tempio%e4%b9%9d%e5%91%a8%e5%b9%b4-giorno-2-day-2-%e7%ac%ac2%e5%a4%a9-tempio-del-futuro-perduto-2027-01-01",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-the-steel-yard-london-2027-01-01",
@@ -6314,6 +6909,24 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-02",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Giorno 3 - Day 3 - 第3天)",
+  "djs": [
+   "DJ Ralf",
+   "Futuro Tropicale",
+   "Naydiaa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2530369",
+  "url": "https://www.technoairlines.com/event/9-anni-tempio-9-years-tempio-tempio%e4%b9%9d%e5%91%a8%e5%b9%b4-giorno-3-day-3-%e7%ac%ac3%e5%a4%a9-tempio-del-futuro-perduto-2027-01-02",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-tresor-berlin-2027-01-02",
   "club": "tresor-berlin",
   "date": "2027-01-02",
@@ -6382,6 +6995,23 @@
   "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-free-entry-until-midnight-der-weise-hase-2027-01-05",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-01-05",
+  "club": "gate-milano-mailand",
+  "date": "2027-01-05",
+  "time": "ab 23:00",
+  "title": "Nicole Moudaber & Anna Tur",
+  "djs": [
+   "Nicole Moudaber",
+   "Anna Tur"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.awin1.com/cread.php?awinmid=9567&awinaffid=3139666&ued=https%3A%2F%2Fwww.ticketone.it%2Ftickets.html%3Faffiliate%3DIZX%26fun%3Devdetail%26doc%3Devdetailb%26key%3D4290282%2422410958%26utm_source%3DIZX%26utm_medium%3Ddp%26utm_campaign%3Dawin",
+  "url": "https://www.technoairlines.com/event/nicole-moudaber-anna-tur-gate-milano-2027-01-05",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-melkweg-amsterdam-2027-01-05",
@@ -6907,6 +7537,24 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-circolo-amelia-mailand-2027-01-09",
+  "club": "circolo-amelia-mailand",
+  "date": "2027-01-09",
+  "time": "ab 23:30",
+  "title": "Yogg, A. Brehme // Acquario (Amelia saletta)",
+  "djs": [
+   "Yogg",
+   "A. Brehme",
+   "Mattia Dambrosio"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590112",
+  "url": "https://www.technoairlines.com/event/yogg-a-brehme-acquario-amelia-saletta-circolo-amelia-2027-01-09",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-club-john-doe-amsterdam-2027-01-09",
   "club": "club-john-doe-amsterdam",
   "date": "2027-01-09",
@@ -7083,6 +7731,25 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-masada-mailand-2027-01-09",
+  "club": "masada-mailand",
+  "date": "2027-01-09",
+  "time": "ab 15:00",
+  "title": "Sonhan, Souleiman // Acquario x Metropolis (Masada)",
+  "djs": [
+   "Sonhan",
+   "Souleiman",
+   "Costanza",
+   "Münch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590081",
+  "url": "https://www.technoairlines.com/event/sonhan-souleiman-acquario-x-metropolis-masada-masada-2027-01-09",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-ministry-of-sound-london-2027-01-09",
   "club": "ministry-of-sound-london",
   "date": "2027-01-09",
@@ -7221,6 +7888,38 @@
   "url": "https://www.technoairlines.com/event/bella-danielle-sophie-mcallister-shelter-2027-01-09",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-studionotte-mailand-2027-01-09",
+  "club": "studionotte-mailand",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "CHAPTER #3 - RAUS - TBA",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599344",
+  "url": "https://www.technoairlines.com/event/chapter-3-raus-tba-studionotte-2027-01-09",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-09",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "NOTTE SCHRANZ: Pet Duo, PSYKEDELIA, Industrial Romantico",
+  "djs": [
+   "PETDuo",
+   "PSYKEDELIA",
+   "Industrial Romantico"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591003",
+  "url": "https://www.technoairlines.com/event/notte-schranz-pet-duo-psykedelia-industrial-romantico-tempio-del-futuro-perduto-2027-01-09",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-tresor-berlin-2027-01-09",
@@ -7615,6 +8314,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-fabrique-mailand-2027-01-15",
+  "club": "fabrique-mailand",
+  "date": "2027-01-15",
+  "time": "ab 23:30",
+  "title": "VISION with Fantasm, Richey V",
+  "djs": [
+   "Fantasm",
+   "Richey V"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601507",
+  "url": "https://www.technoairlines.com/event/vision-with-fantasm-richey-v-fabrique-2027-01-15",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-fire-lightbox-london-2027-01-15",
   "club": "fire-lightbox-london",
   "date": "2027-01-15",
@@ -7640,6 +8356,24 @@
   "url": "https://www.technoairlines.com/event/back-to-2012-fire-lightbox-reunion-fire-lightbox-2027-01-15",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-01-15",
+  "club": "gate-milano-mailand",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "VERBIND: FJAAK",
+  "djs": [
+   "FJAAK",
+   "Judy (ES)",
+   "Exergic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.awin1.com/cread.php?awinmid=9567&awinaffid=3139666&ued=https%3A%2F%2Fwww.ticketone.it%2Ftickets.html%3Faffiliate%3DIZX%26fun%3Devdetail%26doc%3Devdetailb%26key%3D4292602%2422425976%26utm_source%3DIZX%26utm_medium%3Ddp%26utm_campaign%3Dawin",
+  "url": "https://www.technoairlines.com/event/verbind-fjaak-gate-milano-2027-01-15",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-hoppetosse-berlin-2027-01-15",
@@ -7904,6 +8638,20 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-studionotte-mailand-2027-01-15",
+  "club": "studionotte-mailand",
+  "date": "2027-01-15",
+  "time": "ab 22:30",
+  "title": "MOAB at Studionotte - 2 Rooms",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609842",
+  "url": "https://www.technoairlines.com/event/moab-at-studionotte-2-rooms-studio-notte-2027-01-15",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-the-glove-that-fits-london-2027-01-15",
   "club": "the-glove-that-fits-london",
   "date": "2027-01-15",
@@ -8135,6 +8883,25 @@
   "url": "https://www.technoairlines.com/event/fabric-craig-richards-all-night-long-fabric-2027-01-16",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-01-16",
+  "club": "gate-milano-mailand",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "NOVOCAINE+: LOBSTER",
+  "djs": [
+   "Lobster (NL)",
+   "Dit Zy",
+   "KLËRR",
+   "MISERIA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588374",
+  "url": "https://www.technoairlines.com/event/novocaine-lobster-gate-milano-2027-01-16",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-kater-blau-berlin-2027-01-16",
@@ -8370,6 +9137,26 @@
   "url": "https://www.technoairlines.com/event/emma-2000-jesse-maas-george-smeddles-shelter-2027-01-16",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-16",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "RESISTANCE: Scheibenwischer, Alfa Cornae, Elisa Bee, Marthial, cccre",
+  "djs": [
+   "Scheibenwischer",
+   "Alfa Cornae",
+   "Elisa Bee",
+   "Marthial",
+   "cccre"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591012",
+  "url": "https://www.technoairlines.com/event/resistance-elisa-bee-marthial-kora-lyssa-cccre-tempio-del-futuro-perduto-2027-01-16",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-the-glove-that-fits-london-2027-01-16",
@@ -8876,6 +9663,23 @@
   "url": "https://www.technoairlines.com/event/dj-bone-juliana-huxtable-fold-2027-01-22",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-01-22",
+  "club": "gate-milano-mailand",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "PLASMA: BLK.⁠",
+  "djs": [
+   "blk.",
+   "ANKKH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589135",
+  "url": "https://www.technoairlines.com/event/plasma-blk-%e2%81%a0-gate-milano-2027-01-22",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-humboldthain-club-berlin-2027-01-22",
@@ -10054,6 +10858,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-apollo-club-mailand-2027-01-29",
+  "club": "apollo-club-mailand",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "VISIONARI · Balearic Dreams",
+  "djs": [
+   "Leo Mas",
+   "Lele Sacchi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607873",
+  "url": "https://www.technoairlines.com/event/visionari-%c2%b7-balearic-dreams-apollo-club-2027-01-29",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-berghain-berlin-2027-01-29",
   "club": "berghain-berlin",
   "date": "2027-01-29",
@@ -10143,6 +10964,23 @@
   "url": "https://www.technoairlines.com/event/rave-culture-is-folk-culture-%e2%9d%8a-matthew-herbert-k-lone-donna-leake-l-colour-factory-2027-01-29",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-duro-mailand-2027-01-29",
+  "club": "duro-mailand",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "SOTTOSUONO x DURO: Call Super",
+  "djs": [
+   "Call Super",
+   "Ti Es"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608361",
+  "url": "https://www.technoairlines.com/event/sottosuono-x-duro-call-super-duro-2027-01-29",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-e1-london-2027-01-29",
@@ -10285,6 +11123,23 @@
   "url": "https://www.technoairlines.com/event/piepshow-januarypiep-kitkatclub-2027-01-29",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-magazzini-generali-mailand-2027-01-29",
+  "club": "magazzini-generali-mailand",
+  "date": "2027-01-29",
+  "time": "ab 23:30",
+  "title": "Kerri Chandler (4h Extended DJ Set)",
+  "djs": [
+   "Kerri Chandler",
+   "Naydiaa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.awin1.com/cread.php?awinmid=9567&awinaffid=3139666&ued=https%3A%2F%2Fwww.ticketone.it%2Ftickets.html%3Faffiliate%3DIZX%26fun%3Devdetail%26doc%3Devdetailb%26key%3D4299992%2422469448%26utm_source%3DIZX%26utm_medium%3Ddp%26utm_campaign%3Dawin",
+  "url": "https://www.technoairlines.com/event/kerri-chandler-4h-extended-dj-set-magazzini-generali-2027-01-29",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-ministry-of-sound-london-2027-01-29",
@@ -10575,6 +11430,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-volt-mailand-2027-01-29",
+  "club": "volt-mailand",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "RAFAEL + La Hara",
+  "djs": [
+   "La Hara"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581786",
+  "url": "https://www.technoairlines.com/event/rafael-la-hara-volt-2027-01-29",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-weekend-club-berlin-2027-01-29",
   "club": "weekend-club-berlin",
   "date": "2027-01-29",
@@ -10850,6 +11721,23 @@
   "url": "https://www.technoairlines.com/event/cartulis-new-era-fold-2027-01-30",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-01-30",
+  "club": "gate-milano-mailand",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "SCHRANZ MOVEMENT: Ornella",
+  "djs": [
+   "Ornella",
+   "Dstm"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580581",
+  "url": "https://www.technoairlines.com/event/schranz-movement-ornella-gate-milano-2027-01-30",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-het-sieraad-amsterdam-2027-01-30",
@@ -11250,6 +12138,23 @@
   "updatedAt": 1797424976674
  },
  {
+  "id": "p-tunnel-mailand-2027-01-30",
+  "club": "tunnel-mailand",
+  "date": "2027-01-30",
+  "time": "ab 23:30",
+  "title": "Love Generation with Dr. Motte - Father of Love Parade, Rave The Planet",
+  "djs": [
+   "Dr. Motte",
+   "Y-DAPT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586118",
+  "url": "https://www.technoairlines.com/event/love-generation-with-dr-motte-father-of-the-love-parade-rave-the-p-tunnel-2027-01-30",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
   "id": "p-vespers-club-london-2027-01-30",
   "club": "vespers-club-london",
   "date": "2027-01-30",
@@ -11608,6 +12513,24 @@
   "url": "https://www.technoairlines.com/event/klub-verboten-x-fold-x-london-fold-2027-02-05",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-02-05",
+  "club": "gate-milano-mailand",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "AEREA",
+  "djs": [
+   "AEREA",
+   "GLADJEE",
+   "Pura Solenne"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.awin1.com/cread.php?awinmid=9567&awinaffid=3139666&ued=https%3A%2F%2Fwww.ticketone.it%2Ftickets.html%3Faffiliate%3DIZX%26fun%3Devdetail%26doc%3Devdetailb%26key%3D4300041%2422469656%26utm_source%3DIZX%26utm_medium%3Ddp%26utm_campaign%3Dawin",
+  "url": "https://www.technoairlines.com/event/aerea-gate-milano-2027-02-05",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
  },
  {
   "id": "p-kitkatclub-berlin-2027-02-05",
