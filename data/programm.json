@@ -8191,6 +8191,26 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-cocorico-riccione-2026-12-26",
+  "club": "cocorico-riccione",
+  "date": "2026-12-26",
+  "time": "ab 23:59",
+  "title": "GALACTICA NYE DAY 1 with Adiel b2b Quest, Francesco Del Garda b2b Jane Fitz",
+  "djs": [
+   "Adiel",
+   "Quest",
+   "ANDREA SALVAGGIO",
+   "Francesco Del Garda",
+   "Jane Fitz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583928",
+  "url": "https://www.technoairlines.com/event/galactica-nye-day-1-with-adiel-b2b-quest-francesco-del-garda-b2b-jane-cocorico-2026-12-26",
+  "addedAt": 1797505073621,
+  "updatedAt": 1797505073621
+ },
+ {
   "id": "p-colour-factory-london-2026-12-26",
   "club": "colour-factory-london",
   "date": "2026-12-26",
@@ -11110,6 +11130,33 @@
   "updatedAt": 1797504894354
  },
  {
+  "id": "p-cocorico-riccione-2026-12-31",
+  "club": "cocorico-riccione",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "GALACTICA NYE DAY 2 with 999999999, Fatima Hajji, Onlynumbers, Vieze Asbak b2b Natte Visstick",
+  "djs": [
+   "999999999",
+   "Alignment",
+   "Andres Campo",
+   "Fatima Hajji",
+   "Mattia Trani",
+   "SANEM",
+   "Onlynumbers",
+   "Vieze Asbak",
+   "Natte Visstick",
+   "Luca Eck",
+   "Alarico",
+   "Luciano Esse"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583932",
+  "url": "https://www.technoairlines.com/event/galactica-nye-day-2-with-999999999-fatima-hajji-onlynumbers-vieze-a-cocorico-2026-12-31",
+  "addedAt": 1797505073621,
+  "updatedAt": 1797505073621
+ },
+ {
   "id": "p-concorde-2-brighton-2026-12-31",
   "club": "concorde-2-brighton",
   "date": "2026-12-31",
@@ -12797,6 +12844,45 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-cocorico-riccione-2027-01-01",
+  "club": "cocorico-riccione",
+  "date": "2027-01-01",
+  "time": "ab 22:00",
+  "title": "SLACKER Cocorico' with Seth Troxler, Marcel Dettmann, Gaiser (live) & More",
+  "djs": [
+   "Seth Troxler",
+   "Marcel Dettmann",
+   "Gaiser",
+   "Marc Houle",
+   "Sindicato Del Baile",
+   "Olive F"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583954",
+  "url": "https://www.technoairlines.com/event/slacker-cocorico-with-seth-troxler-marcel-dettmann-gaiser-live-cocorico-2027-01-01",
+  "addedAt": 1797505073621,
+  "updatedAt": 1797505073621
+ },
+ {
+  "id": "p-cocorico-riccione-2027-01-01-2",
+  "club": "cocorico-riccione",
+  "date": "2027-01-01",
+  "time": "ab 22:00",
+  "title": "GALACTICA NYE DAY 3 with ZAPRAVKA, Gianni Di Bernardo, PISAPIA, ANKKH",
+  "djs": [
+   "Gianni Di Bernardo",
+   "PISAPIA (IT)",
+   "ANKKH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583938",
+  "url": "https://www.technoairlines.com/event/galactica-nye-day-3-with-zapravka-gianni-di-bernardo-pisapia-ankkh-cocorico-2027-01-01",
+  "addedAt": 1797505073621,
+  "updatedAt": 1797505073621
+ },
+ {
   "id": "p-colour-factory-london-2027-01-01",
   "club": "colour-factory-london",
   "date": "2027-01-01",
@@ -13894,6 +13980,24 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-cocorico-riccione-2027-01-02",
+  "club": "cocorico-riccione",
+  "date": "2027-01-02",
+  "time": "ab 23:59",
+  "title": "GALACTICA NYE DAY 4 with ADRIAN MILLS, AEREA (live), Vagabund",
+  "djs": [
+   "Adrian Mills",
+   "AEREA",
+   "Vagabund"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583943",
+  "url": "https://www.technoairlines.com/event/galactica-nye-day-4-with-adrian-mills-aerea-live-vagabund-cocorico-2027-01-02",
+  "addedAt": 1797505073621,
+  "updatedAt": 1797505073621
+ },
+ {
   "id": "p-crack-bellmer-berlin-2027-01-02",
   "club": "crack-bellmer-berlin",
   "date": "2027-01-02",
@@ -14356,6 +14460,24 @@
   "url": "https://www.technoairlines.com/event/faccio-club-sohrab-aton-b2b-luc-basic-club-2027-01-05",
   "addedAt": 1797504835547,
   "updatedAt": 1797504835547
+ },
+ {
+  "id": "p-cocorico-riccione-2027-01-05",
+  "club": "cocorico-riccione",
+  "date": "2027-01-05",
+  "time": "ab 23:59",
+  "title": "Memorabilia with Westabam, Cirillo, Saccoman, Ricky Montanari, Claudio Di Rocco",
+  "djs": [
+   "Westbam",
+   "Cirillo",
+   "Ricky Montanari"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586310",
+  "url": "https://www.technoairlines.com/event/memorabilia-with-westabam-cirillo-saccoman-ricky-montanari-claudio-cocorico-2027-01-05",
+  "addedAt": 1797505073621,
+  "updatedAt": 1797505073621
  },
  {
   "id": "p-der-weisse-hase-berlin-2027-01-05",
