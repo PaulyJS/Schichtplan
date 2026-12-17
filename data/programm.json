@@ -24008,6 +24008,33 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-paradigm-groningen-2027-01-30",
+  "club": "paradigm-groningen",
+  "date": "2027-01-30",
+  "time": "ab 15:00",
+  "title": "ANALOG",
+  "djs": [
+   "Dasha Rush",
+   "Felix Kröcher",
+   "Mary Lake",
+   "Miss Djax",
+   "ORBE",
+   "Psyk",
+   "Persona Non Grata",
+   "PETDuo",
+   "Rebekah",
+   "Selene",
+   "Speedy J",
+   "ViperXXL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580452",
+  "url": "https://www.technoairlines.com/event/analog-paradigm-2027-01-30",
+  "addedAt": 1797505293427,
+  "updatedAt": 1797505293427
+ },
+ {
   "id": "p-patterns-brighton-2027-01-30",
   "club": "patterns-brighton",
   "date": "2027-01-30",
