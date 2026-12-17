@@ -937,6 +937,22 @@
   "updatedAt": 1797504873288
  },
  {
+  "id": "p-club-69-paisley-2026-12-18",
+  "club": "club-69-paisley",
+  "date": "2026-12-18",
+  "time": "ab 22:30",
+  "title": "Club 69 presents Argy",
+  "djs": [
+   "Argy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599765",
+  "url": "https://www.technoairlines.com/event/club-69-presents-argy-club-69-2026-12-18",
+  "addedAt": 1797505326336,
+  "updatedAt": 1797505326336
+ },
+ {
   "id": "p-club-cheek-london-2026-12-18",
   "club": "club-cheek-london",
   "date": "2026-12-18",
@@ -9983,6 +9999,22 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-club-69-paisley-2026-12-27",
+  "club": "club-69-paisley",
+  "date": "2026-12-27",
+  "time": "ab 22:30",
+  "title": "RVRZ presents Schak",
+  "djs": [
+   "Schak"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597105",
+  "url": "https://www.technoairlines.com/event/rvrz-presents-schak-club-69-2026-12-27",
+  "addedAt": 1797505326336,
+  "updatedAt": 1797505326336
+ },
+ {
   "id": "p-club-john-doe-amsterdam-2026-12-27",
   "club": "club-john-doe-amsterdam",
   "date": "2026-12-27",
@@ -11667,6 +11699,22 @@
   "url": "https://www.technoairlines.com/event/welcome-2027-climax-institutes-2026-12-31",
   "addedAt": 1797504873288,
   "updatedAt": 1797504873288
+ },
+ {
+  "id": "p-club-69-paisley-2026-12-31",
+  "club": "club-69-paisley",
+  "date": "2026-12-31",
+  "time": "ab 22:30",
+  "title": "Club 69 PRESENTS NYE 2026",
+  "djs": [
+   "Joe Deacon"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606183",
+  "url": "https://www.technoairlines.com/event/club-69-presents-nye-2026-club-69-2026-12-31",
+  "addedAt": 1797505326336,
+  "updatedAt": 1797505326336
  },
  {
   "id": "p-club-john-doe-amsterdam-2026-12-31",
@@ -14737,6 +14785,22 @@
   "url": "https://www.technoairlines.com/event/sub-zero-project-open-to-close-bootshaus-2027-01-02",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-club-69-paisley-2027-01-02",
+  "club": "club-69-paisley",
+  "date": "2027-01-02",
+  "time": "ab 22:30",
+  "title": "TRAGIK PRESENTS: DE-CON, SWANNY, JST PLUS SUPPORT",
+  "djs": [
+   "DE-CON"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Paisley/Club-69/TRAGIKraves-presents--DE-CON--SWANNY--JST-PLUS-SUPPORT/43184371/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/tragik-presents-de-con-swanny-jst-plus-support-club-69-2027-01-02",
+  "addedAt": 1797505326336,
+  "updatedAt": 1797505326336
  },
  {
   "id": "p-cocorico-riccione-2027-01-02",
@@ -22243,6 +22307,27 @@
   "url": "https://www.technoairlines.com/event/2901-rebel-rebel-pres-aerea-live-cieloterra-2027-01-29",
   "addedAt": 1797504748699,
   "updatedAt": 1797504748699
+ },
+ {
+  "id": "p-club-69-paisley-2027-01-29",
+  "club": "club-69-paisley",
+  "date": "2027-01-29",
+  "time": "ab 22:30",
+  "title": "RAVAGE presents FENIM0RE",
+  "djs": [
+   "FENIM0RE",
+   "ALiE (3)",
+   "A-TØN",
+   "Chris Kerr",
+   "SLX (1)",
+   "Nexus."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Paisley/Club-69/Ravage-presents-Fenimore/43230783/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/ravage-presents-club-69-2027-01-29",
+  "addedAt": 1797505326336,
+  "updatedAt": 1797505326336
  },
  {
   "id": "p-club-cheek-london-2027-01-29",
