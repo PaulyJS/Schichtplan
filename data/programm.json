@@ -370,6 +370,28 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-artheater-koln-2026-12-18",
+  "club": "artheater-koln",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Kluengel Klubnacht with Obscure Shape, Tore, Schana & many more",
+  "djs": [
+   "Obscure Shape",
+   "Seraphine",
+   "NANA (3)",
+   "bauhof",
+   "DAVIDE (2)",
+   "SERA (2)",
+   "Luca Hemmers"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605946",
+  "url": "https://www.technoairlines.com/event/kluengel-klubnacht-with-obscure-shape-tore-schana-many-more-artheater-2026-12-18",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-basing-house-london-2026-12-18",
   "club": "basing-house-london",
   "date": "2026-12-18",
@@ -390,6 +412,20 @@
   "url": "https://www.technoairlines.com/event/rise-christmas-special-basing-house-2026-12-18",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-bootshaus-koln-2026-12-18",
+  "club": "bootshaus-koln",
+  "date": "2026-12-18",
+  "time": "ab 22:30",
+  "title": "INURFASE MASSIVE: THROUGH THE LOOKING GLASS",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2537439",
+  "url": "https://www.technoairlines.com/event/inurfase-massive-through-the-looking-glass-bootshaus-2026-12-18",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-bret-amsterdam-2026-12-18",
@@ -649,6 +685,26 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-fi-koln-2026-12-18",
+  "club": "fi-koln",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "fi x DAX J & Hoove",
+  "djs": [
+   "DAX J",
+   "Krackk",
+   "Robin Tasi",
+   "Thalo Santana",
+   "Dax J"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2562704",
+  "url": "https://www.technoairlines.com/event/fi-x-dax-j-hoove-fi-2026-12-18",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-fold-london-2026-12-18",
   "club": "fold-london",
   "date": "2026-12-18",
@@ -720,6 +776,24 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-gewolbe-koln-2026-12-18",
+  "club": "gewolbe-koln",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "House of Rekids with Mathias Kaden, Radio Slave, Sandilé",
+  "djs": [
+   "Mathias Kaden",
+   "Radio Slave",
+   "Sandilé"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2570771",
+  "url": "https://www.technoairlines.com/event/house-of-rekids-with-mathias-kaden-radio-slave-sandile-gewolbe-2026-12-18",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-golden-gate-berlin-2026-12-18",
   "club": "golden-gate-berlin",
   "date": "2026-12-18",
@@ -742,6 +816,24 @@
   "url": "https://goldengate-berlin.de/",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-helios37-koln-2026-12-18",
+  "club": "helios37-koln",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "X-MAS KRAWALL DAY 1 W/ two girls one mom",
+  "djs": [
+   "two girls one mom",
+   "Rosilicious",
+   "Elyante"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571753",
+  "url": "https://www.technoairlines.com/event/xmas-krawall-all-weekend-long-helios37-2026-12-18",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-het-sieraad-amsterdam-2026-12-18",
@@ -799,6 +891,26 @@
   "url": "https://www.technoairlines.com/event/dejawie-prasentiert-ein-kippenspiel-humboldthain-club-2026-12-18",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-jaki-koln-2026-12-18",
+  "club": "jaki-koln",
+  "date": "2026-12-18",
+  "time": "ab 23:30",
+  "title": "JAKI presents: Public Amusement",
+  "djs": [
+   "Sedaction",
+   "Separat",
+   "Ada Luvv",
+   "11:68PM",
+   "Candy Jones"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594630",
+  "url": "https://www.technoairlines.com/event/jaki-presents-public-amusement-jaki-2026-12-18",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-kater-blau-berlin-2026-12-18",
@@ -1538,6 +1650,26 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-artheater-koln-2026-12-19",
+  "club": "artheater-koln",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "QUEEER INC X BOUDICA",
+  "djs": [
+   "nutenrieth",
+   "Samantha Togni",
+   "Boris",
+   "Juan Del Chambo",
+   "Chris Bekker"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587696",
+  "url": "https://www.technoairlines.com/event/queeer-inc-x-boudica-artheater-2026-12-19",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-basing-house-london-2026-12-19",
   "club": "basing-house-london",
   "date": "2026-12-19",
@@ -1893,6 +2025,25 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-fi-koln-2026-12-19",
+  "club": "fi-koln",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "fi x Acid Pauli & Jonathan Kaspar & Plasma",
+  "djs": [
+   "Acid Pauli",
+   "Jonathan Kaspar",
+   "Egna",
+   "Elisen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2558521",
+  "url": "https://www.technoairlines.com/event/fi-x-acid-pauli-jonathan-kaspar-plasma-fi-2026-12-19",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-fitzroy-berlin-2026-12-19",
   "club": "fitzroy-berlin",
   "date": "2026-12-19",
@@ -1973,6 +2124,23 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-gewolbe-koln-2026-12-19",
+  "club": "gewolbe-koln",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Phantasy Dance with dj sweet6teen, Ivan Smagghe",
+  "djs": [
+   "dj sweet6teen",
+   "Ivan Smagghe"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571687",
+  "url": "https://www.technoairlines.com/event/phantasy-dance-with-dj-sweet6teen-ivan-smagghe-gewolbe-2026-12-19",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-golden-gate-berlin-2026-12-19",
   "club": "golden-gate-berlin",
   "date": "2026-12-19",
@@ -1991,6 +2159,23 @@
   "url": "https://goldengate-berlin.de/",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-helios37-koln-2026-12-19",
+  "club": "helios37-koln",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "X-MAS KRAWALL DAY 2 W/ DENNIS DIES DAS",
+  "djs": [
+   "ZAHNATZIN",
+   "DJ Discostoff"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584765",
+  "url": "https://www.technoairlines.com/event/x-mas-krawall-all-weekend-long-helios37-2026-12-19",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-het-sieraad-amsterdam-2026-12-19",
@@ -2047,6 +2232,20 @@
   "url": "https://www.technoairlines.com/event/die-grose-humbi-weihnachtsshow-humboldthain-club-2026-12-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-jaki-koln-2026-12-19",
+  "club": "jaki-koln",
+  "date": "2026-12-19",
+  "time": "ab 23:30",
+  "title": "korsi feiert YALDA (Wintersonnenwende)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597083",
+  "url": "https://www.technoairlines.com/event/korsi-feiert-yalda-wintersonnenwende-jaki-2026-12-19",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-kater-blau-berlin-2026-12-19",
@@ -2478,6 +2677,22 @@
   "url": "https://www.technoairlines.com/event/radion-invites-spandau20-radion-2026-12-19",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-schrotty-koln-2026-12-19",
+  "club": "schrotty-koln",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "ONE:Z with Somewhen",
+  "djs": [
+   "Somewhen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609067",
+  "url": "https://www.technoairlines.com/event/onez-with-somewhen-schrotty-2026-12-19",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-shelter-amsterdam-2026-12-19",
@@ -3096,6 +3311,25 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-gewolbe-koln-2026-12-20",
+  "club": "gewolbe-koln",
+  "date": "2026-12-20",
+  "time": "ab 14:00",
+  "title": "Research with c00lm8 & lyzanne, Måtyrer, sumi",
+  "djs": [
+   "c00lm8",
+   "lyzanne",
+   "Måtyrer",
+   "Sumi (3)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586343",
+  "url": "https://www.technoairlines.com/event/research-with-c00lm8-lyzanne-matyrer-sumi-gewolbe-2026-12-20",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-kitkatclub-berlin-2026-12-20",
   "club": "kitkatclub-berlin",
   "date": "2026-12-20",
@@ -3363,6 +3597,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-jaki-koln-2026-12-22",
+  "club": "jaki-koln",
+  "date": "2026-12-22",
+  "time": "ab 23:30",
+  "title": "JAKI presents: AARON GEHRIG & Hen Greca",
+  "djs": [
+   "AARON GEHRIG",
+   "Hen Greca"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610824",
+  "url": "https://www.technoairlines.com/event/jaki-presents-aaron-gehrig-hen-greca-jaki-2026-12-22",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-melkweg-amsterdam-2026-12-22",
   "club": "melkweg-amsterdam",
   "date": "2026-12-22",
@@ -3541,6 +3792,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-gewolbe-koln-2026-12-24",
+  "club": "gewolbe-koln",
+  "date": "2026-12-24",
+  "time": "ab 23:00",
+  "title": "Heiligabend with Shumi -all night long-",
+  "djs": [
+   "Shumi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2576039",
+  "url": "https://www.technoairlines.com/event/heiligabend-with-shumi-all-night-long-gewolbe-2026-12-24",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-hoppetosse-berlin-2026-12-24",
   "club": "hoppetosse-berlin",
   "date": "2026-12-24",
@@ -3644,6 +3911,24 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-bootshaus-koln-2026-12-25",
+  "club": "bootshaus-koln",
+  "date": "2026-12-25",
+  "time": "ab 20:00",
+  "title": "EARLY ACCESS pres. Beswerda - FREE ENTRY",
+  "djs": [
+   "Beswerda",
+   "AVANT",
+   "Solique"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586105",
+  "url": "https://www.technoairlines.com/event/early-access-pres-beswerda-bootshaus-2026-12-25",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-crack-bellmer-berlin-2026-12-25",
   "club": "crack-bellmer-berlin",
   "date": "2026-12-25",
@@ -3713,6 +3998,25 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-gewolbe-koln-2026-12-25",
+  "club": "gewolbe-koln",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "PhonoVision with Bergen & Various Identities, Carluschka & Mathilda, DJ Fucks Himself & HiHat",
+  "djs": [
+   "Carluschka",
+   "MATHILDA (2)",
+   "DJ Fucks Himself",
+   "HiHat"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591749",
+  "url": "https://www.technoairlines.com/event/phonovision-with-bergen-various-identities-carluschka-mathilda-d-gewolbe-2026-12-25",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-humboldthain-club-berlin-2026-12-25",
   "club": "humboldthain-club-berlin",
   "date": "2026-12-25",
@@ -3734,6 +4038,22 @@
   "url": "https://www.technoairlines.com/event/christmas-afterparty-delululand-x-chb-humboldthain-club-2026-12-25",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-jaki-koln-2026-12-25",
+  "club": "jaki-koln",
+  "date": "2026-12-25",
+  "time": "ab 22:00",
+  "title": "Christmas Groove by Cologne Sessions & Alaaf and Kickin'",
+  "djs": [
+   "Hugo Hoppmann"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594637",
+  "url": "https://www.technoairlines.com/event/christmas-groove-by-cologne-sessions-alaaf-and-kickin-jaki-2026-12-25",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-kitkatclub-berlin-2026-12-25",
@@ -3814,6 +4134,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-odonien-koln-2026-12-25",
+  "club": "odonien-koln",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "Odonien Winter Rave - 25.12. - 1. Weihnachtstag",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605416",
+  "url": "https://www.technoairlines.com/event/odonien-winter-rave-25-12-1-weihnachtstag-odonien-2026-12-25",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-shelter-amsterdam-2026-12-25",
   "club": "shelter-amsterdam",
   "date": "2026-12-25",
@@ -3884,6 +4218,23 @@
   "url": "https://www.technoairlines.com/event/faceless-trance-about-blank-2026-12-26",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-artheater-koln-2026-12-26",
+  "club": "artheater-koln",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "XMASS RAVE: HARD TECHNO & SCHRANZ",
+  "djs": [
+   "EDNA",
+   "Ropemaker"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595028",
+  "url": "https://www.technoairlines.com/event/xmass-rave-hard-techno-schranz-koln-artheater-2026-12-26",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-basing-house-london-2026-12-26",
@@ -4079,6 +4430,24 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-fi-koln-2026-12-26",
+  "club": "fi-koln",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "fi x Pan-Pot & Etage147",
+  "djs": [
+   "LALENA",
+   "Pan-Pot",
+   "Ada Luvv"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564000",
+  "url": "https://www.technoairlines.com/event/fi-x-pan-pot-etage147-fi-2026-12-25",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-garage-noord-amsterdam-2026-12-26",
   "club": "garage-noord-amsterdam",
   "date": "2026-12-26",
@@ -4108,6 +4477,50 @@
   "url": "https://www.technoairlines.com/event/angerfist-gate-milano-2026-12-26",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-gewolbe-koln-2026-12-26",
+  "club": "gewolbe-koln",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Klubnacht with DJ Brause & Summe Total, Greta Perola & Medea, Sedaction & Lemsn",
+  "djs": [
+   "Summe Total",
+   "Greta Perola",
+   "Medea",
+   "Sedaction",
+   "Lemsn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593939",
+  "url": "https://www.technoairlines.com/event/klubnacht-with-dj-brause-summe-total-greta-perola-medea-sedactio-gewolbe-2026-12-26",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-helios37-koln-2026-12-26",
+  "club": "helios37-koln",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "BZZBZZ TECHNO",
+  "djs": [
+   "SPEEDO (2)",
+   "DJ SODBRENNEN",
+   "NØCT",
+   "The Lerrys",
+   "HENNESY",
+   "Flex on Trax",
+   "LEO.PARDYY",
+   "MARRED",
+   "DJ Mat"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587798",
+  "url": "https://www.technoairlines.com/event/bzzbzz-techno-helios37-2026-12-26",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-humboldthain-club-berlin-2026-12-26",
@@ -4321,6 +4734,27 @@
   "url": "https://www.technoairlines.com/event/smoove-mak10-larizzle-wilfy-d-more-ministry-of-sound-2026-12-26",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-odonien-koln-2026-12-26",
+  "club": "odonien-koln",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "EhrenKlub X-MAS #32",
+  "djs": [
+   "BLNK",
+   "LIEKS",
+   "DETOXX",
+   "Flex on Trax",
+   "IOSIO",
+   "SITTENLOS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605485",
+  "url": "https://www.technoairlines.com/event/ehrenklub-x-mas-32-odonien-2026-12-26",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-panama-amsterdam-2026-12-26",
@@ -4559,6 +4993,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-bootshaus-koln-2026-12-27",
+  "club": "bootshaus-koln",
+  "date": "2026-12-27",
+  "time": "ab 21:00",
+  "title": "SO - 27.12.2026 | KitKatClub",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2558909",
+  "url": "https://www.technoairlines.com/event/kitkatclub-bootshaus-2026-12-27",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-bret-amsterdam-2026-12-27",
   "club": "bret-amsterdam",
   "date": "2026-12-27",
@@ -4665,6 +5113,24 @@
   "url": "https://www.technoairlines.com/event/art-of-dark-xmas-bank-holiday-sunday-raphael-carrau-karine-donal-fold-2026-12-27",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-gewolbe-koln-2026-12-27",
+  "club": "gewolbe-koln",
+  "date": "2026-12-27",
+  "time": "ab 15:00",
+  "title": "Marcel Janovsky & Friends with Black M1D1, Habben, Isabell, Marcel Janovsky",
+  "djs": [
+   "Sebastian Habben",
+   "ISABELL (1)",
+   "Marcel Janovsky"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587389",
+  "url": "https://www.technoairlines.com/event/marcel-janovsky-friends-with-black-m1d1-habben-isabell-marcel-jan-gewolbe-2026-12-27",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-humboldthain-club-berlin-2026-12-27",
@@ -5108,6 +5574,26 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-odonien-koln-2026-12-29",
+  "club": "odonien-koln",
+  "date": "2026-12-29",
+  "time": "ab 23:00",
+  "title": "The last rave of the year at Odonien /w Luigi Madonna",
+  "djs": [
+   "Luigi Madonna",
+   "A.D.H.S.",
+   "Kos:mo",
+   "Steven Shade",
+   "Tschatsching"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2522722",
+  "url": "https://www.technoairlines.com/event/the-last-rave-of-the-year-at-odonien-odonien-2026-12-29",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-oxi-berlin-2026-12-29",
   "club": "oxi-berlin",
   "date": "2026-12-29",
@@ -5316,6 +5802,26 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-bootshaus-koln-2026-12-31",
+  "club": "bootshaus-koln",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "Bootshaus & Loonyland pres. NYE",
+  "djs": [
+   "Danth",
+   "Borgore",
+   "MIXXR",
+   "timbo",
+   "Benster"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587227",
+  "url": "https://www.technoairlines.com/event/bootshaus-loonyland-pres-nye-bootshaus-2026-12-31",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-bulbul-berlin-berlin-2026-12-31",
   "club": "bulbul-berlin-berlin",
   "date": "2026-12-31",
@@ -5403,6 +5909,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-fi-koln-2026-12-31",
+  "club": "fi-koln",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "fi x NEU 2027",
+  "djs": [
+   "Julien Charles"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564958",
+  "url": "https://www.technoairlines.com/event/fi-x-neu-2027-fi-2026-12-31",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-gashouder-amsterdam-2026-12-31",
   "club": "gashouder-amsterdam",
   "date": "2026-12-31",
@@ -5422,6 +5944,44 @@
   "url": "https://www.technoairlines.com/event/gashouder-presents-new-year-gashouder-2026-12-31",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-gewolbe-koln-2026-12-31",
+  "club": "gewolbe-koln",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "One Last Night with AMSL & Anatoli, DCHM & Vlizz, Marcus Worgull & Ole B/P",
+  "djs": [
+   "AMSL",
+   "Anatoli [DE]",
+   "DCHM",
+   "Marcus Worgull"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580708",
+  "url": "https://www.technoairlines.com/event/one-last-night-with-amsl-anatoli-dchm-vlizz-marcus-worgull-ole-gewolbe-2026-12-31",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-helios37-koln-2026-12-31",
+  "club": "helios37-koln",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "CONNECTED NYE",
+  "djs": [
+   "DJ SODBRENNEN",
+   "Sasuma",
+   "MARRED",
+   "Pamela Rave"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598095",
+  "url": "https://www.technoairlines.com/event/connected-nye-helios37-2026-12-31",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-het-sieraad-amsterdam-2026-12-31",
@@ -5468,6 +6028,23 @@
   "url": "https://www.technoairlines.com/event/reinorgeln-mit-3001-lange-nacht-der-wissenschaft-pfandidos-humboldthain-club-2026-12-31",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-jaki-koln-2026-12-31",
+  "club": "jaki-koln",
+  "date": "2026-12-31",
+  "time": "ab 23:59",
+  "title": "New Year's Eve feat. Good Call & berg2berg",
+  "djs": [
+   "Bergen (DE)",
+   "Good Call"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594641",
+  "url": "https://www.technoairlines.com/event/new-years-eve-feat-good-call-berg2berg-jaki-2026-12-31",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-kater-blau-berlin-2026-12-31",
@@ -5742,6 +6319,24 @@
   "url": "https://www.renate.cc",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-schrotty-koln-2026-12-31",
+  "club": "schrotty-koln",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "NIBIRII NYE - BOVSKI, DJ Tallboy B2B DJ Discostoff & MORE",
+  "djs": [
+   "BOVSKI",
+   "DJ Tallboy",
+   "DJ Discostoff"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591228",
+  "url": "https://www.technoairlines.com/event/nibirii-nye-bovski-dj-tallboy-b2b-dj-discostoff-more-schrotty-2026-12-31",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-shelter-amsterdam-2026-12-31",
@@ -6099,6 +6694,25 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-fi-koln-2027-01-01",
+  "club": "fi-koln",
+  "date": "2027-01-01",
+  "time": "ab 21:00",
+  "title": "fi x Neues Frohes x Ketoga x 1Kollektiv",
+  "djs": [
+   "Ellen Trenn",
+   "Yonah",
+   "Urem",
+   "Tamer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604357",
+  "url": "https://www.technoairlines.com/event/fi-x-neues-frohes-x-ketoga-x-1kollektiv-fi-2027-01-01",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-fold-london-2027-01-01",
   "club": "fold-london",
   "date": "2027-01-01",
@@ -6111,6 +6725,26 @@
   "url": "https://www.technoairlines.com/event/unfold-nyd-xxl-fold-2027-01-01",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-gewolbe-koln-2027-01-01",
+  "club": "gewolbe-koln",
+  "date": "2027-01-01",
+  "time": "ab 15:00",
+  "title": "One New Day with Anna & Denis Stockhausen & Ramón, Josiane & Jørdy",
+  "djs": [
+   "Anna Konda",
+   "Ramón Zappa",
+   "Denis Stockhausen",
+   "Josiane",
+   "Jørdy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581811",
+  "url": "https://www.technoairlines.com/event/one-new-day-with-anna-denis-stockhausen-ramon-josiane-jordy-gewolbe-2027-01-01",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-hoppetosse-berlin-2027-01-01",
@@ -6378,6 +7012,22 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-schrotty-koln-2027-01-01",
+  "club": "schrotty-koln",
+  "date": "2027-01-01",
+  "time": "ab 07:30",
+  "title": "NIBIRII pres. OGUZ - SUNRISE SET",
+  "djs": [
+   "OGUZ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2559029",
+  "url": "https://www.technoairlines.com/event/nibirii-pres-oguz-sunrise-set-schrotty-2027-01-01",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-shelter-amsterdam-2027-01-01",
   "club": "shelter-amsterdam",
   "date": "2027-01-01",
@@ -6634,6 +7284,22 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-bootshaus-koln-2027-01-02",
+  "club": "bootshaus-koln",
+  "date": "2027-01-02",
+  "time": "ab 18:00",
+  "title": "Sub Zero Project - Open To Close",
+  "djs": [
+   "Sub Zero"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591636",
+  "url": "https://www.technoairlines.com/event/sub-zero-project-open-to-close-bootshaus-2027-01-02",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-colour-factory-london-2027-01-02",
   "club": "colour-factory-london",
   "date": "2027-01-02",
@@ -6725,6 +7391,22 @@
   "url": "https://www.technoairlines.com/event/fabric-alignment-anxhela-cltx-marieeea-fabric-2027-01-02",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-gewolbe-koln-2027-01-02",
+  "club": "gewolbe-koln",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Klubnacht with Jonathan Kaspar",
+  "djs": [
+   "Jonathan Kaspar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2566758",
+  "url": "https://www.technoairlines.com/event/klubnacht-with-jonathan-kaspar-gewolbe-2027-01-02",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-koko-london-2027-01-02",
@@ -7152,6 +7834,38 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-bootshaus-koln-2027-01-08",
+  "club": "bootshaus-koln",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Bootshaus pres. LUKAS & FRANK",
+  "djs": [
+   "LUKAS & FRANK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605085",
+  "url": "https://www.technoairlines.com/event/bootshaus-pres-lukas-frank-bootshaus-2027-01-08",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-club-bahnhof-ehrenfeld-koln-2027-01-08",
+  "club": "club-bahnhof-ehrenfeld-koln",
+  "date": "2027-01-08",
+  "time": "ab 19:00",
+  "title": "KÖLSCH IM CLUB | FASTELOVEND CLUB x HERZ an HERZ",
+  "djs": [
+   "Kölsch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/kolsch-im-club-fastelovend-club-x-herz-an-herz/019f1f50-fe1a-7eb8-8f2a-dad7a359c06b?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/kolsch-im-club-fastelovend-club-x-herz-an-herz-club-bahnhof-ehrenfeld-2027-01-08",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-crack-bellmer-berlin-2027-01-08",
   "club": "crack-bellmer-berlin",
   "date": "2027-01-08",
@@ -7206,6 +7920,24 @@
   "url": "https://www.technoairlines.com/event/moxy-muzik-8th-birthday-darius-syrossian-phil-weeks-george-smeddl-fabric-2027-01-08",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-gewolbe-koln-2027-01-08",
+  "club": "gewolbe-koln",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Klubnacht with EPHIE, Estella Boersma, Krackk",
+  "djs": [
+   "EPHIE",
+   "Estella Boersma",
+   "Krackk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588486",
+  "url": "https://www.technoairlines.com/event/klubnacht-with-ephie-estella-boersma-krackk-gewolbe-2027-01-08",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-kater-blau-berlin-2027-01-08",
@@ -7537,6 +8269,28 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-bootshaus-koln-2027-01-09",
+  "club": "bootshaus-koln",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "Camo & Krooked / Koven / BURR OAK / Grafix pres. by RADAR",
+  "djs": [
+   "Camo & Krooked",
+   "Koven",
+   "Grafix",
+   "Gourski",
+   "LYNE",
+   "Sinister Souls",
+   "Badlokk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589422",
+  "url": "https://www.technoairlines.com/event/camo-krooked-koven-burr-oak-grafix-pres-by-radar-bootshaus-2027-01-09",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-circolo-amelia-mailand-2027-01-09",
   "club": "circolo-amelia-mailand",
   "date": "2027-01-09",
@@ -7661,6 +8415,56 @@
   "url": "https://www.technoairlines.com/event/fabric-demi-riquisimo-roi-perez-lulah-francs-ady-toledano-niks-h-fabric-2027-01-09",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-gewolbe-koln-2027-01-09",
+  "club": "gewolbe-koln",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Systematic with Marc Romboy, Karotte",
+  "djs": [
+   "Marc Romboy",
+   "Karotte"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594838",
+  "url": "https://www.technoairlines.com/event/systematic-with-marc-romboy-karotte-gewolbe-2027-01-09",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-helios37-koln-2027-01-09",
+  "club": "helios37-koln",
+  "date": "2027-01-09",
+  "time": "ab 16:30",
+  "title": "IMMERNOCH! TANZEN - Der 3.Geburtstag",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602295",
+  "url": "https://www.technoairlines.com/event/immernoch-tanzen-der-3-geburtstag-helios37-2027-01-09",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-helios37-koln-2027-01-09-2",
+  "club": "helios37-koln",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Ascension with DJ Sodbrennen, DJ Rundfunk, Patrick Schumm at Helios37",
+  "djs": [
+   "DjRundfunk",
+   "Pamela Rave",
+   "Flex on Trax",
+   "Bensonius"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609319",
+  "url": "https://www.technoairlines.com/event/ascension-with-dj-sodbrennen-dj-rundfunk-patrick-schumm-at-helios37-helios37-2027-01-09",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-het-sieraad-amsterdam-2027-01-09",
@@ -7868,6 +8672,22 @@
   "url": "https://www.technoairlines.com/event/frenzy-radion-2027-01-09",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-schrotty-koln-2027-01-09",
+  "club": "schrotty-koln",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "VIEZE ASBAK by Artofurbanlife & ONLYRAVES + K.O.R.E. floor",
+  "djs": [
+   "Vieze Asbak"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/vieze-asbak-by-artofurbanlife-onlyraves-kore-floor/01a1facb-2813-7294-b465-5151782c1250?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/vieze-asbak-by-artofurbanlife-onlyraves-k-o-r-e-floor-schrotty-2027-01-09",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-shelter-amsterdam-2027-01-09",
@@ -8234,6 +9054,31 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-artheater-koln-2027-01-15",
+  "club": "artheater-koln",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "PhonoVision X LNDW (mit Kleptos, Butschi, S.3000 und vielen mehr)",
+  "djs": [
+   "Butschi",
+   "HiHat",
+   "Pavelo Promillo",
+   "S.3000",
+   "Lizzle",
+   "Sneaky Pete",
+   "alleira",
+   "juno.j",
+   "zeze (2)",
+   "Schuhmacher (3)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560289",
+  "url": "https://www.technoairlines.com/event/phonovision-x-lndw-mit-kleptos-butschi-s-3000-und-vielen-mehr-artheater-2027-01-15",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-berghain-berlin-2027-01-15",
   "club": "berghain-berlin",
   "date": "2027-01-15",
@@ -8254,6 +9099,22 @@
   "url": "https://berghain.berlin/en/event/82884/",
   "addedAt": 1797424925451,
   "updatedAt": 1797424925451
+ },
+ {
+  "id": "p-bootshaus-koln-2027-01-15",
+  "club": "bootshaus-koln",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "ZEUZ - TEMPUS THE SKYFALL pres by NIBIRII",
+  "djs": [
+   "Zeuz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578288",
+  "url": "https://www.technoairlines.com/event/zeuz-tempus-the-skyfall-pres-by-nibirii-bootshaus-2027-01-15",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-club-raum-amsterdam-2027-01-15",
@@ -8376,6 +9237,23 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-gewolbe-koln-2027-01-15",
+  "club": "gewolbe-koln",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Etage 147 with clara luise, Samuel Deep, Offergeld",
+  "djs": [
+   "clara luise",
+   "Samuel Deep"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597054",
+  "url": "https://www.technoairlines.com/event/etage-147-with-clara-luise-samuel-deep-offergeld-gewolbe-2027-01-15",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-hoppetosse-berlin-2027-01-15",
   "club": "hoppetosse-berlin",
   "date": "2027-01-15",
@@ -8395,6 +9273,22 @@
   "url": "https://www.technoairlines.com/event/rawax-label-night-hoppetosse-hoppetosse-2027-01-15",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-jaki-koln-2027-01-15",
+  "club": "jaki-koln",
+  "date": "2027-01-15",
+  "time": "ab 23:30",
+  "title": "JAKI presents: Anna & Ramón",
+  "djs": [
+   "Ramón"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600280",
+  "url": "https://www.technoairlines.com/event/jaki-presents-anna-ramon-jaki-2027-01-15",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-kater-blau-berlin-2027-01-15",
@@ -8757,6 +9651,27 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-bootshaus-koln-2027-01-16",
+  "club": "bootshaus-koln",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "EUPHORIA pres. FJUSHA",
+  "djs": [
+   "FJUSHA",
+   "LSG",
+   "DJ HOTMAIL",
+   "nordcorreia.mp3",
+   "PANACOTTA",
+   "DAVIDE (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603935",
+  "url": "https://www.technoairlines.com/event/euphoria-pres-fjusha-bootshaus-2027-01-16",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-club-cheek-london-2027-01-16",
   "club": "club-cheek-london",
   "date": "2027-01-16",
@@ -8885,6 +9800,27 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-fi-koln-2027-01-16",
+  "club": "fi-koln",
+  "date": "2027-01-16",
+  "time": "ab 20:00",
+  "title": "Samstag, 16.01.2027 - fi Wiedereröffnung 2027 mit einer Langen Nacht ab 20 Uhr",
+  "djs": [
+   "Delirium",
+   "Twist It!",
+   "Alfalfa (2)",
+   "Greta Perola",
+   "Romeu",
+   "Flo (JP)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599866",
+  "url": "https://www.technoairlines.com/event/samstag-16-01-2027-fi-wiedereroffnung-2027-mit-einer-langen-nacht-a-fi-2027-01-16",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-gate-milano-mailand-2027-01-16",
   "club": "gate-milano-mailand",
   "date": "2027-01-16",
@@ -8902,6 +9838,25 @@
   "url": "https://www.technoairlines.com/event/novocaine-lobster-gate-milano-2027-01-16",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-gewolbe-koln-2027-01-16",
+  "club": "gewolbe-koln",
+  "date": "2027-01-16",
+  "time": "ab 21:00",
+  "title": "WIR Schwestern with Eszter, Lucinee, Mareena, Redfocks",
+  "djs": [
+   "Eszter",
+   "Mareena",
+   "Lucinee",
+   "Redfocks"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598254",
+  "url": "https://www.technoairlines.com/event/wir-schwestern-with-eszter-lucinee-mareena-redfocks-gewolbe-2027-01-16",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-kater-blau-berlin-2027-01-16",
@@ -9564,6 +10519,22 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-bootshaus-koln-2027-01-22",
+  "club": "bootshaus-koln",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Harris & FORD pres by LOONYLAND",
+  "djs": [
+   "Harris"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581369",
+  "url": "https://www.technoairlines.com/event/harris-ford-pres-by-loonyland-bootshaus-2027-01-22",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-club-raum-amsterdam-2027-01-22",
   "club": "club-raum-amsterdam",
   "date": "2027-01-22",
@@ -9680,6 +10651,23 @@
   "url": "https://www.technoairlines.com/event/plasma-blk-%e2%81%a0-gate-milano-2027-01-22",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-gewolbe-koln-2027-01-22",
+  "club": "gewolbe-koln",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "IPSO with Kölsch, Tim Engelhardt",
+  "djs": [
+   "Kolsch",
+   "Tim Engelhardt"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600628",
+  "url": "https://www.technoairlines.com/event/ipso-with-kolsch-tim-engelhardt-gewolbe-2027-01-22",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-humboldthain-club-berlin-2027-01-22",
@@ -10049,6 +11037,27 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-artheater-koln-2027-01-23",
+  "club": "artheater-koln",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "PRIDE:FELD: CELEBRATING QUEER SAFER SPACES IN COLOGNE",
+  "djs": [
+   "Lara Liqueur",
+   "match on fire",
+   "Bouncy Bitch",
+   "Pamela Rave",
+   "LEO.PARDYY",
+   "MARRED"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607895",
+  "url": "https://www.technoairlines.com/event/pridefeld-celebrating-queer-safer-spaces-in-cologne-artheater-2027-01-23",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-berghain-berlin-2027-01-23",
   "club": "berghain-berlin",
   "date": "2027-01-23",
@@ -10076,6 +11085,22 @@
   "url": "https://berghain.berlin/en/event/82838/",
   "addedAt": 1797424925451,
   "updatedAt": 1797424925451
+ },
+ {
+  "id": "p-bootshaus-koln-2027-01-23",
+  "club": "bootshaus-koln",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "Deborah De Luca",
+  "djs": [
+   "Deborah De Luca"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2509342",
+  "url": "https://www.technoairlines.com/event/deborah-de-luca-bootshaus-2027-01-23",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-club-john-doe-amsterdam-2027-01-23",
@@ -10218,6 +11243,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-fi-koln-2027-01-23",
+  "club": "fi-koln",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "fi x John Talabot & Jonathan Kaspar & friendly Connections",
+  "djs": [
+   "John Talabot",
+   "Jonathan Kaspar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2579940",
+  "url": "https://www.technoairlines.com/event/fi-x-john-talabot-jonathan-kaspar-friendly-connections-fi-2027-01-23",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-fold-london-2027-01-23",
   "club": "fold-london",
   "date": "2027-01-23",
@@ -10246,6 +11288,40 @@
   "url": "https://www.technoairlines.com/event/labyrinth-presents-ame-dj-all-night-long-fold-2027-01-23",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-gewolbe-koln-2027-01-23",
+  "club": "gewolbe-koln",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Jack This with Freddy, Ian Pooley, Sophietje",
+  "djs": [
+   "Ian Pooley"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603102",
+  "url": "https://www.technoairlines.com/event/jack-this-with-freddy-ian-pooley-sophietje-gewolbe-2027-01-23",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-helios37-koln-2027-01-23",
+  "club": "helios37-koln",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "PLAY! presents ROVA (UKF)",
+  "djs": [
+   "Bass",
+   "FLOWZ",
+   "LYNE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601777",
+  "url": "https://www.technoairlines.com/event/play-presents-rova-ukf-helios37-2027-01-23",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-het-sieraad-amsterdam-2027-01-23",
@@ -10901,6 +11977,20 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-bootshaus-koln-2027-01-29",
+  "club": "bootshaus-koln",
+  "date": "2027-01-29",
+  "time": "ab 22:30",
+  "title": "INURFASE pres. ALL NIGHT YOSHI",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2561393",
+  "url": "https://www.technoairlines.com/event/inurfase-pres-all-night-yoshi-bootshaus-2027-01-29",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-bret-amsterdam-2027-01-29",
   "club": "bret-amsterdam",
   "date": "2027-01-29",
@@ -11075,6 +12165,24 @@
   "url": "https://www.technoairlines.com/event/boudica-hiroko-yamamura-kiddy-smile-more-fold-2027-01-29",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-gewolbe-koln-2027-01-29",
+  "club": "gewolbe-koln",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Brutalism with Andy Martin, Mariami, Måtyrer",
+  "djs": [
+   "Andy Martin",
+   "Mariami",
+   "Måtyrer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604128",
+  "url": "https://www.technoairlines.com/event/brutalism-with-andy-martin-mariami-matyrer-gewolbe-2027-01-29",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-hoppetosse-berlin-2027-01-29",
@@ -11488,6 +12596,24 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-artheater-koln-2027-01-30",
+  "club": "artheater-koln",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Toolboxxx PRESENTS Claudio PRC & Nastia Reigel",
+  "djs": [
+   "Claudio PRC",
+   "Nastia Reigel",
+   "rilé"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607036",
+  "url": "https://www.technoairlines.com/event/toolboxxx-presents-claudio-prc-nastia-reigel-artheater-2027-01-30",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-berghain-berlin-2027-01-30",
   "club": "berghain-berlin",
   "date": "2027-01-30",
@@ -11531,6 +12657,22 @@
   "url": "https://www.technoairlines.com/event/mr-belt-wezol-present-the-cuckoos-nest-bret-2027-01-30",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-bahnhof-ehrenfeld-koln-2027-01-30",
+  "club": "club-bahnhof-ehrenfeld-koln",
+  "date": "2027-01-30",
+  "time": "ab 21:00",
+  "title": "KÖLSCH IM CLUB | FASTELOVEND CLUB",
+  "djs": [
+   "Kölsch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/kolsch-im-club-fastelovend-club/019f1f51-01cb-7eec-b855-1e62cf3d93f9?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/kolsch-im-club-fastelovend-club-club-bahnhof-ehrenfeld-2027-01-30",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-club-cheek-london-2027-01-30",
@@ -11681,6 +12823,29 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-fi-koln-2027-01-30",
+  "club": "fi-koln",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "fi x Modeselektor & e.p.i.q",
+  "djs": [
+   "Anna Z.",
+   "Modeselektor",
+   "Ralf Köster",
+   "AMSL",
+   "Anna Cainelli",
+   "Nikity",
+   "Savsannah",
+   "Sedaction"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589595",
+  "url": "https://www.technoairlines.com/event/fi-x-modeselektor-e-p-i-q-fi-2027-01-30",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-fold-london-2027-01-30",
   "club": "fold-london",
   "date": "2027-01-30",
@@ -11738,6 +12903,27 @@
   "url": "https://www.technoairlines.com/event/schranz-movement-ornella-gate-milano-2027-01-30",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-helios37-koln-2027-01-30",
+  "club": "helios37-koln",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "BZZBZZ TECHNO x RCL",
+  "djs": [
+   "Trancestrudel",
+   "SPEEDO (2)",
+   "Pamela Rave",
+   "SCHMALLE",
+   "HENNESY",
+   "flotti kotti"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2317817",
+  "url": "https://www.technoairlines.com/event/bzzbzz-techno-x-rcl-helios37-2027-01-30",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-het-sieraad-amsterdam-2027-01-30",
@@ -12066,6 +13252,20 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-schrotty-koln-2027-01-30",
+  "club": "schrotty-koln",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "EhrenKlub x FERAL",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592495",
+  "url": "https://www.technoairlines.com/event/ehrenklub-x-feral-schrotty-2027-01-30",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-shelter-amsterdam-2027-01-30",
   "club": "shelter-amsterdam",
   "date": "2027-01-30",
@@ -12357,6 +13557,22 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-helios37-koln-2027-02-01",
+  "club": "helios37-koln",
+  "date": "2027-02-01",
+  "time": "ab 20:00",
+  "title": "MARLO - Give Him Flowers Tour 2027",
+  "djs": [
+   "Marlo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/marlo-give-him-flowers-tour-2027/01a0a3d4-ad4e-7617-9f9f-3b31bb2aeaa1?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/marlo-give-him-flowers-tour-2027-helios37-2027-02-01",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-club-john-doe-amsterdam-2027-02-03",
   "club": "club-john-doe-amsterdam",
   "date": "2027-02-03",
@@ -12383,6 +13599,44 @@
   "url": "https://www.technoairlines.com/event/signals-lokschuppen-berlin-2027-02-03",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-bootshaus-koln-2027-02-04",
+  "club": "bootshaus-koln",
+  "date": "2027-02-04",
+  "time": "ab 14:00",
+  "title": "Weiberfastnacht im Bootshaus with Trash Island, Mickie Krause",
+  "djs": [
+   "cablu"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2538848",
+  "url": "https://www.technoairlines.com/event/weiberfastnacht-im-bootshaus-with-trash-island-mickie-krause-bootshaus-2027-02-04",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-gewolbe-koln-2027-02-04",
+  "club": "gewolbe-koln",
+  "date": "2027-02-04",
+  "time": "ab 16:00",
+  "title": "Phonovision with AAMAA & Slaymira, André Dancekowski & HiHat, Arninho, DJ Palga & Gianni",
+  "djs": [
+   "Slaymira",
+   "André Dancekowski",
+   "HiHat",
+   "Arninho",
+   "DJ PLUS PLUS",
+   "DJ Palga",
+   "Gianni"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609941",
+  "url": "https://www.technoairlines.com/event/phonovision-with-aamaa-slaymira-andre-dancekowski-hihat-arninho-gewolbe-2027-02-04",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-02-04",
@@ -12531,6 +13785,23 @@
   "url": "https://www.technoairlines.com/event/aerea-gate-milano-2027-02-05",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-gewolbe-koln-2027-02-05",
+  "club": "gewolbe-koln",
+  "date": "2027-02-05",
+  "time": "ab 22:00",
+  "title": "Karnevalsfreitag Klubnacht with Alicia Hahn, Kevin de Vries",
+  "djs": [
+   "Alicia Hahn",
+   "Kevin de Vries"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608771",
+  "url": "https://www.technoairlines.com/event/karnevalsfreitag-klubnacht-with-alicia-hahn-kevin-de-vries-gewolbe-2027-02-05",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-kitkatclub-berlin-2027-02-05",
@@ -13134,6 +14405,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-schrotty-koln-2027-02-06",
+  "club": "schrotty-koln",
+  "date": "2027-02-06",
+  "time": "ab 22:00",
+  "title": "303 presents Carnival",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599099",
+  "url": "https://www.technoairlines.com/event/303-presents-carnival-schrotty-2027-02-06",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
   "id": "p-sissis-amsterdam-2027-02-06",
   "club": "sissis-amsterdam",
   "date": "2027-02-06",
@@ -13337,6 +14622,46 @@
   "url": "https://www.technoairlines.com/event/07-feb-thuishaven-with-dart-b2b-kyle-starkey-5hrs-sold-out-thuishaven-2027-02-07",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-fi-koln-2027-02-08",
+  "club": "fi-koln",
+  "date": "2027-02-08",
+  "time": "ab 18:00",
+  "title": "fi x Ben Klock & Brutalism & Hyperlove x og2g",
+  "djs": [
+   "Ben Klock",
+   "clara luise",
+   "Elisen",
+   "lomi",
+   "DJ ASS TITS",
+   "Slaymira"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605346",
+  "url": "https://www.technoairlines.com/event/fi-x-ben-klock-brutalism-hyperlove-x-og2g-fi-2027-02-08",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-gewolbe-koln-2027-02-08",
+  "club": "gewolbe-koln",
+  "date": "2027-02-08",
+  "time": "ab 18:00",
+  "title": "Rosenmontag IRL Promo Tour with Annemalie, Greta Perola, Maruhni, MCR-T",
+  "djs": [
+   "Annemalie",
+   "Greta Perola",
+   "Maruhni",
+   "MCR-T"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599504",
+  "url": "https://www.technoairlines.com/event/rosenmontag-irl-promo-tour-with-annemalie-greta-perola-maruhni-mcr-gewolbe-2027-02-08",
+  "addedAt": 1797504688159,
+  "updatedAt": 1797504688159
  },
  {
   "id": "p-der-weisse-hase-berlin-2027-02-09",
