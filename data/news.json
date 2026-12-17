@@ -1,5 +1,58 @@
 [
  {
+  "id": "2026-12-17-marvellous-island-tipp",
+  "at": 1797488724130,
+  "kind": "festival",
+  "festival": "Marvellous Island",
+  "festivalId": "marvellous-island",
+  "event": "15.–16.05.2027, Torcy (Paris)",
+  "djs": [
+   "Kobosil"
+  ],
+  "note": "Neuer Festival-Tipp: Marvellous Island bei Paris, 2027 mit Kobosil.",
+  "url": "https://www.technoairlines.com/artist/kobosil"
+ },
+ {
+  "id": "2026-12-17-wcd-klangkuenstler",
+  "at": 1797488724130,
+  "kind": "lineup",
+  "festival": "World Club Dome",
+  "festivalId": "world-club-dome",
+  "event": "04.–06.06.2027, Frankfurt",
+  "djs": [
+   "Klangkuenstler"
+  ],
+  "note": "Klangkuenstler ist für World Club Dome 2027 gelistet.",
+  "url": "https://www.technoairlines.com/artist/klangkuenstler"
+ },
+ {
+  "id": "2026-12-17-ikarus-kobosil-klangkuenstler",
+  "at": 1797488724130,
+  "kind": "lineup",
+  "festival": "Ikarus Festival",
+  "festivalId": "ikarus-festival",
+  "event": "25.–27.06.2027, Memmingerberg",
+  "djs": [
+   "Kobosil",
+   "Klangkuenstler"
+  ],
+  "note": "Kobosil und Klangkuenstler sind für Ikarus 2027 gelistet.",
+  "url": "https://www.technoairlines.com/artist/kobosil"
+ },
+ {
+  "id": "2026-12-17-mayday-klangkuenstler",
+  "at": 1797488724130,
+  "kind": "lineup",
+  "festival": "MAYDAY",
+  "festivalId": "mayday",
+  "event": "30.04.2027, Dortmund",
+  "djs": [
+   "Klangkuenstler"
+  ],
+  "note": "Klangkuenstler ist für MAYDAY 2027 gelistet.",
+  "url": "https://www.technoairlines.com/artist/klangkuenstler"
+ },
+ {
   "id": "2026-12-15-galactica-festival-festival",
   "at": 1797339563879,
   "kind": "festival",

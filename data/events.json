@@ -2591,5 +2591,139 @@
   "note": "",
   "addedAt": 1797488577117,
   "updatedAt": 1797488577117
+ },
+ {
+  "id": "2026-12-18-poznan-tama",
+  "title": "Obsession: Kobosil - TASSERY - Caniche",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "venue": "TAMA",
+  "city": "Poznań",
+  "country": "PL",
+  "djs": [
+   "Kobosil",
+   "TASSERY",
+   "Caniche"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/artist/kobosil",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797488711183,
+  "updatedAt": 1797488711183
+ },
+ {
+  "id": "2026-12-26-maastricht-complex-maastricht",
+  "title": "Claydrum presents KUKO (3 Hour Set)",
+  "date": "2026-12-26",
+  "time": "ab 12:00",
+  "venue": "Complex Maastricht",
+  "city": "Maastricht",
+  "country": "NL",
+  "djs": [
+   "KUKO"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/event/claydrum-presents-kuko-3-hour-set-complex-maastricht-2026-12-26",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797488711183,
+  "updatedAt": 1797488711183
+ },
+ {
+  "id": "2027-03-28-manchester-aviva-studios",
+  "title": "KUKO [MANCHESTER]",
+  "date": "2027-03-28",
+  "time": "ab 22:00",
+  "venue": "Aviva Studios",
+  "city": "Manchester",
+  "country": "UK",
+  "djs": [
+   "KUKO"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/event/kuko-manchester-aviva-studios-2027-03-28",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797488711183,
+  "updatedAt": 1797488711183
+ },
+ {
+  "id": "2026-12-19-eschsuralzette-rockhal",
+  "title": "KlangKuenstler",
+  "date": "2026-12-19",
+  "time": "ab 21:00",
+  "venue": "Rockhal",
+  "city": "Esch-sur-Alzette",
+  "country": "LU",
+  "djs": [
+   "Klangkuenstler"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/event/klangkuenstler-rockhal-2026-12-19",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797488711183,
+  "updatedAt": 1797488711183
+ },
+ {
+  "id": "2027-02-12-budapest-arzenal",
+  "title": "KlangKuenstler az Arzenál",
+  "date": "2027-02-12",
+  "time": "ab 23:00",
+  "venue": "Arzenál",
+  "city": "Budapest",
+  "country": "HU",
+  "djs": [
+   "Klangkuenstler"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/event/klangkuenstler-az-arzenal-arzenal-2027-02-12",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797488711183,
+  "updatedAt": 1797488711183
+ },
+ {
+  "id": "2027-02-13-warschau-sektor-6d",
+  "title": "EXIST pres. KLANGKUENSTLER",
+  "date": "2027-02-13",
+  "time": "ab 22:00",
+  "venue": "SEKTOR 6D",
+  "city": "Warschau",
+  "country": "PL",
+  "djs": [
+   "Klangkuenstler"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/event/exist-pres-klangkuenstler-sektor-6d-2027-02-13",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797488711183,
+  "updatedAt": 1797488711183
  }
 ]

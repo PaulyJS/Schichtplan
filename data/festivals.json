@@ -135,14 +135,14 @@
   "typ": "Stadt",
   "sound": "Hard Techno, Raw, Bounce, Acid, Techno",
   "fit": 3,
-  "lineup": "2027 bestätigt: (Amelie Lens, Schrotthagen, Azzel 447, Dr. Peacock, Neelix) · 2026: Klangkuenstler, PRADA2000 b2b Ueberrest",
+  "lineup": "2027 bestätigt: Klangkuenstler (+ Amelie Lens, Schrotthagen, Azzel 447, Dr. Peacock, Neelix) · 2026: Klangkuenstler, PRADA2000 b2b Ueberrest",
   "note": "Vier Floors, 19–7 Uhr; Empire-Floor = Bounce/Hard Techno",
   "price": "ab 79 € (Phase 2)",
   "priceMin": 79,
   "saleNote": "Phase 1 (69 €) ausverkauft, Phase 2 läuft",
   "ticketUrl": "https://mayday.myticket.de/selection/event/date?productId=10229944345189&tourId=10229790234026",
   "url": "https://www.mayday.de",
-  "changedAt": 1797315641369
+  "changedAt": 1797488724130
  },
  {
   "id": "insane-festival",
@@ -256,14 +256,14 @@
   "typ": "Stadt",
   "sound": "Techno, Hard Techno, EDM",
   "fit": 3,
-  "lineup": "2027 bestätigt (Unreal-Stage, Fr 04.06.): Kuko, Kobosil, Paraçek, PRADA2000, DJ Dreckisch · 2026: Mika Heggemann",
+  "lineup": "2027 bestätigt: Klangkuenstler · Unreal-Stage (Fr 04.06.): Kuko, Kobosil, Paraçek, PRADA2000, DJ Dreckisch · 2026: Mika Heggemann",
   "note": "Stadion-Festival mit Camping",
   "price": "ab 69 € (Tagesticket Fr), 3 Tage 159 €",
   "priceMin": 69,
   "saleNote": "3-Tages-Ticket 159 € laut Shop nur bis Sonntag (20.12.)",
   "ticketUrl": "https://www.worldclubdome.com/en/tickets",
   "url": "https://www.worldclubdome.com",
-  "changedAt": 1797315641369
+  "changedAt": 1797488724130
  },
  {
   "id": "verknipt-festival",
@@ -354,12 +354,12 @@
   "typ": "Camping",
   "sound": "Techno, House, Hardstyle, Psytrance",
   "fit": 3,
-  "lineup": "2027 bestätigt: Paraçek (+ Timmy Trumpet, Boris Brejcha, Schrotthagen, Novah, Holy Priest, BUNT., Alexander Marcus, Tream …) · Vorjahr (2026): Paraçek, PRADA2000, Somewhen, Ueberrest, DJ Dreckisch, Trancemaster Krause, Cleopard2000",
+  "lineup": "2027 bestätigt: Paraçek, Kobosil, Klangkuenstler (+ Timmy Trumpet, Boris Brejcha, Schrotthagen, Novah, Holy Priest, BUNT., Alexander Marcus, Tream …) · Vorjahr (2026): Paraçek, PRADA2000, Somewhen, Ueberrest, DJ Dreckisch, Trancemaster Krause, Cleopard2000",
   "note": "8 Bühnen, Camping",
   "saleNote": "Phase-1-Early-Bird im Verkauf",
   "ticketUrl": "https://www.ikarus-festival.de",
   "url": "https://www.ikarus-festival.de",
-  "changedAt": 1797417391837
+  "changedAt": 1797488724130
  },
  {
   "id": "summer-break-festival",
@@ -994,5 +994,27 @@
   "lineup": "Nicht geprüft",
   "note": "Zwischen den Jahren (2026: 26.–28.12.)",
   "url": "https://www.festivalhopper.de/festivals/genre/techno"
+ },
+ {
+  "id": "marvellous-island",
+  "name": "Marvellous Island",
+  "start": "2027-05-15",
+  "dateText": "Sa 15. – So 16.05.2027",
+  "days": 2,
+  "loc": "Base de loisirs, Plage de Torcy (Paris)",
+  "country": "FR",
+  "typ": "Stadt",
+  "sound": "Techno, House",
+  "fit": 2,
+  "note": "Open-Air am See bei Paris, 2027 15. Ausgabe (Jubiläum).",
+  "url": "https://www.technoairlines.com/artist/kobosil",
+  "tba": false,
+  "expected": "",
+  "lineup": "2027 bestätigt: Kobosil",
+  "changedAt": 1797488724130,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "saleNote": ""
  }
 ]
