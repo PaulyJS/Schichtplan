@@ -1460,6 +1460,27 @@
   "updatedAt": 1797504741518
  },
  {
+  "id": "p-now-wow-rotterdam-2026-12-18",
+  "club": "now-wow-rotterdam",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "JØASE All Night Long - FREE INDOOR TECHNO FESTIVAL",
+  "djs": [
+   "JØASE",
+   "ANNASNEL",
+   "GISZA",
+   "Phil-o",
+   "Sanne Dammers",
+   "Hris East"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608342",
+  "url": "https://www.technoairlines.com/event/joase-all-night-long-free-indoor-techno-festival-nowwow-2026-12-18",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
+ },
+ {
   "id": "p-ohm-berlin-2026-12-18",
   "club": "ohm-berlin",
   "date": "2026-12-18",
@@ -2044,6 +2065,24 @@
   "url": "https://www.technoairlines.com/event/30-years-of-glade-winter-solstice-the-prospect-building-2026-12-18",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-toffler-rotterdam-2026-12-18",
+  "club": "toffler-rotterdam",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Toffler presents Paco Osuna",
+  "djs": [
+   "Paco Osuna",
+   "Rayzir",
+   "Luun"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2576051",
+  "url": "https://www.technoairlines.com/event/toffler-presents-paco-osuna-toffler-2026-12-18",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
  },
  {
   "id": "p-tokonoma-club-frankfurt-am-main-2026-12-18",
@@ -3424,6 +3463,51 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-maassilo-rotterdam-2026-12-19",
+  "club": "maassilo-rotterdam",
+  "date": "2026-12-19",
+  "time": "ab 15:00",
+  "title": "Give Soul Indoor - Closing 2026",
+  "djs": [
+   "Benny Rodrigues",
+   "Karim Soliman",
+   "Cici Daze",
+   "Dennis Quin",
+   "Di Chiara Brothers",
+   "Gaskin",
+   "Job de Jong",
+   "Kepler",
+   "Joss Dean",
+   "L.P. Rhythm",
+   "Sidney Charles",
+   "Stef Davidse"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609665",
+  "url": "https://www.technoairlines.com/event/give-soul-indoor-closing-2026-maassilo-2026-12-19",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
+ },
+ {
+  "id": "p-maassilo-rotterdam-2026-12-19-2",
+  "club": "maassilo-rotterdam",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Afterparty Give Soul Indoor - Closing 2026",
+  "djs": [
+   "Karim Soliman",
+   "Stefan Meser",
+   "Kepler"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609668",
+  "url": "https://www.technoairlines.com/event/afterparty-give-soul-indoor-closing-2026-maassilo-2026-12-19",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
+ },
+ {
   "id": "p-melkweg-amsterdam-2026-12-19",
   "club": "melkweg-amsterdam",
   "date": "2026-12-19",
@@ -4153,6 +4237,23 @@
   "url": "https://www.technoairlines.com/event/19-dec-thuishaven-with-michel-de-hey-10hrs-thuishaven-2026-12-19",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-toffler-rotterdam-2026-12-19",
+  "club": "toffler-rotterdam",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Toffler presents Chris Luno",
+  "djs": [
+   "Ben Horton",
+   "Bumpr"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2561134",
+  "url": "https://www.technoairlines.com/event/toffler-presents-chris-luno-toffler-2026-12-19",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
  },
  {
   "id": "p-tokonoma-club-frankfurt-am-main-2026-12-19",
@@ -7119,6 +7220,24 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-maassilo-rotterdam-2026-12-27",
+  "club": "maassilo-rotterdam",
+  "date": "2026-12-27",
+  "time": "ab 15:00",
+  "title": "U92",
+  "djs": [
+   "Jalo",
+   "BLNK",
+   "HIGHVØLTAGE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609679",
+  "url": "https://www.technoairlines.com/event/u92-maassilo-2026-12-27",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
+ },
+ {
   "id": "p-ministry-of-sound-london-2026-12-27",
   "club": "ministry-of-sound-london",
   "date": "2026-12-27",
@@ -8454,6 +8573,25 @@
   "url": "https://www.technoairlines.com/event/31-12-nye-silvester-mit-intoxication-m-bia-2026-12-31",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-maassilo-rotterdam-2026-12-31",
+  "club": "maassilo-rotterdam",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "TIKTAK NYE INDOOR FESTIVAL",
+  "djs": [
+   "DEF (3)",
+   "MELV!EE",
+   "Rockefellababe",
+   "Donna"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2548364",
+  "url": "https://www.technoairlines.com/event/tiktak-nye-indoor-festival-maassilo-2026-12-31",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
  },
  {
   "id": "p-ms-stubnitz-hamburg-2026-12-31",
@@ -9850,6 +9988,27 @@
   "url": "https://www.technoairlines.com/event/de-thuishaven-nieuwjaarsdans-with-tjade-friends-thuishaven-2027-01-01",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-toffler-rotterdam-2027-01-01",
+  "club": "toffler-rotterdam",
+  "date": "2027-01-01",
+  "time": "ab 01:00",
+  "title": "TOFFLER presents NYE",
+  "djs": [
+   "Benny Rodrigues",
+   "Raphaelito",
+   "JAY C",
+   "LEXI (BE)",
+   "Miles (3)",
+   "Michel de Hey"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572697",
+  "url": "https://www.technoairlines.com/event/toffler-presents-toffler-2027-01-01",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
  },
  {
   "id": "p-tokonoma-club-frankfurt-am-main-2027-01-01",
@@ -12607,6 +12766,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-toffler-rotterdam-2027-01-15",
+  "club": "toffler-rotterdam",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Toffler presents D|K|OXY all night long",
+  "djs": [
+   "D|K|OXY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605960",
+  "url": "https://www.technoairlines.com/event/toffler-presents-dkoxy-all-night-long-toffler-2027-01-15",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
+ },
+ {
   "id": "p-tresor-berlin-2027-01-15",
   "club": "tresor-berlin",
   "date": "2027-01-15",
@@ -13345,6 +13520,20 @@
   "url": "https://www.technoairlines.com/event/entropia-toekomstmuziek-2027-01-16",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-toffler-rotterdam-2027-01-16",
+  "club": "toffler-rotterdam",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "TOFFLER present Anderdox and friends",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601318",
+  "url": "https://www.technoairlines.com/event/toffler-present-anderdox-and-friends-toffler-2027-01-16",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
  },
  {
   "id": "p-tresor-berlin-2027-01-16",
@@ -14309,6 +14498,23 @@
   "updatedAt": 1797504800905
  },
  {
+  "id": "p-toffler-rotterdam-2027-01-22",
+  "club": "toffler-rotterdam",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "TOFFLER presents The Tunegirl",
+  "djs": [
+   "Flansie",
+   "Infinite Pleasure"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601400",
+  "url": "https://www.technoairlines.com/event/toffler-presents-the-tunegirl-toffler-2027-01-22",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
+ },
+ {
   "id": "p-tresor-berlin-2027-01-22",
   "club": "tresor-berlin",
   "date": "2027-01-22",
@@ -14907,6 +15113,41 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-maassilo-rotterdam-2027-01-23",
+  "club": "maassilo-rotterdam",
+  "date": "2027-01-23",
+  "time": "ab 14:00",
+  "title": "Glow in the Dark 'Crazy Carnival Special' 2027",
+  "djs": [
+   "Azzurro",
+   "BLNK",
+   "Bp-em",
+   "BØĘRY",
+   "Cynthia Spiering",
+   "DAF",
+   "Damaxy",
+   "Dolore",
+   "Exproz",
+   "Floriaan Wempe",
+   "Hidde Van Wee",
+   "Incult",
+   "Iosio",
+   "JAYC",
+   "JENO",
+   "KELLAR",
+   "Khayto",
+   "Lieks",
+   "Luca V/D Hombergh",
+   "NGL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/glow-in-the-dark-crazy-carnival-special-2027/01a1a152-b731-72fd-9bbd-5d0cb23156c7?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/glow-in-the-dark-crazy-carnival-special-2027-maassilo-2027-01-23",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
+ },
+ {
   "id": "p-ministry-of-sound-london-2027-01-23",
   "club": "ministry-of-sound-london",
   "date": "2027-01-23",
@@ -15177,6 +15418,24 @@
   "url": "https://www.technoairlines.com/event/seveneight-x-sonant-vol-3-toekomstmuziek-2027-01-23",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-toffler-rotterdam-2027-01-23",
+  "club": "toffler-rotterdam",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "TOFFLER presents ATRIP",
+  "djs": [
+   "ATRIP",
+   "Moody Mehran",
+   "RSCL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600268",
+  "url": "https://www.technoairlines.com/event/toffler-presents-atrip-toffler-2027-01-23",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
  },
  {
   "id": "p-tresor-berlin-2027-01-23",
@@ -15922,6 +16181,33 @@
   "updatedAt": 1797504800905
  },
  {
+  "id": "p-maassilo-rotterdam-2027-01-29",
+  "club": "maassilo-rotterdam",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Korsakov Weekender 2027: The Reinkarnation",
+  "djs": [
+   "Andromedik",
+   "Audio",
+   "Badlokk",
+   "Enta",
+   "Black Sun Empire",
+   "Camo & Krooked",
+   "Culture Shock",
+   "DART",
+   "Nero",
+   "S.P.Y",
+   "Koven",
+   "Mefjus"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605183",
+  "url": "https://www.technoairlines.com/event/korsakov-weekender-2027-the-reinkarnation-maassilo-2027-01-29",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
+ },
+ {
   "id": "p-magazzini-generali-mailand-2027-01-29",
   "club": "magazzini-generali-mailand",
   "date": "2027-01-29",
@@ -16205,6 +16491,20 @@
   "url": "https://www.technoairlines.com/event/horse-meat-disco-the-other-side-2027-01-29",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-toffler-rotterdam-2027-01-29",
+  "club": "toffler-rotterdam",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Toffler presents HI-LO (3HR set)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603889",
+  "url": "https://www.technoairlines.com/event/toffler-presents-hi-lo-3hr-set-toffler-2027-01-29",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
  },
  {
   "id": "p-tresor-berlin-2027-01-29",
@@ -17205,6 +17505,22 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-toffler-rotterdam-2027-01-30",
+  "club": "toffler-rotterdam",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "TOFFLER presents Danny Snowden",
+  "djs": [
+   "Simon Kidzoo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603822",
+  "url": "https://www.technoairlines.com/event/toffler-presents-danny-snowden-toffler-2027-01-30",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
+ },
+ {
   "id": "p-tresor-berlin-2027-01-30",
   "club": "tresor-berlin",
   "date": "2027-01-30",
@@ -18111,6 +18427,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-toffler-rotterdam-2027-02-05",
+  "club": "toffler-rotterdam",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "TOFFLER presents FOVOS",
+  "djs": [
+   "LUMINE",
+   "Jeno"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605975",
+  "url": "https://www.technoairlines.com/event/toffler-presents-fovos-toffler-2027-02-05",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
+ },
+ {
   "id": "p-venue-mot-london-2027-02-05",
   "club": "venue-mot-london",
   "date": "2027-02-05",
@@ -18431,6 +18764,20 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-maassilo-rotterdam-2027-02-06",
+  "club": "maassilo-rotterdam",
+  "date": "2027-02-06",
+  "time": "ab 15:00",
+  "title": "Toxic Machinery All Day Long",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609638",
+  "url": "https://www.technoairlines.com/event/toxic-machinery-all-day-long-maassilo-2027-02-06",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
+ },
+ {
   "id": "p-magazine-london-london-2027-02-06",
   "club": "magazine-london-london",
   "date": "2027-02-06",
@@ -18463,6 +18810,29 @@
   "url": "https://www.technoairlines.com/event/rootsofdarkness-alien-chaos-gigi-ms-stubnitz-2027-02-06",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-now-wow-rotterdam-2027-02-06",
+  "club": "now-wow-rotterdam",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "UPTOWN Indoor 2027",
+  "djs": [
+   "AAT (NL)",
+   "Beave",
+   "DAF (2)",
+   "Dennis Quin",
+   "Fabio Santos",
+   "Mad.Again (2)",
+   "Micky Hurts",
+   "Steve Riddm"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591437",
+  "url": "https://www.technoairlines.com/event/uptown-indoor-2027-nowwow-2027-02-06",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
  },
  {
   "id": "p-oxi-berlin-2027-02-06",
@@ -18720,6 +19090,23 @@
   "url": "https://www.technoairlines.com/event/thuishaven-with-caleb-laurenson-eliza-rose-burnski-thuishaven-2027-02-06",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-toffler-rotterdam-2027-02-06",
+  "club": "toffler-rotterdam",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "TOFFLER presents Wheats",
+  "djs": [
+   "Wheats",
+   "Stefan Meser"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606772",
+  "url": "https://www.technoairlines.com/event/toffler-presents-wheats-toffler-2027-02-06",
+  "addedAt": 1797504808151,
+  "updatedAt": 1797504808151
  },
  {
   "id": "p-uebel-gefahrlich-hamburg-2027-02-06",
