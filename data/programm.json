@@ -256,6 +256,20 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-objekt-klein-a-dresden-2026-12-17",
+  "club": "objekt-klein-a-dresden",
+  "date": "2026-12-17",
+  "time": "ab 20:00",
+  "title": "BOARDING: Tolerave",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600494",
+  "url": "https://www.technoairlines.com/event/boarding-tolerave-objekt-klein-a-2026-12-17",
+  "addedAt": 1797504985525,
+  "updatedAt": 1797504985525
+ },
+ {
   "id": "p-ohm-berlin-2026-12-17",
   "club": "ohm-berlin",
   "date": "2026-12-17",
@@ -1928,6 +1942,28 @@
   "updatedAt": 1797504808151
  },
  {
+  "id": "p-objekt-klein-a-dresden-2026-12-18",
+  "club": "objekt-klein-a-dresden",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Sachsentrance",
+  "djs": [
+   "The Jakob Sister",
+   "RaverPik",
+   "Bambi (Menage a Trois)",
+   "Atreo",
+   "Sabu!",
+   "Alviker",
+   "DJ KAIDO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2559221",
+  "url": "https://www.technoairlines.com/event/sachsentrance-objekt-klein-a-2026-12-18",
+  "addedAt": 1797504985525,
+  "updatedAt": 1797504985525
+ },
+ {
   "id": "p-ohm-berlin-2026-12-18",
   "club": "ohm-berlin",
   "date": "2026-12-18",
@@ -3514,6 +3550,20 @@
   "url": "https://www.technoairlines.com/event/amsterdam-techno-sessions-club-john-doe-2026-12-19",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-club-paula-dresden-2026-12-19",
+  "club": "club-paula-dresden",
+  "date": "2026-12-19",
+  "time": "ab 16:00",
+  "title": "HYPE TECHNO - DAY DANCE with ANNA REUSCH",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2547122",
+  "url": "https://www.technoairlines.com/event/hype-techno-day-dance-with-anna-reusch-club-paula-2026-12-19",
+  "addedAt": 1797504985525,
+  "updatedAt": 1797504985525
  },
  {
   "id": "p-club-raum-amsterdam-2026-12-19",
@@ -7727,6 +7777,22 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-club-paula-dresden-2026-12-26",
+  "club": "club-paula-dresden",
+  "date": "2026-12-26",
+  "time": "ab 21:00",
+  "title": "CYCLE00000000003",
+  "djs": [
+   "Sascha Braemer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609129",
+  "url": "https://www.technoairlines.com/event/cycle00000000003-club-paula-2026-12-26",
+  "addedAt": 1797504985525,
+  "updatedAt": 1797504985525
+ },
+ {
   "id": "p-club-raum-amsterdam-2026-12-26",
   "club": "club-raum-amsterdam",
   "date": "2026-12-26",
@@ -8387,6 +8453,25 @@
   "url": "https://www.technoairlines.com/event/smoove-mak10-larizzle-wilfy-d-more-ministry-of-sound-2026-12-26",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-objekt-klein-a-dresden-2026-12-26",
+  "club": "objekt-klein-a-dresden",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "Plätzchentausch",
+  "djs": [
+   "Dorian Fecht",
+   "Johænsson",
+   "Greta Spark",
+   "Marcel Koar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600497",
+  "url": "https://www.technoairlines.com/event/platzchentausch-objekt-klein-a-2026-12-26",
+  "addedAt": 1797504985525,
+  "updatedAt": 1797504985525
  },
  {
   "id": "p-odonien-koln-2026-12-26",
@@ -21034,6 +21119,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-club-paula-dresden-2027-01-30",
+  "club": "club-paula-dresden",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "INTO THE GROOVE with LOVRA",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587406",
+  "url": "https://www.technoairlines.com/event/into-the-groove-with-lovra-club-paula-2027-01-30",
+  "addedAt": 1797504985525,
+  "updatedAt": 1797504985525
+ },
+ {
   "id": "p-club-raum-amsterdam-2027-01-30",
   "club": "club-raum-amsterdam",
   "date": "2027-01-30",
@@ -23320,6 +23419,20 @@
   "url": "https://www.technoairlines.com/event/fck-fantasm-all-night-long-liverpool-blackstone-street-warehouse-2027-02-06",
   "addedAt": 1797504858901,
   "updatedAt": 1797504858901
+ },
+ {
+  "id": "p-club-paula-dresden-2027-02-06",
+  "club": "club-paula-dresden",
+  "date": "2027-02-06",
+  "time": "ab 18:00",
+  "title": "Cups before Drops",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610966",
+  "url": "https://www.technoairlines.com/event/cups-before-drops-club-paula-2027-02-06",
+  "addedAt": 1797504985525,
+  "updatedAt": 1797504985525
  },
  {
   "id": "p-e1-london-2027-02-06",
