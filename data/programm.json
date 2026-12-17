@@ -1032,6 +1032,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-complex-maastricht-maastricht-2026-12-18",
+  "club": "complex-maastricht-maastricht",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Complex presents Mall Grab (3 Hour Set)",
+  "djs": [
+   "Mall Grab",
+   "Lola Edo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2553183",
+  "url": "https://www.technoairlines.com/event/complex-presents-mall-grab-3-hour-set-complex-maastricht-2026-12-18",
+  "addedAt": 1797505303220,
+  "updatedAt": 1797505303220
+ },
+ {
   "id": "p-crack-bellmer-berlin-2026-12-18",
   "club": "crack-bellmer-berlin",
   "date": "2026-12-18",
@@ -3984,6 +4001,24 @@
   "url": "https://www.technoairlines.com/event/dark-room-x-khoinix-presents-necropolis-xmas-official-afterparty-colours-hoxton-2026-12-19",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-complex-maastricht-maastricht-2026-12-19",
+  "club": "complex-maastricht-maastricht",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Drift Theory presents Cici Daze / Hidde van Wee",
+  "djs": [
+   "Cici Daze",
+   "Hidde van Wee",
+   "Similar Clouds"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2566476",
+  "url": "https://www.technoairlines.com/event/drift-theory-presents-cici-daze-hidde-van-wee-complex-maastricht-2026-12-19",
+  "addedAt": 1797505303220,
+  "updatedAt": 1797505303220
  },
  {
   "id": "p-crack-bellmer-berlin-2026-12-19",
@@ -15470,6 +15505,22 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-complex-maastricht-maastricht-2027-01-08",
+  "club": "complex-maastricht-maastricht",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Claydrum presents Redbatun / Xamuel / Freya",
+  "djs": [
+   "I5HI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592425",
+  "url": "https://www.technoairlines.com/event/claydrum-presents-redbatun-xamuel-freya-complex-maastricht-2027-01-08",
+  "addedAt": 1797505303220,
+  "updatedAt": 1797505303220
+ },
+ {
   "id": "p-crack-bellmer-berlin-2027-01-08",
   "club": "crack-bellmer-berlin",
   "date": "2027-01-08",
@@ -19728,6 +19779,24 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-complex-maastricht-maastricht-2027-01-22",
+  "club": "complex-maastricht-maastricht",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "HOTLINE presents Azzurro / Luca vd Hombergh / KELLAR / Keykey",
+  "djs": [
+   "Azzurro",
+   "KELLAR",
+   "Keykey"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600211",
+  "url": "https://www.technoairlines.com/event/hotline-presents-azzurro-luca-vd-hombergh-kellar-keykey-complex-maastricht-2027-01-22",
+  "addedAt": 1797505303220,
+  "updatedAt": 1797505303220
+ },
+ {
   "id": "p-crack-bellmer-berlin-2027-01-22",
   "club": "crack-bellmer-berlin",
   "date": "2027-01-22",
@@ -22210,6 +22279,24 @@
   "url": "https://www.technoairlines.com/event/rave-culture-is-folk-culture-%e2%9d%8a-matthew-herbert-k-lone-donna-leake-l-colour-factory-2027-01-29",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-complex-maastricht-maastricht-2027-01-29",
+  "club": "complex-maastricht-maastricht",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Native Tone presents Kölsch (4 hour set)",
+  "djs": [
+   "Kolsch",
+   "West & Hill",
+   "Kölsch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2565434",
+  "url": "https://www.technoairlines.com/event/native-tone-presents-kolsch-4-hour-set-complex-maastricht-2027-01-29",
+  "addedAt": 1797505303220,
+  "updatedAt": 1797505303220
  },
  {
   "id": "p-das-zimmer-mannheim-2027-01-29",
