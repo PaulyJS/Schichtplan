@@ -327,6 +327,23 @@
   "updatedAt": 1797504882451
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2026-12-17",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2026-12-17",
+  "time": "ab 23:00",
+  "title": "HAPOL & Friends",
+  "djs": [
+   "HAPOL",
+   "Maya Hacker"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605206",
+  "url": "https://www.technoairlines.com/event/hapol-sneaky-petes-2026-12-17",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-stage-radio-manchester-2026-12-17",
   "club": "stage-radio-manchester",
   "date": "2026-12-17",
@@ -776,6 +793,25 @@
   "url": "https://www.technoairlines.com/event/genau-shdw-mutual-rytm-de-bunker-2026-12-18",
   "addedAt": 1797504816791,
   "updatedAt": 1797504816791
+ },
+ {
+  "id": "p-cabaret-voltaire-edinburgh-2026-12-18",
+  "club": "cabaret-voltaire-edinburgh",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "FLY - sim0ne - Edinburgh",
+  "djs": [
+   "sim0ne",
+   "DOREY",
+   "PASO",
+   "Sea Urchin"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2471335",
+  "url": "https://www.technoairlines.com/event/fly-sim0ne-edinburgh-cabaret-voltaire-2026-12-18",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-camp-and-furnace-liverpool-2026-12-18",
@@ -2117,6 +2153,23 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2026-12-18",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "discotia: Teuchters Landed",
+  "djs": [
+   "Teuchters Landed",
+   "discotia"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2576061",
+  "url": "https://www.technoairlines.com/event/discotia-teuchters-landed-sneaky-petes-2026-12-18",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-soup-manchester-2026-12-18",
   "club": "soup-manchester",
   "date": "2026-12-18",
@@ -2250,6 +2303,25 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-the-bongo-club-edinburgh-2026-12-18",
+  "club": "the-bongo-club-edinburgh",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Pulse: Elli Acula",
+  "djs": [
+   "Elli Acula",
+   "Darrell Pulse",
+   "Sean Laird",
+   "E.DN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587330",
+  "url": "https://www.technoairlines.com/event/pulse-elli-acula-the-bongo-club-2026-12-18",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-the-cause-london-2026-12-18",
   "club": "the-cause-london",
   "date": "2026-12-18",
@@ -2361,6 +2433,43 @@
   "url": "https://www.technoairlines.com/event/angel-dlite-all-night-long-the-love-inn-2026-12-18",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-the-mash-house-edinburgh-2026-12-18",
+  "club": "the-mash-house-edinburgh",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Celtek X Cryptek",
+  "djs": [
+   "DV60",
+   "Teknocrat"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586677",
+  "url": "https://www.technoairlines.com/event/celtek-x-cryptek-the-mash-house-2026-12-18",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
+  "id": "p-the-mash-house-edinburgh-2026-12-18-2",
+  "club": "the-mash-house-edinburgh",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "CALYX Resident Launch Party: Kerr & TiLA (FREE TICKETS)",
+  "djs": [
+   "Kerr (UK)",
+   "TiLA",
+   "SunēX",
+   "ITEM9",
+   "Nino UK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593256",
+  "url": "https://www.technoairlines.com/event/calyx-resident-launch-party-lineup-tba-the-mash-house-2026-12-18",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-the-prospect-building-bristol-2026-12-18",
@@ -3051,6 +3160,22 @@
   "url": "https://www.technoairlines.com/event/bulbul-x-giselle-polschi-alex-grebe-more-bulbul-berlin-2026-12-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-cabaret-voltaire-edinburgh-2026-12-19",
+  "club": "cabaret-voltaire-edinburgh",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "NCTRN035: Club Nocturne presents Owen Mandale",
+  "djs": [
+   "Owen Mandale"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594931",
+  "url": "https://www.technoairlines.com/event/nctrn035-club-nocturne-presents-owen-mandale-cabaret-voltaire-2026-12-19",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-charlie-munchen-2026-12-19",
@@ -4558,6 +4683,22 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2026-12-19",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Popular Music",
+  "djs": [
+   "Nick from Sneaks"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606916",
+  "url": "https://www.technoairlines.com/event/popular-music-sneaky-petes-2026-12-19",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-stage-radio-manchester-2026-12-19",
   "club": "stage-radio-manchester",
   "date": "2026-12-19",
@@ -4679,6 +4820,26 @@
   "url": "https://www.technoairlines.com/event/educazione-techno-sessuale-di-natale-tempio-del-futuro-perduto-2026-12-19",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-the-bongo-club-edinburgh-2026-12-19",
+  "club": "the-bongo-club-edinburgh",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Chromatic and Friends *5AM*",
+  "djs": [
+   "Sweeney",
+   "Lara Sinclair",
+   "Georj (2)",
+   "Myrtle",
+   "ZO3 (1)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597165",
+  "url": "https://www.technoairlines.com/event/chromatic-and-friends-the-bongo-club-2026-12-19",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-the-cause-london-2026-12-19",
@@ -5557,6 +5718,23 @@
   "updatedAt": 1797504873288
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2026-12-20",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2026-12-20",
+  "time": "ab 23:00",
+  "title": "Postal: Ryan Murphy B2B LinkCity",
+  "djs": [
+   "Ryan Murphy (2)",
+   "LinkCity"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2559019",
+  "url": "https://www.technoairlines.com/event/postal-ryan-murphy-b2b-linkcity-sneaky-petes-2026-12-20",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-the-glove-that-fits-london-2026-12-20",
   "club": "the-glove-that-fits-london",
   "date": "2026-12-20",
@@ -5673,6 +5851,22 @@
   "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-21",
   "addedAt": 1797504719610,
   "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2026-12-21",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2026-12-21",
+  "time": "ab 23:00",
+  "title": "Potpourri: The Solstice Masque",
+  "djs": [
+   "Sweet Philly"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596395",
+  "url": "https://www.technoairlines.com/event/potpourri-the-solstice-masque-sneaky-petes-2026-12-21",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-tresor-berlin-2026-12-21",
@@ -5828,6 +6022,25 @@
   "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-22",
   "addedAt": 1797504719610,
   "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2026-12-22",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2026-12-22",
+  "time": "ab 23:00",
+  "title": "RARE Club // Nightmare before Christmas",
+  "djs": [
+   "Tais-Toi",
+   "Sally Swan",
+   "The Swan",
+   "Sweeney"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607235",
+  "url": "https://www.technoairlines.com/event/rare-club-nightmare-before-christmas-sneaky-petes-2026-12-22",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-egg-london-london-2026-12-23",
@@ -6733,6 +6946,33 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-the-mash-house-edinburgh-2026-12-25",
+  "club": "the-mash-house-edinburgh",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "Headset Christmas Day [4 Rooms]",
+  "djs": [
+   "Eclair Fifi",
+   "LWS",
+   "Smiff",
+   "Yonic",
+   "Lowree",
+   "Civic Grief",
+   "monicat",
+   "Fierro Grande",
+   "Skillis",
+   "DV60",
+   "Lara Sinclair",
+   "Buckfast Barbie"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575367",
+  "url": "https://www.technoairlines.com/event/headset-christmas-day-4-rooms-the-mash-house-2026-12-25",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-the-wall-club-neapel-2026-12-25",
   "club": "the-wall-club-neapel",
   "date": "2026-12-25",
@@ -6944,6 +7184,20 @@
   "url": "https://www.technoairlines.com/event/fresh-faces-free-entry-bulbul-berlin-2026-12-26",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-cabaret-voltaire-edinburgh-2026-12-26",
+  "club": "cabaret-voltaire-edinburgh",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "NCTRN036: Club Nocturne presents Residents Night",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594936",
+  "url": "https://www.technoairlines.com/event/nctrn036-club-nocturne-presents-residents-night-cabaret-voltaire-2026-12-26",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-charlie-munchen-2026-12-26",
@@ -7767,6 +8021,27 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-the-bongo-club-edinburgh-2026-12-26",
+  "club": "the-bongo-club-edinburgh",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "EPiKA: LAZLO (5am license)",
+  "djs": [
+   "LAZLO",
+   "ona:v",
+   "iluna",
+   "Nikki Guild",
+   "Hellæktra",
+   "Dany (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2510394",
+  "url": "https://www.technoairlines.com/event/epika-26-12-26-tba-the-bongo-club-2026-12-26",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-the-loft-manchester-2026-12-26",
   "club": "the-loft-manchester",
   "date": "2026-12-26",
@@ -8304,6 +8579,20 @@
   "updatedAt": 1797504873288
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2026-12-27",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2026-12-27",
+  "time": "ab 23:00",
+  "title": "Postal: Hang Tough",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2559022",
+  "url": "https://www.technoairlines.com/event/postal-hang-tough-sneaky-petes-2026-12-27",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-strange-brew-bristol-2026-12-27",
   "club": "strange-brew-bristol",
   "date": "2026-12-27",
@@ -8717,6 +9006,26 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-la-belle-angele-edinburgh-2026-12-29",
+  "club": "la-belle-angele-edinburgh",
+  "date": "2026-12-29",
+  "time": "ab 23:00",
+  "title": "Jackhammer 25 Years - Neil Landstrumm, Gary Beck, Co-Accused, Keyte, WolfJazz",
+  "djs": [
+   "Neil Landstrumm",
+   "Gary Beck",
+   "Keyte",
+   "WolfJazz",
+   "Co-Accused"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2569679",
+  "url": "https://www.technoairlines.com/event/jackhammer-25-years-neil-landstrumm-gary-beck-co-accused-keyte-w-la-belle-angele-2026-12-29",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-melkweg-amsterdam-2026-12-29",
   "club": "melkweg-amsterdam",
   "date": "2026-12-29",
@@ -8804,6 +9113,24 @@
   "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-29",
   "addedAt": 1797504719610,
   "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2026-12-29",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2026-12-29",
+  "time": "ab 23:00",
+  "title": "RARE Club // Lead up to Hogmanay",
+  "djs": [
+   "PASO",
+   "Rònan White",
+   "Geordie"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607238",
+  "url": "https://www.technoairlines.com/event/rare-club-lead-up-to-hogmanay-sneaky-petes-2026-12-29",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-the-dba-manchester-2026-12-29",
@@ -8962,6 +9289,36 @@
   "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-30",
   "addedAt": 1797504719610,
   "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2026-12-30",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2026-12-30",
+  "time": "ab 20:00",
+  "title": "Hot Mess Christmas Party",
+  "djs": [
+   "Simonotron"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582588",
+  "url": "https://www.technoairlines.com/event/hot-mess-christmas-party-sneaky-petes-2026-12-30",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2026-12-30-2",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2026-12-30",
+  "time": "ab 23:59",
+  "title": "Konversion: New Year's Eve Eve Bonanza",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599494",
+  "url": "https://www.technoairlines.com/event/konversion-new-years-eve-eve-bonanza-sneaky-petes-2026-12-30",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-tresor-berlin-2026-12-30",
@@ -9240,6 +9597,22 @@
   "url": "https://www.technoairlines.com/event/bulbuls-new-years-eve-bulbul-berlin-2026-12-31",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-cabaret-voltaire-edinburgh-2026-12-31",
+  "club": "cabaret-voltaire-edinburgh",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "NCTRN037: Club Nocturne presents Jansons [HOGMANAY SPECIAL]",
+  "djs": [
+   "Jansons"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594958",
+  "url": "https://www.technoairlines.com/event/nctrn037-club-nocturne-presents-jansons-hogmanay-special-cabaret-voltaire-2026-12-31",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-charlie-munchen-2026-12-31",
@@ -9692,6 +10065,23 @@
   "updatedAt": 1797504825463
  },
  {
+  "id": "p-la-belle-angele-edinburgh-2026-12-31",
+  "club": "la-belle-angele-edinburgh",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "Samedia Hogmanay Tropical Soundclash - NYE Party",
+  "djs": [
+   "Samedia Shebeen",
+   "Chris Astrojazz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Edinburgh/La-Belle-Angele/Samedia-Hogmanay-Tropical-Soundclash---NYE-Party/43145505/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/samedia-hogmanay-tropical-soundclash-nye-party-la-belle-angele-2026-12-31",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-la-cova-hamburg-2026-12-31",
   "club": "la-cova-hamburg",
   "date": "2026-12-31",
@@ -10111,6 +10501,25 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2026-12-31",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "haptic x Sneaks All Stars Hogmanay",
+  "djs": [
+   "freddy haptic",
+   "Bartek",
+   "Gilbo",
+   "m1 (1)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596905",
+  "url": "https://www.technoairlines.com/event/haptic-x-sneaks-all-stars-hogmanay-sneaky-petes-2026-12-31",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-soup-manchester-2026-12-31",
   "club": "soup-manchester",
   "date": "2026-12-31",
@@ -10225,6 +10634,28 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-the-bongo-club-edinburgh-2026-12-31",
+  "club": "the-bongo-club-edinburgh",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "Carouse x OVERGROUND: Bongomanay '26",
+  "djs": [
+   "franck",
+   "Wrisk",
+   "Loz DJ",
+   "DJ PLANE-SPOTTER",
+   "PASO",
+   "Lara Sinclair",
+   "cara hegarty"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583939",
+  "url": "https://www.technoairlines.com/event/bongomanay-2026-the-bongo-club-2026-12-31",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-the-dba-manchester-2026-12-31",
   "club": "the-dba-manchester",
   "date": "2026-12-31",
@@ -10275,6 +10706,29 @@
   "updatedAt": 1797504800905
  },
  {
+  "id": "p-the-liquid-room-edinburgh-2026-12-31",
+  "club": "the-liquid-room-edinburgh",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "Nightvision Hogmanay: Ben Hemsley, Clouds, Megra, Trance Wax + more",
+  "djs": [
+   "Ben Hemsley",
+   "Clouds",
+   "Megra",
+   "Trance Wax",
+   "ARWEN",
+   "Mixfits (2)",
+   "Fërb",
+   "TOOKAST"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Edinburgh/Liquid-Room-Edinburgh/Nightvision-Hogmanay---Ben-Hemsley--more-TBA--Edinburgh/43192219/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/nightvision-hogmanay-ben-hemsley-more-tba-edinburgh-the-liquid-room-2026-12-31",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-the-loco-klub-bristol-2026-12-31",
   "club": "the-loco-klub-bristol",
   "date": "2026-12-31",
@@ -10311,6 +10765,33 @@
   "url": "https://www.technoairlines.com/event/nye-with-saoirse-daisy-moon-a-for-alpha-the-love-inn-2026-12-31",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-the-mash-house-edinburgh-2026-12-31",
+  "club": "the-mash-house-edinburgh",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "NYE: Mash House Hogmanay 2026",
+  "djs": [
+   "Neil Landstrumm",
+   "Casement",
+   "DV60",
+   "Katelate",
+   "E.DN",
+   "Ali Overdrive",
+   "Lara Sinclair",
+   "SANTA CARLA",
+   "amhailt.xox",
+   "Sea Urchin",
+   "Rodent",
+   "SINN3R"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593251",
+  "url": "https://www.technoairlines.com/event/nye-mash-house-hogmanay-2026-the-mash-house-2026-12-31",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-the-other-side-amsterdam-2026-12-31",
@@ -10895,6 +11376,27 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-la-belle-angele-edinburgh-2027-01-01",
+  "club": "la-belle-angele-edinburgh",
+  "date": "2027-01-01",
+  "time": "ab 18:00",
+  "title": "Pulse: NYD. Dax J, Perc, Frazi.er, Darrell Pulse, Sean Laird",
+  "djs": [
+   "DAX J",
+   "Perc",
+   "Frazi.er",
+   "Darrell Pulse",
+   "Sean Laird",
+   "Dax J"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595470",
+  "url": "https://www.technoairlines.com/event/pulse-nyd-dax-j-perc-frazi-er-darrell-pulse-sean-laird-la-belle-angele-2027-01-01",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-lehmann-club-stuttgart-2027-01-01",
   "club": "lehmann-club-stuttgart",
   "date": "2027-01-01",
@@ -11176,6 +11678,22 @@
   "url": "https://www.technoairlines.com/event/sissis-nye-sissis-amsterdam-2027-01-01",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-01",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-01",
+  "time": "ab 23:00",
+  "title": "Popular Music - New Year's Day",
+  "djs": [
+   "Nick from Sneaks"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606921",
+  "url": "https://www.technoairlines.com/event/popular-music-new-years-day-sneaky-petes-2027-01-01",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-stage-radio-manchester-2027-01-01",
@@ -11878,6 +12396,23 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-the-bongo-club-edinburgh-2027-01-02",
+  "club": "the-bongo-club-edinburgh",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Hobbes Music x Noetic Rhythm: First Footing Payback Party [5am licence]",
+  "djs": [
+   "Shosha",
+   "Hobbes"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2563126",
+  "url": "https://www.technoairlines.com/event/hobbes-music-x-noetic-rhythm-first-footing-payback-party-limited-fre-the-bongo-club-2027-01-02",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-tresor-berlin-2027-01-02",
   "club": "tresor-berlin",
   "date": "2027-01-02",
@@ -12102,6 +12637,24 @@
   "url": "https://www.technoairlines.com/event/chantals-house-of-shame-lokschuppen-berlin-2027-01-07",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-07",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-07",
+  "time": "ab 23:00",
+  "title": "Mischief",
+  "djs": [
+   "Matty Coulson",
+   "Louspresso",
+   "Timorato"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605915",
+  "url": "https://www.technoairlines.com/event/mischief-sneaky-petes-2027-01-07",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-about-blank-berlin-2027-01-08",
@@ -13335,6 +13888,22 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-09",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "The Mirror Dance: Ann Tweak b2b Taisce",
+  "djs": [
+   "Ann Tweak"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610010",
+  "url": "https://www.technoairlines.com/event/the-mirror-dance-ann-tweak-b2b-taisce-sneaky-petes-2027-01-09",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-stage-radio-manchester-2027-01-09",
   "club": "stage-radio-manchester",
   "date": "2027-01-09",
@@ -13484,6 +14053,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-11",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-11",
+  "time": "ab 23:00",
+  "title": "Bimini (DJ set): Clubbing's Not Dead x Konversion",
+  "djs": [
+   "Bimini"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582687",
+  "url": "https://www.technoairlines.com/event/bimini-dj-set-clubbings-not-dead-x-konversion-sneaky-petes-2027-01-11",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2027-01-12",
   "club": "der-weisse-hase-berlin",
   "date": "2027-01-12",
@@ -13518,6 +14103,22 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-12",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-12",
+  "time": "ab 23:00",
+  "title": "Conducta: Clubbing's Not Dead x RARE",
+  "djs": [
+   "Conducta"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582694",
+  "url": "https://www.technoairlines.com/event/conducta-clubbings-not-dead-x-rare-sneaky-petes-2027-01-12",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-club-john-doe-amsterdam-2027-01-13",
   "club": "club-john-doe-amsterdam",
   "date": "2027-01-13",
@@ -13548,6 +14149,22 @@
   "url": "https://www.technoairlines.com/event/signals-lokschuppen-berlin-2027-01-13",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-13",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-13",
+  "time": "ab 23:00",
+  "title": "KAVARI: Clubbing's Not Dead x OVERGROUND",
+  "djs": [
+   "Kavari"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582824",
+  "url": "https://www.technoairlines.com/event/kavari-clubbings-not-dead-x-overground-sneaky-petes-2027-01-13",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-tresor-berlin-2027-01-13",
@@ -13662,6 +14279,22 @@
   "url": "https://www.technoairlines.com/event/abyond-playground-special-b2b-edition-paloma-2027-01-14",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-14",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-14",
+  "time": "ab 23:00",
+  "title": "Nikki Nair: Clubbing's Not Dead x Club Spit",
+  "djs": [
+   "Nikki Nair"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582699",
+  "url": "https://www.technoairlines.com/event/nikki-nair-clubbings-not-dead-x-club-spit-sneaky-petes-2027-01-14",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-venue-mot-london-2027-01-14",
@@ -14332,6 +14965,39 @@
   "url": "https://www.technoairlines.com/event/sissis-friday-with-job-de-jong-shanne-garnett-bass-toast-sissis-amsterdam-2027-01-15",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-15",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-15",
+  "time": "ab 18:00",
+  "title": "Gerd Janson: Clubbing's Not Dead",
+  "djs": [
+   "Gerd Janson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582709",
+  "url": "https://www.technoairlines.com/event/gerd-janson-clubbings-not-dead-sneaky-petes-2027-01-15",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-15-2",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Just Jane, Skillis: Clubbing's Not Dead x Headset",
+  "djs": [
+   "Just Jane",
+   "Skillis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582712",
+  "url": "https://www.technoairlines.com/event/just-jane-skillis-clubbings-not-dead-x-headset-sneaky-petes-2027-01-15",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-studionotte-mailand-2027-01-15",
@@ -15080,6 +15746,39 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-16",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-16",
+  "time": "ab 18:00",
+  "title": "Slam + ona:v: Clubbing's Not Dead",
+  "djs": [
+   "Slam",
+   "ona:v"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582716",
+  "url": "https://www.technoairlines.com/event/slam-clubbings-not-dead-x-dayset-sneaky-petes-2027-01-16",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-16-2",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Young Fathers (DJ set): Clubbing's Not Dead x Popular Music",
+  "djs": [
+   "Nick from Sneaks"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582722",
+  "url": "https://www.technoairlines.com/event/young-fathers-dj-set-clubbings-not-dead-x-popular-music-sneaky-petes-2027-01-16",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-soup-manchester-2027-01-16",
   "club": "soup-manchester",
   "date": "2027-01-16",
@@ -15354,6 +16053,39 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-17",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-17",
+  "time": "ab 18:00",
+  "title": "DJ Storm, Ant TC1: Clubbing's Not Dead x Metalheadz Blue Note Sessions",
+  "djs": [
+   "DJ Storm",
+   "Ant TC1"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582725",
+  "url": "https://www.technoairlines.com/event/dj-storm-ant-tc1-clubbings-not-dead-x-metalheadz-blue-note-session-sneaky-petes-2027-01-17",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-17-2",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-17",
+  "time": "ab 23:00",
+  "title": "Saint Ludo: Clubbing's Not Dead x Postal",
+  "djs": [
+   "Saint Ludo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582730",
+  "url": "https://www.technoairlines.com/event/saint-ludo-clubbings-not-dead-x-postal-sneaky-petes-2027-01-17",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-thuishaven-amsterdam-2027-01-17",
   "club": "thuishaven-amsterdam",
   "date": "2027-01-17",
@@ -15408,6 +16140,22 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-19",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-19",
+  "time": "ab 23:00",
+  "title": "RARE Club // Anish Kumar",
+  "djs": [
+   "Anish Kumar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607042",
+  "url": "https://www.technoairlines.com/event/rare-club-anish-kumar-sneaky-petes-2027-01-19",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-club-john-doe-amsterdam-2027-01-20",
   "club": "club-john-doe-amsterdam",
   "date": "2027-01-20",
@@ -15434,6 +16182,24 @@
   "url": "https://www.technoairlines.com/event/signals-lokschuppen-berlin-2027-01-20",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-the-bongo-club-edinburgh-2027-01-20",
+  "club": "the-bongo-club-edinburgh",
+  "date": "2027-01-20",
+  "time": "ab 23:00",
+  "title": "Night Tube // BONGO SPECIAL",
+  "djs": [
+   "Flash Mitra",
+   "Ben Kok (2)",
+   "Pheebs"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594588",
+  "url": "https://www.technoairlines.com/event/night-tube-bongos-special-the-bongo-club-2027-01-20",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-tresor-berlin-2027-01-20",
@@ -15661,6 +16427,22 @@
   "url": "https://www.technoairlines.com/event/harris-ford-pres-by-loonyland-bootshaus-2027-01-22",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-cabaret-voltaire-edinburgh-2027-01-22",
+  "club": "cabaret-voltaire-edinburgh",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "The Trip Edinburgh: SATSUMA & FLY",
+  "djs": [
+   "The Trip"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605940",
+  "url": "https://www.technoairlines.com/event/the-trip-edinburgh-satsuma-fly-cabaret-voltaire-2027-01-22",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-climax-institutes-stuttgart-2027-01-22",
@@ -17194,6 +17976,43 @@
   "updatedAt": 1797504800905
  },
  {
+  "id": "p-the-bongo-club-edinburgh-2027-01-23",
+  "club": "the-bongo-club-edinburgh",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "EPiKA: TiLA",
+  "djs": [
+   "TiLA",
+   "ona:v",
+   "Iona.Violet",
+   "ROXAN (UK)",
+   "leikha",
+   "Louise Dodds"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584791",
+  "url": "https://www.technoairlines.com/event/epika-tila-the-bongo-club-2027-01-23",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
+  "id": "p-the-liquid-room-edinburgh-2027-01-23",
+  "club": "the-liquid-room-edinburgh",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Contrabass: First Birthday Bash",
+  "djs": [
+   "Janverse"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604863",
+  "url": "https://www.technoairlines.com/event/contrabass-first-birthday-bash-the-liquid-room-2027-01-23",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-the-loco-klub-bristol-2027-01-23",
   "club": "the-loco-klub-bristol",
   "date": "2027-01-23",
@@ -18353,6 +19172,23 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-29",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "EzStreet",
+  "djs": [
+   "DJ Cosworth",
+   "Oldboy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577522",
+  "url": "https://www.technoairlines.com/event/ezstreet-sneaky-petes-2027-01-29",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-soup-manchester-2027-01-29",
   "club": "soup-manchester",
   "date": "2027-01-29",
@@ -19448,6 +20284,24 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-the-bongo-club-edinburgh-2027-01-30",
+  "club": "the-bongo-club-edinburgh",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Hobbes Music x Noetic Rhythm: Etienne De Crecy (Super Discount), TODD, Hobbes, Solasta Takeover",
+  "djs": [
+   "Etienne De Crecy",
+   "TODD",
+   "Hobbes"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564557",
+  "url": "https://www.technoairlines.com/event/hobbes-music-x-noetic-rhythm-etienne-de-crecy-super-discount-todd-the-bongo-club-2027-01-30",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-the-cause-london-2027-01-30",
   "club": "the-cause-london",
   "date": "2027-01-30",
@@ -19795,6 +20649,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2027-01-31",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-01-31",
+  "time": "ab 18:00",
+  "title": "O'Flynn: Free Time",
+  "djs": [
+   "O'Flynn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609866",
+  "url": "https://www.technoairlines.com/event/oflynn-free-time-sneaky-petes-2027-01-31",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-the-glove-that-fits-london-2027-01-31",
   "club": "the-glove-that-fits-london",
   "date": "2027-01-31",
@@ -19865,6 +20735,22 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-sneaky-pete-s-edinburgh-2027-02-02",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-02-02",
+  "time": "ab 23:00",
+  "title": "RARE Club // Soul Wun",
+  "djs": [
+   "Soul Wun"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600291",
+  "url": "https://www.technoairlines.com/event/rare-club-soul-wun-sneaky-petes-2027-02-02",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
+ },
+ {
   "id": "p-club-john-doe-amsterdam-2027-02-03",
   "club": "club-john-doe-amsterdam",
   "date": "2027-02-03",
@@ -19891,6 +20777,20 @@
   "url": "https://www.technoairlines.com/event/signals-lokschuppen-berlin-2027-02-03",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-the-mash-house-edinburgh-2027-02-03",
+  "club": "the-mash-house-edinburgh",
+  "date": "2027-02-03",
+  "time": "ab 19:00",
+  "title": "BexBlu & Paul Stephan",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603984",
+  "url": "https://www.technoairlines.com/event/bexblu-paul-stephan-the-mash-house-2027-02-03",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-bootshaus-koln-2027-02-04",
@@ -21501,6 +22401,22 @@
   "url": "https://www.technoairlines.com/event/transition-idealist-live-paloma-2027-02-07",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-sneaky-pete-s-edinburgh-2027-02-07",
+  "club": "sneaky-pete-s-edinburgh",
+  "date": "2027-02-07",
+  "time": "ab 18:00",
+  "title": "Gold Panda (DJ) : Free Time - Edinburgh",
+  "djs": [
+   "Gold Panda"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2537968",
+  "url": "https://www.technoairlines.com/event/gold-panda-dj-free-time-edinburgh-sneaky-petes-2027-02-07",
+  "addedAt": 1797504920836,
+  "updatedAt": 1797504920836
  },
  {
   "id": "p-thuishaven-amsterdam-2027-02-07",
