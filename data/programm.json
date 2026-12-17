@@ -5012,6 +5012,28 @@
   "updatedAt": 1797425125100
  },
  {
+  "id": "p-open-ground-wuppertal-2026-12-19",
+  "club": "open-ground-wuppertal",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Extended Clubnight",
+  "djs": [
+   "Heiko Laux",
+   "Newa",
+   "Ben Klock",
+   "VIL (PT)",
+   "DJ Brom",
+   "KAVARI",
+   "Kavari"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2565612",
+  "url": "https://www.technoairlines.com/event/extended-clubnight-open-ground-2026-12-19",
+  "addedAt": 1797505191582,
+  "updatedAt": 1797505191582
+ },
+ {
   "id": "p-ormside-projects-london-2026-12-19",
   "club": "ormside-projects-london",
   "date": "2026-12-19",
@@ -9163,6 +9185,25 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-open-ground-wuppertal-2026-12-26",
+  "club": "open-ground-wuppertal",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "Friends and Residents",
+  "djs": [
+   "Elke",
+   "Fadi Mohem",
+   "Tasha",
+   "Elmaskaya"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2565614",
+  "url": "https://www.technoairlines.com/event/friends-and-residents-open-ground-2026-12-26",
+  "addedAt": 1797505191582,
+  "updatedAt": 1797505191582
+ },
+ {
   "id": "p-phonox-london-2026-12-26",
   "club": "phonox-london",
   "date": "2026-12-26",
@@ -12133,6 +12174,28 @@
   "url": "https://www.technoairlines.com/event/we-are-one-x-mtw-nye-mtw-2026-12-31",
   "addedAt": 1797505064087,
   "updatedAt": 1797505064087
+ },
+ {
+  "id": "p-open-ground-wuppertal-2026-12-31",
+  "club": "open-ground-wuppertal",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "New Year's Eve",
+  "djs": [
+   "Mark Ernestus",
+   "REZZETT",
+   "Josey Rebelle",
+   "mad miran",
+   "Shy One",
+   "Lena Willikens",
+   "Vladimir Ivkovic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2565615",
+  "url": "https://www.technoairlines.com/event/new-years-eve-open-ground-2026-12-31",
+  "addedAt": 1797505191582,
+  "updatedAt": 1797505191582
  },
  {
   "id": "p-ost-berlin-2026-12-31",
@@ -16184,6 +16247,26 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-open-ground-wuppertal-2027-01-09",
+  "club": "open-ground-wuppertal",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "Clubnight - Agnes Stark, Markus Suckut, FJAAK, Ballett",
+  "djs": [
+   "Markus Suckut",
+   "FJAAK",
+   "Mauzius",
+   "charis",
+   "paaradoxx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584554",
+  "url": "https://www.technoairlines.com/event/clubnight-agnes-stark-markus-suckut-fjaak-ballett-open-ground-2027-01-09",
+  "addedAt": 1797505191582,
+  "updatedAt": 1797505191582
+ },
+ {
   "id": "p-pacha-munchen-munchen-2027-01-09",
   "club": "pacha-munchen-munchen",
   "date": "2027-01-09",
@@ -18276,6 +18359,28 @@
   "url": "https://www.technoairlines.com/event/audiowhore-ministry-of-sound-2027-01-16",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-open-ground-wuppertal-2027-01-16",
+  "club": "open-ground-wuppertal",
+  "date": "2027-01-16",
+  "time": "ab 20:00",
+  "title": "Extended Clubnight - Hyper Real, Illusion",
+  "djs": [
+   "Space Afrika",
+   "Tim Reaper",
+   "gyrofield",
+   "Opium Hum",
+   "Lee Gamble",
+   "matildnz",
+   "aphasit"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584555",
+  "url": "https://www.technoairlines.com/event/extended-clubnight-hyper-real-open-ground-2027-01-16",
+  "addedAt": 1797505191582,
+  "updatedAt": 1797505191582
  },
  {
   "id": "p-ormside-projects-london-2027-01-16",
@@ -20778,6 +20883,22 @@
   "url": "https://www.technoairlines.com/event/mas-que-nada-dimmish-ronnie-spiteri-emma-b-more-ministry-of-sound-2027-01-23",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-open-ground-wuppertal-2027-01-23",
+  "club": "open-ground-wuppertal",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "Clubnight - Fadi Mohem, South of North",
+  "djs": [
+   "Fadi Mohem"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584557",
+  "url": "https://www.technoairlines.com/event/clubnight-fadi-mohem-south-of-north-open-ground-2027-01-23",
+  "addedAt": 1797505191582,
+  "updatedAt": 1797505191582
  },
  {
   "id": "p-oxi-berlin-2027-01-23",
@@ -23378,6 +23499,24 @@
   "updatedAt": 1797504956666
  },
  {
+  "id": "p-open-ground-wuppertal-2027-01-30",
+  "club": "open-ground-wuppertal",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "Clubnight - Schleuse Eins, schick.standort",
+  "djs": [
+   "ATEQ",
+   "DJ Deep",
+   "Pancratio"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584558",
+  "url": "https://www.technoairlines.com/event/clubnight-schleuse-eins-schick-standort-open-ground-2027-01-30",
+  "addedAt": 1797505191582,
+  "updatedAt": 1797505191582
+ },
+ {
   "id": "p-outernet-live-london-2027-01-30",
   "club": "outernet-live-london",
   "date": "2027-01-30",
@@ -25598,6 +25737,26 @@
   "url": "https://www.technoairlines.com/event/uptown-indoor-2027-nowwow-2027-02-06",
   "addedAt": 1797504808151,
   "updatedAt": 1797504808151
+ },
+ {
+  "id": "p-open-ground-wuppertal-2027-02-06",
+  "club": "open-ground-wuppertal",
+  "date": "2027-02-06",
+  "time": "ab 20:00",
+  "title": "Extended Clubnight",
+  "djs": [
+   "Calibre",
+   "Shy FX",
+   "Tasha",
+   "Elke",
+   "Appleblim"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588317",
+  "url": "https://www.technoairlines.com/event/extended-clubnight-open-ground-2027-02-06",
+  "addedAt": 1797505191582,
+  "updatedAt": 1797505191582
  },
  {
   "id": "p-oxi-berlin-2027-02-06",
