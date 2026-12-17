@@ -2324,6 +2324,29 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-robert-johnson-offenbach-am-main-2026-12-18",
+  "club": "robert-johnson-offenbach-am-main",
+  "date": "2026-12-18",
+  "time": "ab 23:59",
+  "title": "SOLIS",
+  "djs": [
+   "Cosima",
+   "Dr Dubplate",
+   "MALUGI",
+   "Eileen (2)",
+   "Beste Hira",
+   "Peter Eilmes",
+   "Quelza",
+   "Malugi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605751",
+  "url": "https://www.technoairlines.com/event/solis-robert-johnson-2026-12-18",
+  "addedAt": 1797505064087,
+  "updatedAt": 1797505064087
+ },
+ {
   "id": "p-romantica-stuttgart-2026-12-18",
   "club": "romantica-stuttgart",
   "date": "2026-12-18",
@@ -5124,6 +5147,23 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-robert-johnson-offenbach-am-main-2026-12-19",
+  "club": "robert-johnson-offenbach-am-main",
+  "date": "2026-12-19",
+  "time": "ab 23:59",
+  "title": "Lifesaver Saturday / Gerd Janson / Thomas Hammann - all night long",
+  "djs": [
+   "Gerd Janson",
+   "Thomas Hammann"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2504649",
+  "url": "https://www.technoairlines.com/event/lifesaver-sunday-gerd-janson-thomas-hammann-all-night-long-robert-johnson-2026-12-19",
+  "addedAt": 1797505064087,
+  "updatedAt": 1797505064087
+ },
+ {
   "id": "p-romantica-stuttgart-2026-12-19",
   "club": "romantica-stuttgart",
   "date": "2026-12-19",
@@ -7175,6 +7215,24 @@
   "updatedAt": 1797504719610
  },
  {
+  "id": "p-robert-johnson-offenbach-am-main-2026-12-24",
+  "club": "robert-johnson-offenbach-am-main",
+  "date": "2026-12-24",
+  "time": "ab 23:59",
+  "title": "Holy Amplifier / 2:cloudy / Aziesch / Lovestoned / Stella Zekri",
+  "djs": [
+   "2:cloudy",
+   "Aziesch",
+   "Stella Zekri"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589543",
+  "url": "https://www.technoairlines.com/event/holy-amplifier-2cloudy-aziesch-lovestoned-stella-zekri-robert-johnson-2026-12-24",
+  "addedAt": 1797505064087,
+  "updatedAt": 1797505064087
+ },
+ {
   "id": "p-amnesia-milano-mailand-2026-12-25",
   "club": "amnesia-milano-mailand",
   "date": "2026-12-25",
@@ -7695,6 +7753,24 @@
   "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-25",
   "addedAt": 1797504719610,
   "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-robert-johnson-offenbach-am-main-2026-12-25",
+  "club": "robert-johnson-offenbach-am-main",
+  "date": "2026-12-25",
+  "time": "ab 23:59",
+  "title": "Holy Friday / André Galluzzi / Ata / Cinthie",
+  "djs": [
+   "André Galluzzi",
+   "Ata",
+   "Cinthie"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578807",
+  "url": "https://www.technoairlines.com/event/holy-friday-andre-galluzzi-ata-cinthie-robert-johnson-2026-12-25",
+  "addedAt": 1797505064087,
+  "updatedAt": 1797505064087
  },
  {
   "id": "p-romantica-stuttgart-2026-12-25",
@@ -8899,6 +8975,26 @@
   "url": "https://www.technoairlines.com/event/radion-invites-vulged-radion-2026-12-26",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-robert-johnson-offenbach-am-main-2026-12-26",
+  "club": "robert-johnson-offenbach-am-main",
+  "date": "2026-12-26",
+  "time": "ab 23:59",
+  "title": "Holy Saturday / Bodin b2b Manon / dj sweet6teen b2b Franziska Berns / Porco Rosso",
+  "djs": [
+   "Bodin",
+   "Manon",
+   "dj sweet6teen",
+   "Franziska Berns",
+   "Porco Rosso"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600869",
+  "url": "https://www.technoairlines.com/event/holy-saturday-bodin-b2b-manon-dj-sweet6teen-b2b-franziska-berns-robert-johnson-2026-12-26",
+  "addedAt": 1797505064087,
+  "updatedAt": 1797505064087
  },
  {
   "id": "p-romantica-stuttgart-2026-12-26",
@@ -11660,6 +11756,26 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-mtw-offenbach-am-main-2026-12-31",
+  "club": "mtw-offenbach-am-main",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "WE ARE ONE x MTW - NYE",
+  "djs": [
+   "ANN-LUX",
+   "PENELOPE (DE)",
+   "Karamustan",
+   "Julchen",
+   "TiDo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2540124",
+  "url": "https://www.technoairlines.com/event/we-are-one-x-mtw-nye-mtw-2026-12-31",
+  "addedAt": 1797505064087,
+  "updatedAt": 1797505064087
+ },
+ {
   "id": "p-ost-berlin-2026-12-31",
   "club": "ost-berlin",
   "date": "2026-12-31",
@@ -13267,6 +13383,26 @@
   "url": "https://www.technoairlines.com/event/breakfast-club-the-final-first-dance-radion-2027-01-01",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-robert-johnson-offenbach-am-main-2027-01-01",
+  "club": "robert-johnson-offenbach-am-main",
+  "date": "2027-01-01",
+  "time": "ab 01:00",
+  "title": "New Years Eve / Alinka / Bennet b2b Naomi / INKASSO b2b ZSZS",
+  "djs": [
+   "Alinka",
+   "Bennet (DE)",
+   "Naomi (Berlin)",
+   "INKASSO",
+   "ZSZS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600874",
+  "url": "https://www.technoairlines.com/event/new-years-eve-alinka-bennet-b2b-naomi-inkasso-b2b-zszs-robert-johnson-2027-01-01",
+  "addedAt": 1797505064087,
+  "updatedAt": 1797505064087
  },
  {
   "id": "p-schrotty-koln-2027-01-01",
@@ -16853,6 +16989,23 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-robert-johnson-offenbach-am-main-2027-01-15",
+  "club": "robert-johnson-offenbach-am-main",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "Pressure Traxx / Arno / Cassy / Smickey & Bilderberger",
+  "djs": [
+   "Arno aka Einzelkind",
+   "Cassy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603267",
+  "url": "https://www.technoairlines.com/event/pressure-traxx-arno-cassy-smickey-bilderberger-robert-johnson-2027-01-15",
+  "addedAt": 1797505064087,
+  "updatedAt": 1797505064087
+ },
+ {
   "id": "p-room-2-glasgow-2027-01-15",
   "club": "room-2-glasgow",
   "date": "2027-01-15",
@@ -19061,6 +19214,23 @@
   "url": "https://www.technoairlines.com/event/1985-music-residency-four-fridays-in-january-penultimate-party-phonox-2027-01-22",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-robert-johnson-offenbach-am-main-2027-01-22",
+  "club": "robert-johnson-offenbach-am-main",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Electric Friday / Âme Dj / JAMIIE",
+  "djs": [
+   "Âme",
+   "JAMIIE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603270",
+  "url": "https://www.technoairlines.com/event/electric-friday-ame-dj-jamiie-robert-johnson-2027-01-22",
+  "addedAt": 1797505064087,
+  "updatedAt": 1797505064087
  },
  {
   "id": "p-room-2-glasgow-2027-01-22",
@@ -21583,6 +21753,24 @@
   "url": "https://www.technoairlines.com/event/poing-the-planet-radion-2027-01-29",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-robert-johnson-offenbach-am-main-2027-01-29",
+  "club": "robert-johnson-offenbach-am-main",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "Electric Friday / Benwal / DJ Gigola / Q NANi",
+  "djs": [
+   "Benwal",
+   "DJ Gigola",
+   "Q NANi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603273",
+  "url": "https://www.technoairlines.com/event/electric-friday-benwal-dj-gigola-q-nani-robert-johnson-2027-01-29",
+  "addedAt": 1797505064087,
+  "updatedAt": 1797505064087
  },
  {
   "id": "p-romantica-stuttgart-2027-01-29",
@@ -24814,6 +25002,20 @@
   "url": "https://www.technoairlines.com/event/rootsofdarkness-alien-chaos-gigi-ms-stubnitz-2027-02-06",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-mtw-offenbach-am-main-2027-02-06",
+  "club": "mtw-offenbach-am-main",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "WE ARE ONE x MTW - TITAN [XXII]",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592372",
+  "url": "https://www.technoairlines.com/event/we-are-one-x-mtw-titan-xxii-mtw-2027-02-06",
+  "addedAt": 1797505064087,
+  "updatedAt": 1797505064087
  },
  {
   "id": "p-now-wow-rotterdam-2027-02-06",
