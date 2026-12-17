@@ -1349,6 +1349,22 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-kindergarten-bologna-2026-12-18",
+  "club": "kindergarten-bologna",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Hertz pres. Proudly People",
+  "djs": [
+   "Proudly People"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596893",
+  "url": "https://www.technoairlines.com/event/hertz-kindergarten-2026-12-18",
+  "addedAt": 1797504825463,
+  "updatedAt": 1797504825463
+ },
+ {
   "id": "p-koko-london-2026-12-18",
   "club": "koko-london",
   "date": "2026-12-18",
@@ -3325,6 +3341,22 @@
   "url": "https://www.katerclub.de",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-kindergarten-bologna-2026-12-19",
+  "club": "kindergarten-bologna",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Onlyfast High Bpm Edition vol.2",
+  "djs": [
+   "MikyCiL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601296",
+  "url": "https://www.technoairlines.com/event/onlyfast-high-bpm-edition-vol-2-kindergarten-2026-12-19",
+  "addedAt": 1797504825463,
+  "updatedAt": 1797504825463
  },
  {
   "id": "p-klunkerkranich-berlin-2026-12-19",
@@ -6571,6 +6603,22 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-kindergarten-bologna-2026-12-26",
+  "club": "kindergarten-bologna",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Hard Rave Special: Artifact 02",
+  "djs": [
+   "RÄV"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602828",
+  "url": "https://www.technoairlines.com/event/hard-rave-special-artifact-02-kindergarten-2026-12-26",
+  "addedAt": 1797504825463,
+  "updatedAt": 1797504825463
+ },
+ {
   "id": "p-koko-london-2026-12-26",
   "club": "koko-london",
   "date": "2026-12-26",
@@ -8604,6 +8652,23 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-kindergarten-bologna-2026-12-31",
+  "club": "kindergarten-bologna",
+  "date": "2026-12-31",
+  "time": "ab 23:59",
+  "title": "NYE: Hard Bounce VS Hard Techno",
+  "djs": [
+   "MikyCiL",
+   "Axiver"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598551",
+  "url": "https://www.technoairlines.com/event/nye-hard-bounce-vs-hard-techno-kindergarten-2026-12-31",
+  "addedAt": 1797504825463,
+  "updatedAt": 1797504825463
+ },
+ {
   "id": "p-la-cova-hamburg-2026-12-31",
   "club": "la-cova-hamburg",
   "date": "2026-12-31",
@@ -8659,6 +8724,25 @@
   "url": "https://www.technoairlines.com/event/lieber-scholli-an-silvester-lieberscholli-2026-12-31",
   "addedAt": 1797504719610,
   "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-link-bologna-2026-12-31",
+  "club": "link-bologna",
+  "date": "2026-12-31",
+  "time": "ab 23:59",
+  "title": "Ellen Allien",
+  "djs": [
+   "Ellen Allien",
+   "DJ Rou",
+   "Flavio Deff",
+   "Hamsa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564367",
+  "url": "https://www.technoairlines.com/event/tba-link-2026-12-31",
+  "addedAt": 1797504825463,
+  "updatedAt": 1797504825463
  },
  {
   "id": "p-lofi-amsterdam-2026-12-31",
@@ -17325,6 +17409,20 @@
   "url": "https://www.technoairlines.com/event/eminent-dan-ghenacia-lakota-2027-01-30",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-link-bologna-2027-01-30",
+  "club": "link-bologna",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "Tba",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564371",
+  "url": "https://www.technoairlines.com/event/tba-link-2027-01-30",
+  "addedAt": 1797504825463,
+  "updatedAt": 1797504825463
  },
  {
   "id": "p-lofi-amsterdam-2027-01-30",
