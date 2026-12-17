@@ -4361,6 +4361,25 @@
   "updatedAt": 1797504948880
  },
  {
+  "id": "p-halle02-heidelberg-2026-12-19",
+  "club": "halle02-heidelberg",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "SPEEDBOYS & Friends - Fast Christmas",
+  "djs": [
+   "SPEEDBOYS",
+   "DJ DRECKISCH",
+   "DJ Zugzwang",
+   "DJ Dreckisch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2562417",
+  "url": "https://www.technoairlines.com/event/speedboys-friends-halle02-2026-12-19",
+  "addedAt": 1797505141354,
+  "updatedAt": 1797505141354
+ },
+ {
   "id": "p-helios37-koln-2026-12-19",
   "club": "helios37-koln",
   "date": "2026-12-19",
@@ -7620,6 +7639,23 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-halle02-heidelberg-2026-12-25",
+  "club": "halle02-heidelberg",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "Cube",
+  "djs": [
+   "Move D",
+   "Twist (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605180",
+  "url": "https://www.technoairlines.com/event/cubemas-halle02-2026-12-25",
+  "addedAt": 1797505141354,
+  "updatedAt": 1797505141354
+ },
+ {
   "id": "p-humboldthain-club-berlin-2026-12-25",
   "club": "humboldthain-club-berlin",
   "date": "2026-12-25",
@@ -8664,6 +8700,23 @@
   "url": "https://www.technoairlines.com/event/make-hardcore-happy-again-boxing-day-special-gut-level-2026-12-26",
   "addedAt": 1797504948880,
   "updatedAt": 1797504948880
+ },
+ {
+  "id": "p-halle02-heidelberg-2026-12-26",
+  "club": "halle02-heidelberg",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Felix Kröcher: We Are The Night",
+  "djs": [
+   "Felix Kröcher",
+   "LOTTANZA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2501576",
+  "url": "https://www.technoairlines.com/event/felix-krocher-we-are-the-night-halle02-2026-12-26",
+  "addedAt": 1797505141354,
+  "updatedAt": 1797505141354
  },
  {
   "id": "p-helios37-koln-2026-12-26",
@@ -15820,6 +15873,25 @@
   "url": "https://www.technoairlines.com/event/saturnite-golden-pudel-club-2027-01-09",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-halle02-heidelberg-2027-01-09",
+  "club": "halle02-heidelberg",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "Electrolegacy mit Pauli Pocket",
+  "djs": [
+   "Pauli Pocket",
+   "Danjo",
+   "Verena",
+   "Feydh Rotan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594056",
+  "url": "https://www.technoairlines.com/event/electrolegacy-mit-pauli-pocket-halle02-2027-01-09",
+  "addedAt": 1797505141354,
+  "updatedAt": 1797505141354
  },
  {
   "id": "p-helios37-koln-2027-01-09",
