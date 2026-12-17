@@ -7424,6 +7424,22 @@
   "updatedAt": 1797505064087
  },
  {
+  "id": "p-afrobar-catania-2026-12-25",
+  "club": "afrobar-catania",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "HOUSEX with DJ Tennis",
+  "djs": [
+   "DJ Tennis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606016",
+  "url": "https://www.technoairlines.com/event/housex-with-dj-tennis-afrobar-2026-12-25",
+  "addedAt": 1797505221819,
+  "updatedAt": 1797505221819
+ },
+ {
   "id": "p-amnesia-milano-mailand-2026-12-25",
   "club": "amnesia-milano-mailand",
   "date": "2026-12-25",
