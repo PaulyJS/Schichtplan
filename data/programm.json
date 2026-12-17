@@ -5797,6 +5797,22 @@
   "updatedAt": 1797504920836
  },
  {
+  "id": "p-the-bullingdon-oxford-2026-12-19",
+  "club": "the-bullingdon-oxford",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Old Skool Oxford presents Billy Daniel Bunter",
+  "djs": [
+   "Billy Daniel Bunter"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2506585",
+  "url": "https://www.technoairlines.com/event/old-skool-oxford-presents-billy-daniel-bunter-the-bullingdon-2026-12-19",
+  "addedAt": 1797505318704,
+  "updatedAt": 1797505318704
+ },
+ {
   "id": "p-the-cause-london-2026-12-19",
   "club": "the-cause-london",
   "date": "2026-12-19",
@@ -19097,6 +19113,20 @@
   "url": "https://www.technoairlines.com/event/resistance-elisa-bee-marthial-kora-lyssa-cccre-tempio-del-futuro-perduto-2027-01-16",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-the-bullingdon-oxford-2027-01-16",
+  "club": "the-bullingdon-oxford",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "SUSPIRIA presents _________",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607081",
+  "url": "https://www.technoairlines.com/event/suspiria-presents-_________-the-bullingdon-2027-01-16",
+  "addedAt": 1797505318704,
+  "updatedAt": 1797505318704
  },
  {
   "id": "p-the-glove-that-fits-london-2027-01-16",
