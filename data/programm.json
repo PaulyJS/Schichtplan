@@ -4411,6 +4411,22 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-lab11-birmingham-2026-12-19",
+  "club": "lab11-birmingham",
+  "date": "2026-12-19",
+  "time": "ab 16:00",
+  "title": "8 Years of Levels with Jamie Fielding",
+  "djs": [
+   "Jamie Fielding"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/8-years-of-levels-with-jamie-fielding/01a1a0f2-bc6f-77c4-9887-c1e5d3a5306b?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/8-years-of-levels-with-jamie-fielding-lab11-2026-12-19",
+  "addedAt": 1797505018241,
+  "updatedAt": 1797505018241
+ },
+ {
   "id": "p-lakota-bristol-2026-12-19",
   "club": "lakota-bristol",
   "date": "2026-12-19",
@@ -17358,6 +17374,20 @@
   "updatedAt": 1797504938084
  },
  {
+  "id": "p-suki10c-birmingham-2027-01-16",
+  "club": "suki10c-birmingham",
+  "date": "2027-01-16",
+  "time": "ab 22:00",
+  "title": "Techno Event Birmingham - Musevents",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606738",
+  "url": "https://www.technoairlines.com/event/techno-event-birmingham-musevents-suki10c-2027-01-16",
+  "addedAt": 1797505018241,
+  "updatedAt": 1797505018241
+ },
+ {
   "id": "p-tanzhaus-west-frankfurt-am-main-2027-01-16",
   "club": "tanzhaus-west-frankfurt-am-main",
   "date": "2027-01-16",
@@ -20697,6 +20727,22 @@
   "url": "https://www.technoairlines.com/event/piepshow-januarypiep-kitkatclub-2027-01-29",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lab11-birmingham-2027-01-29",
+  "club": "lab11-birmingham",
+  "date": "2027-01-29",
+  "time": "ab 22:00",
+  "title": "Patrick Topping - 3 Hour Extended Set",
+  "djs": [
+   "Patrick Topping"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/patrick-topping-3-hour-extended-set/01a215b3-86de-7823-b5cd-db54f275a150?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/patrick-topping-3-hour-extended-set-lab11-2027-01-29",
+  "addedAt": 1797505018241,
+  "updatedAt": 1797505018241
  },
  {
   "id": "p-lost-horizon-bristol-2027-01-29",
