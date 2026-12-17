@@ -531,6 +531,36 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-audiodrome-alive-club-turin-2026-12-18",
+  "club": "audiodrome-alive-club-turin",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "JOWI for OVER PARTY",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572675",
+  "url": "https://www.technoairlines.com/event/jowi-for-over-party-audiodrome-alive-club-2026-12-18",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
+ },
+ {
+  "id": "p-azimut-turin-2026-12-18",
+  "club": "azimut-turin",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Lola Haro (Small Steps, Kiosk Radio /BE), Rice Papers (Continua, WRD /IT) hosted by Continua",
+  "djs": [
+   "Lola Haro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2523428",
+  "url": "https://www.technoairlines.com/event/lola-haro-small-steps-kiosk-radio-be-rice-papers-continua-wrd-azimut-2026-12-18",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
+ },
+ {
   "id": "p-baalsaal-hamburg-2026-12-18",
   "club": "baalsaal-hamburg",
   "date": "2026-12-18",
@@ -632,6 +662,22 @@
   "url": "https://www.technoairlines.com/event/intaresu-aggy-isaac-elejalde-kirill-kernel-bulbul-berlin-2026-12-18",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-bunker-turin-2026-12-18",
+  "club": "bunker-turin",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "GENAU: SHDW (Mutual Rytm / DE)",
+  "djs": [
+   "SHDW"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2518377",
+  "url": "https://www.technoairlines.com/event/genau-shdw-mutual-rytm-de-bunker-2026-12-18",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
  },
  {
   "id": "p-charlie-munchen-2026-12-18",
@@ -2463,6 +2509,41 @@
   "url": "https://www.technoairlines.com/event/queeer-inc-x-boudica-artheater-2026-12-19",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-audiodrome-alive-club-turin-2026-12-19",
+  "club": "audiodrome-alive-club-turin",
+  "date": "2026-12-19",
+  "time": "ab 23:59",
+  "title": "A.N.I. for OVER PARTY",
+  "djs": [
+   "A.N.I.",
+   "A.N.I"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572682",
+  "url": "https://www.technoairlines.com/event/a-n-i-for-over-party-audiodrome-alive-club-2026-12-19",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
+ },
+ {
+  "id": "p-azimut-turin-2026-12-19",
+  "club": "azimut-turin",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "UFO95 live (Mord, Tresor, WSNWG /FR), THEGOD01 (Humanoid Gods /IT), Syca (WRD, Technobull /IT)",
+  "djs": [
+   "UFO95",
+   "THEGOD01",
+   "Syca"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2523430",
+  "url": "https://www.technoairlines.com/event/ufo95-live-mord-tresor-wsnwg-fr-thegod01-humanoid-gods-it-sy-azimut-2026-12-19",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
  },
  {
   "id": "p-baalsaal-hamburg-2026-12-19",
@@ -5495,6 +5576,22 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-audiodrome-alive-club-turin-2026-12-25",
+  "club": "audiodrome-alive-club-turin",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "OVER pres. NATALE with Luca Agnelli",
+  "djs": [
+   "Luca Agnelli"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593516",
+  "url": "https://www.technoairlines.com/event/over-pres-natale-with-luca-agnelli-audiodrome-alive-club-2026-12-25",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
+ },
+ {
   "id": "p-bahnwarter-thiel-munchen-2026-12-25",
   "club": "bahnwarter-thiel-munchen",
   "date": "2026-12-25",
@@ -5548,6 +5645,33 @@
   "url": "https://www.technoairlines.com/event/early-access-pres-beswerda-bootshaus-2026-12-25",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-bunker-turin-2026-12-25",
+  "club": "bunker-turin",
+  "date": "2026-12-25",
+  "time": "ab 18:00",
+  "title": "OUTCAST + SHINE ON YOU || XMAS GATHERING",
+  "djs": [
+   "Sugar Free",
+   "Cristian Sarde",
+   "Munir Nadir",
+   "Alex Dima",
+   "Alexia Glensy",
+   "Andrea Vietti",
+   "Jonny N Travis",
+   "Francesco Lupica",
+   "Denaila",
+   "Bakked",
+   "Lorenzo Aribone",
+   "Voodoos and Taboos"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607529",
+  "url": "https://www.technoairlines.com/event/outcast-shine-on-you-xmas-gathering-bunker-2026-12-25",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
  },
  {
   "id": "p-cieloterra-rom-2026-12-25",
@@ -6002,6 +6126,22 @@
   "url": "https://www.technoairlines.com/event/xmass-rave-hard-techno-schranz-koln-artheater-2026-12-26",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-audiodrome-alive-club-turin-2026-12-26",
+  "club": "audiodrome-alive-club-turin",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "DJ Mad Dog for OVER PARTY",
+  "djs": [
+   "DJ Mad Dog"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602265",
+  "url": "https://www.technoairlines.com/event/dj-mad-dog-for-over-party-audiodrome-alive-club-2026-12-26",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
  },
  {
   "id": "p-bahnwarter-thiel-munchen-2026-12-26",
@@ -8009,6 +8149,20 @@
   "url": "https://www.technoairlines.com/event/nye-at-ambers-ambers-2026-12-31",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-audiodrome-alive-club-turin-2026-12-31",
+  "club": "audiodrome-alive-club-turin",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "CAPODANNO 2027 - NEW YEAR'S Audiodrome MARATHON - 12 ORE NON STOP",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583020",
+  "url": "https://www.technoairlines.com/event/capodanno-2027-new-years-audiodrome-marathon-12-ore-non-stop-audiodrome-alive-club-2026-12-31",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
  },
  {
   "id": "p-baalsaal-hamburg-2026-12-31",
@@ -10506,6 +10660,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-audiodrome-alive-club-turin-2027-01-05",
+  "club": "audiodrome-alive-club-turin",
+  "date": "2027-01-05",
+  "time": "ab 23:00",
+  "title": "Vieze Asbak for OVER PARTY",
+  "djs": [
+   "Vieze Asbak"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572687",
+  "url": "https://www.technoairlines.com/event/vieze-asbak-for-over-party-audiodrome-alive-club-2027-01-05",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
+ },
+ {
   "id": "p-bahnwarter-thiel-munchen-2027-01-05",
   "club": "bahnwarter-thiel-munchen",
   "date": "2027-01-05",
@@ -11207,6 +11377,22 @@
   "url": "https://www.technoairlines.com/event/%e2%98%85-lowkey-stars-%e2%98%86-about-blank-2027-01-09",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-azimut-turin-2027-01-09",
+  "club": "azimut-turin",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "DumitrEscu hosted by EAR\\WAX",
+  "djs": [
+   "DumitrEscu"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595271",
+  "url": "https://www.technoairlines.com/event/dumitrescu-hosted-by-earwax-azimut-2027-01-09",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
  },
  {
   "id": "p-baalsaal-hamburg-2027-01-09",
@@ -12253,6 +12439,22 @@
   "url": "https://www.technoairlines.com/event/zeuz-tempus-the-skyfall-pres-by-nibirii-bootshaus-2027-01-15",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-bunker-turin-2027-01-15",
+  "club": "bunker-turin",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "GENAU: Anika Kunst (Symbolism - WSNWG / ES)",
+  "djs": [
+   "Anika Kunst"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605140",
+  "url": "https://www.technoairlines.com/event/genau-anika-kunst-symbolism-wsnwg-es-bunker-2027-01-15",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
  },
  {
   "id": "p-cieloterra-rom-2027-01-15",
@@ -14672,6 +14874,22 @@
   "url": "https://www.technoairlines.com/event/pridefeld-celebrating-queer-safer-spaces-in-cologne-artheater-2027-01-23",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-azimut-turin-2027-01-23",
+  "club": "azimut-turin",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Prom Night hosted by EAR\\WAX",
+  "djs": [
+   "Prom Night"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572690",
+  "url": "https://www.technoairlines.com/event/prom-night-hosted-by-earwax-azimut-2027-01-23",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
  },
  {
   "id": "p-berghain-berlin-2027-01-23",
@@ -18549,6 +18767,22 @@
   "url": "https://www.technoairlines.com/event/whp-x-ghosts-of-garage-presents-osmosis-jones-ambers-2027-02-06",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-azimut-turin-2027-02-06",
+  "club": "azimut-turin",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Cinthie hosted by EAR\\WAX at Azimut",
+  "djs": [
+   "Cinthie"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583024",
+  "url": "https://www.technoairlines.com/event/cinthie-hosted-by-earwax-at-azimut-azimut-2027-02-06",
+  "addedAt": 1797504816791,
+  "updatedAt": 1797504816791
  },
  {
   "id": "p-e1-london-2027-02-06",
