@@ -2780,6 +2780,24 @@
   "updatedAt": 1797424976674
  },
  {
+  "id": "p-triebwerk-erfurt-2026-12-18",
+  "club": "triebwerk-erfurt",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "R.A.N.D. Muzik X KANN Records",
+  "djs": [
+   "Sevensol",
+   "OLIV",
+   "stbr"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582935",
+  "url": "https://www.technoairlines.com/event/magic-power-triebwerk-2026-12-18",
+  "addedAt": 1797504991542,
+  "updatedAt": 1797504991542
+ },
+ {
   "id": "p-tunnel-mailand-2026-12-18",
   "club": "tunnel-mailand",
   "date": "2026-12-18",
@@ -10875,6 +10893,24 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-kalif-storch-erfurt-2026-12-31",
+  "club": "kalif-storch-erfurt",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "Silvester Kalif X Mutabor w. KNTRLVRLST, Tatti",
+  "djs": [
+   "KNTRLVRLST",
+   "Jatra",
+   "Alisa Stovik"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586212",
+  "url": "https://www.technoairlines.com/event/silvester-kalif-x-mutabor-w-kntrlvrlst-tatti-kalif-storch-2026-12-31",
+  "addedAt": 1797504991542,
+  "updatedAt": 1797504991542
+ },
+ {
   "id": "p-kater-blau-berlin-2026-12-31",
   "club": "kater-blau-berlin",
   "date": "2026-12-31",
@@ -11823,6 +11859,20 @@
   "url": "https://tresorberlin.com/event/20261231-tresor-new-years-eve-2026-27/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-triebwerk-erfurt-2026-12-31",
+  "club": "triebwerk-erfurt",
+  "date": "2026-12-31",
+  "time": "ab 23:59",
+  "title": "Triebwerk",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556074",
+  "url": "https://www.technoairlines.com/event/triebwerk-triebwerk-2026-12-31",
+  "addedAt": 1797504991542,
+  "updatedAt": 1797504991542
  },
  {
   "id": "p-uebel-gefahrlich-hamburg-2026-12-31",
@@ -14736,6 +14786,20 @@
   "url": "https://www.technoairlines.com/event/odf-strike-e-residents-free-party-joshua-brooks-2027-01-09",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-kalif-storch-erfurt-2027-01-09",
+  "club": "kalif-storch-erfurt",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Klubnacht N°137 - Free Entry",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605248",
+  "url": "https://www.technoairlines.com/event/klubnacht-n137-free-entry-kalif-storch-2027-01-09",
+  "addedAt": 1797504991542,
+  "updatedAt": 1797504991542
  },
  {
   "id": "p-kater-blau-berlin-2027-01-09",
