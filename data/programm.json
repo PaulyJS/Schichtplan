@@ -2816,6 +2816,37 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-ulster-sports-club-belfast-2026-12-18",
+  "club": "ulster-sports-club-belfast",
+  "date": "2026-12-18",
+  "time": "ab 21:00",
+  "title": "Glacier X Glutek: The Polar Series",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578232",
+  "url": "https://www.technoairlines.com/event/glacier-x-glutek-the-polar-series-ulster-sports-club-2026-12-18",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2026-12-18-2",
+  "club": "ulster-sports-club-belfast",
+  "date": "2026-12-18",
+  "time": "ab 22:30",
+  "title": "The Night Institute Xmas Bash",
+  "djs": [
+   "Timmy Stewart",
+   "Jordan Nocturne"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606831",
+  "url": "https://www.technoairlines.com/event/the-night-institute-xmas-bash-ulster-sports-club-2026-12-18",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
+ },
+ {
   "id": "p-venue-mot-london-2026-12-18",
   "club": "venue-mot-london",
   "date": "2026-12-18",
@@ -6657,6 +6688,20 @@
   "updatedAt": 1797424976674
  },
  {
+  "id": "p-ulster-sports-club-belfast-2026-12-23",
+  "club": "ulster-sports-club-belfast",
+  "date": "2026-12-23",
+  "time": "ab 22:00",
+  "title": "HeadAboveWater // Welcomes SubGroove & Interpreter",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597832",
+  "url": "https://www.technoairlines.com/event/headabovewater-welcomes-subgroove-interpreter-ulster-sports-club-2026-12-23",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
+ },
+ {
   "id": "p-xoyo-london-2026-12-23",
   "club": "xoyo-london",
   "date": "2026-12-23",
@@ -8828,6 +8873,58 @@
   "url": "https://www.technoairlines.com/event/fever-meets-88-the-steel-yard-2026-12-26",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-the-telegraph-building-belfast-2026-12-26",
+  "club": "the-telegraph-building-belfast",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "SHINE x TELETECH BOXING DAY -- Onlynumbers + Samuel Moriero",
+  "djs": [
+   "Onlynumbers",
+   "Samuel Moriero (2)",
+   "KIRSTY",
+   "ONLYNUMBERS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2569636",
+  "url": "https://www.technoairlines.com/event/shine-x-teletech-boxing-day-onlynumbers-samuel-moriero-the-telegraph-building-2026-12-26",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2026-12-26",
+  "club": "ulster-sports-club-belfast",
+  "date": "2026-12-26",
+  "time": "ab 21:00",
+  "title": "Mince 023 x acid dave // Boxing Night",
+  "djs": [
+   "acid dave"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603432",
+  "url": "https://www.technoairlines.com/event/mince-023-x-acid-dave-boxing-night-ulster-sports-club-2026-12-26",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2026-12-26-2",
+  "club": "ulster-sports-club-belfast",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "Cromby b2b Swoose All Night Long",
+  "djs": [
+   "Cromby",
+   "Swoose"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593764",
+  "url": "https://www.technoairlines.com/event/cromby-b2b-swoose-all-night-long-ulster-sports-club-2026-12-26",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
  },
  {
   "id": "p-venue-mot-london-2026-12-26",
@@ -11829,6 +11926,25 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-the-telegraph-building-belfast-2026-12-31",
+  "club": "the-telegraph-building-belfast",
+  "date": "2026-12-31",
+  "time": "ab 21:30",
+  "title": "SHINE x OMNI -- L.P. Rhythm + Joss Dean",
+  "djs": [
+   "L.P. Rhythm",
+   "Joss Dean",
+   "Jake Fitz",
+   "CAOIMHE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581463",
+  "url": "https://www.technoairlines.com/event/shine-x-omni-l-p-rhythm-joss-dean-the-telegraph-building-2026-12-31",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
+ },
+ {
   "id": "p-the-warehouse-leeds-2026-12-31",
   "club": "the-warehouse-leeds",
   "date": "2026-12-31",
@@ -11921,6 +12037,40 @@
   "url": "https://www.technoairlines.com/event/ver-new-years-uebel-gefahrlich-2026-12-31",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2026-12-31",
+  "club": "ulster-sports-club-belfast",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "HeadAboveWater NYE // Welcomes Tunney",
+  "djs": [
+   "Tunney",
+   "ByPhil"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598052",
+  "url": "https://www.technoairlines.com/event/headabovewater-nye-welcomes-tunney-ulster-sports-club-2026-12-31",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2026-12-31-2",
+  "club": "ulster-sports-club-belfast",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "Twitch NYE - Logan Fisher & Jack Tiraquon",
+  "djs": [
+   "Logan Fisher",
+   "Jack Tiraquon"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Belfast/Ulster-Sports-Club/Logan-Fisher--Jack-Tiraquon/43197004/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/twitch-nye-logan-fisher-jack-tiraquon-ulster-sports-club-2026-12-31",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
  },
  {
   "id": "p-void-club-hall-berlin-2026-12-31",
@@ -13545,6 +13695,20 @@
   "url": "https://tresorberlin.com/event/20270102-tresor-still-awake/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2027-01-02",
+  "club": "ulster-sports-club-belfast",
+  "date": "2027-01-02",
+  "time": "ab 22:00",
+  "title": "TUUUNEz.INC PRES. GOOD 'N' GROOVY",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600442",
+  "url": "https://www.technoairlines.com/event/tuuunez-inc-pres-good-n-groovy-ulster-sports-club-2027-01-02",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
  },
  {
   "id": "p-la-cheetah-club-glasgow-2027-01-03",
@@ -15242,6 +15406,23 @@
   "url": "https://www.technoairlines.com/event/rotation-with-yanamaste-underslept-uebel-gefahrlich-2027-01-09",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2027-01-09",
+  "club": "ulster-sports-club-belfast",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "POST WORK SOCIAL 0007 - TAUREAN",
+  "djs": [
+   "TAUREAN (2)",
+   "LUAIN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606310",
+  "url": "https://www.technoairlines.com/event/post-work-social-0007-taurean-ulster-sports-club-2027-01-09",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
  },
  {
   "id": "p-venue-mot-london-2027-01-09",
@@ -22151,6 +22332,22 @@
   "updatedAt": 1797504800905
  },
  {
+  "id": "p-the-telegraph-building-belfast-2027-01-30",
+  "club": "the-telegraph-building-belfast",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "INDEX x SHINE -- Morgan Seatree",
+  "djs": [
+   "Morgan Seatree"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595333",
+  "url": "https://www.technoairlines.com/event/index-x-shine-morgan-seatree-the-telegraph-building-2027-01-30",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
+ },
+ {
   "id": "p-the-warehouse-leeds-2027-01-30",
   "club": "the-warehouse-leeds",
   "date": "2027-01-30",
@@ -24292,6 +24489,22 @@
   "url": "https://www.technoairlines.com/event/nest-with-pan-pot-tommahawk-justice-randali-uebel-gefahrlich-2027-02-06",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2027-02-06",
+  "club": "ulster-sports-club-belfast",
+  "date": "2027-02-06",
+  "time": "ab 22:00",
+  "title": "Twitch - Luke Vibert (Warp, I Love Acid)",
+  "djs": [
+   "Luke Vibert"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Belfast/Ulster-Sports-Club/Twitch---Luke-Vibert-Warp-I-Love-Acid/43248217/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/twitch-luke-vibert-warp-i-love-acid-ulster-sports-club-2027-02-06",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
  },
  {
   "id": "p-venue-mot-london-2027-02-06",
