@@ -5670,6 +5670,24 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-tenax-florenz-2026-12-19",
+  "club": "tenax-florenz",
+  "date": "2026-12-19",
+  "time": "ab 23:30",
+  "title": "Tenax w/Manda Moor,Supernova,I.G.N.A",
+  "djs": [
+   "Manda Moor",
+   "Supernova",
+   "I.g.n.a."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606333",
+  "url": "https://www.technoairlines.com/event/tenax-w-manda-moorsupernovai-g-n-a-tenax-2026-12-19",
+  "addedAt": 1797505230025,
+  "updatedAt": 1797505230025
+ },
+ {
   "id": "p-the-bongo-club-edinburgh-2026-12-19",
   "club": "the-bongo-club-edinburgh",
   "date": "2026-12-19",
@@ -8107,6 +8125,23 @@
   "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-an-chen-morva-shu-tempio-del-futuro-perduto-2026-12-25",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-tenax-florenz-2026-12-25",
+  "club": "tenax-florenz",
+  "date": "2026-12-25",
+  "time": "ab 23:30",
+  "title": "Tenax w/Silvie Loto,Easttown,Leo Dessi",
+  "djs": [
+   "Silvie Loto",
+   "Easttown"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608805",
+  "url": "https://www.technoairlines.com/event/tenax-w-silvie-lotoeasttownleo-dessi-tenax-2026-12-25",
+  "addedAt": 1797505230025,
+  "updatedAt": 1797505230025
  },
  {
   "id": "p-the-mash-house-edinburgh-2026-12-25",
@@ -12752,6 +12787,24 @@
   "url": "https://www.technoairlines.com/event/9-anni-tempio-9-years-tempio-tempio%e4%b9%9d%e5%91%a8%e5%b9%b4-capodanno-nye-%e5%85%83%e6%97%a6-tempio-del-futuro-perduto-2026-12-31",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-tenax-florenz-2026-12-31",
+  "club": "tenax-florenz",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "Tenax w/Marco Faraone,Traumer,Alex Neri,Philipp,Cole,Nofex",
+  "djs": [
+   "Marco Faraone",
+   "Traumer",
+   "Alex Neri"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608836",
+  "url": "https://www.technoairlines.com/event/tenax-w-marco-faraonetraumeralex-neriphilippcolenofex-tenax-2026-12-31",
+  "addedAt": 1797505230025,
+  "updatedAt": 1797505230025
  },
  {
   "id": "p-the-bongo-club-edinburgh-2026-12-31",
