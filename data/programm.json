@@ -1561,6 +1561,22 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-silbergold-frankfurt-am-main-2026-12-18",
+  "club": "silbergold-frankfurt-am-main",
+  "date": "2026-12-18",
+  "time": "ab 23:59",
+  "title": "EMOM FFM (2 Year Anniversary)",
+  "djs": [
+   "Frank Frank"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609101",
+  "url": "https://www.technoairlines.com/event/emom-ffm-2-year-anniversary-silbergold-2026-12-18",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
+ },
+ {
   "id": "p-sissis-amsterdam-2026-12-18",
   "club": "sissis-amsterdam",
   "date": "2026-12-18",
@@ -1680,6 +1696,24 @@
   "url": "https://www.technoairlines.com/event/arize-chrome-edition-the-glove-that-fits-2026-12-18",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-tokonoma-club-frankfurt-am-main-2026-12-18",
+  "club": "tokonoma-club-frankfurt-am-main",
+  "date": "2026-12-18",
+  "time": "ab 23:59",
+  "title": "Circle",
+  "djs": [
+   "UFO95",
+   "Bliss Inc.",
+   "Olsvangèr"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599509",
+  "url": "https://www.technoairlines.com/event/circle-tokonoma-club-2026-12-18",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
  },
  {
   "id": "p-tresor-berlin-2026-12-18",
@@ -1897,6 +1931,20 @@
   "url": "https://www.technoairlines.com/event/dualism-with-klingklang-dj-henk-limoncello-about-blank-2026-12-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-adam-riese-frankfurt-am-main-2026-12-19",
+  "club": "adam-riese-frankfurt-am-main",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Heat Schranz Sesh with Neon Graveyard & Nachtigaller",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2523883",
+  "url": "https://www.technoairlines.com/event/heat-schranz-sesh-with-neon-graveyard-nachtigaller-adam-riese-2026-12-19",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
  },
  {
   "id": "p-aeden-berlin-2026-12-19",
@@ -3230,6 +3278,38 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-silbergold-frankfurt-am-main-2026-12-19",
+  "club": "silbergold-frankfurt-am-main",
+  "date": "2026-12-19",
+  "time": "ab 18:00",
+  "title": "EARLY CLUBBING - Electronic Memories",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609106",
+  "url": "https://www.technoairlines.com/event/early-clubbing-electronic-memories-silbergold-2026-12-19",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
+ },
+ {
+  "id": "p-silbergold-frankfurt-am-main-2026-12-19-2",
+  "club": "silbergold-frankfurt-am-main",
+  "date": "2026-12-19",
+  "time": "ab 23:59",
+  "title": "BACK2BASS (2 Year Anniversary)",
+  "djs": [
+   "Kanucia",
+   "BUTTMONEY",
+   "QT-XTC"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609111",
+  "url": "https://www.technoairlines.com/event/back2bass-2-year-anniversary-silbergold-2026-12-19",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
+ },
+ {
   "id": "p-sissis-amsterdam-2026-12-19",
   "club": "sissis-amsterdam",
   "date": "2026-12-19",
@@ -3286,6 +3366,26 @@
   "url": "https://www.technoairlines.com/event/spater-war-alles-moglich-sudpol-2026-12-19",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-tanzhaus-west-frankfurt-am-main-2026-12-19",
+  "club": "tanzhaus-west-frankfurt-am-main",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "BERLINER NAECHTE",
+  "djs": [
+   "Britta Arnold",
+   "Foolik",
+   "Pauli Pocket",
+   "Andrale",
+   "Oriental Tropical"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575720",
+  "url": "https://www.technoairlines.com/event/berliner-naechte-tanzhaus-west-2026-12-19",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
  },
  {
   "id": "p-tempio-del-futuro-perduto-mailand-2026-12-19",
@@ -3416,6 +3516,25 @@
   "url": "https://www.technoairlines.com/event/19-dec-thuishaven-with-michel-de-hey-10hrs-thuishaven-2026-12-19",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-tokonoma-club-frankfurt-am-main-2026-12-19",
+  "club": "tokonoma-club-frankfurt-am-main",
+  "date": "2026-12-19",
+  "time": "ab 23:59",
+  "title": "SLPFNK x TOKONOMA",
+  "djs": [
+   "Samuel Deep",
+   "Doudou MD",
+   "DJ Senc",
+   "SAFA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599525",
+  "url": "https://www.technoairlines.com/event/slpfnk-x-tokonoma-tokonoma-club-2026-12-19",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
  },
  {
   "id": "p-tresor-berlin-2026-12-19",
@@ -4984,6 +5103,28 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-tanzhaus-west-frankfurt-am-main-2026-12-25",
+  "club": "tanzhaus-west-frankfurt-am-main",
+  "date": "2026-12-25",
+  "time": "ab 22:00",
+  "title": "MOVE X-MAS RAVE 2026",
+  "djs": [
+   "MRCL",
+   "Vero",
+   "Justin Hahn",
+   "Jayzo",
+   "Steven Shade",
+   "Chris Hartwig",
+   "MARIO CORTES (GER)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593488",
+  "url": "https://www.technoairlines.com/event/move-x-mas-rave-2026-tanzhaus-west-2026-12-25",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
+ },
+ {
   "id": "p-tempio-del-futuro-perduto-mailand-2026-12-25",
   "club": "tempio-del-futuro-perduto-mailand",
   "date": "2026-12-25",
@@ -5000,6 +5141,22 @@
   "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-an-chen-morva-shu-tempio-del-futuro-perduto-2026-12-25",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-tokonoma-club-frankfurt-am-main-2026-12-25",
+  "club": "tokonoma-club-frankfurt-am-main",
+  "date": "2026-12-25",
+  "time": "ab 23:59",
+  "title": "Circle (Winter Bloom)",
+  "djs": [
+   "Yamour"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599537",
+  "url": "https://www.technoairlines.com/event/circle-winter-bloom-tokonoma-club-2026-12-25",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
  },
  {
   "id": "p-void-club-hall-berlin-2026-12-25",
@@ -5034,6 +5191,23 @@
   "url": "https://www.technoairlines.com/event/faceless-trance-about-blank-2026-12-26",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-adam-riese-frankfurt-am-main-2026-12-26",
+  "club": "adam-riese-frankfurt-am-main",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "LAUT mit Karotte",
+  "djs": [
+   "Karotte",
+   "Frau Laura"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591204",
+  "url": "https://www.technoairlines.com/event/laut-mit-karotte-adam-riese-2026-12-26",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
  },
  {
   "id": "p-artheater-koln-2026-12-26",
@@ -6885,6 +7059,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-adam-riese-frankfurt-am-main-2026-12-31",
+  "club": "adam-riese-frankfurt-am-main",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "Heat New Years Eve",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2537892",
+  "url": "https://www.technoairlines.com/event/heat-new-years-eve-adam-riese-2026-12-31",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
+ },
+ {
   "id": "p-baalsaal-hamburg-2026-12-31",
   "club": "baalsaal-hamburg",
   "date": "2026-12-31",
@@ -7592,6 +7780,33 @@
   "url": "https://www.technoairlines.com/event/shelter-new-years-eve-shelter-2026-12-31",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-tanzhaus-west-frankfurt-am-main-2026-12-31",
+  "club": "tanzhaus-west-frankfurt-am-main",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "TANZHAUS silWESTer",
+  "djs": [
+   "KFM",
+   "NIKUSH",
+   "felix (6)",
+   "Frau Laura",
+   "Hyperaktivist",
+   "Kakuzi",
+   "KIMMO",
+   "Klaps",
+   "Lola Palmer",
+   "Marcey99",
+   "Peter Eilmes",
+   "Peter Schumann"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582449",
+  "url": "https://www.technoairlines.com/event/tanzhaus-silwester-tanzhaus-west-2026-12-31",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
  },
  {
   "id": "p-tempio-del-futuro-perduto-mailand-2026-12-31",
@@ -8490,6 +8705,25 @@
   "url": "https://www.technoairlines.com/event/de-thuishaven-nieuwjaarsdans-with-tjade-friends-thuishaven-2027-01-01",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-tokonoma-club-frankfurt-am-main-2027-01-01",
+  "club": "tokonoma-club-frankfurt-am-main",
+  "date": "2027-01-01",
+  "time": "ab 01:00",
+  "title": "(NYE) - CIRCLE: Final Cut",
+  "djs": [
+   "Demuja",
+   "Lacchesi",
+   "Tom Ries",
+   "Cryptofauna"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599545",
+  "url": "https://www.technoairlines.com/event/nye-circle-final-cut-tokonoma-club-2027-01-01",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
  },
  {
   "id": "p-tresor-berlin-2027-01-01",
@@ -11635,6 +11869,26 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-tanzhaus-west-frankfurt-am-main-2027-01-16",
+  "club": "tanzhaus-west-frankfurt-am-main",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "COLOURS 14 Jahre - Klanglos, OLEA und mehr",
+  "djs": [
+   "Klanglos",
+   "OLEA",
+   "Flo Circus",
+   "Paul Brtschitsch",
+   "Tom Schön"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603045",
+  "url": "https://www.technoairlines.com/event/colours-14-jahre-klanglos-olea-und-mehr-tanzhaus-west-2027-01-16",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
+ },
+ {
   "id": "p-tempio-del-futuro-perduto-mailand-2027-01-16",
   "club": "tempio-del-futuro-perduto-mailand",
   "date": "2027-01-16",
@@ -13347,6 +13601,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-zoom-frankfurt-am-main-2027-01-23",
+  "club": "zoom-frankfurt-am-main",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Heat Harder Night with Klofama & Nachtigaller",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588028",
+  "url": "https://www.technoairlines.com/event/heat-harder-night-with-klofama-nachtigaller-zoom-club-2027-01-23",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
+ },
+ {
   "id": "p-fabric-london-2027-01-24",
   "club": "fabric-london",
   "date": "2027-01-24",
@@ -14215,6 +14483,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-zoom-frankfurt-am-main-2027-01-29",
+  "club": "zoom-frankfurt-am-main",
+  "date": "2027-01-29",
+  "time": "ab 19:00",
+  "title": "Tricky - Frankfurt",
+  "djs": [
+   "Tricky"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578606",
+  "url": "https://www.technoairlines.com/event/tricky-frankfurt-zoom-club-2027-01-29",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
+ },
+ {
   "id": "p-about-blank-berlin-2027-01-30",
   "club": "about-blank-berlin",
   "date": "2027-01-30",
@@ -14239,6 +14523,20 @@
   "url": "https://www.technoairlines.com/event/dualism-with-klingklang-dj-henk-dj-traytex-kitkatclub-2027-01-30",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-adam-riese-frankfurt-am-main-2027-01-30",
+  "club": "adam-riese-frankfurt-am-main",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Heat x Vendex",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2523885",
+  "url": "https://www.technoairlines.com/event/heat-x-vendex-adam-riese-2027-01-30",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
  },
  {
   "id": "p-artheater-koln-2027-01-30",
@@ -15068,6 +15366,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-zoom-frankfurt-am-main-2027-01-30",
+  "club": "zoom-frankfurt-am-main",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Heat with Dj Törke, Lokimitdermaske, Hardwick",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583162",
+  "url": "https://www.technoairlines.com/event/heat-with-dj-torke-lokimitdermaske-hardwick-zoom-club-2027-01-30",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
+ },
+ {
   "id": "p-club-cheek-london-2027-01-31",
   "club": "club-cheek-london",
   "date": "2027-01-31",
@@ -15767,6 +16079,23 @@
   "url": "https://www.technoairlines.com/event/wknd-x-operator-weekend-club-2027-02-05",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-zoom-frankfurt-am-main-2027-02-05",
+  "club": "zoom-frankfurt-am-main",
+  "date": "2027-02-05",
+  "time": "ab 22:00",
+  "title": "Fluid w/ Chris Liebing & Anna Reusch",
+  "djs": [
+   "Chris Liebing",
+   "Anna Reusch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/fluid-w-chris-liebing-anna-reusch/01a266f0-68da-7065-a050-bbc3af7ab1d6?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/fluid-w-chris-liebing-anna-reusch-zoom-frankfurt-2027-02-05",
+  "addedAt": 1797504731451,
+  "updatedAt": 1797504731451
  },
  {
   "id": "p-93-feet-east-london-2027-02-06",
