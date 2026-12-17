@@ -2478,5 +2478,118 @@
   "note": "",
   "addedAt": 1797488490017,
   "updatedAt": 1797488490017
+ },
+ {
+  "id": "2027-01-16-amsterdam-sissi-s",
+  "title": "Sissi's Saturday with Luca v/d Hombergh b2b KELLAR",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "venue": "SISSI'S",
+  "city": "Amsterdam",
+  "country": "NL",
+  "djs": [
+   "Kellar",
+   "Luca v/d Hombergh"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598140",
+  "url": "https://www.technoairlines.com/event/sissis-saturday-with-luca-v-d-hombergh-b2b-kellar-sissis-amsterdam-2027-01-16",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797488577117,
+  "updatedAt": 1797488577117
+ },
+ {
+  "id": "2027-01-16-amsterdam-het-sieraad",
+  "title": "Fiene - Gabriel Muñoz - Jim Jonathan",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "venue": "Het Sieraad",
+  "city": "Amsterdam",
+  "country": "NL",
+  "djs": [
+   "Jim Jonathan",
+   "Fiene",
+   "Gabriel Muñoz"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604836",
+  "url": "https://www.technoairlines.com/event/fiene-gabriel-munoz-jim-jonathan-het-sieraad-2027-01-16",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797488577117,
+  "updatedAt": 1797488577117
+ },
+ {
+  "id": "2027-02-26-amsterdam-gashouder",
+  "title": "GASHOUDER presents: DJ Heartstring",
+  "date": "2027-02-26",
+  "time": "ab 22:00",
+  "venue": "Gashouder",
+  "city": "Amsterdam",
+  "country": "NL",
+  "djs": [
+   "DJ Heartstring"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597758",
+  "url": "https://www.technoairlines.com/event/gashouder-presents-dj-heartstring-gashouder-2027-02-26",
+  "saleNote": "Ausverkauft",
+  "note": "",
+  "addedAt": 1797488577117,
+  "updatedAt": 1797488577117
+ },
+ {
+  "id": "2027-02-20-amsterdam-parallel",
+  "title": "Twofaced",
+  "date": "2027-02-20",
+  "time": "ab 23:59",
+  "venue": "Parallel",
+  "city": "Amsterdam",
+  "country": "NL",
+  "djs": [
+   "TWOFACED"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603126",
+  "url": "https://www.technoairlines.com/event/twofaced-parallel-2027-02-20",
+  "saleNote": "",
+  "note": "Unsicher: Titel „Twofaced“ ohne Line-up – ob der DJ TWOFACED spielt, ist nicht bestätigt.",
+  "addedAt": 1797488577117,
+  "updatedAt": 1797488577117
+ },
+ {
+  "id": "2026-12-18-brussel-ancienne-belgique",
+  "title": "braindance_2026: DJ Heartstring",
+  "date": "2026-12-18",
+  "time": "",
+  "venue": "Ancienne Belgique",
+  "city": "Brüssel",
+  "country": "BE",
+  "djs": [
+   "DJ Heartstring"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/events/brussels/2026-12",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797488577117,
+  "updatedAt": 1797488577117
  }
 ]
