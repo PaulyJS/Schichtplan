@@ -858,6 +858,20 @@
   "updatedAt": 1797504816791
  },
  {
+  "id": "p-c2-ost-karlsruhe-2026-12-18",
+  "club": "c2-ost-karlsruhe",
+  "date": "2026-12-18",
+  "time": "ab 21:00",
+  "title": "NACHT × UNTERM RADAR × C2 OST",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608536",
+  "url": "https://www.technoairlines.com/event/nacht-x-unterm-radar-x-c2-ost-c2-ost-2026-12-18",
+  "addedAt": 1797505047324,
+  "updatedAt": 1797505047324
+ },
+ {
   "id": "p-cabaret-voltaire-edinburgh-2026-12-18",
   "club": "cabaret-voltaire-edinburgh",
   "date": "2026-12-18",
@@ -1529,6 +1543,22 @@
   "url": "https://www.technoairlines.com/event/lost-in-place-with-c-k-hemske-joe-davies-karl-kobs-golden-pudel-club-2026-12-18",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-gotec-karlsruhe-2026-12-18",
+  "club": "gotec-karlsruhe",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "NICO MORENO and more..",
+  "djs": [
+   "Nico Moreno"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/nico-moreno-and-more/019e8f1d-3aeb-7664-a94a-e89492b3cdaf?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/nico-moreno-and-more-gotec-club-2026-12-18",
+  "addedAt": 1797505047324,
+  "updatedAt": 1797505047324
  },
  {
   "id": "p-gut-level-sheffield-2026-12-18",
@@ -3554,6 +3584,20 @@
   "url": "https://www.technoairlines.com/event/bulbul-x-giselle-polschi-alex-grebe-more-bulbul-berlin-2026-12-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-c2-ost-karlsruhe-2026-12-19",
+  "club": "c2-ost-karlsruhe",
+  "date": "2026-12-19",
+  "time": "ab 21:00",
+  "title": "NACHT × UNTERM RADAR × C2 OST",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608541",
+  "url": "https://www.technoairlines.com/event/nacht-x-unterm-radar-x-c2-ost-c2-ost-2026-12-19",
+  "addedAt": 1797505047324,
+  "updatedAt": 1797505047324
  },
  {
   "id": "p-cabaret-voltaire-edinburgh-2026-12-19",
@@ -22146,6 +22190,22 @@
   "url": "https://www.technoairlines.com/event/schranz-movement-ornella-gate-milano-2027-01-30",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-gotec-karlsruhe-2027-01-30",
+  "club": "gotec-karlsruhe",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Nicolas Julian: All Night Long",
+  "djs": [
+   "Nicolas Julian"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/nicolas-julian-all-night-long/01a2198b-c148-700f-bf76-6e9f92449edd?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/nicolas-julian-all-night-long-gotec-club-2027-01-30",
+  "addedAt": 1797505047324,
+  "updatedAt": 1797505047324
  },
  {
   "id": "p-gut-level-sheffield-2027-01-30",
