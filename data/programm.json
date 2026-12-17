@@ -1027,6 +1027,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-disco-zwei-mannheim-2026-12-18",
+  "club": "disco-zwei-mannheim",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Hoch die Demokratie: DGB Jugendparty",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594469",
+  "url": "https://www.technoairlines.com/event/hoch-die-demokratie-dgb-jugendparty-disco-zwei-2026-12-18",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
+ },
+ {
   "id": "p-distillery-leipzig-2026-12-18",
   "club": "distillery-leipzig",
   "date": "2026-12-18",
@@ -3565,6 +3579,41 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-das-zimmer-mannheim-2026-12-19",
+  "club": "das-zimmer-mannheim",
+  "date": "2026-12-19",
+  "time": "ab 19:00",
+  "title": "Frühschicht",
+  "djs": [
+   "Fabe",
+   "Steffen Deux"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581635",
+  "url": "https://www.technoairlines.com/event/fruhschicht-das-zimmer-2026-12-19",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
+ },
+ {
+  "id": "p-das-zimmer-mannheim-2026-12-19-2",
+  "club": "das-zimmer-mannheim",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Marsolo, Fabe presented by Supersonic",
+  "djs": [
+   "Marsolo",
+   "Fabe",
+   "RDL.wav"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581640",
+  "url": "https://www.technoairlines.com/event/marsolo-fabe-presented-by-supersonic-das-zimmer-2026-12-19",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2026-12-19",
   "club": "der-weisse-hase-berlin",
   "date": "2026-12-19",
@@ -3587,6 +3636,23 @@
   "url": "https://www.technoairlines.com/event/pornoparty-the-final-i-nico-brix-birthday-der-weise-hase-2026-12-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-disco-zwei-mannheim-2026-12-19",
+  "club": "disco-zwei-mannheim",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Ponyclub - For Gays, Queers & Friends",
+  "djs": [
+   "Nastaran",
+   "Confusion"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599848",
+  "url": "https://www.technoairlines.com/event/ponyclub-for-gays-queers-friends-disco-zwei-2026-12-19",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
  },
  {
   "id": "p-distillery-leipzig-2026-12-19",
@@ -6560,6 +6626,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-das-zimmer-mannheim-2026-12-24",
+  "club": "das-zimmer-mannheim",
+  "date": "2026-12-24",
+  "time": "ab 23:59",
+  "title": "Friendsmas",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581647",
+  "url": "https://www.technoairlines.com/event/friendsmas-das-zimmer-2026-12-24",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2026-12-24",
   "club": "der-weisse-hase-berlin",
   "date": "2026-12-24",
@@ -6577,6 +6657,20 @@
   "url": "https://www.technoairlines.com/event/straff-x-mas-techno-5e-until-midnight-with-ticket-der-weise-hase-2026-12-24",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-disco-zwei-mannheim-2026-12-24",
+  "club": "disco-zwei-mannheim",
+  "date": "2026-12-24",
+  "time": "ab 23:00",
+  "title": "zweinachten",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607520",
+  "url": "https://www.technoairlines.com/event/zweinachten-disco-zwei-2026-12-24",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
  },
  {
   "id": "p-fundbureau-hamburg-2026-12-24",
@@ -6914,6 +7008,22 @@
   "url": "https://www.technoairlines.com/event/zapped-records-holiday-special-crack-bellmer-2026-12-25",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-das-zimmer-mannheim-2026-12-25",
+  "club": "das-zimmer-mannheim",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "Karotte ANL",
+  "djs": [
+   "Karotte"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2574609",
+  "url": "https://www.technoairlines.com/event/karotte-anl-das-zimmer-2026-12-25",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
  },
  {
   "id": "p-der-weisse-hase-berlin-2026-12-25",
@@ -7651,6 +7761,24 @@
   "url": "https://www.technoairlines.com/event/mikromal-clubnight-007-crack-bellmer-2026-12-26",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-das-zimmer-mannheim-2026-12-26",
+  "club": "das-zimmer-mannheim",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "David Löhlein",
+  "djs": [
+   "David Löhlein",
+   "nika (1)",
+   "Raphael Dincsoy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581652",
+  "url": "https://www.technoairlines.com/event/david-lohlein-das-zimmer-2026-12-26",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
  },
  {
   "id": "p-der-weisse-hase-berlin-2026-12-26",
@@ -11725,6 +11853,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-das-zimmer-mannheim-2027-01-01",
+  "club": "das-zimmer-mannheim",
+  "date": "2027-01-01",
+  "time": "ab 01:00",
+  "title": "Silvester im Zimmer",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581656",
+  "url": "https://www.technoairlines.com/event/silvester-im-zimmer-das-zimmer-2027-01-01",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
+ },
+ {
   "id": "p-distrikt-leeds-2027-01-01",
   "club": "distrikt-leeds",
   "date": "2027-01-01",
@@ -13439,6 +13581,25 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-das-zimmer-mannheim-2027-01-08",
+  "club": "das-zimmer-mannheim",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Gerd Janson Extended Night",
+  "djs": [
+   "Gerd Janson",
+   "Masha Iva",
+   "Nomis",
+   "Mvchacho"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596852",
+  "url": "https://www.technoairlines.com/event/gerd-janson-extended-night-das-zimmer-2027-01-08",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
+ },
+ {
   "id": "p-distrikt-leeds-2027-01-08",
   "club": "distrikt-leeds",
   "date": "2027-01-08",
@@ -14106,6 +14267,36 @@
   "url": "https://www.technoairlines.com/event/pulso-ana-molina-nacho-carbajal-x-no-silver-bullet-club-suave-chuk-crack-bellmer-2027-01-09",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-das-zimmer-mannheim-2027-01-09",
+  "club": "das-zimmer-mannheim",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "AZZEL 447",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581665",
+  "url": "https://www.technoairlines.com/event/azzel-447-das-zimmer-2027-01-09",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
+ },
+ {
+  "id": "p-disco-zwei-mannheim-2027-01-09",
+  "club": "disco-zwei-mannheim",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Stoffwechsel in der Zwei",
+  "djs": [
+   "Niju"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607525",
+  "url": "https://www.technoairlines.com/event/stoffwechsel-in-der-zwei-disco-zwei-2027-01-09",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
  },
  {
   "id": "p-distillery-leipzig-2027-01-09",
@@ -15223,6 +15414,20 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-das-zimmer-mannheim-2027-01-15",
+  "club": "das-zimmer-mannheim",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "DRUCK",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596854",
+  "url": "https://www.technoairlines.com/event/druck-das-zimmer-2027-01-15",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
+ },
+ {
   "id": "p-distillery-leipzig-2027-01-15",
   "club": "distillery-leipzig",
   "date": "2027-01-15",
@@ -15993,6 +16198,23 @@
   "url": "https://www.technoairlines.com/event/bubbledee-house-music-haven-in-hackney-wick-at-colour-factory-loft-colour-factory-2027-01-16",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-das-zimmer-mannheim-2027-01-16",
+  "club": "das-zimmer-mannheim",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Moonbootica",
+  "djs": [
+   "Moonbootica",
+   "Anikay"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596856",
+  "url": "https://www.technoairlines.com/event/moonbootica-das-zimmer-2027-01-16",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
  },
  {
   "id": "p-distillery-leipzig-2027-01-16",
@@ -17295,6 +17517,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-das-zimmer-mannheim-2027-01-22",
+  "club": "das-zimmer-mannheim",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "SHDW presented by Shifted Grooves",
+  "djs": [
+   "SHDW",
+   "Saza (1)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583840",
+  "url": "https://www.technoairlines.com/event/shdw-presented-by-shifted-grooves-das-zimmer-2027-01-22",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
+ },
+ {
   "id": "p-distillery-leipzig-2027-01-22",
   "club": "distillery-leipzig",
   "date": "2027-01-22",
@@ -18275,6 +18514,22 @@
   "url": "https://www.technoairlines.com/event/ray-keith-all-night-long-colour-factory-2027-01-23",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-das-zimmer-mannheim-2027-01-23",
+  "club": "das-zimmer-mannheim",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Mika Heggemann",
+  "djs": [
+   "Mika Heggemann"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581671",
+  "url": "https://www.technoairlines.com/event/mika-heggemann-das-zimmer-2027-01-23",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
  },
  {
   "id": "p-doka-amsterdam-2027-01-23",
@@ -19562,6 +19817,22 @@
   "url": "https://www.technoairlines.com/event/rave-culture-is-folk-culture-%e2%9d%8a-matthew-herbert-k-lone-donna-leake-l-colour-factory-2027-01-29",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-das-zimmer-mannheim-2027-01-29",
+  "club": "das-zimmer-mannheim",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Anna Reusch",
+  "djs": [
+   "Anna Reusch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596862",
+  "url": "https://www.technoairlines.com/event/anna-reusch-das-zimmer-2027-01-29",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
  },
  {
   "id": "p-distillery-leipzig-2027-01-29",
@@ -21959,6 +22230,22 @@
   "url": "https://www.technoairlines.com/event/dj-boring-radio-silence-album-tour-ambers-2027-02-05",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-das-zimmer-mannheim-2027-02-05",
+  "club": "das-zimmer-mannheim",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "In Verruf",
+  "djs": [
+   "In Verruf"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581680",
+  "url": "https://www.technoairlines.com/event/in-verruf-das-zimmer-2027-02-05",
+  "addedAt": 1797504968777,
+  "updatedAt": 1797504968777
  },
  {
   "id": "p-distillery-leipzig-2027-02-05",
