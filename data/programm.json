@@ -1292,6 +1292,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-forge-sheffield-2026-12-18",
+  "club": "forge-sheffield",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "ALGORHYTHM 004: GiGi FM, Korra, Ol.G & Ed Law",
+  "djs": [
+   "GiGi FM",
+   "Ol.G"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2544965",
+  "url": "https://www.technoairlines.com/event/algorhythm-004-gigi-fm-korra-ol-g-ed-law-forge-2026-12-18",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
+ },
+ {
   "id": "p-fridas-pier-stuttgart-2026-12-18",
   "club": "fridas-pier-stuttgart",
   "date": "2026-12-18",
@@ -1438,6 +1455,22 @@
   "url": "https://www.technoairlines.com/event/lost-in-place-with-c-k-hemske-joe-davies-karl-kobs-golden-pudel-club-2026-12-18",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-gut-level-sheffield-2026-12-18",
+  "club": "gut-level-sheffield",
+  "date": "2026-12-18",
+  "time": "ab 21:00",
+  "title": "Planet Hun: Mad Friday [Free Entry]",
+  "djs": [
+   "Trancey Beaker"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596648",
+  "url": "https://www.technoairlines.com/event/planet-hun-mad-friday-free-entry-gut-level-2026-12-18",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
  },
  {
   "id": "p-hafenklang-hamburg-2026-12-18",
@@ -2072,6 +2105,25 @@
   "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-18",
   "addedAt": 1797504719610,
   "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-plot-22-sheffield-2026-12-18",
+  "club": "plot-22-sheffield",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Off Me Nut Mad Friday 2026",
+  "djs": [
+   "Fallow",
+   "Ben Suff Donk",
+   "Dankle",
+   "YANNY (1)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Sheffield/Plot-22/Off-Me-Nut-Mad-Friday-2026/43156211/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/off-me-nut-mad-friday-2026-plot-22-2026-12-18",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
  },
  {
   "id": "p-radial-london-2026-12-18",
@@ -3848,6 +3900,22 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-gut-level-sheffield-2026-12-19",
+  "club": "gut-level-sheffield",
+  "date": "2026-12-19",
+  "time": "ab 20:00",
+  "title": "Beybstation presents: Sleighblades",
+  "djs": [
+   "alex.aubyn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606326",
+  "url": "https://www.technoairlines.com/event/beybstation-presents-sleighblades-gut-level-2026-12-19",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
+ },
+ {
   "id": "p-helios37-koln-2026-12-19",
   "club": "helios37-koln",
   "date": "2026-12-19",
@@ -5520,6 +5588,20 @@
   "url": "https://www.technoairlines.com/event/boat-club-xmas-party-xoyo-2026-12-19",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-yellow-arch-studios-sheffield-2026-12-19",
+  "club": "yellow-arch-studios-sheffield",
+  "date": "2026-12-19",
+  "time": "ab 21:00",
+  "title": "10 years of Dub Shack // KEBRA ETHIOPIA",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Sheffield/Yellow-Arch-Studios/10-years-of-Dub-Shack--KEBRA-ETHIOPIA/43148117/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/10-years-of-dub-shack-kebra-ethiopia-yellow-arch-studios-2026-12-19",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
  },
  {
   "id": "p-about-blank-berlin-2026-12-20",
@@ -7749,6 +7831,20 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-gut-level-sheffield-2026-12-26",
+  "club": "gut-level-sheffield",
+  "date": "2026-12-26",
+  "time": "ab 20:00",
+  "title": "Make Hardcore Happy Again Boxing Day Special",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601366",
+  "url": "https://www.technoairlines.com/event/make-hardcore-happy-again-boxing-day-special-gut-level-2026-12-26",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
+ },
+ {
   "id": "p-helios37-koln-2026-12-26",
   "club": "helios37-koln",
   "date": "2026-12-26",
@@ -8598,6 +8694,25 @@
   "url": "https://www.technoairlines.com/event/art-of-dark-xmas-bank-holiday-sunday-raphael-carrau-karine-donal-fold-2026-12-27",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-forge-sheffield-2026-12-27",
+  "club": "forge-sheffield",
+  "date": "2026-12-27",
+  "time": "ab 15:00",
+  "title": "SPEED GARAGE REUNION ft Jamie Duggan 3 Hour Vinyl Set & more!",
+  "djs": [
+   "Danny Bond",
+   "Jamie Duggan",
+   "Shaun Banger Scott",
+   "Big Ang"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Sheffield/FORGE/SPEED-GARAGE-REUNION-ft-Jamie-Duggan-3-Hour-Vinyl-Set--more/43147409/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/speed-garage-reunion-ft-jamie-duggan-3-hour-vinyl-set-more-forge-2026-12-27",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
  },
  {
   "id": "p-gewolbe-koln-2026-12-27",
@@ -12057,6 +12172,20 @@
   "updatedAt": 1797504719610
  },
  {
+  "id": "p-plot-22-sheffield-2027-01-01",
+  "club": "plot-22-sheffield",
+  "date": "2027-01-01",
+  "time": "ab 02:00",
+  "title": "Plot 22 NYE Afters",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599295",
+  "url": "https://www.technoairlines.com/event/plot-22-nye-afters-plot-22-2027-01-01",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
+ },
+ {
   "id": "p-radion-amsterdam-2027-01-01",
   "club": "radion-amsterdam",
   "date": "2027-01-01",
@@ -14318,6 +14447,22 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-plot-22-sheffield-2027-01-09",
+  "club": "plot-22-sheffield",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Plot 22 presents Visages (2 hr set) +++ Mr Dubz, LUNAR & Rae",
+  "djs": [
+   "Visages"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599476",
+  "url": "https://www.technoairlines.com/event/plot-22-presents-visages-2-hr-set-mr-dubz-lunar-rae-plot-22-2027-01-09",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
+ },
+ {
   "id": "p-radion-amsterdam-2027-01-09",
   "club": "radion-amsterdam",
   "date": "2027-01-09",
@@ -16015,6 +16160,23 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-gut-level-sheffield-2027-01-16",
+  "club": "gut-level-sheffield",
+  "date": "2027-01-16",
+  "time": "ab 21:00",
+  "title": "Tavern Party with PDA - Tam Tam & Tia Cousins [Free entry]",
+  "djs": [
+   "Tam Tam",
+   "Tia Cousins"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610793",
+  "url": "https://www.technoairlines.com/event/tavern-party-with-pda-tam-tam-tia-cousins-free-entry-gut-level-2027-01-16",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
+ },
+ {
   "id": "p-joshua-brooks-manchester-2027-01-16",
   "club": "joshua-brooks-manchester",
   "date": "2027-01-16",
@@ -16184,6 +16346,20 @@
   "url": "https://www.technoairlines.com/event/ldn-history-part-4-coki-joker-loefah-ila-brugal-phonox-2027-01-16",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-plot-22-sheffield-2027-01-16",
+  "club": "plot-22-sheffield",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Plot 22 x Coisir presents Open Alms for Sheffield Mind",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599524",
+  "url": "https://www.technoairlines.com/event/plot-22-x-coisir-presents-open-alms-for-sheffield-mind-plot-22-2027-01-16",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
  },
  {
   "id": "p-radial-london-2027-01-16",
@@ -17178,6 +17354,23 @@
   "url": "https://www.technoairlines.com/event/ipso-with-kolsch-tim-engelhardt-gewolbe-2027-01-22",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-gut-level-sheffield-2027-01-22",
+  "club": "gut-level-sheffield",
+  "date": "2027-01-22",
+  "time": "ab 21:00",
+  "title": "Communion: Jen Cardini, Melk & KiT",
+  "djs": [
+   "Jen Cardini",
+   "Kit (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594513",
+  "url": "https://www.technoairlines.com/event/communion-jen-cardini-melk-kit-gut-level-2027-01-22",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
  },
  {
   "id": "p-hidden-manchester-2027-01-22",
@@ -20504,6 +20697,23 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-gut-level-sheffield-2027-01-30",
+  "club": "gut-level-sheffield",
+  "date": "2027-01-30",
+  "time": "ab 21:00",
+  "title": "Dirty Funking Queers",
+  "djs": [
+   "Evil Woman",
+   "HausKlown"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606233",
+  "url": "https://www.technoairlines.com/event/dirty-funking-queers-gut-level-2027-01-30",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
+ },
+ {
   "id": "p-helios37-koln-2027-01-30",
   "club": "helios37-koln",
   "date": "2027-01-30",
@@ -21826,6 +22036,25 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-gut-level-sheffield-2027-02-05",
+  "club": "gut-level-sheffield",
+  "date": "2027-02-05",
+  "time": "ab 21:00",
+  "title": "Sleazy Peelers (04) w/ Sarahtonin",
+  "djs": [
+   "Sarahtonin",
+   "Kay Fabe",
+   "Vinyl Richiee",
+   "Paniolo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2554114",
+  "url": "https://www.technoairlines.com/event/sleazy-peelers-04-w-sarahtonin-gut-level-2027-02-05",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
+ },
+ {
   "id": "p-hafenklang-hamburg-2027-02-05",
   "club": "hafenklang-hamburg",
   "date": "2027-02-05",
@@ -22837,6 +23066,39 @@
   "url": "https://www.technoairlines.com/event/jawani-4eva-london-phonox-2027-02-06",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-plot-22-sheffield-2027-02-06",
+  "club": "plot-22-sheffield",
+  "date": "2027-02-06",
+  "time": "ab 14:00",
+  "title": "Slingshot Recordings & Flashbite presents: Alter Ego",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Sheffield/Plot-22/Slingshot-Recordings--Flashbite-Presents--ALTER-EGO/43139070/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/slingshot-recordings-flashbite-presents-alter-ego-plot-22-2027-02-06",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
+ },
+ {
+  "id": "p-plot-22-sheffield-2027-02-06-2",
+  "club": "plot-22-sheffield",
+  "date": "2027-02-06",
+  "time": "ab 23:30",
+  "title": "Take No Notice III: Aloka + Hard Ballet, Algorhythm & Residents",
+  "djs": [
+   "Aloka",
+   "FM Arlo",
+   "Jacksa",
+   "Harrison (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597163",
+  "url": "https://www.technoairlines.com/event/take-no-notice-plot-22-2027-02-06",
+  "addedAt": 1797504948880,
+  "updatedAt": 1797504948880
  },
  {
   "id": "p-prince-charles-berlin-2027-02-06",
