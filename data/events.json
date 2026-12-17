@@ -1450,17 +1450,19 @@
   "venue": "Club OST",
   "city": "Berlin",
   "country": "DE",
-  "djs": [],
+  "djs": [
+   "Noise Mafia"
+  ],
   "labels": [
    "Polyamor"
   ],
   "flagship": false,
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2559338",
-  "url": "https://ra.co/events/2559338",
+  "url": "https://www.technoairlines.com/event/polyamor-ost-2027-02-05",
   "note": "Line-up TBA; Datum unsicher (eine RA-Liste nennt Sa 06.02.)",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1797488792191
  },
  {
   "id": "2027-02-06-amsterdam-levenslang-polyamor",
@@ -2725,5 +2727,49 @@
   "note": "",
   "addedAt": 1797488711183,
   "updatedAt": 1797488711183
+ },
+ {
+  "id": "2027-02-26-brussel-hexagon-brussels",
+  "title": "Spectra presents Benwal: Next Door",
+  "date": "2027-02-26",
+  "time": "ab 22:00",
+  "venue": "Hexagon Brussels",
+  "city": "Brüssel",
+  "country": "BE",
+  "djs": [
+   "Benwal"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/event/spectra-presents-benwal-next-door-hexagon-brussels-2027-02-26",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797488792191,
+  "updatedAt": 1797488792191
+ },
+ {
+  "id": "2027-02-27-brussel-tour-taxis",
+  "title": "Hangar invites Pegassi All Day Long",
+  "date": "2027-02-27",
+  "time": "ab 16:00",
+  "venue": "Tour & Taxis",
+  "city": "Brüssel",
+  "country": "BE",
+  "djs": [
+   "Pegassi"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/event/hangar-invites-pegassi-all-day-long-tba-gare-maritime-2027-02-27",
+  "saleNote": "",
+  "note": "Ort laut Quelle Tour & Taxis (Gare Maritime).",
+  "addedAt": 1797488792191,
+  "updatedAt": 1797488792191
  }
 ]
