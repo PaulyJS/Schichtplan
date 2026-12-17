@@ -1978,6 +1978,24 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-ms-treue-bremen-2026-12-18",
+  "club": "ms-treue-bremen",
+  "date": "2026-12-18",
+  "time": "ab 23:59",
+  "title": "Tide",
+  "djs": [
+   "ESSHAR",
+   "Rill",
+   "shaccø"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607496",
+  "url": "https://www.technoairlines.com/event/tide-ms-treue-2026-12-18",
+  "addedAt": 1797505112202,
+  "updatedAt": 1797505112202
+ },
+ {
   "id": "p-neue-welle-leipzig-2026-12-18",
   "club": "neue-welle-leipzig",
   "date": "2026-12-18",
