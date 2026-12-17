@@ -1050,26 +1050,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-93-feet-east-london-2026-12-19-2",
-  "club": "93-feet-east-london",
-  "date": "2026-12-19",
-  "time": "ab 16:00",
-  "title": "[CANCELLED] HANGAR 003",
-  "djs": [
-   "Ricky Kelsey",
-   "William James",
-   "katje",
-   "ZIYING",
-   "Jamie Payne"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2574192",
-  "url": "https://www.technoairlines.com/event/hangar-003-93-feet-east-2026-12-19",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
   "id": "p-about-blank-berlin-2026-12-19",
   "club": "about-blank-berlin",
   "date": "2026-12-19",
@@ -1339,39 +1319,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-earth-london-2026-12-19",
-  "club": "earth-london",
-  "date": "2026-12-19",
-  "time": "ab 23:00",
-  "title": "London Something: Jungle Drum & Bass in the Heart of Hackney",
-  "djs": [
-   "DJ Brockie",
-   "Logan D",
-   "SAVANNAH",
-   "Eksman"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/EartH-%28Hall%29/London-Something-Jungle-Drum--Bass-in-the-Heart-of-Hackney/42805644/?sktag=15926",
-  "url": "https://www.technoairlines.com/event/london-something-jungle-drum-bass-in-the-heart-of-hackney-earth-2026-12-19",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-egg-london-london-2026-12-19",
-  "club": "egg-london-london",
-  "date": "2026-12-19",
-  "time": "ab 23:00",
-  "title": "Egg LDN Pres: Christmas Party (00s Special)",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2564809",
-  "url": "https://www.technoairlines.com/event/egg-ldn-pres-christmas-party-00s-special-egg-london-2026-12-19",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
   "id": "p-egg-london-london-2026-12-19-2",
   "club": "egg-london-london",
   "date": "2026-12-19",
@@ -1608,20 +1555,6 @@
   "updatedAt": 1797504483287
  },
  {
-  "id": "p-koko-london-2026-12-19",
-  "club": "koko-london",
-  "date": "2026-12-19",
-  "time": "ab 13:00",
-  "title": "R&B Together: KOKO London",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/KOKO/RB-Together-KOKO-London/43014908/?sktag=15926",
-  "url": "https://www.technoairlines.com/event/rb-together-koko-london-koko-2026-12-19",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
   "id": "p-koko-london-2026-12-19-2",
   "club": "koko-london",
   "date": "2026-12-19",
@@ -1758,20 +1691,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2582132",
   "url": "https://www.technoairlines.com/event/ormside-presents-tba-ormside-projects-2026-12-19",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-outernet-live-london-2026-12-19",
-  "club": "outernet-live-london",
-  "date": "2026-12-19",
-  "time": "ab 23:00",
-  "title": "2026 CALLUM SMITH V DMITRY BIVOL LIVE STREAMINGx FREE",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607449",
-  "url": "https://www.technoairlines.com/event/2026-callum-smith-v-dmitry-bivol-live-streamingx-free-outernet-live-2026-12-19",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
  },
@@ -2131,20 +2050,6 @@
   "updatedAt": 1797504483287
  },
  {
-  "id": "p-xoyo-london-2026-12-19",
-  "club": "xoyo-london",
-  "date": "2026-12-19",
-  "time": "ab 18:00",
-  "title": "RENDITIONS: A Night of Sade [SOLD OUT]",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2538041",
-  "url": "https://www.technoairlines.com/event/renditions-a-night-of-sade-sold-out-xoyo-2026-12-19",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
   "id": "p-xoyo-london-2026-12-19-2",
   "club": "xoyo-london",
   "date": "2026-12-19",
@@ -2179,20 +2084,6 @@
   "url": "https://www.technoairlines.com/event/gluhweingarten-x-chouchou-friends-about-blank-2026-12-20",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
- },
- {
-  "id": "p-basing-house-london-2026-12-20",
-  "club": "basing-house-london",
-  "date": "2026-12-20",
-  "time": "ab 15:00",
-  "title": "Absolute Amy - Amy Winehouse Tribute",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/Basing-House/Absolute-Amy---Amy-Winehouse-Tribute/42498392/?sktag=15926",
-  "url": "https://www.technoairlines.com/event/absolute-amy-amy-winehouse-tribute-basing-house-2026-12-20",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
  },
  {
   "id": "p-drumsheds-london-2026-12-20",
@@ -2420,20 +2311,6 @@
   "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-der-weise-hase-2026-12-22",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
- },
- {
-  "id": "p-ministry-of-sound-london-2026-12-22",
-  "club": "ministry-of-sound-london",
-  "date": "2026-12-22",
-  "time": "ab 22:00",
-  "title": "Milkshake, Ministry Of Sound - London's Biggest Student Night",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/Ministry-Of-Sound/Milkshake-Ministry-of-Sound--Londons-Biggest-Student-Night/43246432/?sktag=15926",
-  "url": "https://www.technoairlines.com/event/milkshake-ministry-of-sound-londons-biggest-student-night-ministry-of-sound-2026-12-22",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
  },
  {
   "id": "p-oxi-berlin-2026-12-22",
@@ -2827,8 +2704,8 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2560655",
   "url": "https://www.technoairlines.com/event/majs-house-party-boxing-day-special-after-party-tech-house-dee-basing-house-2026-12-26",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "addedAt": 1797504582792,
+  "updatedAt": 1797504582792
  },
  {
   "id": "p-berghain-berlin-2026-12-26",
@@ -2948,8 +2825,8 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/London/Egg-London/Space-Kraft-x-Egg-London-Boxing-Day-Techno-Session/43246724/?sktag=15926",
   "url": "https://www.technoairlines.com/event/space-kraft-x-egg-london-boxing-day-egg-london-2026-12-26",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "addedAt": 1797504582792,
+  "updatedAt": 1797504582792
  },
  {
   "id": "p-egg-london-london-2026-12-26-2",
@@ -3134,8 +3011,8 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2602782",
   "url": "https://www.technoairlines.com/event/backto95-boxing-day-ministry-of-sound-2026-12-26",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "addedAt": 1797504582792,
+  "updatedAt": 1797504582792
  },
  {
   "id": "p-ministry-of-sound-london-2026-12-26-3",
@@ -3173,8 +3050,8 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2533309",
   "url": "https://www.technoairlines.com/event/denis-sulta-oflynn-closing-party-phonox-2026-12-26",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "addedAt": 1797504582792,
+  "updatedAt": 1797504582792
  },
  {
   "id": "p-the-steel-yard-london-2026-12-26",
@@ -3231,22 +3108,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2607156",
   "url": "https://www.technoairlines.com/event/dont-distant-planet-venue-mot-2026-12-26",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-village-underground-london-2026-12-26",
-  "club": "village-underground-london",
-  "date": "2026-12-26",
-  "time": "ab 17:00",
-  "title": "Channel One: Boxing Day Special",
-  "djs": [
-   "Channel One Sound"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/Village-Underground/Channel-One-Boxing-Day-Special/43028511/?sktag=15926",
-  "url": "https://www.technoairlines.com/event/channel-one-boxing-day-special-village-underground-2026-12-26",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
  },
@@ -3313,54 +3174,6 @@
   "url": "https://www.technoairlines.com/event/mit-dir-im-bellmer-crack-bellmer-2026-12-27",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
- },
- {
-  "id": "p-e1-london-2026-12-27",
-  "club": "e1-london",
-  "date": "2026-12-27",
-  "time": "ab 14:00",
-  "title": "Breakin Science London - End of Year Finale",
-  "djs": [
-   "Voltage",
-   "Logan D",
-   "Sub Zero",
-   "Original Sin",
-   "Majistrate",
-   "Bryan Gee",
-   "DJ Brockie",
-   "Ego Trippin",
-   "Millz",
-   "Eksman",
-   "Grima & Azza",
-   "IC3"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/E1/Breakin-Science-London---End-of-Year-Finale/42811052/?sktag=15926",
-  "url": "https://www.technoairlines.com/event/breakin-science-london-end-of-year-finale-e1-2026-12-27",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-egg-london-london-2026-12-27",
-  "club": "egg-london-london",
-  "date": "2026-12-27",
-  "time": "ab 22:00",
-  "title": "Jungle Delight x Mango Panda - Winter Delight - EggLondon",
-  "djs": [
-   "Jumping Jack Frost",
-   "Shabba",
-   "JamieG",
-   "DJ Brockie",
-   "Millz",
-   "Nicky Blackmarket"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/Egg-London/Jungle-Delight-x-Mango-Panda---Winter-Delight/43130290/?sktag=15926",
-  "url": "https://www.technoairlines.com/event/jungle-delight-x-mango-panda-winter-delight-egglondon-egg-london-2026-12-27",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
  },
  {
   "id": "p-egg-london-london-2026-12-27-2",
@@ -3544,20 +3357,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2602216",
   "url": "https://www.technoairlines.com/event/travs-presents-end-of-year-party-2026-radial-2026-12-27",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-the-cause-london-2026-12-27",
-  "club": "the-cause-london",
-  "date": "2026-12-27",
-  "time": "ab 22:00",
-  "title": "DRAKE NIGHT",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2578453",
-  "url": "https://www.technoairlines.com/event/drake-night-the-cause-2026-12-27",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
  },
@@ -5080,20 +4879,6 @@
   "updatedAt": 1797504483287
  },
  {
-  "id": "p-ministry-of-sound-london-2027-01-05",
-  "club": "ministry-of-sound-london",
-  "date": "2027-01-05",
-  "time": "ab 22:00",
-  "title": "Ministry Of Sound, Milkshake - The Official 2027 Opening Party",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2609734",
-  "url": "https://www.technoairlines.com/event/ministry-of-sound-milkshake-the-official-2027-opening-party-ministry-of-sound-2027-01-05",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
   "id": "p-lokschuppen-berlin-berlin-2027-01-06",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-01-06",
@@ -5565,20 +5350,6 @@
   "updatedAt": 1797504483287
  },
  {
-  "id": "p-egg-london-london-2027-01-09",
-  "club": "egg-london-london",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "Bass Face // DNB, HOUSE:TECHNO, DISCO, UKG // WAREHOUSE SPECIAL! LAST FREE TICKETS + FREE DRINK",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/Egg-London/Bass-Face--DNB--WAREHOUSE-SPECIAL-LAST-FREE-TICKETS--DRINK/43257986/?sktag=15926",
-  "url": "https://www.technoairlines.com/event/bass-face-dnb-housetechno-disco-ukg-warehouse-special-egg-london-2027-01-09",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
   "id": "p-fabric-london-2027-01-09",
   "club": "fabric-london",
   "date": "2027-01-09",
@@ -5749,22 +5520,6 @@
   "url": "https://www.technoairlines.com/event/operate-ukg-paloma-2027-01-09",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
- },
- {
-  "id": "p-phonox-london-2027-01-09",
-  "club": "phonox-london",
-  "date": "2027-01-09",
-  "time": "ab 22:00",
-  "title": "Mungo's Hi Fi (All Night Long)",
-  "djs": [
-   "Mungo's Hi Fi"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2573421",
-  "url": "https://www.technoairlines.com/event/mungos-hi-fi-all-night-long-phonox-2027-01-09",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
  },
  {
   "id": "p-tresor-berlin-2027-01-09",
@@ -6202,25 +5957,6 @@
   "updatedAt": 1797504483287
  },
  {
-  "id": "p-ministry-of-sound-london-2027-01-15",
-  "club": "ministry-of-sound-london",
-  "date": "2027-01-15",
-  "time": "ab 22:30",
-  "title": "Congo Natty & Friends",
-  "djs": [
-   "Congo Natty",
-   "Serial Killaz",
-   "Devious D",
-   "Joe NBO"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599121",
-  "url": "https://www.technoairlines.com/event/congo-natty-friends-ministry-of-sound-2027-01-15",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
   "id": "p-palais-london-2027-01-15",
   "club": "palais-london",
   "date": "2027-01-15",
@@ -6489,33 +6225,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2610677",
   "url": "https://www.technoairlines.com/event/witty-tunes-showcase-at-egg-ldn-egg-london-2027-01-16",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-electric-brixton-london-2027-01-16",
-  "club": "electric-brixton-london",
-  "date": "2027-01-16",
-  "time": "ab 22:30",
-  "title": "Def:inition - GOSH Children's Charity D+B + Jungle Fundraiser 2027",
-  "djs": [
-   "Benny L",
-   "DJ Brockie",
-   "Bryan Gee",
-   "Ego Trippin",
-   "Eksman",
-   "Funsta",
-   "Grima & Azza",
-   "Harry Shotta",
-   "Jumping Jack Frost",
-   "Katalyst",
-   "Kenny Ken",
-   "Kombo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602511",
-  "url": "https://www.technoairlines.com/event/definition-gosh-childrens-charity-db-jungle-fundraiser-2027-electric-brixton-2027-01-16",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
  },
@@ -7025,20 +6734,6 @@
   "url": "https://www.technoairlines.com/event/mokados-release-party-bonnie-spacey-franz-matthews-crack-bellmer-2027-01-22",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
- },
- {
-  "id": "p-e1-london-2027-01-22",
-  "club": "e1-london",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "Bass Face // E1 DNB, HOUSE:TECHNO, DISCO, UKG // REFRESHERS SPECIAL! LAST FREE TICKETS",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2598495",
-  "url": "https://www.technoairlines.com/event/bass-face-e1-dnb-housetechno-disco-ukg-refreshers-special-l-e1-2027-01-22",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
  },
  {
   "id": "p-electric-brixton-london-2027-01-22",
@@ -8450,20 +8145,6 @@
   "updatedAt": 1797504483287
  },
  {
-  "id": "p-xoyo-london-2027-01-29",
-  "club": "xoyo-london",
-  "date": "2027-01-29",
-  "time": "ab 18:00",
-  "title": "RENDITIONS: A Night of Sade [SOLD OUT]",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2553544",
-  "url": "https://www.technoairlines.com/event/renditions-a-night-of-sade-xoyo-2027-01-29",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
   "id": "p-about-blank-berlin-2027-01-30",
   "club": "about-blank-berlin",
   "date": "2027-01-30",
@@ -9173,20 +8854,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-e1-london-2027-02-05-2",
-  "club": "e1-london",
-  "date": "2027-02-05",
-  "time": "ab 23:00",
-  "title": "Bass Face // DNB, HOUSE:TECHNO, DISCO, UKG // E1 SPECIAL +*HEADLINERS*! LAST FREE TICKETS",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605449",
-  "url": "https://www.technoairlines.com/event/bass-face-dnb-housetechno-disco-ukg-e1-special-headliners-e1-2027-02-05",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
   "id": "p-earth-london-2027-02-05",
   "club": "earth-london",
   "date": "2027-02-05",
@@ -9747,31 +9414,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-the-steel-yard-london-2027-02-06",
-  "club": "the-steel-yard-london",
-  "date": "2027-02-06",
-  "time": "ab 14:00",
-  "title": "Drum & Bass Classics 5th Birthday - London All Dayer",
-  "djs": [
-   "Ed Rush",
-   "Optical",
-   "Micky Finn",
-   "Mampi Swift",
-   "Sub Zero",
-   "DJ Brockie",
-   "MC GQ",
-   "IC3",
-   "SP:MC",
-   "Shabba"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/The-Steel-Yard/Drum-and-Bass-Classics--London-All-Dayer/43230149/?sktag=15926",
-  "url": "https://www.technoairlines.com/event/drum-bass-classics-5th-birthday-london-all-dayer-the-steel-yard-2027-02-06",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
   "id": "p-venue-mot-london-2027-02-06",
   "club": "venue-mot-london",
   "date": "2027-02-06",
@@ -9835,25 +9477,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-xoyo-london-2027-02-06-2",
-  "club": "xoyo-london",
-  "date": "2027-02-06",
-  "time": "ab 23:00",
-  "title": "Jungle Cakes with General Levy",
-  "djs": [
-   "General Levy",
-   "Deekline",
-   "Benny Page",
-   "Doktor"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610690",
-  "url": "https://www.technoairlines.com/event/jungle-cakes-with-general-levy-xoyo-2027-02-06",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
   "id": "p-lokschuppen-berlin-berlin-2027-02-07",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-02-07",
@@ -9883,38 +9506,6 @@
   "url": "https://www.technoairlines.com/event/transition-idealist-live-paloma-2027-02-07",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
- },
- {
-  "id": "p-village-underground-london-2027-02-07",
-  "club": "village-underground-london",
-  "date": "2027-02-07",
-  "time": "ab 17:00",
-  "title": "Channel One Soundsystem Meets Matic Horns",
-  "djs": [
-   "Channel One Sound"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2609686",
-  "url": "https://www.technoairlines.com/event/channel-one-soundsystem-meets-matic-horns-village-underground-2027-02-07",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-village-underground-london-2027-02-07-2",
-  "club": "village-underground-london",
-  "date": "2027-02-07",
-  "time": "ab 17:00",
-  "title": "Channel One Meets Matic Horns",
-  "djs": [
-   "Channel One Sound"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2609683",
-  "url": "https://www.technoairlines.com/event/channel-one-meets-matic-horns-village-underground-2027-02-07",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
  },
  {
   "id": "p-der-weisse-hase-berlin-2027-02-09",
