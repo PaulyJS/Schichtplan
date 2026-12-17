@@ -309,6 +309,24 @@
   "updatedAt": 1797504873288
  },
  {
+  "id": "p-salon-des-amateurs-dusseldorf-2026-12-17",
+  "club": "salon-des-amateurs-dusseldorf",
+  "date": "2026-12-17",
+  "time": "ab 22:00",
+  "title": "TSCHÜSSELDORF",
+  "djs": [
+   "Denis Stockhausen",
+   "oskø",
+   "Murat Önen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606948",
+  "url": "https://www.technoairlines.com/event/tschusseldorf-salon-des-amateurs-2026-12-17",
+  "addedAt": 1797504882451,
+  "updatedAt": 1797504882451
+ },
+ {
   "id": "p-stage-radio-manchester-2026-12-17",
   "club": "stage-radio-manchester",
   "date": "2026-12-17",
@@ -4361,6 +4379,23 @@
   "url": "https://www.technoairlines.com/event/slippy-series-cargo-jacky-invites-rote-sonne-2026-12-19",
   "addedAt": 1797504719610,
   "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-salon-des-amateurs-dusseldorf-2026-12-19",
+  "club": "salon-des-amateurs-dusseldorf",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Jan Loup / Grischerr: live / Anna Freytag / Peaux",
+  "djs": [
+   "Jan Loup",
+   "Grischerr"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601295",
+  "url": "https://www.technoairlines.com/event/jan-loup-grischerr-live-anna-freytag-peaux-salon-des-amateurs-2026-12-19",
+  "addedAt": 1797504882451,
+  "updatedAt": 1797504882451
  },
  {
   "id": "p-schrotty-koln-2026-12-19",
@@ -15804,6 +15839,24 @@
   "url": "https://www.technoairlines.com/event/1985-music-residency-four-fridays-in-january-penultimate-party-phonox-2027-01-22",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-salon-des-amateurs-dusseldorf-2027-01-22",
+  "club": "salon-des-amateurs-dusseldorf",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "Clubnight with VRIL (live)",
+  "djs": [
+   ".VRIL",
+   "Voltmar",
+   "Teuro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2576568",
+  "url": "https://www.technoairlines.com/event/clubnight-with-vril-live-salon-des-amateurs-2027-01-22",
+  "addedAt": 1797504882451,
+  "updatedAt": 1797504882451
  },
  {
   "id": "p-shelter-amsterdam-2027-01-22",
