@@ -514,9 +514,12 @@
   "typ": "Stadt",
   "sound": "Techno",
   "fit": 1,
-  "lineup": "Keiner aus deiner Liste gefunden",
+  "lineup": "2027 noch keins angekündigt · Vorjahr (2026): keiner aus der Crew",
   "note": "Eher klassischer Techno",
-  "url": "https://stone-techno.com"
+  "url": "https://stone-techno.com",
+  "ticketUrl": "https://www.stone-techno.com/#tickets",
+  "saleNote": "Reguläre Tickets STF27 im Verkauf",
+  "changedAt": 1797488849931
  },
  {
   "id": "verknipt-croatia",
