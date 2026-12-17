@@ -295,6 +295,45 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-the-love-inn-bristol-2026-12-17",
+  "club": "the-love-inn-bristol",
+  "date": "2026-12-17",
+  "time": "ab 22:00",
+  "title": "Brushhrunner Steals Christmas",
+  "djs": [
+   "Breaka",
+   "Dubrunner",
+   "FUKHED",
+   "Katiusha",
+   "Manami",
+   "Yushh",
+   "yungfya"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596229",
+  "url": "https://www.technoairlines.com/event/brushhrunner-steals-christmas-the-love-inn-2026-12-17",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-the-prospect-building-bristol-2026-12-17",
+  "club": "the-prospect-building-bristol",
+  "date": "2026-12-17",
+  "time": "ab 18:30",
+  "title": "Mastery x Tree Sonics present Quantum Sound Winter Solstice",
+  "djs": [
+   "Hania Rani",
+   "Hinako Omori"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/The-Prospect-Building/Mastery-x-Tree-Sonics-present-Quantum-Sound-Winter-Solstice/42701044/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/mastery-x-tree-sonics-present-quantum-sound-winter-solstice-the-prospect-building-2026-12-17",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-the-steel-yard-london-2026-12-17",
   "club": "the-steel-yard-london",
   "date": "2026-12-17",
@@ -1796,6 +1835,24 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-strange-brew-bristol-2026-12-18",
+  "club": "strange-brew-bristol",
+  "date": "2026-12-18",
+  "time": "ab 22:30",
+  "title": "Idle Hands x Disk Frisk festive dance",
+  "djs": [
+   "Chris Farrell",
+   "Daisy Moon",
+   "Mackenzie (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609995",
+  "url": "https://www.technoairlines.com/event/idle-hands-x-disk-frisk-festive-dance-strange-brew-2026-12-18",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-studionotte-mailand-2026-12-18",
   "club": "studionotte-mailand",
   "date": "2026-12-18",
@@ -1920,6 +1977,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-the-loco-klub-bristol-2026-12-18",
+  "club": "the-loco-klub-bristol",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "CLUB LOVE FESTIVE F*CKERY",
+  "djs": [
+   "Dani Whylie"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609988",
+  "url": "https://www.technoairlines.com/event/club-love-festive-fckery-the-loco-klub-2026-12-18",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-the-loft-manchester-2026-12-18",
   "club": "the-loft-manchester",
   "date": "2026-12-18",
@@ -1934,6 +2007,43 @@
   "url": "https://www.technoairlines.com/event/the-loft-dungeon-meat-all-night-long-the-loft-2026-12-18",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-the-love-inn-bristol-2026-12-18",
+  "club": "the-love-inn-bristol",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "Angel D'lite [all night long]",
+  "djs": [
+   "Angel D'lite"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599556",
+  "url": "https://www.technoairlines.com/event/angel-dlite-all-night-long-the-love-inn-2026-12-18",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-the-prospect-building-bristol-2026-12-18",
+  "club": "the-prospect-building-bristol",
+  "date": "2026-12-18",
+  "time": "ab 19:00",
+  "title": "30 Years Of Glade: Winter Solstice",
+  "djs": [
+   "Orbital",
+   "HAAi",
+   "Special Request",
+   "Leftfield",
+   "Hannah Holland",
+   "Channel One Sound"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/The-Prospect-Building/30-Years-Of-Glade-Winter-Solstice/42530116/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/30-years-of-glade-winter-solstice-the-prospect-building-2026-12-18",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-tokonoma-club-frankfurt-am-main-2026-12-18",
@@ -3190,6 +3300,26 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-lakota-bristol-2026-12-19",
+  "club": "lakota-bristol",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Sonic Evolution: Youngsta, Cesco, SP:MC & More",
+  "djs": [
+   "Youngsta",
+   "Cesco",
+   "SP:MC",
+   "GUNS",
+   "Freja"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595671",
+  "url": "https://www.technoairlines.com/event/luigi-max-presents-op-001-sonic-evolution-lakota-2026-12-19",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-lieberscholli-munchen-2026-12-19",
   "club": "lieberscholli-munchen",
   "date": "2026-12-19",
@@ -3259,6 +3389,22 @@
   "url": "https://www.technoairlines.com/event/goat-ball-lokschuppen-berlin-2026-12-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lost-horizon-bristol-2026-12-19",
+  "club": "lost-horizon-bristol",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Duvet Vous? with LADYMONIX",
+  "djs": [
+   "LADYMONIX"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/Lost-Horizon-HQ/Duvet-Vous-with-LADYMONIX/43195451/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/duvet-vous-with-ladymonix-lost-horizon-2026-12-19",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-m-bia-berlin-2026-12-19",
@@ -3734,6 +3880,24 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-strange-brew-bristol-2026-12-19",
+  "club": "strange-brew-bristol",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "GiGi FM, Jay Galligan & RS Tangent",
+  "djs": [
+   "GiGi FM",
+   "Jay Galligan",
+   "RS Tangent"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2567102",
+  "url": "https://www.technoairlines.com/event/gigi-fm-jay-galligan-rs-tangent-strange-brew-2026-12-19",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-studionotte-mailand-2026-12-19",
   "club": "studionotte-mailand",
   "date": "2026-12-19",
@@ -3887,6 +4051,23 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-the-love-inn-bristol-2026-12-19",
+  "club": "the-love-inn-bristol",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Beavs + Friends with Poly Ritmo",
+  "djs": [
+   "Poly-Ritmo",
+   "Beavs"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608497",
+  "url": "https://www.technoairlines.com/event/beavs-friends-with-poly-ritmo-the-love-inn-2026-12-19",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-the-other-side-amsterdam-2026-12-19",
   "club": "the-other-side-amsterdam",
   "date": "2026-12-19",
@@ -3936,6 +4117,22 @@
   "url": "https://www.technoairlines.com/event/back-2-back-sessions-christmas-sessions-the-steel-yard-2026-12-19",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-thekla-bristol-2026-12-19",
+  "club": "thekla-bristol",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Disrupta Bristol 2027",
+  "djs": [
+   "Disrupta"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610916",
+  "url": "https://www.technoairlines.com/event/disrupta-bristol-2027-thekla-2026-12-19",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-thuishaven-amsterdam-2026-12-19",
@@ -4491,6 +4688,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-lakota-bristol-2026-12-20",
+  "club": "lakota-bristol",
+  "date": "2026-12-20",
+  "time": "ab 17:00",
+  "title": "Bristol Sound Check Pt 54",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603821",
+  "url": "https://www.technoairlines.com/event/bristol-sound-check-pt-54-lakota-2026-12-20",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2026-12-20",
   "club": "lokschuppen-berlin-berlin",
   "date": "2026-12-20",
@@ -4577,6 +4788,25 @@
   "url": "https://www.technoairlines.com/event/fragment-x-rubedo-tba-2026-12-20",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-the-loco-klub-bristol-2026-12-20",
+  "club": "the-loco-klub-bristol",
+  "date": "2026-12-20",
+  "time": "ab 19:30",
+  "title": "Wrong'uns Family Christmas 4 - Charity Fundraiser",
+  "djs": [
+   "Mollie Rush",
+   "alterum",
+   "RAYBAY",
+   "JPEG (3)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610018",
+  "url": "https://www.technoairlines.com/event/wronguns-family-christmas-4-charity-fundraiser-the-loco-klub-2026-12-20",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-thuishaven-amsterdam-2026-12-20",
@@ -6955,6 +7185,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-strange-brew-bristol-2026-12-27",
+  "club": "strange-brew-bristol",
+  "date": "2026-12-27",
+  "time": "ab 22:30",
+  "title": "Winter Whine 9: Handstand Papi B2B Yusuf Suave",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610026",
+  "url": "https://www.technoairlines.com/event/winter-whine-9-handstand-papi-b2b-yusuf-suave-strange-brew-2026-12-27",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-the-loft-manchester-2026-12-27",
   "club": "the-loft-manchester",
   "date": "2026-12-27",
@@ -7122,6 +7366,20 @@
   "url": "https://www.technoairlines.com/event/electric-monday-on-2-floors-kitkat-cruising-into-2027-kitkatclub-2026-12-28",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lost-horizon-bristol-2026-12-28",
+  "club": "lost-horizon-bristol",
+  "date": "2026-12-28",
+  "time": "ab 20:30",
+  "title": "FAMILY RINSE OUT 2026",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610036",
+  "url": "https://www.technoairlines.com/event/family-rinse-out-2026-lost-horizon-2026-12-28",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-melkweg-amsterdam-2026-12-28",
@@ -8093,6 +8351,20 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-lakota-bristol-2026-12-31",
+  "club": "lakota-bristol",
+  "date": "2026-12-31",
+  "time": "ab 20:00",
+  "title": "Lakota New Year's Eve 2026",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/Lakota/Lakota-New-Years-Eve-2026/43031793/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/lakota-new-years-eve-2026-lakota-2026-12-31",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-lieberscholli-munchen-2026-12-31",
   "club": "lieberscholli-munchen",
   "date": "2026-12-31",
@@ -8138,6 +8410,27 @@
   "url": "https://www.technoairlines.com/event/palet-x-lofi-new-years-eve-lofi-2026-12-31",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-lost-horizon-bristol-2026-12-31",
+  "club": "lost-horizon-bristol",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "Lost Horizon X GHOSTS OF GARAGE Wilfy D + SPECIAL GUEST DJ Sticky",
+  "djs": [
+   "Wilfy D",
+   "Sticky",
+   "Tiffany Quinn",
+   "Chunky",
+   "REA (AL)",
+   "Larishka"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/Lost-Horizion-Bristol/Lost-Horizon-x-Ghosts-Of-Garage-WILFY-D--DJ-STICKY/43169444/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/lost-horizon-x-ghost-of-garage-lost-horizon-2026-12-31",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-m-bia-berlin-2026-12-31",
@@ -8440,6 +8733,25 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-strange-brew-bristol-2026-12-31",
+  "club": "strange-brew-bristol",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "Strange Brew New Years Eve 26",
+  "djs": [
+   "Brad Bradley",
+   "Burly Chassis",
+   "Safiye",
+   "SPICYIVY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590111",
+  "url": "https://www.technoairlines.com/event/strange-brew-new-years-eve-26-strange-brew-2026-12-31",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-tanzhaus-west-frankfurt-am-main-2026-12-31",
   "club": "tanzhaus-west-frankfurt-am-main",
   "date": "2026-12-31",
@@ -8515,6 +8827,71 @@
   "url": "https://www.technoairlines.com/event/new-queers-eve-2026-the-dba-2026-12-31",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-the-island-bristol-2026-12-31",
+  "club": "the-island-bristol",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "AM x PTS ϟ NYE 2027",
+  "djs": [
+   "ALYA L",
+   "Anina",
+   "Bruce",
+   "Clarity",
+   "fig (4)",
+   "GUS (4)",
+   "Jurango",
+   "Kelan",
+   "Mackenzie (UK)",
+   "marjai",
+   "Medis",
+   "Observer (uk)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575941",
+  "url": "https://www.technoairlines.com/event/am-x-pts-%cf%9f-nye-2027-the-island-2026-12-31",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-the-loco-klub-bristol-2026-12-31",
+  "club": "the-loco-klub-bristol",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "QUEERKY X LOCO KLUB: NYE (12-Hour Event)",
+  "djs": [
+   "Bambi (FR)",
+   "Ceegal",
+   "Kasra V",
+   "Sasha Vore",
+   "TSUNIMAN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2555899",
+  "url": "https://www.technoairlines.com/event/queerky-x-loco-klub-nye-12-hour-event-the-loco-klub-2026-12-31",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-the-love-inn-bristol-2026-12-31",
+  "club": "the-love-inn-bristol",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "NYE with Saoirse, Daisy Moon + A For Alpha",
+  "djs": [
+   "Saoirse",
+   "Daisy Moon",
+   "A For Alpha"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599562",
+  "url": "https://www.technoairlines.com/event/nye-with-saoirse-daisy-moon-a-for-alpha-the-love-inn-2026-12-31",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-the-other-side-amsterdam-2026-12-31",
@@ -9050,6 +9427,20 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-lost-horizon-bristol-2027-01-01",
+  "club": "lost-horizon-bristol",
+  "date": "2027-01-01",
+  "time": "ab 06:00",
+  "title": "AnExperience ~ 2027 official opening party™",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610051",
+  "url": "https://www.technoairlines.com/event/anexperience-2027-official-opening-party-lost-horizon-2027-01-01",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-m-bia-berlin-2027-01-01",
   "club": "m-bia-berlin",
   "date": "2027-01-01",
@@ -9285,6 +9676,20 @@
   "url": "https://www.technoairlines.com/event/roll-on-the-new-year-stage-radio-2027-01-01",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-strange-brew-bristol-2027-01-01",
+  "club": "strange-brew-bristol",
+  "date": "2027-01-01",
+  "time": "ab 19:00",
+  "title": "Strange Brew x New Years Day",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610045",
+  "url": "https://www.technoairlines.com/event/strange-brew-x-new-years-day-strange-brew-2027-01-01",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-sudpol-hamburg-2027-01-01",
@@ -10562,6 +10967,20 @@
   "url": "https://www.technoairlines.com/event/dba-x-hotline-the-dba-2027-01-08",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-the-loco-klub-bristol-2027-01-08",
+  "club": "the-loco-klub-bristol",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "OVERSTIMUL8 | TECH GENETICS | GRIM RAVER SOUNDSYSTEM | AND A MYSTERY CREW",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610062",
+  "url": "https://www.technoairlines.com/event/overstimul8-tech-genetics-grim-raver-soundsystem-and-a-mystery-c-the-loco-klub-2027-01-08",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-tresor-berlin-2027-01-08",
@@ -12574,6 +12993,20 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-lakota-bristol-2027-01-16",
+  "club": "lakota-bristol",
+  "date": "2027-01-16",
+  "time": "ab 20:00",
+  "title": "ACCESS: House & Techno Rave",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/Lakota/ACCESS-House--Techno-Free-Rave/43180440/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/access-house-techno-rave-lakota-2027-01-16",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-lofi-amsterdam-2027-01-16",
   "club": "lofi-amsterdam",
   "date": "2027-01-16",
@@ -13558,6 +13991,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-lakota-bristol-2027-01-22",
+  "club": "lakota-bristol",
+  "date": "2027-01-22",
+  "time": "ab 21:00",
+  "title": "Lost Track of Time: The Enchanted Forest (Friday)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590222",
+  "url": "https://www.technoairlines.com/event/lost-track-of-time-the-enchanted-forest-friday-lakota-2027-01-22",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-lofi-amsterdam-2027-01-22",
   "club": "lofi-amsterdam",
   "date": "2027-01-22",
@@ -13813,6 +14260,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-the-loco-klub-bristol-2027-01-22",
+  "club": "the-loco-klub-bristol",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "Playback Events presents: Pariah",
+  "djs": [
+   "Pariah",
+   "Case (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2535312",
+  "url": "https://www.technoairlines.com/event/playback-events-presents-pariah-the-loco-klub-2027-01-22",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-the-loft-manchester-2027-01-22",
   "club": "the-loft-manchester",
   "date": "2027-01-22",
@@ -13827,6 +14291,22 @@
   "url": "https://www.technoairlines.com/event/the-loft-lewis-carroll-all-night-long-the-loft-2027-01-22",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-the-prospect-building-bristol-2027-01-22",
+  "club": "the-prospect-building-bristol",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "Simula presents Dance Macabre - Bristol",
+  "djs": [
+   "Simula"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/Crane-At-The-Prospect-Building/Simula-presents-Dance-Macabre--Bristol/43144725/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/simula-presents-dance-macabre-bristol-the-prospect-building-2027-01-22",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-tresor-berlin-2027-01-22",
@@ -14382,6 +14862,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-lakota-bristol-2027-01-23",
+  "club": "lakota-bristol",
+  "date": "2027-01-23",
+  "time": "ab 21:00",
+  "title": "Lost Track of Time: The Enchanted Forest (Saturday)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590240",
+  "url": "https://www.technoairlines.com/event/lost-track-of-time-the-enchanted-forest-saturday-lakota-2027-01-23",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-lieberscholli-munchen-2027-01-23",
   "club": "lieberscholli-munchen",
   "date": "2027-01-23",
@@ -14567,6 +15061,41 @@
   "url": "https://www.technoairlines.com/event/tonno-disko-friends-sissis-amsterdam-2027-01-23",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-strange-brew-bristol-2027-01-23",
+  "club": "strange-brew-bristol",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Stretch Collective with Edward, E.lina + Addsound",
+  "djs": [
+   "Edward",
+   "E.LINA",
+   "Addsound"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610770",
+  "url": "https://www.technoairlines.com/event/stretch-collective-with-edward-e-lina-addsound-strange-brew-2027-01-23",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-the-loco-klub-bristol-2027-01-23",
+  "club": "the-loco-klub-bristol",
+  "date": "2027-01-23",
+  "time": "ab 20:00",
+  "title": "The Prog Lab - Patrice Bäumel (4hr set)",
+  "djs": [
+   "Patrice Bäumel",
+   "Jawjee"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/The-Loco-Klub/The-Prog-Lab---Patrice-Bumel-4hr-set/42819403/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-prog-lab-patrice-baumel-4hr-set-the-loco-klub-2027-01-23",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-the-loft-manchester-2027-01-23",
@@ -15373,6 +15902,24 @@
   "url": "https://www.technoairlines.com/event/piepshow-januarypiep-kitkatclub-2027-01-29",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lost-horizon-bristol-2027-01-29",
+  "club": "lost-horizon-bristol",
+  "date": "2027-01-29",
+  "time": "ab 22:00",
+  "title": "I Love Acid presents 808 State",
+  "djs": [
+   "808 State",
+   "Luke Vibert",
+   "Posthuman"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/Lost-Horizon-HQ/I-Love-Acid-presents-808-State-DJ-set-Luke-Vibert--Posthuman/43197049/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/i-love-acid-presents-808-state-lost-horizon-2027-01-29",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-magazzini-generali-mailand-2027-01-29",
@@ -16226,6 +16773,42 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-lakota-bristol-2027-01-30",
+  "club": "lakota-bristol",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Brainiac X Exodus presents: Dillinja, Cheetah, Shirley Temper",
+  "djs": [
+   "Dillinja",
+   "Janaway",
+   "Shirley Temper",
+   "Betsy Mae",
+   "Sweetly"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/Lakota/Brainiac-X-Exodus-Presents-Dillinja-Cheetah-Shirley-Temper/43242689/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/brainiac-x-exodus-presents-dillinja-cheetah-shirley-temper-lakota-2027-01-30",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-lakota-bristol-2027-01-30-2",
+  "club": "lakota-bristol",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Eminent - Dan Ghenacia",
+  "djs": [
+   "Dan Ghenacia"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609980",
+  "url": "https://www.technoairlines.com/event/eminent-dan-ghenacia-lakota-2027-01-30",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-lofi-amsterdam-2027-01-30",
   "club": "lofi-amsterdam",
   "date": "2027-01-30",
@@ -16586,6 +17169,24 @@
   "url": "https://www.technoairlines.com/event/the-loft-main-phase-b2b-reni-clemency-the-loft-2027-01-30",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-the-love-inn-bristol-2027-01-30",
+  "club": "the-love-inn-bristol",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "We're Going Deep presents XDB",
+  "djs": [
+   "XDB",
+   "Placid",
+   "Owain K"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607312",
+  "url": "https://www.technoairlines.com/event/were-going-deep-presents-xdb-the-love-inn-2027-01-30",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-thuishaven-amsterdam-2027-01-30",
@@ -17259,6 +17860,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-lost-horizon-bristol-2027-02-05",
+  "club": "lost-horizon-bristol",
+  "date": "2027-02-05",
+  "time": "ab 22:00",
+  "title": "FRONTLINE with SIMMS, Zoro, WestB, Prima C [Lost Horizon]",
+  "djs": [
+   "SIMMS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/Lost-Horizon-HQ/FRONTLINE-w-SIMMS-Zoro-WestB-Prima-C-Lost-Horizon/43228226/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/frontline-with-simms-zoro-west-b-prima-c-lost-horizon-lost-horizon-2027-02-05",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-melkweg-amsterdam-2027-02-05",
   "club": "melkweg-amsterdam",
   "date": "2027-02-05",
@@ -17436,6 +18053,25 @@
   "url": "https://www.technoairlines.com/event/children-of-tomorrow-presents-nara-arnaud-le-texier-antonio-de-ange-the-glove-that-fits-2027-02-05",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-the-island-bristol-2027-02-05",
+  "club": "the-island-bristol",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "forma with Peder Mannerfelt, Will Hofbauer, ALYA L & severine",
+  "djs": [
+   "Peder Mannerfelt",
+   "Will Hofbauer",
+   "ALYA L",
+   "severine"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609871",
+  "url": "https://www.technoairlines.com/event/forma-with-peder-mannerfelt-will-hofbauer-alya-l-severine-the-island-2027-02-05",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-the-loft-manchester-2027-02-05",
@@ -17762,6 +18398,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-lakota-bristol-2027-02-06",
+  "club": "lakota-bristol",
+  "date": "2027-02-06",
+  "time": "ab 14:00",
+  "title": "Send It Fest Vol 2",
+  "djs": [
+   "Teddy Killerz",
+   "T & Sugah"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/Lakota/Send-It-Fest-Bristol--Over-100-Acts-Lakota-Bristol/42718918/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/send-it-fest-vol-2-lakota-2027-02-06",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-lofi-amsterdam-2027-02-06",
   "club": "lofi-amsterdam",
   "date": "2027-02-06",
@@ -17996,6 +18649,24 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-the-island-bristol-2027-02-06",
+  "club": "the-island-bristol",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "The Secret Shade: mad miran, Eliza & LNR",
+  "djs": [
+   "mad miran",
+   "Eliza",
+   "LNR (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593238",
+  "url": "https://www.technoairlines.com/event/the-secret-shade-mad-miran-eliza-lnr-the-island-2027-02-06",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
+ },
+ {
   "id": "p-the-loft-manchester-2027-02-06",
   "club": "the-loft-manchester",
   "date": "2027-02-06",
@@ -18010,6 +18681,22 @@
   "url": "https://www.technoairlines.com/event/the-loft-chaos-in-the-cbd-tia-radkiewicz-the-loft-2027-02-06",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-the-prospect-building-bristol-2027-02-06",
+  "club": "the-prospect-building-bristol",
+  "date": "2027-02-06",
+  "time": "ab 14:00",
+  "title": "Patrick Topping + more TBA",
+  "djs": [
+   "Patrick Topping"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/The-Prospect-Building/Patrick-Topping--More-TBA/43250415/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/patrick-topping-more-tba-the-prospect-building-2027-02-06",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-thuishaven-amsterdam-2027-02-06",
@@ -18267,6 +18954,22 @@
   "url": "https://www.technoairlines.com/event/signals-lokschuppen-berlin-2027-02-10",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-strange-brew-bristol-2027-02-10",
+  "club": "strange-brew-bristol",
+  "date": "2027-02-10",
+  "time": "ab 19:00",
+  "title": "South of North records: Magic Pony Productions, Elizabeth Davis",
+  "djs": [
+   "Wilted Woman"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600358",
+  "url": "https://www.technoairlines.com/event/south-of-north-records-magic-pony-productions-elizabeth-davis-strange-brew-2027-02-10",
+  "addedAt": 1797504800905,
+  "updatedAt": 1797504800905
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-02-11",
