@@ -11178,6 +11178,22 @@
   "updatedAt": 1797504978714
  },
  {
+  "id": "p-depot-cardiff-2026-12-31",
+  "club": "depot-cardiff",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "Shangri-La presents: Robbie Doherty",
+  "djs": [
+   "Robbie Doherty"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Cardiff/Depot/Shangri-La-NYE-w-Robbie-Doherty/43027715/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/shangri-la-presents-robbie-doherty-depot-2026-12-31",
+  "addedAt": 1797505081711,
+  "updatedAt": 1797505081711
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2026-12-31",
   "club": "der-weisse-hase-berlin",
   "date": "2026-12-31",
@@ -11492,6 +11508,23 @@
   "url": "https://www.technoairlines.com/event/nye-at-indiego-cafe-glocksee-indiego-glocksee-2026-12-31",
   "addedAt": 1797505039855,
   "updatedAt": 1797505039855
+ },
+ {
+  "id": "p-jacobs-basement-cardiff-2026-12-31",
+  "club": "jacobs-basement-cardiff",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "NYE in Jacobs Basement",
+  "djs": [
+   "David J Bull",
+   "Esther (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608866",
+  "url": "https://www.technoairlines.com/event/nye-in-jacobs-basement-jacobs-basement-2026-12-31",
+  "addedAt": 1797505081711,
+  "updatedAt": 1797505081711
  },
  {
   "id": "p-jaki-koln-2026-12-31",
@@ -22474,6 +22507,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-depot-cardiff-2027-01-30",
+  "club": "depot-cardiff",
+  "date": "2027-01-30",
+  "time": "ab 15:00",
+  "title": "Shangri-La presents: L.P. Rhythm",
+  "djs": [
+   "L.P. Rhythm"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Cardiff/Depot/Shangri-La-Presents-LP-Rhythm/42830341/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/shangri-la-presents-l-p-rhythm-depot-2027-01-30",
+  "addedAt": 1797505081711,
+  "updatedAt": 1797505081711
+ },
+ {
   "id": "p-doka-amsterdam-2027-01-30",
   "club": "doka-amsterdam",
   "date": "2027-01-30",
@@ -23974,6 +24023,25 @@
   "updatedAt": 1797504968777
  },
  {
+  "id": "p-depot-cardiff-2027-02-05",
+  "club": "depot-cardiff",
+  "date": "2027-02-05",
+  "time": "ab 19:00",
+  "title": "Teletech CARDIFF: The Depot",
+  "djs": [
+   "KLOFAMA",
+   "Shanixx",
+   "Kill the Void",
+   "BBY GOOSE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Cardiff/Depot/Teletech-Cardiff-The-Depot/43205312/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/teletech-cardiff-the-depot-depot-2027-02-05",
+  "addedAt": 1797505081711,
+  "updatedAt": 1797505081711
+ },
+ {
   "id": "p-distillery-leipzig-2027-02-05",
   "club": "distillery-leipzig",
   "date": "2027-02-05",
@@ -24791,6 +24859,22 @@
   "url": "https://www.technoairlines.com/event/cups-before-drops-club-paula-2027-02-06",
   "addedAt": 1797504985525,
   "updatedAt": 1797504985525
+ },
+ {
+  "id": "p-depot-cardiff-2027-02-06",
+  "club": "depot-cardiff",
+  "date": "2027-02-06",
+  "time": "ab 19:00",
+  "title": "Shangri-La presents: MK",
+  "djs": [
+   "Marc Kinchen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Cardiff/Depot/Shangri-La-Presents-MK/42719289/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/shangri-la-presents-mk-depot-2027-02-06",
+  "addedAt": 1797505081711,
+  "updatedAt": 1797505081711
  },
  {
   "id": "p-e1-london-2027-02-06",
