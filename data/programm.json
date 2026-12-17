@@ -1210,6 +1210,24 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-lanificio-159-rom-2026-12-18",
+  "club": "lanificio-159-rom",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "QUERCIA",
+  "djs": [
+   "Giulio Sartoretti",
+   "Jhobei",
+   "Ale Bi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604794",
+  "url": "https://www.technoairlines.com/event/quercia-lanificio-159-2026-12-18",
+  "addedAt": 1797504748699,
+  "updatedAt": 1797504748699
+ },
+ {
   "id": "p-lofi-amsterdam-2026-12-18",
   "club": "lofi-amsterdam",
   "date": "2026-12-18",
@@ -2288,6 +2306,22 @@
   "url": "https://www.technoairlines.com/event/night-lights-with-tereza-b-w-jamie-schmerz-charlie-2026-12-19",
   "addedAt": 1797504719610,
   "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-cieloterra-rom-2026-12-19",
+  "club": "cieloterra-rom",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "NEON pres Ellen Allien",
+  "djs": [
+   "Ellen Allien"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577817",
+  "url": "https://www.technoairlines.com/event/neon-pres-ellen-allien-cieloterra-2026-12-19",
+  "addedAt": 1797504748699,
+  "updatedAt": 1797504748699
  },
  {
   "id": "p-circolo-amelia-mailand-2026-12-19",
@@ -4931,6 +4965,26 @@
   "url": "https://www.technoairlines.com/event/early-access-pres-beswerda-bootshaus-2026-12-25",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-cieloterra-rom-2026-12-25",
+  "club": "cieloterra-rom",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "A techno Christmas with Philippa Pacho",
+  "djs": [
+   "Philippa Pacho",
+   "Giorgio Gigli",
+   "Zerø",
+   "Gattonero",
+   "LPLPLP"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593601",
+  "url": "https://www.technoairlines.com/event/a-techno-christmas-with-philippa-pacho-cieloterra-2026-12-25",
+  "addedAt": 1797504748699,
+  "updatedAt": 1797504748699
  },
  {
   "id": "p-crack-bellmer-berlin-2026-12-25",
@@ -11172,6 +11226,22 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-cieloterra-rom-2027-01-15",
+  "club": "cieloterra-rom",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "RR pres QUEST",
+  "djs": [
+   "Quest (IT)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599275",
+  "url": "https://www.technoairlines.com/event/rr-pres-quest-cieloterra-2027-01-15",
+  "addedAt": 1797504748699,
+  "updatedAt": 1797504748699
+ },
+ {
   "id": "p-club-raum-amsterdam-2027-01-15",
   "club": "club-raum-amsterdam",
   "date": "2027-01-15",
@@ -14285,6 +14355,22 @@
   "url": "https://www.technoairlines.com/event/shonky-all-night-long-bret-2027-01-29",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-cieloterra-rom-2027-01-29",
+  "club": "cieloterra-rom",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "29|01 Rebel Rebel PRES AEREA LIVE",
+  "djs": [
+   "AEREA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601521",
+  "url": "https://www.technoairlines.com/event/2901-rebel-rebel-pres-aerea-live-cieloterra-2027-01-29",
+  "addedAt": 1797504748699,
+  "updatedAt": 1797504748699
  },
  {
   "id": "p-club-cheek-london-2027-01-29",
