@@ -7709,6 +7709,25 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-muna-bad-klosterlausnitz-2026-12-25",
+  "club": "muna-bad-klosterlausnitz",
+  "date": "2026-12-25",
+  "time": "ab 22:00",
+  "title": "WeihnachtsMuna",
+  "djs": [
+   "Flashbaxx",
+   "Sierra",
+   "Franz!",
+   "karete bu"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591823",
+  "url": "https://www.technoairlines.com/event/weihnachtsmuna-muna-2026-12-25",
+  "addedAt": 1797505103775,
+  "updatedAt": 1797505103775
+ },
+ {
   "id": "p-odonien-koln-2026-12-25",
   "club": "odonien-koln",
   "date": "2026-12-25",
