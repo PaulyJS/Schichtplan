@@ -1,24 +1,5 @@
 [
  {
-  "id": "p-tresor-berlin-2026-12-16",
-  "club": "tresor-berlin",
-  "date": "2026-12-16",
-  "time": "",
-  "title": "Tresor New Faces hosted by Scheißmukke",
-  "djs": [
-   "ALKARLINE",
-   "Full Multi",
-   "Zarling",
-   "Miss Italia"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://tresorberlin.com/club/tickets/",
-  "url": "https://tresorberlin.com/event/20261216-tresor-new-faces-hosted-by-scheismukke/",
-  "addedAt": 1797424976674,
-  "updatedAt": 1797424976674
- },
- {
   "id": "p-berghain-berlin-2026-12-17",
   "club": "berghain-berlin",
   "date": "2026-12-17",
@@ -39,6 +20,64 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-bulbul-berlin-berlin-2026-12-17",
+  "club": "bulbul-berlin-berlin",
+  "date": "2026-12-17",
+  "time": "ab 23:00",
+  "title": "House of Others (Vol.15): Belanze, La Schmock, materia hache",
+  "djs": [
+   "Belanze",
+   "La Schmock",
+   "materia hache"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588479",
+  "url": "https://www.technoairlines.com/event/house-of-others-vol-15-natsu-la-schmock-materia-hache-bulbul-berlin-2026-12-17",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-crack-bellmer-berlin-2026-12-17",
+  "club": "crack-bellmer-berlin",
+  "date": "2026-12-17",
+  "time": "ab 20:00",
+  "title": "Night District",
+  "djs": [
+   "Arekipe",
+   "Hovercat",
+   "Sammy B - deviate",
+   "SONKO",
+   "Wednem",
+   "Dub Isotope",
+   "Migz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597304",
+  "url": "https://www.technoairlines.com/event/night-district-crack-bellmer-2026-12-17",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-der-weisse-hase-berlin-2026-12-17",
+  "club": "der-weisse-hase-berlin",
+  "date": "2026-12-17",
+  "time": "ab 23:00",
+  "title": "STRAFF / Thursday Techno / 5€ until 1 AM ( with Ticket )",
+  "djs": [
+   "Ari Denaro",
+   "Marvel Gold",
+   "DAV3"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598051",
+  "url": "https://www.technoairlines.com/event/straff-thursday-techno-5e-until-1-am-with-ticket-der-weise-hase-2026-12-17",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-golden-gate-berlin-2026-12-17",
   "club": "golden-gate-berlin",
   "date": "2026-12-17",
@@ -55,6 +94,37 @@
   "url": "https://goldengate-berlin.de/",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-kitkatclub-berlin-2026-12-17",
+  "club": "kitkatclub-berlin",
+  "date": "2026-12-17",
+  "time": "ab 22:00",
+  "title": "Seven Sins... The Last Sin of 2026",
+  "djs": [
+   "Seven sins",
+   "John Fick"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592869",
+  "url": "https://www.technoairlines.com/event/seven-sins-the-last-sin-od-2026-kitkatclub-2026-12-17",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2026-12-17",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2026-12-17",
+  "time": "ab 23:00",
+  "title": "Chantal's House of Shame",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2538748",
+  "url": "https://www.technoairlines.com/event/chantals-house-of-shame-lokschuppen-berlin-2026-12-17",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-ohm-berlin-2026-12-17",
@@ -76,6 +146,49 @@
   "url": "https://ohmberlin.com",
   "addedAt": 1797425125100,
   "updatedAt": 1797425125100
+ },
+ {
+  "id": "p-zur-klappe-berlin-2026-12-17",
+  "club": "zur-klappe-berlin",
+  "date": "2026-12-17",
+  "time": "ab 19:00",
+  "title": "Substanzfrei Opening Day 2",
+  "djs": [
+   "Cotumo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589114",
+  "url": "https://www.technoairlines.com/event/substanzfrei-opening-day-2-zur-klappe-2026-12-17",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-about-blank-berlin-2026-12-18",
+  "club": "about-blank-berlin",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Motus x ABGEDREHT - WINTER RAVE with ETERA, Ben Derris & more + CHRISTMAS MARKET",
+  "djs": [
+   "Ben Derris",
+   "Nina Kuhlmann",
+   "e.leptic",
+   "Nadia Bel Air",
+   "Rheindaaa",
+   "DJ PLUS PLUS",
+   "Laura Mönks",
+   "B.R.K.Ø.",
+   "JENKA",
+   "FRÆNCIS",
+   "Roland Leesker",
+   "BECCA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590022",
+  "url": "https://www.technoairlines.com/event/motus-x-abgedreht-winter-rave-with-etera-ben-derris-more-free-en-about-blank-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-aeden-berlin-2026-12-18",
@@ -106,6 +219,81 @@
   "updatedAt": 1797425125100
  },
  {
+  "id": "p-amt-berlin-2026-12-18",
+  "club": "amt-berlin",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "InRa Rec. Label Night",
+  "djs": [
+   "MARIA FM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597192",
+  "url": "https://www.technoairlines.com/event/inra-rec-label-night-amt-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-bulbul-berlin-berlin-2026-12-18",
+  "club": "bulbul-berlin-berlin",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "intaresu: Aggy, Isaac Elejalde, Kirill & Kernel",
+  "djs": [
+   "Aggy",
+   "Isaac Elejalde",
+   "Kirill."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588497",
+  "url": "https://www.technoairlines.com/event/intaresu-aggy-isaac-elejalde-kirill-kernel-bulbul-berlin-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-crack-bellmer-berlin-2026-12-18",
+  "club": "crack-bellmer-berlin",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Bad Dad with amin/a and Vio PRG",
+  "djs": [
+   "amin/a",
+   "Vio PRG",
+   "DJ City",
+   "La Schmock"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604162",
+  "url": "https://www.technoairlines.com/event/bad-dad-with-amin-a-and-vio-prg-crack-bellmer-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-der-weisse-hase-berlin-2026-12-18",
+  "club": "der-weisse-hase-berlin",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Techno / ... leck Eier",
+  "djs": [
+   "Sika Akis",
+   "Nat SuPrise",
+   "Kalimanda",
+   "Bianka Banks",
+   "PyjamaMama",
+   "Christian Grade",
+   "Belen Zer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598345",
+  "url": "https://www.technoairlines.com/event/techno-leck-eier-der-weise-hase-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-golden-gate-berlin-2026-12-18",
   "club": "golden-gate-berlin",
   "date": "2026-12-18",
@@ -130,6 +318,46 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-hoppetosse-berlin-2026-12-18",
+  "club": "hoppetosse-berlin",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Subwax Takeover",
+  "djs": [
+   "Vera",
+   "Manfredas",
+   "Adi (CO)",
+   "Felipe Valenzuela",
+   "Baldo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595036",
+  "url": "https://www.technoairlines.com/event/subwax-takeover-hoppetosse-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-humboldthain-club-berlin-2026-12-18",
+  "club": "humboldthain-club-berlin",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "Dejawie? präsentiert: Ein Kippenspiel",
+  "djs": [
+   "50.000 kiloJoulez",
+   "ELA E.",
+   "Bonzo (2)",
+   "HOCK (DE)",
+   "Marvu"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575872",
+  "url": "https://www.technoairlines.com/event/dejawie-prasentiert-ein-kippenspiel-humboldthain-club-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-kater-blau-berlin-2026-12-18",
   "club": "kater-blau-berlin",
   "date": "2026-12-18",
@@ -152,6 +380,46 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-lokschuppen-berlin-berlin-2026-12-18",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "DRIPS X DECOY w/ SOLE DOSI, DJ ANGEL, MAURER, DJ SKIN",
+  "djs": [
+   "DJ ANGEL (fr)",
+   "DJ SKIN",
+   "Iguana (2)",
+   "Josh Heywood",
+   "MAURER",
+   "saya (DE)",
+   "SOLE DOSI",
+   "VOICEX",
+   "WAVERÛNNER"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572698",
+  "url": "https://www.technoairlines.com/event/drips-lokschuppen-berlin-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-m-bia-berlin-2026-12-18",
+  "club": "m-bia-berlin",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "One Night with Kopf&Hörer",
+  "djs": [
+   "ALICA RØUGH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597702",
+  "url": "https://www.technoairlines.com/event/one-night-with-kopfhorer-m-bia-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-ohm-berlin-2026-12-18",
   "club": "ohm-berlin",
   "date": "2026-12-18",
@@ -170,6 +438,62 @@
   "url": "https://ohmberlin.com",
   "addedAt": 1797425125100,
   "updatedAt": 1797425125100
+ },
+ {
+  "id": "p-oxi-berlin-2026-12-18",
+  "club": "oxi-berlin",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "OXI presents: Garage Girls x Layers",
+  "djs": [
+   "dj sweet6teen",
+   "DJ Eivissa",
+   "FRÆNZ:",
+   "Franziska Berns",
+   "KENZA",
+   "Lara Fein",
+   "Rachel Noon"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582486",
+  "url": "https://www.technoairlines.com/event/oxi-presents-garage-girls-x-layers-oxi-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2026-12-18",
+  "club": "paloma-berlin",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "THE GET DOWN with Mandel Turner, Balthazar Martinez, Fuunkt",
+  "djs": [
+   "Mandel Turner",
+   "Balthazar Martinez",
+   "Fuunkt"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590494",
+  "url": "https://www.technoairlines.com/event/the-get-down-with-mandel-turner-balthazar-martinez-fuunkt-paloma-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2026-12-18-2",
+  "club": "paloma-berlin",
+  "date": "2026-12-18",
+  "time": "ab 23:30",
+  "title": "POWER Squad - Record Release",
+  "djs": [
+   "Power Squad"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582817",
+  "url": "https://www.technoairlines.com/event/power-squad-record-release-paloma-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-ritter-butzke-berlin-2026-12-18",
@@ -233,6 +557,71 @@
   "updatedAt": 1797425109745
  },
  {
+  "id": "p-weekend-club-berlin-2026-12-18",
+  "club": "weekend-club-berlin",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "SPEECHLESS x WKND w/ Musumeci & Pascale Voltaire  - CLOSING FRIDAYS 2026",
+  "djs": [
+   "Musumeci",
+   "Pascale Voltaire"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2529001",
+  "url": "https://www.technoairlines.com/event/speechless-x-wknd-w-brigado-crew-pascale-voltaire-weekend-club-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-zur-klappe-berlin-2026-12-18",
+  "club": "zur-klappe-berlin",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "BSTHP X-Mas edition",
+  "djs": [
+   "ganz oder gar nicht",
+   "justUS",
+   "Katzengold",
+   "Lueking",
+   "Mona Moore",
+   "Stan Starry"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597328",
+  "url": "https://www.technoairlines.com/event/bsthp-x-mas-edition-zur-klappe-2026-12-18",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-about-blank-berlin-2026-12-19",
+  "club": "about-blank-berlin",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "DUALISM with KLING&KLANG, DJ Henk, Limoncello",
+  "djs": [
+   "KLING&KLANG",
+   "DJ Henk",
+   "Mareike Bautz",
+   "Charleen Herzig",
+   "bbymeister",
+   "Blossmbae",
+   "jeanska",
+   "Krash Cora",
+   "Limoncello",
+   "Rocko Garoni",
+   "ZOEVITA",
+   "Pamela Rave"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2492684",
+  "url": "https://www.technoairlines.com/event/dualism-with-klingklang-dj-henk-limoncello-about-blank-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-aeden-berlin-2026-12-19",
   "club": "aeden-berlin",
   "date": "2026-12-19",
@@ -255,6 +644,20 @@
   "url": "https://aedenberlin.com",
   "addedAt": 1797425125100,
   "updatedAt": 1797425125100
+ },
+ {
+  "id": "p-amt-berlin-2026-12-19",
+  "club": "amt-berlin",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "LIMAX - Naked Electronic Dance",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2579870",
+  "url": "https://www.technoairlines.com/event/limax-naked-electronic-dance-amt-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-berghain-berlin-2026-12-19",
@@ -285,6 +688,67 @@
   "url": "https://berghain.berlin/en/event/80756/",
   "addedAt": 1797424925451,
   "updatedAt": 1797424925451
+ },
+ {
+  "id": "p-bulbul-berlin-berlin-2026-12-19",
+  "club": "bulbul-berlin-berlin",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Bulbul x Giselle: POLSCHI, Alex Grebe b2b Rik Laren, Tillmornin",
+  "djs": [
+   "POLSCHI (2)",
+   "Alex Grebe",
+   "Rik Laren",
+   "Tillmornin"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588508",
+  "url": "https://www.technoairlines.com/event/bulbul-x-giselle-polschi-alex-grebe-more-bulbul-berlin-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-crack-bellmer-berlin-2026-12-19",
+  "club": "crack-bellmer-berlin",
+  "date": "2026-12-19",
+  "time": "ab 21:00",
+  "title": "4 Years of Disco Futurismo",
+  "djs": [
+   "Moni von Pisani",
+   "Zehlendorfer Disco Squad",
+   "Frau Mü"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575757",
+  "url": "https://www.technoairlines.com/event/4-years-of-disco-futurismo-crack-bellmer-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-der-weisse-hase-berlin-2026-12-19",
+  "club": "der-weisse-hase-berlin",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "PORNOPARTY the final I Nico Brix Birthday",
+  "djs": [
+   "Shorty",
+   "Oliver Ton",
+   "Bisk",
+   "Maschine",
+   "Kies_",
+   "Andy M",
+   "LOPEZ (PT)",
+   "Morris Fitch",
+   "Daora"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598370",
+  "url": "https://www.technoairlines.com/event/pornoparty-the-final-i-nico-brix-birthday-der-weise-hase-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-fitzroy-berlin-2026-12-19",
@@ -327,6 +791,46 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-hoppetosse-berlin-2026-12-19",
+  "club": "hoppetosse-berlin",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Axial",
+  "djs": [
+   "Ace Vision",
+   "Serenne",
+   "Timur Basha",
+   "Topper"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595030",
+  "url": "https://www.technoairlines.com/event/axial-hoppetosse-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-humboldthain-club-berlin-2026-12-19",
+  "club": "humboldthain-club-berlin",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Die große Humbi Weihnachtsshow",
+  "djs": [
+   "DJ-Ween",
+   "El Pastor",
+   "The Jakob Sister",
+   "Sabu!",
+   "cun_t",
+   "DJ Semisecco"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2532006",
+  "url": "https://www.technoairlines.com/event/die-grose-humbi-weihnachtsshow-humboldthain-club-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-kater-blau-berlin-2026-12-19",
   "club": "kater-blau-berlin",
   "date": "2026-12-19",
@@ -364,6 +868,40 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-klunkerkranich-berlin-2026-12-19",
+  "club": "klunkerkranich-berlin",
+  "date": "2026-12-19",
+  "time": "ab 18:00",
+  "title": "HOUSE OF VENUS w. DMTrio *live, Antici, Lola Brennt, Ivana, anna G",
+  "djs": [
+   "anna G",
+   "Lola Brennt",
+   "Ivana"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604947",
+  "url": "https://www.technoairlines.com/event/house-of-venus-w-dmtrio-live-antici-lola-brennt-ivana-anna-g-klunkerkranich-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-klunkerkranich-berlin-2026-12-19-2",
+  "club": "klunkerkranich-berlin",
+  "date": "2026-12-19",
+  "time": "ab 20:00",
+  "title": "Deep Dibe - 1 Year Anniversary w. DJ Ipek & R-Zou",
+  "djs": [
+   "DJ Ipek"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604954",
+  "url": "https://www.technoairlines.com/event/deep-dibe-1-year-anniversary-w-dj-ipek-r-zou-klunkerkranich-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-kreuzwerk-berlin-2026-12-19",
   "club": "kreuzwerk-berlin",
   "date": "2026-12-19",
@@ -386,6 +924,50 @@
   "updatedAt": 1797425109745
  },
  {
+  "id": "p-lokschuppen-berlin-berlin-2026-12-19",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "GOAT BALL pres. X-MESS",
+  "djs": [
+   "ANDATA",
+   "Cobb Douglas",
+   "doppeltes lottchen",
+   "EZA (DE)",
+   "GM1 (IT)",
+   "Lola Cerise",
+   "phlipzee",
+   "SaltySis",
+   "SOHOE",
+   "Stinny Stone",
+   "TERRA TWIINS",
+   "YOVA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2332718",
+  "url": "https://www.technoairlines.com/event/goat-ball-lokschuppen-berlin-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-m-bia-berlin-2026-12-19",
+  "club": "m-bia-berlin",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Bhalabasa Weihnachtsfeier",
+  "djs": [
+   "RHYTMOX",
+   "Gerrit X"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597713",
+  "url": "https://www.technoairlines.com/event/bhalabasa-weihnachtsfeier-m-bia-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-ohm-berlin-2026-12-19",
   "club": "ohm-berlin",
   "date": "2026-12-19",
@@ -398,6 +980,103 @@
   "url": "https://ohmberlin.com",
   "addedAt": 1797425125100,
   "updatedAt": 1797425125100
+ },
+ {
+  "id": "p-oxi-berlin-2026-12-19",
+  "club": "oxi-berlin",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "silikon - Techno / Groove / Speed House",
+  "djs": [
+   "DJ ANGEL (fr)",
+   "Two Dots (FR)",
+   "Amo (IT)",
+   "Dollushka",
+   "XIMA",
+   "DJ Gianni",
+   "Slaymira",
+   "Carotin",
+   "Johænsson",
+   "Alexa Fluor"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2519582",
+  "url": "https://www.technoairlines.com/event/silikon-oxi-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2026-12-19",
+  "club": "paloma-berlin",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "NAQ",
+  "djs": [
+   "Nico Adomako",
+   "Hanaby",
+   "Esengo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586319",
+  "url": "https://www.technoairlines.com/event/naq-paloma-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-panke-berlin-2026-12-19",
+  "club": "panke-berlin",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "UOFFU takeover w/Gamma Intel,ophèlie,Kessler,COIDO,Kasja & Grumen",
+  "djs": [
+   "Gamma Intel",
+   "ophélie",
+   "Kessler",
+   "COIDO",
+   "Kasja",
+   "Grumen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601715",
+  "url": "https://www.technoairlines.com/event/uoffu-takeover-w-gamma-intelopheeliekesslercoidokasja-grumen-panke-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-pkh-warehouse-berlin-2026-12-19",
+  "club": "pkh-warehouse-berlin",
+  "date": "2026-12-19",
+  "time": "ab 20:00",
+  "title": "NOVO x DKJ im Warehouse",
+  "djs": [
+   "ZweiE",
+   "Wi5dom",
+   "Solink",
+   "Bäggy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597180",
+  "url": "https://www.technoairlines.com/event/novo-x-dkj-im-warehouse-pkh-warehouse-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-pkh-warehouse-berlin-2026-12-19-2",
+  "club": "pkh-warehouse-berlin",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Peachy Berlin: Issue 02: Queer Pop & Techno",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589978",
+  "url": "https://www.technoairlines.com/event/peachy-berlin-issue-02-queer-pop-techno-pkh-warehouse-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-tresor-berlin-2026-12-19",
@@ -452,6 +1131,91 @@
   "updatedAt": 1797425109745
  },
  {
+  "id": "p-weekend-club-berlin-2026-12-19",
+  "club": "weekend-club-berlin",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Noire - Take me higher with Julian Fijma",
+  "djs": [
+   "Julian Fijma",
+   "Ninetree",
+   "Aimé You"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600244",
+  "url": "https://www.technoairlines.com/event/noire-take-me-higher-with-julian-fijma-weekend-club-2026-12-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-about-blank-berlin-2026-12-20",
+  "club": "about-blank-berlin",
+  "date": "2026-12-20",
+  "time": "ab 14:00",
+  "title": "://glühweingarten x chouchou & friends",
+  "djs": [
+   "crjstallin"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584092",
+  "url": "https://www.technoairlines.com/event/gluhweingarten-x-chouchou-friends-about-blank-2026-12-20",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-kitkatclub-berlin-2026-12-20",
+  "club": "kitkatclub-berlin",
+  "date": "2026-12-20",
+  "time": "ab 08:00",
+  "title": "Nachspiel",
+  "djs": [
+   "MARCEL db"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600424",
+  "url": "https://www.technoairlines.com/event/nachspiel-kitkatclub-2026-12-20",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2026-12-20",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2026-12-20",
+  "time": "ab 21:00",
+  "title": "wieder: BOILER ROOM SETUP + MARKETPLACE",
+  "djs": [
+   "KACHU2K",
+   "Julka (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2496797",
+  "url": "https://www.technoairlines.com/event/wieder-boiler-room-setup-marketplace-lokschuppen-berlin-2026-12-20",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-kitkatclub-berlin-2026-12-21",
+  "club": "kitkatclub-berlin",
+  "date": "2026-12-21",
+  "time": "ab 22:00",
+  "title": "Electric Monday with Robert Owens Christmas Party @KitKat Club",
+  "djs": [
+   "Robert Owens",
+   "Frankie Flowerz",
+   "Ricardo Rodriguez"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593517",
+  "url": "https://www.technoairlines.com/event/electric-monday-christmas-party-kitkat-club-kitkatclub-2026-12-21",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-tresor-berlin-2026-12-21",
   "club": "tresor-berlin",
   "date": "2026-12-21",
@@ -469,6 +1233,80 @@
   "url": "https://tresorberlin.com/event/20261221-singularity/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-amt-berlin-2026-12-22",
+  "club": "amt-berlin",
+  "date": "2026-12-22",
+  "time": "ab 22:00",
+  "title": "Rx presents: Skuda / CEEE / Clarisse",
+  "djs": [
+   "André Skuda",
+   "CEEE",
+   "Clarisse"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592034",
+  "url": "https://www.technoairlines.com/event/rx-009-amt-2026-12-22",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-der-weisse-hase-berlin-2026-12-22",
+  "club": "der-weisse-hase-berlin",
+  "date": "2026-12-22",
+  "time": "ab 23:00",
+  "title": "Smash & HART ◢◤ Tuesday Rave [free entry until midnight*]",
+  "djs": [
+   "MARRE",
+   "Erebos",
+   "DJ Schieferkiefer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2558429",
+  "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-der-weise-hase-2026-12-22",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-oxi-berlin-2026-12-22",
+  "club": "oxi-berlin",
+  "date": "2026-12-22",
+  "time": "ab 23:00",
+  "title": "✦encore.une.fois✦ / TUESDAY TECHNO RAVE",
+  "djs": [
+   "Lars Huismann",
+   "Inverse Element",
+   "Majdolen",
+   "LISA TBA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588490",
+  "url": "https://www.technoairlines.com/event/%e2%9c%a6encore-une-fois%e2%9c%a6-tuesday-techno-rave-oxi-2026-12-22",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-kitkatclub-berlin-2026-12-23",
+  "club": "kitkatclub-berlin",
+  "date": "2026-12-23",
+  "time": "ab 22:00",
+  "title": "SYMBIOTIKKA at KitKat Berlin",
+  "djs": [
+   "Charlotte Lion",
+   "GHOST DE",
+   "DJ Jordan",
+   "LadyBird aka C.J. Parker"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591021",
+  "url": "https://www.technoairlines.com/event/symbiotikka-at-kitkat-berlin-kitkatclub-2026-12-23",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-tresor-berlin-2026-12-23",
@@ -491,6 +1329,102 @@
   "updatedAt": 1797424976674
  },
  {
+  "id": "p-about-blank-berlin-2026-12-24",
+  "club": "about-blank-berlin",
+  "date": "2026-12-24",
+  "time": "ab 23:00",
+  "title": "://blank with benefits - Merry CriCis",
+  "djs": [
+   "Anja Zaube",
+   "a:tok",
+   "Barbara Hofmann",
+   "Galaxaura",
+   "Lena Brumby",
+   "scram",
+   "s.ra",
+   "vanX"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2574953",
+  "url": "https://www.technoairlines.com/event/blank-with-benefits-merry-cricis-about-blank-2026-12-24",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-crack-bellmer-berlin-2026-12-24",
+  "club": "crack-bellmer-berlin",
+  "date": "2026-12-24",
+  "time": "ab 21:00",
+  "title": "CUNTSMAS EVE",
+  "djs": [
+   "Salma",
+   "Posture",
+   "Ahni"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595483",
+  "url": "https://www.technoairlines.com/event/cuntsmas-eve-crack-bellmer-2026-12-24",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-der-weisse-hase-berlin-2026-12-24",
+  "club": "der-weisse-hase-berlin",
+  "date": "2026-12-24",
+  "time": "ab 23:00",
+  "title": "STRAFF - X MAS - TECHNO / 5€ until Midnight ( with Ticket )",
+  "djs": [
+   "TechNovaBader",
+   "NIKO INCRAVALLE",
+   "Chaos Techno.Berlin",
+   "MØABEAT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598063",
+  "url": "https://www.technoairlines.com/event/straff-x-mas-techno-5e-until-midnight-with-ticket-der-weise-hase-2026-12-24",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-hoppetosse-berlin-2026-12-24",
+  "club": "hoppetosse-berlin",
+  "date": "2026-12-24",
+  "time": "ab 23:00",
+  "title": "KnusperHouse",
+  "djs": [
+   "Annett Gapstream",
+   "Marc Brauner",
+   "Martin Ka",
+   "Mømentum",
+   "Phonique",
+   "Red Pig Flower",
+   "Teenage Mutants"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594541",
+  "url": "https://www.technoairlines.com/event/knusperhouse-hoppetosse-2026-12-24",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2026-12-24",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2026-12-24",
+  "time": "ab 23:00",
+  "title": "Chantal's House of Shame",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2538751",
+  "url": "https://www.technoairlines.com/event/chantals-house-of-shame-lokschuppen-berlin-2026-12-24",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-berghain-berlin-2026-12-25",
   "club": "berghain-berlin",
   "date": "2026-12-25",
@@ -507,6 +1441,148 @@
   "url": "https://berghain.berlin/en/event/80807/",
   "addedAt": 1797424925451,
   "updatedAt": 1797424925451
+ },
+ {
+  "id": "p-crack-bellmer-berlin-2026-12-25",
+  "club": "crack-bellmer-berlin",
+  "date": "2026-12-25",
+  "time": "ab 22:00",
+  "title": "Zapped Records Holiday Special",
+  "djs": [
+   "Ana Karla",
+   "Annina",
+   "Daya Pruna",
+   "Jack Clark",
+   "Papa K"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594605",
+  "url": "https://www.technoairlines.com/event/zapped-records-holiday-special-crack-bellmer-2026-12-25",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-der-weisse-hase-berlin-2026-12-25",
+  "club": "der-weisse-hase-berlin",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "Techno Ihr Hasen",
+  "djs": [
+   "SUDO",
+   "Patrick Scuro",
+   "NIKO INCRAVALLE",
+   "Fabian Fischbach",
+   "Epicx",
+   "Bisk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598381",
+  "url": "https://www.technoairlines.com/event/techno-ihr-hasen-der-weise-hase-2026-12-25",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-humboldthain-club-berlin-2026-12-25",
+  "club": "humboldthain-club-berlin",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "Christmas Afterparty // Delululand x CHB",
+  "djs": [
+   "Patchy",
+   "Paul Bauhaus",
+   "TANZBAER",
+   "DJ Hotcue",
+   "Lezza",
+   "DJ Spaßgetränk",
+   "EZA (DE)",
+   "HannaHandarbeit"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589769",
+  "url": "https://www.technoairlines.com/event/christmas-afterparty-delululand-x-chb-humboldthain-club-2026-12-25",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-kitkatclub-berlin-2026-12-25",
+  "club": "kitkatclub-berlin",
+  "date": "2026-12-25",
+  "time": "ab 20:00",
+  "title": "LIMINAL",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595959",
+  "url": "https://www.technoairlines.com/event/liminal-kitkatclub-2026-12-25",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-kitkatclub-berlin-2026-12-25-2",
+  "club": "kitkatclub-berlin",
+  "date": "2026-12-25",
+  "time": "ab 20:00",
+  "title": "PSYCHO XxXMas",
+  "djs": [
+   "Ari Denaro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2498224",
+  "url": "https://www.technoairlines.com/event/psycho-x-mas-kitkatclub-2026-12-25",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2026-12-25",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "PHASE:ONE XMAS B2B SPECIAL - FREE ENTRY TICKETS",
+  "djs": [
+   "Dshanna",
+   "dööskopp",
+   "Hendrik Nitsche",
+   "k4mi",
+   "Megaira",
+   "NYCTO",
+   "phlipzee",
+   "RichBeat",
+   "Segun",
+   "sterni (DE)",
+   "Varia Aves",
+   "Jasonmagkatzen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572647",
+  "url": "https://www.technoairlines.com/event/phaseone-xmas-special-free-entry-tickets-lokschuppen-berlin-2026-12-25",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-m-bia-berlin-2026-12-25",
+  "club": "m-bia-berlin",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "SHØCC X-MAS special",
+  "djs": [
+   "Sopik",
+   "Popsen",
+   "NØ TiME",
+   "MØABEAT",
+   "ALICA RØUGH",
+   "mølly (on molly)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2566028",
+  "url": "https://www.technoairlines.com/event/shocc-x-mas-special-m-bia-2026-12-25",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-void-club-hall-berlin-2026-12-25",
@@ -529,6 +1605,20 @@
   "updatedAt": 1797425109745
  },
  {
+  "id": "p-about-blank-berlin-2026-12-26",
+  "club": "about-blank-berlin",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Faceless Trance",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573864",
+  "url": "https://www.technoairlines.com/event/faceless-trance-about-blank-2026-12-26",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-berghain-berlin-2026-12-26",
   "club": "berghain-berlin",
   "date": "2026-12-26",
@@ -549,6 +1639,72 @@
   "url": "https://berghain.berlin/en/event/80757/",
   "addedAt": 1797424925451,
   "updatedAt": 1797424925451
+ },
+ {
+  "id": "p-bulbul-berlin-berlin-2026-12-26",
+  "club": "bulbul-berlin-berlin",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "FRESH FACES (FREE ENTRY): Khanh, Dylan V, Kevin O'Shea, rodo funk",
+  "djs": [
+   "Khanh"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588532",
+  "url": "https://www.technoairlines.com/event/fresh-faces-free-entry-bulbul-berlin-2026-12-26",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-crack-bellmer-berlin-2026-12-26",
+  "club": "crack-bellmer-berlin",
+  "date": "2026-12-26",
+  "time": "ab 21:00",
+  "title": "Mikromal Clubnight 007",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597833",
+  "url": "https://www.technoairlines.com/event/mikromal-clubnight-007-crack-bellmer-2026-12-26",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-der-weisse-hase-berlin-2026-12-26",
+  "club": "der-weisse-hase-berlin",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "DÄMONENBALL",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598388",
+  "url": "https://www.technoairlines.com/event/damonenball-der-weise-hase-2026-12-26",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-humboldthain-club-berlin-2026-12-26",
+  "club": "humboldthain-club-berlin",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Das Zündet",
+  "djs": [
+   "Diskohengst",
+   "Femdelic",
+   "Daniel Best",
+   "Olli Jay",
+   "Blender",
+   "Sha Sha",
+   "Willspliff"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606083",
+  "url": "https://www.technoairlines.com/event/das-zundet-humboldthain-club-2026-12-26",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-kreuzwerk-berlin-2026-12-26",
@@ -589,6 +1745,45 @@
   "updatedAt": 1797425109745
  },
  {
+  "id": "p-lokschuppen-berlin-berlin-2026-12-26",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "KAPITEL Berlin",
+  "djs": [
+   "EGE363",
+   "alemiko",
+   "Balkhausen",
+   "Ayham",
+   "XHOUSTED"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2331916",
+  "url": "https://www.technoairlines.com/event/kapitel-berlin-lokschuppen-berlin-2026-12-26",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-m-bia-berlin-2026-12-26",
+  "club": "m-bia-berlin",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "NEBULA x INCEPTION: X-MAS SPECIAL",
+  "djs": [
+   "Momentune",
+   "HIGH VIBES",
+   "Curl Ease",
+   "D.K."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589058",
+  "url": "https://www.technoairlines.com/event/nebula-x-inception-x-mas-special-m-bia-2026-12-26",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-void-club-hall-berlin-2026-12-26",
   "club": "void-club-hall-berlin",
   "date": "2026-12-26",
@@ -607,6 +1802,111 @@
   "url": "https://www.void-club.de",
   "addedAt": 1797425109745,
   "updatedAt": 1797425109745
+ },
+ {
+  "id": "p-crack-bellmer-berlin-2026-12-27",
+  "club": "crack-bellmer-berlin",
+  "date": "2026-12-27",
+  "time": "ab 22:00",
+  "title": "MIT DIR im Bellmer",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592645",
+  "url": "https://www.technoairlines.com/event/mit-dir-im-bellmer-crack-bellmer-2026-12-27",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-humboldthain-club-berlin-2026-12-27",
+  "club": "humboldthain-club-berlin",
+  "date": "2026-12-27",
+  "time": "ab 20:00",
+  "title": "ARONIA JINGLEBALL",
+  "djs": [
+   "Lisatrix",
+   "Habibo030",
+   "Rasmus Bell",
+   "Samsaramusic",
+   "Alpha Carinae",
+   "cell1",
+   "Al Aslan",
+   "Lawra",
+   "Seizmo",
+   "PyjamaMama",
+   "JUWLZ",
+   "DJ.Egoshooter10000"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601291",
+  "url": "https://www.technoairlines.com/event/aronia-jingleball-humboldthain-club-2026-12-27",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-kitkatclub-berlin-2026-12-27",
+  "club": "kitkatclub-berlin",
+  "date": "2026-12-27",
+  "time": "ab 08:00",
+  "title": "Nachspiel",
+  "djs": [
+   "GALAGO (BE)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600432",
+  "url": "https://www.technoairlines.com/event/nachspiel-kitkatclub-2026-12-27",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2026-12-27",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2026-12-27",
+  "time": "ab 23:00",
+  "title": "A very HARDCORE CHRISTMAS",
+  "djs": [
+   "Maissouille",
+   "Levenkhan",
+   "KIRSTY",
+   "MISSTAKEN",
+   "LØUS",
+   "DJ Henk",
+   "m4tsch1",
+   "DJ Steuerhinterziehung",
+   "ZYNTAX",
+   "Megaira",
+   "Florelle",
+   "Dj.Atzenmietze"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2331790",
+  "url": "https://www.technoairlines.com/event/candyflip-pres-hardcore-christmas-lokschuppen-berlin-2026-12-27",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-kitkatclub-berlin-2026-12-28",
+  "club": "kitkatclub-berlin",
+  "date": "2026-12-28",
+  "time": "ab 22:00",
+  "title": "Electric Monday on 2 Floors @KitKat Cruising into 2027",
+  "djs": [
+   "HARRIS (DE)",
+   "Norman Weber",
+   "Blosvenn",
+   "Diana May",
+   "Frankie Flowerz",
+   "Ricardo Rodriguez"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581443",
+  "url": "https://www.technoairlines.com/event/electric-monday-on-2-floors-kitkat-cruising-into-2027-kitkatclub-2026-12-28",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-tresor-berlin-2026-12-28",
@@ -630,6 +1930,82 @@
   "updatedAt": 1797424976674
  },
  {
+  "id": "p-amt-berlin-2026-12-29",
+  "club": "amt-berlin",
+  "date": "2026-12-29",
+  "time": "ab 22:00",
+  "title": "Rx presents: Nycky Estrella / Pamela Svart / more TBA",
+  "djs": [
+   "Pamela Svart",
+   "Nycky Estrella"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592035",
+  "url": "https://www.technoairlines.com/event/rx-010-amt-2026-12-29",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-crack-bellmer-berlin-2026-12-29",
+  "club": "crack-bellmer-berlin",
+  "date": "2026-12-29",
+  "time": "ab 21:00",
+  "title": "Turnland Takeover",
+  "djs": [
+   "miszo",
+   "Nina Noir",
+   "Felice"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609848",
+  "url": "https://www.technoairlines.com/event/turnland-takeover-crack-bellmer-2026-12-29",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-hoppetosse-berlin-2026-12-29",
+  "club": "hoppetosse-berlin",
+  "date": "2026-12-29",
+  "time": "ab 23:00",
+  "title": "Out Of Time",
+  "djs": [
+   "Cristi Cons",
+   "Giuliano Lomonte",
+   "Nekes",
+   "Sublee",
+   "Toguè"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609303",
+  "url": "https://www.technoairlines.com/event/out-of-time-hoppetosse-2026-12-29",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-oxi-berlin-2026-12-29",
+  "club": "oxi-berlin",
+  "date": "2026-12-29",
+  "time": "ab 23:00",
+  "title": "✦encore.une.fois✦ / TUESDAY TECHNO RAVE / NYE EDITION / 2 FLOORS",
+  "djs": [
+   "Answer Code Request",
+   "RIKHTER",
+   "CAIVA",
+   "Koboyo",
+   "Mila Black",
+   "Linn Elisabet"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2576758",
+  "url": "https://www.technoairlines.com/event/%e2%9c%a6encore-une-fois%e2%9c%a6-tuesday-techno-rave-nye-edition-2-floors-oxi-2026-12-29",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-tresor-berlin-2026-12-29",
   "club": "tresor-berlin",
   "date": "2026-12-29",
@@ -651,6 +2027,63 @@
   "url": "https://tresorberlin.com/event/20261229-tresor-invites-richie-hawtin-minus/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-crack-bellmer-berlin-2026-12-30",
+  "club": "crack-bellmer-berlin",
+  "date": "2026-12-30",
+  "time": "ab 22:00",
+  "title": "San Loqal 30.12 / 2026",
+  "djs": [
+   "theories",
+   "BB. angel",
+   "DJ Fiona",
+   "OatMilk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605420",
+  "url": "https://www.technoairlines.com/event/san-loqal-30-12-2026-crack-bellmer-2026-12-30",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-kitkatclub-berlin-2026-12-30",
+  "club": "kitkatclub-berlin",
+  "date": "2026-12-30",
+  "time": "ab 22:00",
+  "title": "SYMBIOTIKKA at KitKat Club Berlin",
+  "djs": [
+   "Bonq",
+   "DJ Emerson",
+   "Grace Thompson",
+   "DJ Jordan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591026",
+  "url": "https://www.technoairlines.com/event/symbiotikka-at-kitkat-club-berlin-kitkatclub-2026-12-30",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-panke-berlin-2026-12-30",
+  "club": "panke-berlin",
+  "date": "2026-12-30",
+  "time": "ab 21:30",
+  "title": "SADA - صدى PRESENTS NYE-1",
+  "djs": [
+   "Alias Shay",
+   "Disco Samir",
+   "DumTak",
+   "Salma"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585433",
+  "url": "https://www.technoairlines.com/event/sada-%d8%b5%d8%af%d9%89-presents-nye-1-panke-2026-12-30",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-tresor-berlin-2026-12-30",
@@ -702,6 +2135,121 @@
   "updatedAt": 1797425109745
  },
  {
+  "id": "p-weekend-club-berlin-2026-12-30",
+  "club": "weekend-club-berlin",
+  "date": "2026-12-30",
+  "time": "ab 22:00",
+  "title": "PROPAGANDA - PRE NYE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578034",
+  "url": "https://www.technoairlines.com/event/propaganda-pre-nye-weekend-club-2026-12-30",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-about-blank-berlin-2026-12-31",
+  "club": "about-blank-berlin",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "BLANK AFTER TOMORROW (57h NYE)",
+  "djs": [
+   "a:tok",
+   "STASIC",
+   "Alex.Do",
+   "Bailey Ibbs",
+   "Daisy Weweh",
+   "Dea (6)",
+   "Daniel Ö",
+   "NOHAR",
+   "evah",
+   "Finona Rider",
+   "Hang Aoki",
+   "Horkheimer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2544818",
+  "url": "https://www.technoairlines.com/event/blank-after-tomorrow-57h-nye-about-blank-2026-12-31",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-bulbul-berlin-berlin-2026-12-31",
+  "club": "bulbul-berlin-berlin",
+  "date": "2026-12-31",
+  "time": "ab 22:30",
+  "title": "BULBUL'S NEW YEAR'S EVE: Absynth x Bulbul Residents",
+  "djs": [
+   "Nikklaas",
+   "Better Call Paul",
+   "Pepi Soljanka",
+   "Walodja",
+   "dj_kareless"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2570177",
+  "url": "https://www.technoairlines.com/event/bulbuls-new-years-eve-bulbul-berlin-2026-12-31",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-der-weisse-hase-berlin-2026-12-31",
+  "club": "der-weisse-hase-berlin",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "NYE in 27 / Rave the Rabbit",
+  "djs": [
+   "NONTOX Rabbits",
+   "Maschine",
+   "NIKO INCRAVALLE",
+   "Tom Marten",
+   "Ronny Luft",
+   "Kaminka Merel",
+   "Bisk",
+   "TechNovaBader",
+   "Marvel Gold",
+   "DAZA",
+   "Emma (8)",
+   "DAV3"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598428",
+  "url": "https://www.technoairlines.com/event/nye-in-27-rave-the-rabbit-der-weise-hase-2026-12-31",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-humboldthain-club-berlin-2026-12-31",
+  "club": "humboldthain-club-berlin",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "Silvester mit 3001, Lange Nacht & Pfandidos",
+  "djs": [
+   "HiHat",
+   "DJ Fucks Himself",
+   "Brauer",
+   "Katta Lana",
+   "Pavelo Promillo",
+   "YASO",
+   "DiskoJochen",
+   "HØLLE (2)",
+   "El Pastor",
+   "DJ BRECHSTANGE",
+   "Zetson",
+   "Daddy Short Leg"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584304",
+  "url": "https://www.technoairlines.com/event/reinorgeln-mit-3001-lange-nacht-der-wissenschaft-pfandidos-humboldthain-club-2026-12-31",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-kater-blau-berlin-2026-12-31",
   "club": "kater-blau-berlin",
   "date": "2026-12-31",
@@ -748,6 +2296,29 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-m-bia-berlin-2026-12-31",
+  "club": "m-bia-berlin",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "31.12 NYE SILVESTER mit INTOXICATION",
+  "djs": [
+   "Daora",
+   "Lewii (2)",
+   "Texo",
+   "LALØCA",
+   "XLYV",
+   "Støffwechsel",
+   "Kotti D'Azur",
+   "ALICA RØUGH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2510316",
+  "url": "https://www.technoairlines.com/event/31-12-nye-silvester-mit-intoxication-m-bia-2026-12-31",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-ost-berlin-2026-12-31",
   "club": "ost-berlin",
   "date": "2026-12-31",
@@ -760,6 +2331,74 @@
   "url": "https://clubost.de",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-oxi-berlin-2026-12-31",
+  "club": "oxi-berlin",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "OXI NYE - 60 Hours w/ tINI, Kevin Saunderson, Demuja, Session Victim & more [Free Re-Entry]",
+  "djs": [
+   "Adam Cooke",
+   "AGY3NA",
+   "Cheriii",
+   "Flemish.Fetish",
+   "Costanza",
+   "Demuja",
+   "Disk Cartel",
+   "DRAMA SOURCE ARTIFACTS",
+   "Emanuele Barilli",
+   "Eva Crystaltips",
+   "Luca Olivotto",
+   "Fafi Abdel Nour"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2522767",
+  "url": "https://www.technoairlines.com/event/oxi-nye-60-hours-oxi-2026-12-31",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-pkh-warehouse-berlin-2026-12-31",
+  "club": "pkh-warehouse-berlin",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "A VERY VERY GAY NEW YEAR'S EVE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595841",
+  "url": "https://www.technoairlines.com/event/a-very-very-gay-new-years-eve-pkh-warehouse-2026-12-31",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-prince-charles-berlin-2026-12-31",
+  "club": "prince-charles-berlin",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "Home Again x KOFFÄIN - NYE - Prince Charles & Coco Boule",
+  "djs": [
+   "Ana Molina",
+   "Black Loops",
+   "Blame Anthony",
+   "Butterhands",
+   "André Dancekowski",
+   "Giammarco Orsini",
+   "Jana Falcon",
+   "karete bu",
+   "Lewin Paul",
+   "Lia",
+   "Oshana",
+   "Prosumer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588039",
+  "url": "https://www.technoairlines.com/event/home-again-x-koffain-nye-prince-charles-coco-boule-prince-charles-2026-12-31",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-renate-berlin-2026-12-31",
@@ -877,6 +2516,24 @@
   "updatedAt": 1797425109745
  },
  {
+  "id": "p-weekend-club-berlin-2026-12-31",
+  "club": "weekend-club-berlin",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "NEW YEAR'S EVE 2026/27: ROOFTOP OVER BERLIN",
+  "djs": [
+   "Alex Gallus",
+   "Dennis Beutler",
+   "MIGUEL WAVE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2475299",
+  "url": "https://www.technoairlines.com/event/new-years-eve-2026-27-rooftop-over-berlin-weekend-club-2026-12-31",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-berghain-berlin-2027-01-01",
   "club": "berghain-berlin",
   "date": "2027-01-01",
@@ -940,6 +2597,109 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-hoppetosse-berlin-2027-01-01",
+  "club": "hoppetosse-berlin",
+  "date": "2027-01-01",
+  "time": "ab 01:00",
+  "title": "Wer kommt der kommt ... (NYE 1AM - 3RD JAN 12AM)",
+  "djs": [
+   "Bonnie Ford",
+   "Bora",
+   "Click | Click",
+   "Coco",
+   "Denise Bauer",
+   "Empro",
+   "Hans Hammer",
+   "Ida Scheppert",
+   "Kisling",
+   "Nyna Curtis",
+   "Lucas Hulan",
+   "Stessie Tfgn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2364395",
+  "url": "https://www.technoairlines.com/event/wer-kommt-der-kommt-nye-1am-2nd-jan-9am-hoppetosse-2027-01-01",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-kitkatclub-berlin-2027-01-01",
+  "club": "kitkatclub-berlin",
+  "date": "2027-01-01",
+  "time": "ab 08:00",
+  "title": "Nachspiel",
+  "djs": [
+   "MARCEL db"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600445",
+  "url": "https://www.technoairlines.com/event/nachspiel-kitkatclub-2027-01-01",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-kitkatclub-berlin-2027-01-01-2",
+  "club": "kitkatclub-berlin",
+  "date": "2027-01-01",
+  "time": "ab 22:00",
+  "title": "Four Play",
+  "djs": [
+   "Karim Alkhayat",
+   "MEEMA",
+   "vom Feisten",
+   "Annie O",
+   "Jaycap",
+   "Mømentum",
+   "Multifuse",
+   "Kacy",
+   "LISTORIO",
+   "Paula Hilton",
+   "Enzio Etchaberri",
+   "Sven Weisemann"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595965",
+  "url": "https://www.technoairlines.com/event/four-play-kitkatclub-2027-01-01",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-m-bia-berlin-2027-01-01",
+  "club": "m-bia-berlin",
+  "date": "2027-01-01",
+  "time": "ab 23:00",
+  "title": "NEUJAHR Unterwelt Rave",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604706",
+  "url": "https://www.technoairlines.com/event/neujahr-unterwelt-rave-m-bia-2027-01-01",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-01",
+  "club": "paloma-berlin",
+  "date": "2027-01-01",
+  "time": "ab 22:00",
+  "title": "Moquette",
+  "djs": [
+   "Full Multi",
+   "System 42",
+   "DJ ZBB",
+   "DJ WETPANTS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607100",
+  "url": "https://www.technoairlines.com/event/moquette-paloma-2027-01-01",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-tresor-berlin-2027-01-01",
   "club": "tresor-berlin",
   "date": "2027-01-01",
@@ -958,6 +2718,28 @@
   "url": "https://tresorberlin.com/event/20270101-tresor-new-years-day-2027/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-zenner-berlin-2027-01-01",
+  "club": "zenner-berlin",
+  "date": "2027-01-01",
+  "time": "ab 18:00",
+  "title": "ЯETURN",
+  "djs": [
+   "Barbara Preisinger",
+   "Dorian Paic",
+   "Federico Molinari",
+   "Ricardo Villalobos",
+   "Richard Akingbehin",
+   "SOLANA",
+   "Volkan Akin"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2496632",
+  "url": "https://www.technoairlines.com/event/%d1%8feturn-zenner-2027-01-01",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-berghain-berlin-2027-01-02",
@@ -991,6 +2773,81 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-crack-bellmer-berlin-2027-01-02",
+  "club": "crack-bellmer-berlin",
+  "date": "2027-01-02",
+  "time": "ab 21:00",
+  "title": "MEZAME 目覚め",
+  "djs": [
+   "DJ Flounce",
+   "Fukinsei",
+   "Marie Midori"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606243",
+  "url": "https://www.technoairlines.com/event/mezame-%e7%9b%ae%e8%a6%9a%e3%82%81-crack-bellmer-2027-01-02",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-02",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "HYPNO by unceen w/ Introversion, Fran LF & Schicktanz",
+  "djs": [
+   "Eva Selezneva",
+   "Fran LF",
+   "Hanna Baertig",
+   "Human Resources",
+   "Introversion",
+   "LAURIX (DE)",
+   "Mython",
+   "Pontcho",
+   "Schicktanz",
+   "SASHKA."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2552469",
+  "url": "https://www.technoairlines.com/event/unceen-w-introversion-mython-fran-lf-lokschuppen-berlin-2027-01-02",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-m-bia-berlin-2027-01-02",
+  "club": "m-bia-berlin",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "GOA MAGIC 1st PROGGY NIGHT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604707",
+  "url": "https://www.technoairlines.com/event/goa-magic-1st-proggy-night-m-bia-2027-01-02",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-02",
+  "club": "paloma-berlin",
+  "date": "2027-01-02",
+  "time": "ab 22:00",
+  "title": "HVY Rotation",
+  "djs": [
+   "Markus Sommer",
+   "Elli.on",
+   "Klix (DE)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607103",
+  "url": "https://www.technoairlines.com/event/hvy-rotation-paloma-2027-01-02",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-tresor-berlin-2027-01-02",
   "club": "tresor-berlin",
   "date": "2027-01-02",
@@ -1016,6 +2873,55 @@
   "updatedAt": 1797424976674
  },
  {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-03",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-03",
+  "time": "ab 23:00",
+  "title": "wieder: BOILER ROOM SETUP + MARKETPLACE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600873",
+  "url": "https://www.technoairlines.com/event/wieder-boiler-room-setup-marketplace-lokschuppen-berlin-2027-01-03",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-der-weisse-hase-berlin-2027-01-05",
+  "club": "der-weisse-hase-berlin",
+  "date": "2027-01-05",
+  "time": "ab 23:00",
+  "title": "Smash & HART ◢◤ Tuesday Rave [free entry until midnight*]",
+  "djs": [
+   "Felix Reichelt",
+   "Emìlia Fink"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603974",
+  "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-free-entry-until-midnight-der-weise-hase-2027-01-05",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-06",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-06",
+  "time": "ab 23:00",
+  "title": "SIGNALS - 5€ Tickets - with Blame the Booker, DJ Egoshooter10000 & Tom Forelli",
+  "djs": [
+   "Blame the Booker",
+   "DJ.Egoshooter10000",
+   "Tom Forelli"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600607",
+  "url": "https://www.technoairlines.com/event/signals-lokschuppen-berlin-2027-01-06",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-tresor-berlin-2027-01-06",
   "club": "tresor-berlin",
   "date": "2027-01-06",
@@ -1036,6 +2942,95 @@
   "url": "https://tresorberlin.com/event/20270106-tresor-new-faces-hosted-by-tresor/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-kitkatclub-berlin-2027-01-07",
+  "club": "kitkatclub-berlin",
+  "date": "2027-01-07",
+  "time": "ab 22:00",
+  "title": "Unity -+-",
+  "djs": [
+   "RaW",
+   "FETISH",
+   "Kinky (1)",
+   "Jeans (NL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600490",
+  "url": "https://www.technoairlines.com/event/unity-kitkatclub-2027-01-07",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-07",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-07",
+  "time": "ab 23:00",
+  "title": "Chantal's House of Shame",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608528",
+  "url": "https://www.technoairlines.com/event/chantals-house-of-shame-lokschuppen-berlin-2027-01-07",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-about-blank-berlin-2027-01-08",
+  "club": "about-blank-berlin",
+  "date": "2027-01-08",
+  "time": "ab 19:00",
+  "title": "Powerpuff Antifa Party",
+  "djs": [
+   "kimchi cora",
+   "DJ Ferrari (2)",
+   "PONY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605272",
+  "url": "https://www.technoairlines.com/event/powerpuff-antifa-party-about-blank-2027-01-08",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-amt-berlin-2027-01-08",
+  "club": "amt-berlin",
+  "date": "2027-01-08",
+  "time": "ab 20:00",
+  "title": "TIME TO MOVE presents: time to show female art",
+  "djs": [
+   "HENI",
+   "MARRE",
+   "M4RY",
+   "PyjamaMama"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582016",
+  "url": "https://www.technoairlines.com/event/time-to-move-presents-time-to-show-female-art-amt-2027-01-08",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-crack-bellmer-berlin-2027-01-08",
+  "club": "crack-bellmer-berlin",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "Simbiosis with Alfalfa, V.Dietz, Larisaa & Juan Diego Drouet",
+  "djs": [
+   "Alfalfa (2)",
+   "V.Dietz",
+   "Larisaa",
+   "Juan Diego Drouet"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607495",
+  "url": "https://www.technoairlines.com/event/simbiosis-with-alfalfa-v-dietz-larisaa-juan-diego-drouet-crack-bellmer-2027-01-08",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-kater-blau-berlin-2027-01-08",
@@ -1061,6 +3056,83 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-kitkatclub-berlin-2027-01-08",
+  "club": "kitkatclub-berlin",
+  "date": "2027-01-08",
+  "time": "ab 20:00",
+  "title": "Red Light Tisco",
+  "djs": [
+   "Alex Friday",
+   "BOBAZ",
+   "CatMint",
+   "FINYA",
+   "CLEO",
+   "Lucia Lu",
+   "RAGE (3)",
+   "DOLTER",
+   "High Protocol",
+   "StimoLant",
+   "Roter Baron",
+   "KVKN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596094",
+  "url": "https://www.technoairlines.com/event/red-light-tisco-kitkatclub-2027-01-08",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-m-bia-berlin-2027-01-08",
+  "club": "m-bia-berlin",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "NEUJAHRSKLATSCHEN with DR.DONK • FABITEKK • WOLLI • DISTRICT_REDMANN • PHIESI • ABZOCKA",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602046",
+  "url": "https://www.technoairlines.com/event/neujahrsklatschen-m-bia-2027-01-08",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-08",
+  "club": "paloma-berlin",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "Queer Vinyl Night // LNS Invites",
+  "djs": [
+   "Do you know Juno",
+   "Triqi",
+   "Jana Falcon",
+   "LNS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607105",
+  "url": "https://www.technoairlines.com/event/queer-vinyl-night-lns-invites-paloma-2027-01-08",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-08-2",
+  "club": "paloma-berlin",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "LNS invites Jana Falcon",
+  "djs": [
+   "LNS",
+   "Jana Falcon"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603754",
+  "url": "https://www.technoairlines.com/event/lns-invites-jana-falcon-paloma-2027-01-08",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-tresor-berlin-2027-01-08",
   "club": "tresor-berlin",
   "date": "2027-01-08",
@@ -1079,6 +3151,33 @@
   "url": "https://tresorberlin.com/event/20270108-tresor-true-spirt/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-about-blank-berlin-2027-01-09",
+  "club": "about-blank-berlin",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "★ LOWKEY STARS ☆",
+  "djs": [
+   "Shishee",
+   "Aniza (DE)",
+   "DJ JUANSOHN",
+   "S.Court",
+   "RichBeat",
+   "DJ Taxiteller",
+   "BECCA",
+   "JULI (10)",
+   "IZA (2)",
+   "Dark Zenith",
+   "JONNY*",
+   "Dolce888"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2529615",
+  "url": "https://www.technoairlines.com/event/%e2%98%85-lowkey-stars-%e2%98%86-about-blank-2027-01-09",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-berghain-berlin-2027-01-09",
@@ -1103,6 +3202,27 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-crack-bellmer-berlin-2027-01-09",
+  "club": "crack-bellmer-berlin",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "Pulso: Ana Molina, Nacho Carbajal x No Silver Bullet, Club Suave, Chuki Juri x Mati Amoretti",
+  "djs": [
+   "Ana Molina",
+   "Chuki Juri",
+   "Mati Amoretti",
+   "Club Suave",
+   "Nacho Carbajal",
+   "No Silver Bullet"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610672",
+  "url": "https://www.technoairlines.com/event/pulso-ana-molina-nacho-carbajal-x-no-silver-bullet-club-suave-chuk-crack-bellmer-2027-01-09",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-kater-blau-berlin-2027-01-09",
   "club": "kater-blau-berlin",
   "date": "2027-01-09",
@@ -1121,6 +3241,79 @@
   "url": "https://www.katerclub.de",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-09",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "MIXMAG x LOKSCHUPPEN with Stinny Stone + more",
+  "djs": [
+   "Stinny Stone",
+   "Lmlø",
+   "Cobb Douglas"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610592",
+  "url": "https://www.technoairlines.com/event/mixmag-x-lokschuppen-with-stinny-stone-more-lokschuppen-berlin-2027-01-09",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-09",
+  "club": "paloma-berlin",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "Ritmoplatz",
+  "djs": [
+   "Soela",
+   "Julian Bainbridge",
+   "Arnaud Denzler"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606818",
+  "url": "https://www.technoairlines.com/event/ritmoplatz-paloma-2027-01-09",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-09-2",
+  "club": "paloma-berlin",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "Operate // Ritmoplatz",
+  "djs": [
+   "TMSN",
+   "Ben Mono",
+   "Soela",
+   "Julian Bainbridge",
+   "Arnaud Denzler"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607107",
+  "url": "https://www.technoairlines.com/event/operate-ritmoplatz-paloma-2027-01-09",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-09-3",
+  "club": "paloma-berlin",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Operate UKG",
+  "djs": [
+   "Ben Mono",
+   "TMSN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609224",
+  "url": "https://www.technoairlines.com/event/operate-ukg-paloma-2027-01-09",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-tresor-berlin-2027-01-09",
@@ -1143,6 +3336,55 @@
   "url": "https://tresorberlin.com/event/20270109-tresor-klubnacht/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-10",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-10",
+  "time": "ab 23:00",
+  "title": "wieder: BOILER ROOM SETUP + MARKETPLACE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600875",
+  "url": "https://www.technoairlines.com/event/wieder-boiler-room-setup-marketplace-lokschuppen-berlin-2027-01-10",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-der-weisse-hase-berlin-2027-01-12",
+  "club": "der-weisse-hase-berlin",
+  "date": "2027-01-12",
+  "time": "ab 23:00",
+  "title": "Smash & HART ◢◤ Tuesday Rave [free entry until midnight*]",
+  "djs": [
+   "DJ Keyframe",
+   "Johnny Allwess"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603979",
+  "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-free-entry-until-midnight-der-weise-hase-2027-01-12",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-13",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-13",
+  "time": "ab 23:00",
+  "title": "SIGNALS - 5€ Tickets - with EUROBABES, Zoanthropiia & bouncy cat",
+  "djs": [
+   "EUROBABES",
+   "Zoanthropiia",
+   "bouncy cat"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600611",
+  "url": "https://www.technoairlines.com/event/signals-lokschuppen-berlin-2027-01-13",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-tresor-berlin-2027-01-13",
@@ -1184,6 +3426,95 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-crack-bellmer-berlin-2027-01-14",
+  "club": "crack-bellmer-berlin",
+  "date": "2027-01-14",
+  "time": "ab 21:00",
+  "title": "1-Y Anniversary (nest.kollektive)",
+  "djs": [
+   "Hontas",
+   "Blck-Swan",
+   "H7 (3)",
+   "Artø",
+   "Jar:ex",
+   "Lenz.",
+   "Hugo Humblet"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600967",
+  "url": "https://www.technoairlines.com/event/1-y-anniversary-nest-kollektive-crack-bellmer-2027-01-14",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-kitkatclub-berlin-2027-01-14",
+  "club": "kitkatclub-berlin",
+  "date": "2027-01-14",
+  "time": "ab 22:00",
+  "title": "Unity -+-",
+  "djs": [
+   "RaW",
+   "FETISH",
+   "Kinky (1)",
+   "Jeans (NL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600500",
+  "url": "https://www.technoairlines.com/event/unity-kitkatclub-2027-01-14",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-14",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-14",
+  "time": "ab 23:00",
+  "title": "Chantal's House of Shame",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608530",
+  "url": "https://www.technoairlines.com/event/chantals-house-of-shame-lokschuppen-berlin-2027-01-14",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-14",
+  "club": "paloma-berlin",
+  "date": "2027-01-14",
+  "time": "ab 22:00",
+  "title": "Abyond Playground - Special b2b Edition",
+  "djs": [
+   "Aidan",
+   "Fabrizio Brancaccio",
+   "Franz Alice Stern",
+   "Matteo Gamba",
+   "Rina Katen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601530",
+  "url": "https://www.technoairlines.com/event/abyond-playground-special-b2b-edition-paloma-2027-01-14",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-amt-berlin-2027-01-15",
+  "club": "amt-berlin",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Substation",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609994",
+  "url": "https://www.technoairlines.com/event/substation-amt-2027-01-15",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-berghain-berlin-2027-01-15",
   "club": "berghain-berlin",
   "date": "2027-01-15",
@@ -1204,6 +3535,27 @@
   "url": "https://berghain.berlin/en/event/82884/",
   "addedAt": 1797424925451,
   "updatedAt": 1797424925451
+ },
+ {
+  "id": "p-hoppetosse-berlin-2027-01-15",
+  "club": "hoppetosse-berlin",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "RAWAX LABEL  NIGHT @ Hoppetosse",
+  "djs": [
+   "Move D",
+   "Steve Bug",
+   "Janeret",
+   "Johannes Albert",
+   "Iron Curtis",
+   "Robert Drewek"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584211",
+  "url": "https://www.technoairlines.com/event/rawax-label-night-hoppetosse-hoppetosse-2027-01-15",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-kater-blau-berlin-2027-01-15",
@@ -1230,6 +3582,82 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-kitkatclub-berlin-2027-01-15",
+  "club": "kitkatclub-berlin",
+  "date": "2027-01-15",
+  "time": "ab 20:00",
+  "title": "The Mystic Rose meets HATIKWA + Happy New Year",
+  "djs": [
+   "Yse",
+   "Enantion"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609614",
+  "url": "https://www.technoairlines.com/event/the-mystic-rose-meets-hatikwa-happy-new-year-kitkatclub-2027-01-15",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-15",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "DRIPS: VOICEX INVITES with PONKY, MAURER, Angioma & MORE",
+  "djs": [
+   "Angioma",
+   "Anna Jevills",
+   "IvaNNa",
+   "DJ Lolo",
+   "MAURER",
+   "Pōnky",
+   "Steven Shade",
+   "Vysion"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2552620",
+  "url": "https://www.technoairlines.com/event/drips-lokschuppen-berlin-2027-01-15",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-15",
+  "club": "paloma-berlin",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "Kotti Karambolage // BONUS",
+  "djs": [
+   "Tom Kutsche",
+   "Wall Ra",
+   "David Lenk",
+   "Barbaros"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607115",
+  "url": "https://www.technoairlines.com/event/kotti-karambolage-bonus-paloma-2027-01-15",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-15-2",
+  "club": "paloma-berlin",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "BONUS DJ GROUP all night long",
+  "djs": [
+   "Barbaros",
+   "David Lenk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602844",
+  "url": "https://www.technoairlines.com/event/bonus-dj-group-all-night-long-paloma-2027-01-15",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-tresor-berlin-2027-01-15",
   "club": "tresor-berlin",
   "date": "2027-01-15",
@@ -1250,6 +3678,24 @@
   "url": "https://tresorberlin.com/event/20270115-tresor-meets-radion/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-weekend-club-berlin-2027-01-15",
+  "club": "weekend-club-berlin",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "WKND - 2 YEARS ANNIVERSARY",
+  "djs": [
+   "Pascale Voltaire",
+   "Andrea Castells",
+   "Lexer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2565659",
+  "url": "https://www.technoairlines.com/event/wknd-2-years-anniversary-weekend-club-2027-01-15",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-berghain-berlin-2027-01-16",
@@ -1302,6 +3748,24 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-paloma-berlin-2027-01-16",
+  "club": "paloma-berlin",
+  "date": "2027-01-16",
+  "time": "ab 22:00",
+  "title": "Squeeze // Disco To Go",
+  "djs": [
+   "Sam Goku",
+   "Sevensol",
+   "Soundstream"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607116",
+  "url": "https://www.technoairlines.com/event/squeeze-disco-to-go-paloma-2027-01-16",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-ritter-butzke-berlin-2027-01-16",
   "club": "ritter-butzke-berlin",
   "date": "2027-01-16",
@@ -1345,6 +3809,69 @@
   "updatedAt": 1797424976674
  },
  {
+  "id": "p-amt-berlin-2027-01-17",
+  "club": "amt-berlin",
+  "date": "2027-01-17",
+  "time": "ab 12:00",
+  "title": "KINKY MUSEUM: Daytime Sunday Kinky Event (#1)",
+  "djs": [
+   "Mr. Nylson",
+   "Falmarin"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607856",
+  "url": "https://www.technoairlines.com/event/kinky-museum-daytime-sunday-kinky-event-1-amt-2027-01-17",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-17",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-17",
+  "time": "ab 23:00",
+  "title": "wieder: BOILER ROOM SETUP + MARKETPLACE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600878",
+  "url": "https://www.technoairlines.com/event/wieder-boiler-room-setup-marketplace-lokschuppen-berlin-2027-01-17",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-der-weisse-hase-berlin-2027-01-19",
+  "club": "der-weisse-hase-berlin",
+  "date": "2027-01-19",
+  "time": "ab 23:00",
+  "title": "Smash & HART ◢◤ Tuesday Rave [free entry until midnight*]",
+  "djs": [
+   "Sin Sonik",
+   "Blck-Swan",
+   "TechNovaBader"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603982",
+  "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-free-entry-until-midnight-der-weise-hase-2027-01-19",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-20",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-20",
+  "time": "ab 23:00",
+  "title": "SIGNALS",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600613",
+  "url": "https://www.technoairlines.com/event/signals-lokschuppen-berlin-2027-01-20",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-tresor-berlin-2027-01-20",
   "club": "tresor-berlin",
   "date": "2027-01-20",
@@ -1384,6 +3911,70 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-kitkatclub-berlin-2027-01-21",
+  "club": "kitkatclub-berlin",
+  "date": "2027-01-21",
+  "time": "ab 22:00",
+  "title": "Unity -+-",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600507",
+  "url": "https://www.technoairlines.com/event/unity-kitkatclub-2027-01-21",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-21",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-21",
+  "time": "ab 23:00",
+  "title": "Chantal's House of Shame",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608538",
+  "url": "https://www.technoairlines.com/event/chantals-house-of-shame-lokschuppen-berlin-2027-01-21",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-21",
+  "club": "paloma-berlin",
+  "date": "2027-01-21",
+  "time": "ab 22:00",
+  "title": "Satellite Studio x Twelve",
+  "djs": [
+   "Intheismah",
+   "Linda shiro",
+   "Joohin",
+   "Daraio"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607118",
+  "url": "https://www.technoairlines.com/event/satellite-studio-x-twelve-paloma-2027-01-21",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-about-blank-berlin-2027-01-22",
+  "club": "about-blank-berlin",
+  "date": "2027-01-22",
+  "time": "ab 19:00",
+  "title": "128",
+  "djs": [
+   "Tragz",
+   "Krokant"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595704",
+  "url": "https://www.technoairlines.com/event/128-about-blank-2027-01-22",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-berghain-berlin-2027-01-22",
   "club": "berghain-berlin",
   "date": "2027-01-22",
@@ -1414,6 +4005,41 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-crack-bellmer-berlin-2027-01-22",
+  "club": "crack-bellmer-berlin",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "Mokado's Release Party + Bonnie Spacey + BUSSI",
+  "djs": [
+   "Mokado",
+   "Bonnie Spacey",
+   "BUSSI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585945",
+  "url": "https://www.technoairlines.com/event/mokados-release-party-bonnie-spacey-franz-matthews-crack-bellmer-2027-01-22",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-humboldthain-club-berlin-2027-01-22",
+  "club": "humboldthain-club-berlin",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Synpathy x Seazed: Bounce, Groove/House & Trance Night (2 Floors)",
+  "djs": [
+   "Rheindaaa",
+   "Brizze"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597090",
+  "url": "https://www.technoairlines.com/event/synpathy-x-seazed-bounce-groove-house-trance-night-2-floors-humboldthain-club-2027-01-22",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-kater-blau-berlin-2027-01-22",
   "club": "kater-blau-berlin",
   "date": "2027-01-22",
@@ -1432,6 +4058,85 @@
   "url": "https://www.katerclub.de",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-kitkatclub-berlin-2027-01-22",
+  "club": "kitkatclub-berlin",
+  "date": "2027-01-22",
+  "time": "ab 20:00",
+  "title": "GEGEN PANDEMONIUM - 16YRS",
+  "djs": [
+   "BearoOo",
+   "Cristian Marras",
+   "Marcus L",
+   "Metaraph",
+   "Samantha Togni",
+   "Nanzhen Yang",
+   "OCD",
+   "DJ TURBO",
+   "Ezekiel",
+   "Reitze",
+   "ADAM MUNNINGS",
+   "Paul Wolsch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2548865",
+  "url": "https://www.technoairlines.com/event/gegen-pandemonium-16-yrs-kitkatclub-2027-01-22",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-22",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "LOKSCHUPPEN KLUBNACHT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2552642",
+  "url": "https://www.technoairlines.com/event/lokschuppen-klubnacht-lokschuppen-berlin-2027-01-22",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-oxi-berlin-2027-01-22",
+  "club": "oxi-berlin",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "OXI QUEST",
+  "djs": [
+   "Elena Bi",
+   "Nosedrip",
+   "Zeynep"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609872",
+  "url": "https://www.technoairlines.com/event/oxi-quest-oxi-2027-01-22",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-22",
+  "club": "paloma-berlin",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "Midnight Flower // First Floor",
+  "djs": [
+   "Carmelina",
+   "Felix Kropf",
+   "Paulita",
+   "Tall Nico",
+   "Liminal People"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607120",
+  "url": "https://www.technoairlines.com/event/midnight-flower-first-floor-paloma-2027-01-22",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-tresor-berlin-2027-01-22",
@@ -1454,6 +4159,65 @@
   "url": "https://tresorberlin.com/event/20270122-tresor-meets-nousklaer/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-weekend-club-berlin-2027-01-22",
+  "club": "weekend-club-berlin",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "WKND X Move Roof - 2027 Opening Series",
+  "djs": [
+   "Phonique"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2565692",
+  "url": "https://www.technoairlines.com/event/wknd-x-move-roof-2027-opening-series-weekend-club-2027-01-22",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-zur-klappe-berlin-2027-01-22",
+  "club": "zur-klappe-berlin",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "THEY SLEEP WE DANCE - Pascale Voltaire - All Night Long",
+  "djs": [
+   "Pascale Voltaire"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602294",
+  "url": "https://www.technoairlines.com/event/they-sleep-we-dance-zur-klappe-2027-01-22",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-about-blank-berlin-2027-01-23",
+  "club": "about-blank-berlin",
+  "date": "2027-01-23",
+  "time": "ab 14:00",
+  "title": "Blank Winter Holidays - Rüm hart: blank kiming! (30 Stunden nonstop)",
+  "djs": [
+   "Anna Haleta",
+   "Lauer",
+   "Portable",
+   "SKALA",
+   "SORAYA*",
+   "Stephanie Sykes",
+   "Sven Weisemann",
+   "a:tok",
+   "Barbara Hofmann",
+   "Cynthia Matisse",
+   "evah",
+   "fr. JPLA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2506458",
+  "url": "https://www.technoairlines.com/event/blank-winter-holidays-30-stunden-nonstop-about-blank-2027-01-23",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-berghain-berlin-2027-01-23",
@@ -1485,6 +4249,45 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-hoppetosse-berlin-2027-01-23",
+  "club": "hoppetosse-berlin",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Quirk: Skancke's Birthday",
+  "djs": [
+   "Samuel Deep",
+   "Barbara Preisinger",
+   "Trent Voyage",
+   "Henriku",
+   "Alexander Skancke"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599645",
+  "url": "https://www.technoairlines.com/event/quirk-skanckes-birthday-hoppetosse-2027-01-23",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-humboldthain-club-berlin-2027-01-23",
+  "club": "humboldthain-club-berlin",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Ugly Funk & Sick Crew with Paul Birken live - Mark Hawkins live - Special Guest tba",
+  "djs": [
+   "Paul Birken",
+   "Mark Hawkins",
+   "Sarah Ka",
+   "ISORA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606323",
+  "url": "https://www.technoairlines.com/event/ugly-funk-sick-crew-humboldthain-club-2027-01-23",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-kater-blau-berlin-2027-01-23",
   "club": "kater-blau-berlin",
   "date": "2027-01-23",
@@ -1503,6 +4306,39 @@
   "url": "https://www.katerclub.de",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-oxi-berlin-2027-01-23",
+  "club": "oxi-berlin",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Hakke Berlin",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608297",
+  "url": "https://www.technoairlines.com/event/hakke-berlin-oxi-2027-01-23",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-23",
+  "club": "paloma-berlin",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "Fast Castle // Power House",
+  "djs": [
+   "Finally Julius",
+   "Rolex3k",
+   "DJ Pete",
+   "Finn Johannsen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607121",
+  "url": "https://www.technoairlines.com/event/fast-castle-power-house-paloma-2027-01-23",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-tresor-berlin-2027-01-23",
@@ -1525,6 +4361,70 @@
   "url": "https://tresorberlin.com/event/20270123-tresor-klubnacht/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-24",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-24",
+  "time": "ab 15:00",
+  "title": "Rave4LittleHearts pres. SURPRISE HEADLINER",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589326",
+  "url": "https://www.technoairlines.com/event/rave4littlehearts-pres-surprise-headliner-lokschuppen-berlin-2027-01-24",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-24-2",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-24",
+  "time": "ab 23:00",
+  "title": "wieder: BOILER ROOM SETUP + MARKETPLACE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600879",
+  "url": "https://www.technoairlines.com/event/wieder-boiler-room-setup-marketplace-lokschuppen-berlin-2027-01-24",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-der-weisse-hase-berlin-2027-01-26",
+  "club": "der-weisse-hase-berlin",
+  "date": "2027-01-26",
+  "time": "ab 23:00",
+  "title": "Smash & HART ◢◤ Tuesday Rave [free entry until midnight*]",
+  "djs": [
+   "Daniel Boon",
+   "Klangpusch",
+   "DarK LiZZ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603987",
+  "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-free-entry-until-midnight-der-weise-hase-2027-01-26",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-27",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-27",
+  "time": "ab 23:00",
+  "title": "SIGNALS x SEKTOR - 5€ Tickets - with sellycious, DJ Buona Sara & DJ Fucks Himself",
+  "djs": [
+   "sellycious",
+   "DJ Buona Sara",
+   "DJ Fucks Himself"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600615",
+  "url": "https://www.technoairlines.com/event/signals-lokschuppen-berlin-2027-01-27",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-tresor-berlin-2027-01-27",
@@ -1571,6 +4471,52 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-kitkatclub-berlin-2027-01-28",
+  "club": "kitkatclub-berlin",
+  "date": "2027-01-28",
+  "time": "ab 22:00",
+  "title": "Unity -+-",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600513",
+  "url": "https://www.technoairlines.com/event/unity-kitkatclub-2027-01-28",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-28",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-28",
+  "time": "ab 23:00",
+  "title": "Chantal's House of Shame",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608554",
+  "url": "https://www.technoairlines.com/event/chantals-house-of-shame-lokschuppen-berlin-2027-01-28",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-28",
+  "club": "paloma-berlin",
+  "date": "2027-01-28",
+  "time": "ab 20:00",
+  "title": "STUDIO 69",
+  "djs": [
+   "Young Lychee",
+   "DJ Business (2)",
+   "Eluzid"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607123",
+  "url": "https://www.technoairlines.com/event/studio-69-paloma-2027-01-28",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-berghain-berlin-2027-01-29",
   "club": "berghain-berlin",
   "date": "2027-01-29",
@@ -1597,6 +4543,26 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-hoppetosse-berlin-2027-01-29",
+  "club": "hoppetosse-berlin",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "RELOAD pres Thomas Melchior & Lb Honne + roster",
+  "djs": [
+   "Thomas Melchior",
+   "Lb Honne",
+   "Deatra",
+   "Nathabes",
+   "Anzar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610926",
+  "url": "https://www.technoairlines.com/event/reload-pres-thomas-melchior-lb-honne-roster-hoppetosse-2027-01-29",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-kater-blau-berlin-2027-01-29",
   "club": "kater-blau-berlin",
   "date": "2027-01-29",
@@ -1609,6 +4575,40 @@
   "url": "https://www.katerclub.de",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-kitkatclub-berlin-2027-01-29",
+  "club": "kitkatclub-berlin",
+  "date": "2027-01-29",
+  "time": "ab 20:00",
+  "title": "PiepShow - JanuaryPiep",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2528201",
+  "url": "https://www.technoairlines.com/event/piepshow-januarypiep-kitkatclub-2027-01-29",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-29",
+  "club": "paloma-berlin",
+  "date": "2027-01-29",
+  "time": "ab 22:00",
+  "title": "The Finest // Lieder Of The Pack",
+  "djs": [
+   "Dick Jockey",
+   "Carl Hang",
+   "Dreimal T",
+   "Eva Be",
+   "Seebase"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607129",
+  "url": "https://www.technoairlines.com/event/the-finest-lieder-of-the-pack-paloma-2027-01-29",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-tresor-berlin-2027-01-29",
@@ -1631,6 +4631,48 @@
   "url": "https://tresorberlin.com/event/20270129-tresor-meets-field-records/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-weekend-club-berlin-2027-01-29",
+  "club": "weekend-club-berlin",
+  "date": "2027-01-29",
+  "time": "ab 22:00",
+  "title": "WKND X BABA NIGHTS: FASHION WEEK (ESIN B-DAY BASH)",
+  "djs": [
+   "Miss Baba"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601920",
+  "url": "https://www.technoairlines.com/event/wknd-x-baba-nights-fashion-week-esin-b-day-bash-weekend-club-2027-01-29",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-about-blank-berlin-2027-01-30",
+  "club": "about-blank-berlin",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "DUALISM with KLING&KLANG, DJ Traytex, DOCTOR MÜCKE",
+  "djs": [
+   "KLING&KLANG",
+   "DJ Traytex",
+   "DOCTOR MÜCKE",
+   "Krash Cora",
+   "alemiko",
+   "BOBAZ",
+   "bbymeister",
+   "Pamela Rave",
+   "Megaira",
+   "Florelle",
+   "Milia Stella"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2569751",
+  "url": "https://www.technoairlines.com/event/dualism-with-klingklang-dj-henk-dj-traytex-kitkatclub-2027-01-30",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  },
  {
   "id": "p-berghain-berlin-2027-01-30",
@@ -1662,6 +4704,80 @@
   "updatedAt": 1797424925451
  },
  {
+  "id": "p-humboldthain-club-berlin-2027-01-30",
+  "club": "humboldthain-club-berlin",
+  "date": "2027-01-30",
+  "time": "ab 20:00",
+  "title": "ehrlich ♞",
+  "djs": [
+   "SACID",
+   "BBYG",
+   "Eli Bot",
+   "Maryline K",
+   "Annakonda",
+   "Wave.bsh",
+   "Moezi",
+   "DJ Panic ATX"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600453",
+  "url": "https://www.technoairlines.com/event/ehrlich-%e2%99%9e-humboldthain-club-2027-01-30",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-30",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "TOUCHÉ KLUBNACHT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2555162",
+  "url": "https://www.technoairlines.com/event/touche-lokschuppen-berlin-2027-01-30",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-30",
+  "club": "paloma-berlin",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "Deep Restart // Lost Control",
+  "djs": [
+   "Infamous Ali",
+   "Rayya",
+   "Golden Gensch",
+   "Prince of Hydro",
+   "Jeffrey (DE)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607132",
+  "url": "https://www.technoairlines.com/event/deep-restart-lost-control-paloma-2027-01-30",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-01-30-2",
+  "club": "paloma-berlin",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "DEEP RESTART with Rayya, Seba, Golden Gensch, Infamous Ali",
+  "djs": [
+   "Infamous Ali",
+   "Rayya"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598191",
+  "url": "https://www.technoairlines.com/event/deep-restart-with-rayya-seba-golden-gensch-infamous-ali-paloma-2027-01-30",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
   "id": "p-tresor-berlin-2027-01-30",
   "club": "tresor-berlin",
   "date": "2027-01-30",
@@ -1682,5 +4798,255 @@
   "url": "https://tresorberlin.com/event/20270130-tresor-klubnacht/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-hoppetosse-berlin-2027-01-31",
+  "club": "hoppetosse-berlin",
+  "date": "2027-01-31",
+  "time": "ab 20:00",
+  "title": "Playground",
+  "djs": [
+   "Dyed Soundorom",
+   "Shonky"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599673",
+  "url": "https://www.technoairlines.com/event/playground-hoppetosse-2027-01-31",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-01-31",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-01-31",
+  "time": "ab 23:00",
+  "title": "wieder: BOILER ROOM SETUP + MARKETPLACE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600882",
+  "url": "https://www.technoairlines.com/event/wieder-boiler-room-setup-marketplace-lokschuppen-berlin-2027-01-31",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-02-03",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-02-03",
+  "time": "ab 23:00",
+  "title": "SIGNALS",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600617",
+  "url": "https://www.technoairlines.com/event/signals-lokschuppen-berlin-2027-02-03",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-02-04",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-02-04",
+  "time": "ab 23:00",
+  "title": "Chantal's House of Shame",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608556",
+  "url": "https://www.technoairlines.com/event/chantals-house-of-shame-lokschuppen-berlin-2027-02-04",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-about-blank-berlin-2027-02-05",
+  "club": "about-blank-berlin",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "★ LOWKEY STARS ☆",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2529616",
+  "url": "https://www.technoairlines.com/event/%e2%98%85-lowkey-stars-%e2%98%86-about-blank-2027-02-05",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-kitkatclub-berlin-2027-02-05",
+  "club": "kitkatclub-berlin",
+  "date": "2027-02-05",
+  "time": "ab 20:00",
+  "title": "Four Play",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595966",
+  "url": "https://www.technoairlines.com/event/four-play-kitkatclub-2027-02-05",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-02-05",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "INTENSE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594044",
+  "url": "https://www.technoairlines.com/event/intense-lokschuppen-berlin-2027-02-05",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-weekend-club-berlin-2027-02-05",
+  "club": "weekend-club-berlin",
+  "date": "2027-02-05",
+  "time": "ab 22:00",
+  "title": "WKND X OPERATOR",
+  "djs": [
+   "Dennis Beutler"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601925",
+  "url": "https://www.technoairlines.com/event/wknd-x-operator-weekend-club-2027-02-05",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-hoppetosse-berlin-2027-02-06",
+  "club": "hoppetosse-berlin",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Musek Vol. VIII",
+  "djs": [
+   "Ivan Iacobucci",
+   "KT",
+   "DANAE",
+   "Hamsa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594197",
+  "url": "https://www.technoairlines.com/event/musek-vol-viii-hoppetosse-2027-02-06",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-oxi-berlin-2027-02-06",
+  "club": "oxi-berlin",
+  "date": "2027-02-06",
+  "time": "ab 22:00",
+  "title": "Small Great House 'Season Opening 2027' w/ Jimpster",
+  "djs": [
+   "Jimpster",
+   "Nephews",
+   "Sven Weisemann",
+   "Luca Olivotto",
+   "Eva Crystaltips",
+   "Quadrakey",
+   "Kedi Bounce",
+   "Cosmic Cherry",
+   "Selin",
+   "Tommes K. Brandt"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2551177",
+  "url": "https://www.technoairlines.com/event/small-great-house-season-opening-2027-oxi-2027-02-06",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-prince-charles-berlin-2027-02-06",
+  "club": "prince-charles-berlin",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Hot Meal",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604028",
+  "url": "https://www.technoairlines.com/event/hot-meal-prince-charles-2027-02-06",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-02-07",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-02-07",
+  "time": "ab 23:00",
+  "title": "wieder: BOILER ROOM SETUP + MARKETPLACE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600893",
+  "url": "https://www.technoairlines.com/event/wieder-boiler-room-setup-marketplace-lokschuppen-berlin-2027-02-07",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-paloma-berlin-2027-02-07",
+  "club": "paloma-berlin",
+  "date": "2027-02-07",
+  "time": "ab 14:30",
+  "title": "Transition: Idealist [LIVE]",
+  "djs": [
+   "Idealist",
+   "eterna_l"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2495286",
+  "url": "https://www.technoairlines.com/event/transition-idealist-live-paloma-2027-02-07",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-der-weisse-hase-berlin-2027-02-09",
+  "club": "der-weisse-hase-berlin",
+  "date": "2027-02-09",
+  "time": "ab 23:00",
+  "title": "Smash & HART ◢◤ Tuesday Rave",
+  "djs": [
+   "DJ Keyframe"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603992",
+  "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-der-weise-hase-2027-02-09",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-02-10",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-02-10",
+  "time": "ab 23:00",
+  "title": "SIGNALS",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600620",
+  "url": "https://www.technoairlines.com/event/signals-lokschuppen-berlin-2027-02-10",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-02-11",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-02-11",
+  "time": "ab 23:00",
+  "title": "Chantal's House of Shame",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608558",
+  "url": "https://www.technoairlines.com/event/chantals-house-of-shame-lokschuppen-berlin-2027-02-11",
+  "addedAt": 1797504483287,
+  "updatedAt": 1797504483287
  }
 ]
