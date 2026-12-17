@@ -210,6 +210,24 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2026-12-17",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2026-12-17",
+  "time": "ab 23:00",
+  "title": "SCATTER 004",
+  "djs": [
+   "Joey Name",
+   "Kneave",
+   "Ru6y"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586012",
+  "url": "https://www.technoairlines.com/event/scatter-004-la-cheetah-club-2026-12-17",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2026-12-17",
   "club": "lokschuppen-berlin-berlin",
   "date": "2026-12-17",
@@ -356,6 +374,37 @@
   "url": "https://www.technoairlines.com/event/twofold-presents-the-christmas-party-stage-radio-2026-12-17",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-sub-club-glasgow-2026-12-17",
+  "club": "sub-club-glasgow",
+  "date": "2026-12-17",
+  "time": "ab 23:00",
+  "title": "FLY - sim0ne - Glasgow",
+  "djs": [
+   "sim0ne",
+   "Jezza & Jod"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2471278",
+  "url": "https://www.technoairlines.com/event/fly-sim0ne-glasgow-sub-club-2026-12-17",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
+  "id": "p-swg3-glasgow-2026-12-17",
+  "club": "swg3-glasgow",
+  "date": "2026-12-17",
+  "time": "ab 19:00",
+  "title": "Ladytron",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2530354",
+  "url": "https://www.technoairlines.com/event/ladytron-swg3-2026-12-17",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-the-dba-manchester-2026-12-17",
@@ -1628,6 +1677,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2026-12-18",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "Ezup 13th Birthday",
+  "djs": [
+   "Ferrie",
+   "Jay Celino"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602767",
+  "url": "https://www.technoairlines.com/event/ezup-13th-birthday-la-cheetah-club-2026-12-18",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-la-cova-hamburg-2026-12-18",
   "club": "la-cova-hamburg",
   "date": "2026-12-18",
@@ -2264,6 +2330,24 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-sub-club-glasgow-2026-12-18",
+  "club": "sub-club-glasgow",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "BREATHE: The Ghost",
+  "djs": [
+   "The Ghost",
+   "Jamie Gunn",
+   "Carmen Baía"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2417017",
+  "url": "https://www.technoairlines.com/event/breathe-garrett-david-sub-club-2026-12-20",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-sudpol-hamburg-2026-12-18",
   "club": "sudpol-hamburg",
   "date": "2026-12-18",
@@ -2283,6 +2367,37 @@
   "url": "https://www.technoairlines.com/event/unceen-with-andata-hoom-sudpol-2026-12-18",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-swg3-glasgow-2026-12-18",
+  "club": "swg3-glasgow",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "WAXXXMAS w/ LOCKLEAD, LEWIS CARROLL, A FOR ALPHA",
+  "djs": [
+   "Lewis Carroll",
+   "A For Alpha"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3/WAXXXMAS-w-LOCKLEAD-LEWIS-CARROLL-A-FOR-ALPHA/43127754/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/waxxxmas-w-locklead-lewis-carroll-a-for-alpha-swg3-2026-12-18",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
+  "id": "p-swg3-glasgow-2026-12-18-2",
+  "club": "swg3-glasgow",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Bollywood Underground",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3-Poetry-Club/Bollywood-Underground/43217290/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/bollywood-underground-swg3-2026-12-18",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-tempio-del-futuro-perduto-mailand-2026-12-18",
@@ -3997,6 +4112,22 @@
   "updatedAt": 1797425109745
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2026-12-19",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Through The Roof // James Poole",
+  "djs": [
+   "James Poole"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2521818",
+  "url": "https://www.technoairlines.com/event/through-the-roof-james-poole-la-cheetah-club-2026-12-19",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-la-cova-hamburg-2026-12-19",
   "club": "la-cova-hamburg",
   "date": "2026-12-19",
@@ -4556,6 +4687,20 @@
   "updatedAt": 1797504873288
  },
  {
+  "id": "p-room-2-glasgow-2026-12-19",
+  "club": "room-2-glasgow",
+  "date": "2026-12-19",
+  "time": "ab 19:00",
+  "title": "Deltamanic @ Room 2, Glasgow",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/Room-2/Deltamanic--Room-2-Glasgow/42829338/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/deltamanic-room-2-glasgow-room-2-2026-12-19",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-rote-sonne-munchen-2026-12-19",
   "club": "rote-sonne-munchen",
   "date": "2026-12-19",
@@ -4770,6 +4915,24 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-sub-club-glasgow-2026-12-19",
+  "club": "sub-club-glasgow",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Subculture with Domenic Cappello b2b Frazi.er + Carl Craig // 11pm - 5am",
+  "djs": [
+   "Domenic Cappello",
+   "Frazi.er",
+   "Carl Craig"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2549937",
+  "url": "https://www.technoairlines.com/event/subculture-with-domenic-cappello-b2b-frazi-er-carl-craig-sub-club-2026-12-19",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-sudpol-hamburg-2026-12-19",
   "club": "sudpol-hamburg",
   "date": "2026-12-19",
@@ -4786,6 +4949,22 @@
   "url": "https://www.technoairlines.com/event/spater-war-alles-moglich-sudpol-2026-12-19",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-swg3-glasgow-2026-12-19",
+  "club": "swg3-glasgow",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Jazzy - Peace & Patience Tour",
+  "djs": [
+   "Jazzy (IRL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3/Jazzy---Peace--Patience-Tour/42530285/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/jazzy-peace-patience-tour-swg3-2026-12-19",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-tanzhaus-west-frankfurt-am-main-2026-12-19",
@@ -5624,6 +5803,24 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2026-12-20",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2026-12-20",
+  "time": "ab 23:00",
+  "title": "KEEP ON with special guest Telford",
+  "djs": [
+   "Telford",
+   "OOFT",
+   "David Barbarossa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590964",
+  "url": "https://www.technoairlines.com/event/keep-on-with-special-guest-telford-la-cheetah-club-2026-12-20",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-lakota-bristol-2026-12-20",
   "club": "lakota-bristol",
   "date": "2026-12-20",
@@ -6102,6 +6299,20 @@
   "url": "https://www.technoairlines.com/event/symbiotikka-at-kitkat-berlin-kitkatclub-2026-12-23",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-la-cheetah-club-glasgow-2026-12-23",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2026-12-23",
+  "time": "ab 23:00",
+  "title": "kairoscapes winter party: ice queens w/ kairogen, milkgirl & shedcat",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600534",
+  "url": "https://www.technoairlines.com/event/kairoscapes-winter-party-ice-queens-w-kairogen-milkgirl-shedcat-la-cheetah-club-2026-12-23",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-pimpernel-munchen-2026-12-23",
@@ -7674,6 +7885,25 @@
   "updatedAt": 1797425109745
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2026-12-26",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "wan aff with VXYX & Neoma",
+  "djs": [
+   "VXYX",
+   "Neoma",
+   "monicat",
+   "SKIMUDA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601066",
+  "url": "https://www.technoairlines.com/event/wan-aff-with-vxyx-neoma-la-cheetah-club-2026-12-26",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-la-cova-hamburg-2026-12-26",
   "club": "la-cova-hamburg",
   "date": "2026-12-26",
@@ -7976,6 +8206,23 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-sub-club-glasgow-2026-12-26",
+  "club": "sub-club-glasgow",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Subculture w/ Telford + Optimo (Espacio) // 11pm - 5am",
+  "djs": [
+   "Telford",
+   "Optimo (Espacio)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573304",
+  "url": "https://www.technoairlines.com/event/subculture-with-tba-sub-club-2026-12-26",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-sudpol-hamburg-2026-12-26",
   "club": "sudpol-hamburg",
   "date": "2026-12-26",
@@ -8001,6 +8248,22 @@
   "url": "https://www.technoairlines.com/event/familie-war-gestern-sudpol-2026-12-26",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-swg3-glasgow-2026-12-26",
+  "club": "swg3-glasgow",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "FLY | Boxing Day | Marsolo",
+  "djs": [
+   "Marsolo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3/FLY--Boxing-Day--Marsolo/42664094/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/fly-boxing-day-marsolo-swg3-2026-12-26",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-tempio-del-futuro-perduto-mailand-2026-12-26",
@@ -8432,6 +8695,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2026-12-27",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2026-12-27",
+  "time": "ab 23:00",
+  "title": "KEEP ON with OOFT! & David Barbarossa",
+  "djs": [
+   "David Barbarossa",
+   "OOFT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590961",
+  "url": "https://www.technoairlines.com/event/keep-on-with-ooft-david-barbarossa-la-cheetah-club-2026-12-27",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-lofi-amsterdam-2026-12-27",
   "club": "lofi-amsterdam",
   "date": "2026-12-27",
@@ -8579,6 +8859,20 @@
   "updatedAt": 1797504873288
  },
  {
+  "id": "p-room-2-glasgow-2026-12-27",
+  "club": "room-2-glasgow",
+  "date": "2026-12-27",
+  "time": "ab 23:00",
+  "title": "PHG Presents: Hydro Afterparty (Adrian Mills + Cloudy)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/Room2/PHG-Presents-Hydro-Afterparty-Adrian-Mills--Cloudy/42697199/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/phg-presents-hydro-afterparty-adrian-mills-cloudy-room-2-2026-12-27",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-sneaky-pete-s-edinburgh-2026-12-27",
   "club": "sneaky-pete-s-edinburgh",
   "date": "2026-12-27",
@@ -8605,6 +8899,26 @@
   "url": "https://www.technoairlines.com/event/winter-whine-9-handstand-papi-b2b-yusuf-suave-strange-brew-2026-12-27",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-swg3-glasgow-2026-12-27",
+  "club": "swg3-glasgow",
+  "date": "2026-12-27",
+  "time": "ab 16:00",
+  "title": "PRESSURE X SOMA 35 (SOLD OUT)",
+  "djs": [
+   "Robert Hood",
+   "Luke Slater",
+   "Slam",
+   "Stevie Cox",
+   "LAZLO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3/PRESSURE-x-SOMA-35/43009392/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/pressure-x-soma-35-swg3-2026-12-27",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-the-loft-manchester-2026-12-27",
@@ -8831,6 +9145,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2026-12-28",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2026-12-28",
+  "time": "ab 23:00",
+  "title": "Big Miz b2b Danse Atmos All Night Long at La Cheetah",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603422",
+  "url": "https://www.technoairlines.com/event/big-miz-b2b-danse-atmos-all-night-long-at-la-cheetah-la-cheetah-club-2026-12-28",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-lost-horizon-bristol-2026-12-28",
   "club": "lost-horizon-bristol",
   "date": "2026-12-28",
@@ -8891,6 +9219,24 @@
   "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-28",
   "addedAt": 1797504719610,
   "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-sub-club-glasgow-2026-12-28",
+  "club": "sub-club-glasgow",
+  "date": "2026-12-28",
+  "time": "ab 23:00",
+  "title": "Animal Farm 22nd Birthday - Philippa Pacho - Red Rooms - Quail",
+  "djs": [
+   "Philippa Pacho",
+   "Red Rooms",
+   "Quail"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2537529",
+  "url": "https://www.technoairlines.com/event/animal-farm-22nd-birthday-philippa-pacho-red-rooms-quail-sub-club-2026-12-28",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-tresor-berlin-2026-12-28",
@@ -9026,6 +9372,26 @@
   "updatedAt": 1797504920836
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2026-12-29",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2026-12-29",
+  "time": "ab 23:00",
+  "title": "Vanish x Accelerate: Christmas Bash",
+  "djs": [
+   "Tosher",
+   "Atomic Playboy",
+   "PHÏA",
+   "Ru6y",
+   "Lyle Godfrey"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588744",
+  "url": "https://www.technoairlines.com/event/vanish-x-volveste-x-accelerate-end-of-year-bash-la-cheetah-club-2026-12-29",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-melkweg-amsterdam-2026-12-29",
   "club": "melkweg-amsterdam",
   "date": "2026-12-29",
@@ -9131,6 +9497,23 @@
   "url": "https://www.technoairlines.com/event/rare-club-lead-up-to-hogmanay-sneaky-petes-2026-12-29",
   "addedAt": 1797504920836,
   "updatedAt": 1797504920836
+ },
+ {
+  "id": "p-sub-club-glasgow-2026-12-29",
+  "club": "sub-club-glasgow",
+  "date": "2026-12-29",
+  "time": "ab 23:00",
+  "title": "Through The Roof // FLETCH & Rooléh (Xmas Special)",
+  "djs": [
+   "FLETCH",
+   "Rooléh"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556179",
+  "url": "https://www.technoairlines.com/event/through-the-roof-xmas-special-sub-club-2026-12-29",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-the-dba-manchester-2026-12-29",
@@ -9242,6 +9625,24 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2026-12-30",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2026-12-30",
+  "time": "ab 23:00",
+  "title": "NoctiDiem // Lloyd Gebbie, Surplus + SMK",
+  "djs": [
+   "Surplus",
+   "SMK (1)",
+   "Lloyd Gebbie"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593977",
+  "url": "https://www.technoairlines.com/event/noctidiem-la-cheetah-club-2026-12-30",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-lehmann-club-stuttgart-2026-12-30",
   "club": "lehmann-club-stuttgart",
   "date": "2026-12-30",
@@ -9319,6 +9720,22 @@
   "url": "https://www.technoairlines.com/event/konversion-new-years-eve-eve-bonanza-sneaky-petes-2026-12-30",
   "addedAt": 1797504920836,
   "updatedAt": 1797504920836
+ },
+ {
+  "id": "p-swg3-glasgow-2026-12-30",
+  "club": "swg3-glasgow",
+  "date": "2026-12-30",
+  "time": "ab 22:00",
+  "title": "FLY x Solus | East End Dubs [3 hour set]",
+  "djs": [
+   "East End Dubs"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3/FLY-x-Solus--East-End-Dubs-3-hour-set/42832742/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/fly-x-solus-east-end-dubs-3-hour-set-swg3-2026-12-30",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-tresor-berlin-2026-12-30",
@@ -10464,6 +10881,24 @@
   "updatedAt": 1797504873288
  },
  {
+  "id": "p-room-2-glasgow-2026-12-31",
+  "club": "room-2-glasgow",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "DRIP NYE",
+  "djs": [
+   "CITYTRONIX",
+   "Spinefluid",
+   "Nuclear Boyfriend"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2570029",
+  "url": "https://www.technoairlines.com/event/drip-nye-room-2-2026-12-31",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-schrotty-koln-2026-12-31",
   "club": "schrotty-koln",
   "date": "2026-12-31",
@@ -10578,6 +11013,24 @@
   "url": "https://www.technoairlines.com/event/strange-brew-new-years-eve-26-strange-brew-2026-12-31",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-sub-club-glasgow-2026-12-31",
+  "club": "sub-club-glasgow",
+  "date": "2026-12-31",
+  "time": "ab 22:30",
+  "title": "Subculture NYE 2026 • 10.30pm - 5am •",
+  "djs": [
+   "DJ Harri",
+   "Stevie Cox",
+   "Telford"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2576140",
+  "url": "https://www.technoairlines.com/event/subculture-nye-2026-10-30pm-5am-sub-club-2026-12-31",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-tanzhaus-west-frankfurt-am-main-2026-12-31",
@@ -12438,6 +12891,24 @@
   "updatedAt": 1797424976674
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2027-01-03",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2027-01-03",
+  "time": "ab 23:00",
+  "title": "KEEP ON with special guest The Burrell Connection / Dream_E",
+  "djs": [
+   "The Burrell Connection",
+   "OOFT",
+   "David Barbarossa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590981",
+  "url": "https://www.technoairlines.com/event/keep-on-with-special-guest-the-burrell-connection-dream_e-la-cheetah-club-2027-01-03",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2027-01-03",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-01-03",
@@ -13142,6 +13613,22 @@
   "url": "https://www.technoairlines.com/event/sissis-friday-w-jangala-sissis-amsterdam-2027-01-08",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-sub-club-glasgow-2027-01-08",
+  "club": "sub-club-glasgow",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "RTM: Slam [All Night]",
+  "djs": [
+   "Slam"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589235",
+  "url": "https://www.technoairlines.com/event/rtm-slam-all-night-sub-club-2027-01-08",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-the-dba-manchester-2027-01-08",
@@ -13930,6 +14417,23 @@
   "url": "https://www.technoairlines.com/event/chapter-3-raus-tba-studionotte-2027-01-09",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-sub-club-glasgow-2027-01-09",
+  "club": "sub-club-glasgow",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Subculture w/ Domenic Cappello + Arlo Duke [£5 B4 12]",
+  "djs": [
+   "Domenic Cappello",
+   "Arlo Duke"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592793",
+  "url": "https://www.technoairlines.com/event/subculture-with-tba-sub-club-2027-01-09",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-tempio-del-futuro-perduto-mailand-2027-01-09",
@@ -14925,6 +15429,20 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-room-2-glasgow-2027-01-15",
+  "club": "room-2-glasgow",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "INTRA: Infliction x Apollo",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/Room-2/INTRA-Infliction-x-Apollo/43121263/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/intra-infliction-x-apollo-room-2-2027-01-15",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-shelter-amsterdam-2027-01-15",
   "club": "shelter-amsterdam",
   "date": "2027-01-15",
@@ -15807,6 +16325,23 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-sub-club-glasgow-2027-01-16",
+  "club": "sub-club-glasgow",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Subculture w/ Harri + Cassy [£5 B4 12]",
+  "djs": [
+   "DJ Harri",
+   "Cassy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592796",
+  "url": "https://www.technoairlines.com/event/subculture-with-tba-sub-club-2027-01-16",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-tanzhaus-west-frankfurt-am-main-2027-01-16",
   "club": "tanzhaus-west-frankfurt-am-main",
   "date": "2027-01-16",
@@ -16105,6 +16640,22 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-swg3-glasgow-2027-01-18",
+  "club": "swg3-glasgow",
+  "date": "2027-01-18",
+  "time": "ab 19:00",
+  "title": "Saint Levant - AFANDI WORLD TOUR",
+  "djs": [
+   "Saint Levant"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/saint-levant-afandi-world-tour/01a15fa6-79d8-745e-8650-79340ef3e325?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/saint-levant-afandi-world-tour-swg3-2027-01-18",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2027-01-19",
   "club": "der-weisse-hase-berlin",
   "date": "2027-01-19",
@@ -16316,6 +16867,22 @@
   "url": "https://www.technoairlines.com/event/perspective-stage-radio-2027-01-21",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-sub-club-glasgow-2027-01-21",
+  "club": "sub-club-glasgow",
+  "date": "2027-01-21",
+  "time": "ab 23:00",
+  "title": "The Trip Glasgow: BREATHE & FLY",
+  "djs": [
+   "The Trip"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602878",
+  "url": "https://www.technoairlines.com/event/the-trip-glasgow-breathe-fly-sub-club-2027-01-21",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-xoyo-london-2027-01-21",
@@ -16726,6 +17293,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2027-01-22",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "SMART//CASUAL",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581467",
+  "url": "https://www.technoairlines.com/event/smart-casual-la-cheetah-club-2027-01-22",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-lakota-bristol-2027-01-22",
   "club": "lakota-bristol",
   "date": "2027-01-22",
@@ -16885,6 +17466,24 @@
   "url": "https://www.technoairlines.com/event/1985-music-residency-four-fridays-in-january-penultimate-party-phonox-2027-01-22",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-room-2-glasgow-2027-01-22",
+  "club": "room-2-glasgow",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "IOS Presents : RAMBO, THOMAS EVANS, +MORE",
+  "djs": [
+   "GO$PEL",
+   "Rambo",
+   "Thomas Evans"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/Room-2/IOS-Presents--GOSPEL-RAMBO-THOMAS-EVANS-MORE/43230803/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/ios-presents-rambo-thomas-evans-more-room-2-2027-01-22",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-salon-des-amateurs-dusseldorf-2027-01-22",
@@ -17722,6 +18321,24 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2027-01-23",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "NoctiDiem // Dig This, Surplus + SMK",
+  "djs": [
+   "Dig This",
+   "Surplus",
+   "SMK (1)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593112",
+  "url": "https://www.technoairlines.com/event/noctidiem-la-cheetah-club-2027-01-23",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-lakota-bristol-2027-01-23",
   "club": "lakota-bristol",
   "date": "2027-01-23",
@@ -17974,6 +18591,23 @@
   "url": "https://www.technoairlines.com/event/stretch-collective-with-edward-e-lina-addsound-strange-brew-2027-01-23",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-sub-club-glasgow-2027-01-23",
+  "club": "sub-club-glasgow",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Subculture w/ Stevie Cox + ISAbella [£5 B4 12]",
+  "djs": [
+   "Stevie Cox",
+   "ISAbella"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592800",
+  "url": "https://www.technoairlines.com/event/subculture-with-tba-sub-club-2027-01-23",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-the-bongo-club-edinburgh-2027-01-23",
@@ -19217,6 +19851,23 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-swg3-glasgow-2027-01-29",
+  "club": "swg3-glasgow",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "ODEN & FATZO [live]",
+  "djs": [
+   "Oden",
+   "Fatzo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605565",
+  "url": "https://www.technoairlines.com/event/oden-fatzo-live-swg3-2027-01-29",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-the-cause-london-2027-01-29",
   "club": "the-cause-london",
   "date": "2027-01-29",
@@ -19935,6 +20586,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2027-01-30",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Erosion: *****, ******** & ***** ******* ******",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594793",
+  "url": "https://www.technoairlines.com/event/erosion-la-cheetah-club-2027-01-30",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-lakota-bristol-2027-01-30",
   "club": "lakota-bristol",
   "date": "2027-01-30",
@@ -20282,6 +20947,37 @@
   "url": "https://www.technoairlines.com/event/no-signal-stage-radio-2027-01-30",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-sub-club-glasgow-2027-01-30",
+  "club": "sub-club-glasgow",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Subculture w/ Telford + John Talabot [£5 B4 12]",
+  "djs": [
+   "Telford",
+   "John Talabot"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592801",
+  "url": "https://www.technoairlines.com/event/subculture-with-tba-sub-club-2027-01-30",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
+  "id": "p-swg3-glasgow-2027-01-30",
+  "club": "swg3-glasgow",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "ROSSI. Glasgow",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3/ROSSI-Glasgow/43223179/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/rossi-glasgow-swg3-2027-01-30",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-the-bongo-club-edinburgh-2027-01-30",
@@ -20845,6 +21541,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-sub-club-glasgow-2027-02-04",
+  "club": "sub-club-glasgow",
+  "date": "2027-02-04",
+  "time": "ab 23:00",
+  "title": "FLY | MALUGI",
+  "djs": [
+   "Malugi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/fly-malugi/01a1c532-f95e-7a57-9b58-8036a1115168?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/fly-malugi-sub-club-2027-02-04",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-the-glove-that-fits-london-2027-02-04",
   "club": "the-glove-that-fits-london",
   "date": "2027-02-04",
@@ -21189,6 +21901,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-la-cheetah-club-glasgow-2027-02-05",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "Lezure 12th Bday: *** ***** b2b ******",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594845",
+  "url": "https://www.technoairlines.com/event/lezure-12th-bday-b2b-la-cheetah-club-2027-02-05",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2027-02-05",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-02-05",
@@ -21378,6 +22104,36 @@
   "url": "https://www.technoairlines.com/event/comewithme-rebrand-pt1-stage-radio-2027-02-05",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-swg3-glasgow-2027-02-05",
+  "club": "swg3-glasgow",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "SWG3 presents Patrick Topping",
+  "djs": [
+   "Patrick Topping"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3/SWG3-Presents-Patrick-Topping/43223065/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/swg3-presents-patrick-topping-swg3-2027-02-05",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
+  "id": "p-swg3-glasgow-2027-02-05-2",
+  "club": "swg3-glasgow",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "DARTSKY - Glasgow",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609335",
+  "url": "https://www.technoairlines.com/event/dartsky-glasgow-swg3-2027-02-05",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-the-glove-that-fits-london-2027-02-05",
@@ -22133,6 +22889,37 @@
   "url": "https://www.technoairlines.com/event/de-binnenstad-sissis-amsterdam-2027-02-06",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-sub-club-glasgow-2027-02-06",
+  "club": "sub-club-glasgow",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Subculture with TBA",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593877",
+  "url": "https://www.technoairlines.com/event/subculture-with-tba-sub-club-2027-02-06",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
+ },
+ {
+  "id": "p-swg3-glasgow-2027-02-06",
+  "club": "swg3-glasgow",
+  "date": "2027-02-06",
+  "time": "ab 14:00",
+  "title": "Bedrock Daytime",
+  "djs": [
+   "John Digweed",
+   "James Zabiela"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3/Bedrock-Day-Time/43237147/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/bedrock-daytime-swg3-2027-02-06",
+  "addedAt": 1797504938084,
+  "updatedAt": 1797504938084
  },
  {
   "id": "p-the-cause-london-2027-02-06",
