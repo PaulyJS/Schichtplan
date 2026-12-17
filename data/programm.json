@@ -68,6 +68,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-climax-institutes-stuttgart-2026-12-17",
+  "club": "climax-institutes-stuttgart",
+  "date": "2026-12-17",
+  "time": "ab 22:00",
+  "title": "HOLYTIZER / XMAS EDITION",
+  "djs": [
+   "Adi Dassler",
+   "Kate no Sleep"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585039",
+  "url": "https://www.technoairlines.com/event/holytizer-xmas-edition-climax-institutes-2026-12-17",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-club-john-doe-amsterdam-2026-12-17",
   "club": "club-john-doe-amsterdam",
   "date": "2026-12-17",
@@ -272,6 +289,24 @@
   "url": "https://www.technoairlines.com/event/grounded-social-radial-2026-12-17",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-romantica-stuttgart-2026-12-17",
+  "club": "romantica-stuttgart",
+  "date": "2026-12-17",
+  "time": "ab 23:00",
+  "title": "KATZENGOLD am DONNERSTAG MARCOS B-DAY mit ENES CAKIR (Stil Vor Talent) etc",
+  "djs": [
+   "Enes Çakır",
+   "Marco Bastone",
+   "Femcat"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594403",
+  "url": "https://www.technoairlines.com/event/katzengold-am-donnerstag-marcos-b-day-mit-enes-cakir-stil-vor-talent-romantica-2026-12-17",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-stage-radio-manchester-2026-12-17",
@@ -740,6 +775,20 @@
   "updatedAt": 1797504719610
  },
  {
+  "id": "p-climax-institutes-stuttgart-2026-12-18",
+  "club": "climax-institutes-stuttgart",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Dstrct One",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599054",
+  "url": "https://www.technoairlines.com/event/dstrct-one-climax-institutes-2026-12-18",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-club-cheek-london-2026-12-18",
   "club": "club-cheek-london",
   "date": "2026-12-18",
@@ -1121,6 +1170,24 @@
   "url": "https://www.technoairlines.com/event/papa-nugs-at-fold-fold-2026-12-18",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2026-12-18",
+  "club": "fridas-pier-stuttgart",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "EUROTRANCE",
+  "djs": [
+   "Paralich",
+   "DJ Gysi",
+   "TECHNORA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573815",
+  "url": "https://www.technoairlines.com/event/eurotrance-fridas-pier-2026-12-18",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-fundbureau-hamburg-2026-12-18",
@@ -1506,6 +1573,29 @@
   "updatedAt": 1797504748699
  },
  {
+  "id": "p-lehmann-club-stuttgart-2026-12-18",
+  "club": "lehmann-club-stuttgart",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "shockwerk x Frenzy *2026 closing*",
+  "djs": [
+   "Blasha & Allatt",
+   "Beau Didier",
+   "Isaiah (NL)",
+   "Mareena",
+   "Rove Ranger",
+   "GLIA",
+   "Tino Machauer",
+   "lex_shockwerk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2569672",
+  "url": "https://www.technoairlines.com/event/shockwerk-x-frenzy-2026-closing-lehmann-club-2026-12-18",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-lofi-amsterdam-2026-12-18",
   "club": "lofi-amsterdam",
   "date": "2026-12-18",
@@ -1883,6 +1973,25 @@
   "url": "https://club.ritterbutzke.com/event/181226-DeborahDeLuca",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-romantica-stuttgart-2026-12-18",
+  "club": "romantica-stuttgart",
+  "date": "2026-12-18",
+  "time": "ab 23:59",
+  "title": "Flagship Store Culture",
+  "djs": [
+   "DANNSEN",
+   "Horkheimer",
+   "karete bu",
+   "Rey&Kjavik"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602990",
+  "url": "https://www.technoairlines.com/event/flagship-store-culture-romantica-2026-12-18",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-rote-sonne-munchen-2026-12-18",
@@ -2923,6 +3032,24 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-climax-institutes-stuttgart-2026-12-19",
+  "club": "climax-institutes-stuttgart",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "PULSE SPECIAL w/Marcus Worgull, Chamelio 3000, TYPSI",
+  "djs": [
+   "Chamelio 3000",
+   "Marcus Worgull",
+   "TYPSI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599891",
+  "url": "https://www.technoairlines.com/event/dstrct-one-w-sanel-chriz-philip-bogdan-dos-nikos-climax-institutes-2026-12-19",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-club-cheek-london-2026-12-19",
   "club": "club-cheek-london",
   "date": "2026-12-19",
@@ -3320,6 +3447,39 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-fridas-pier-stuttgart-2026-12-19",
+  "club": "fridas-pier-stuttgart",
+  "date": "2026-12-19",
+  "time": "ab 16:00",
+  "title": "in.between pres. Mathias Kaden [daytime 16:00-22:00]",
+  "djs": [
+   "Mathias Kaden"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573309",
+  "url": "https://www.technoairlines.com/event/in-between-pres-mathias-kaden-daytime-1600-2200-fridas-pier-2026-12-19",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2026-12-19-2",
+  "club": "fridas-pier-stuttgart",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "19 Years of Discotronic Night with Dominik Eulberg & Marius Lehnert",
+  "djs": [
+   "Dominik Eulberg",
+   "Marius Lehnert"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2574589",
+  "url": "https://www.technoairlines.com/event/19-years-of-discotronic-night-with-dominik-eulberg-marius-lehnert-fridas-pier-2026-12-19",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-garage-noord-amsterdam-2026-12-19",
   "club": "garage-noord-amsterdam",
   "date": "2026-12-19",
@@ -3660,6 +3820,45 @@
   "url": "https://www.technoairlines.com/event/luigi-max-presents-op-001-sonic-evolution-lakota-2026-12-19",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-lehmann-club-stuttgart-2026-12-19",
+  "club": "lehmann-club-stuttgart",
+  "date": "2026-12-19",
+  "time": "ab 23:59",
+  "title": "Lehmann Clubnacht",
+  "djs": [
+   "Chris Liebing",
+   "Alan Fitzpatrick",
+   "ROT.TON",
+   "Raphael Dincsoy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599352",
+  "url": "https://www.technoairlines.com/event/lehmann-clubnacht-lehmann-club-2026-12-19",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
+  "id": "p-lehmann-club-stuttgart-2026-12-19-2",
+  "club": "lehmann-club-stuttgart",
+  "date": "2026-12-19",
+  "time": "ab 23:59",
+  "title": "IN MEMORY OF NEUE HEIMAT x Lehmann Club NACHT",
+  "djs": [
+   "shon",
+   "Millex",
+   "Chris Liebing",
+   "Alan Fitzpatrick",
+   "ROT.TON"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602488",
+  "url": "https://www.technoairlines.com/event/in-memory-of-neue-heimat-x-lehmann-club-nacht-lehmann-club-2026-12-19",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-lieberscholli-munchen-2026-12-19",
@@ -4123,6 +4322,24 @@
   "url": "https://www.technoairlines.com/event/radion-invites-spandau20-radion-2026-12-19",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-romantica-stuttgart-2026-12-19",
+  "club": "romantica-stuttgart",
+  "date": "2026-12-19",
+  "time": "ab 23:59",
+  "title": "Maier's Holy Pampa Lab with Ada & Dave DK (Pampa rec. / Kompakt)",
+  "djs": [
+   "Ada",
+   "Dave DK",
+   "Alexander Maier"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605327",
+  "url": "https://www.technoairlines.com/event/maiers-holy-pampa-lab-with-ada-dave-dk-pampa-rec-kompakt-romantica-2026-12-19",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-rote-sonne-munchen-2026-12-19",
@@ -5202,6 +5419,20 @@
   "updatedAt": 1797504719610
  },
  {
+  "id": "p-romantica-stuttgart-2026-12-20",
+  "club": "romantica-stuttgart",
+  "date": "2026-12-20",
+  "time": "ab 23:30",
+  "title": "BUNTER HUND am SONNTAG mit KRT*HLD",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602555",
+  "url": "https://www.technoairlines.com/event/bunter-hund-am-sonntag-mit-krthld-romantica-2026-12-20",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-the-glove-that-fits-london-2026-12-20",
   "club": "the-glove-that-fits-london",
   "date": "2026-12-20",
@@ -5609,6 +5840,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-climax-institutes-stuttgart-2026-12-24",
+  "club": "climax-institutes-stuttgart",
+  "date": "2026-12-24",
+  "time": "ab 23:00",
+  "title": "CLIMAXMAS",
+  "djs": [
+   "Michael Clash Gottschalk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596609",
+  "url": "https://www.technoairlines.com/event/x-mas-at-climax-climax-institutes-2026-12-24",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-club-john-doe-amsterdam-2026-12-24",
   "club": "club-john-doe-amsterdam",
   "date": "2026-12-24",
@@ -5963,6 +6210,22 @@
   "updatedAt": 1797504748699
  },
  {
+  "id": "p-climax-institutes-stuttgart-2026-12-25",
+  "club": "climax-institutes-stuttgart",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "LOMAX",
+  "djs": [
+   "Michael Clash Gottschalk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595906",
+  "url": "https://www.technoairlines.com/event/lomax-climax-institutes-2026-12-25",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-crack-bellmer-berlin-2026-12-25",
   "club": "crack-bellmer-berlin",
   "date": "2026-12-25",
@@ -6002,6 +6265,22 @@
   "url": "https://www.technoairlines.com/event/techno-ihr-hasen-der-weise-hase-2026-12-25",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2026-12-25",
+  "club": "fridas-pier-stuttgart",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "Mindshift pres. SHDW [ALL NIGHT LONG]",
+  "djs": [
+   "SHDW"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575641",
+  "url": "https://www.technoairlines.com/event/mindshift-pres-shdw-all-night-long-fridas-pier-2026-12-25",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-garage-noord-amsterdam-2026-12-25",
@@ -6251,6 +6530,23 @@
   "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-25",
   "addedAt": 1797504719610,
   "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-romantica-stuttgart-2026-12-25",
+  "club": "romantica-stuttgart",
+  "date": "2026-12-25",
+  "time": "ab 23:59",
+  "title": "WEVIEW ⁄⁄⁄ Special X-Mas-All-Nighter ⁄⁄⁄ HÄNSN b2b Dominik Krammer",
+  "djs": [
+   "Dominik Krammer",
+   "Hansn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607316",
+  "url": "https://www.technoairlines.com/event/weview-%e2%81%84%e2%81%84%e2%81%84-special-x-mas-all-nighter-%e2%81%84%e2%81%84%e2%81%84-hansn-b2b-dominik-krammer-romantica-2026-12-25",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-shelter-amsterdam-2026-12-25",
@@ -6542,6 +6838,22 @@
   "updatedAt": 1797504719610
  },
  {
+  "id": "p-climax-institutes-stuttgart-2026-12-26",
+  "club": "climax-institutes-stuttgart",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "GROOVE SENSATION",
+  "djs": [
+   "Michael Clash Gottschalk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595915",
+  "url": "https://www.technoairlines.com/event/groove-sensation-climax-institutes-2026-12-26",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-club-john-doe-amsterdam-2026-12-26",
   "club": "club-john-doe-amsterdam",
   "date": "2026-12-26",
@@ -6756,6 +7068,24 @@
   "url": "https://www.technoairlines.com/event/fi-x-pan-pot-etage147-fi-2026-12-25",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2026-12-26",
+  "club": "fridas-pier-stuttgart",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "PLUR the last dance 2026",
+  "djs": [
+   "SaltySis",
+   "Daniela Monroe",
+   "the Therapy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586639",
+  "url": "https://www.technoairlines.com/event/plur-the-last-dance-2026-fridas-pier-2026-12-26",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-fundbureau-hamburg-2026-12-26",
@@ -6984,6 +7314,25 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-lehmann-club-stuttgart-2026-12-26",
+  "club": "lehmann-club-stuttgart",
+  "date": "2026-12-26",
+  "time": "ab 23:59",
+  "title": "HALBWELT XMAS EDITION",
+  "djs": [
+   "Paraçek",
+   "Selunia",
+   "Source Code (2)",
+   "crystal crimez (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610675",
+  "url": "https://www.technoairlines.com/event/halbwelt-xmas-edition-lehmann-club-2026-12-26",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2026-12-26",
   "club": "lokschuppen-berlin-berlin",
   "date": "2026-12-26",
@@ -7190,6 +7539,25 @@
   "url": "https://www.technoairlines.com/event/radion-invites-vulged-radion-2026-12-26",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-romantica-stuttgart-2026-12-26",
+  "club": "romantica-stuttgart",
+  "date": "2026-12-26",
+  "time": "ab 23:59",
+  "title": "Freeride Millenium w/ Masha Mar (Los Angeles), Freddy, Stereo Visions, Hjalte, Jorkes",
+  "djs": [
+   "Masha Mar",
+   "Stereo Visions",
+   "Hjalte",
+   "Jorkes"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604993",
+  "url": "https://www.technoairlines.com/event/freeride-millenium-w-masha-mar-los-angeles-freddy-stereo-visions-romantica-2026-12-26",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-shelter-amsterdam-2026-12-26",
@@ -7794,6 +8162,22 @@
   "url": "https://www.technoairlines.com/event/travs-presents-end-of-year-party-2026-radial-2026-12-27",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-romantica-stuttgart-2026-12-27",
+  "club": "romantica-stuttgart",
+  "date": "2026-12-27",
+  "time": "ab 23:30",
+  "title": "BUNTER HUND am SONNTAG mit ELIANO & TYPSI",
+  "djs": [
+   "TYPSI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602556",
+  "url": "https://www.technoairlines.com/event/bunter-hund-am-sonntag-mit-eliano-typsi-romantica-2026-12-27",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-strange-brew-bristol-2026-12-27",
@@ -8407,6 +8791,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-lehmann-club-stuttgart-2026-12-30",
+  "club": "lehmann-club-stuttgart",
+  "date": "2026-12-30",
+  "time": "ab 23:59",
+  "title": "dasstudach (ALL NIGHT LONG)",
+  "djs": [
+   "dasstudach"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599353",
+  "url": "https://www.technoairlines.com/event/dasstudach-all-night-long-lehmann-club-2026-12-30",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-panke-berlin-2026-12-30",
   "club": "panke-berlin",
   "date": "2026-12-30",
@@ -8741,6 +9141,23 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-climax-institutes-stuttgart-2026-12-31",
+  "club": "climax-institutes-stuttgart",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "WELCOME 2027",
+  "djs": [
+   "Michael Clash Gottschalk",
+   "Chamelio 3000"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597059",
+  "url": "https://www.technoairlines.com/event/welcome-2027-climax-institutes-2026-12-31",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-club-john-doe-amsterdam-2026-12-31",
   "club": "club-john-doe-amsterdam",
   "date": "2026-12-31",
@@ -8874,6 +9291,24 @@
   "url": "https://www.technoairlines.com/event/fi-x-neu-2027-fi-2026-12-31",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2026-12-31",
+  "club": "fridas-pier-stuttgart",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "ENDE GUT, ALLES GUT",
+  "djs": [
+   "Dejago",
+   "Louv",
+   "Marius Lehnert"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560993",
+  "url": "https://www.technoairlines.com/event/ende-gut-alles-gut-fridas-pier-2026-12-31",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-fundbureau-hamburg-2026-12-31",
@@ -9460,6 +9895,26 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-romantica-stuttgart-2026-12-31",
+  "club": "romantica-stuttgart",
+  "date": "2026-12-31",
+  "time": "ab 23:59",
+  "title": "Romantica SILVESTER 'KNALL BALL' - BIS 14UHR",
+  "djs": [
+   "Alexander Maier",
+   "Jorkes",
+   "Marco Bastone",
+   "Femcat",
+   "Skinny P (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592079",
+  "url": "https://www.technoairlines.com/event/romantica-silvester-knall-ball-bis-14uhr-romantica-2026-12-31",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-schrotty-koln-2026-12-31",
   "club": "schrotty-koln",
   "date": "2026-12-31",
@@ -9947,6 +10402,24 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-climax-institutes-stuttgart-2027-01-01",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-01",
+  "time": "ab 23:00",
+  "title": "This !s & zuurii präsentieren Fernando Pais (The Birthday Celebration)",
+  "djs": [
+   "TRNKA",
+   "NeTHiNG",
+   "E-PUNK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2552082",
+  "url": "https://www.technoairlines.com/event/this-s-zuurii-prasentieren-fernando-pais-the-birthday-celebration-climax-institutes-2027-01-01",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-club-raum-amsterdam-2027-01-01",
   "club": "club-raum-amsterdam",
   "date": "2027-01-01",
@@ -10261,6 +10734,25 @@
   "url": "https://www.technoairlines.com/event/koko-electronic-east-end-dubs-koko-2027-01-01",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-lehmann-club-stuttgart-2027-01-01",
+  "club": "lehmann-club-stuttgart",
+  "date": "2027-01-01",
+  "time": "ab 14:00",
+  "title": "PUMP • Gay - Queer - Open-minded",
+  "djs": [
+   "KVKN",
+   "Alicea",
+   "GROOVESICK",
+   "Ben Hille"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607827",
+  "url": "https://www.technoairlines.com/event/pump-gay-queer-open-minded-lehmann-club-2027-01-01",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-lofi-amsterdam-2027-01-01",
@@ -13784,6 +14276,23 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-climax-institutes-stuttgart-2027-01-16",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "DANSE AVEC MOI",
+  "djs": [
+   "Chamelio 3000",
+   "Schlepp Geist"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609483",
+  "url": "https://www.technoairlines.com/event/danse-avec-moi-climax-institutes-2027-01-16",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-club-cheek-london-2027-01-16",
   "club": "club-cheek-london",
   "date": "2027-01-16",
@@ -13965,6 +14474,42 @@
   "url": "https://www.technoairlines.com/event/samstag-16-01-2027-fi-wiedereroffnung-2027-mit-einer-langen-nacht-a-fi-2027-01-16",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-01-16",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-01-16",
+  "time": "ab 16:00",
+  "title": "in.between [daytime event 16:00-22:00]",
+  "djs": [
+   "Mira",
+   "Chris Schwarzwälder",
+   "DIEGÖ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582377",
+  "url": "https://www.technoairlines.com/event/in-between-fridas-pier-2027-01-16",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-01-16-2",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Pan-Pot [RE-OPENING 2027]",
+  "djs": [
+   "Pan-Pot",
+   "Bjørnson",
+   "Chris Hirose"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582381",
+  "url": "https://www.technoairlines.com/event/pan-pot-re-opening-2027-fridas-pier-2027-01-16",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-fundbureau-hamburg-2027-01-16",
@@ -14819,6 +15364,23 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-climax-institutes-stuttgart-2027-01-22",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "WORN-OUT",
+  "djs": [
+   "Roseen",
+   "VAN HEGEN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602342",
+  "url": "https://www.technoairlines.com/event/worn-out-climax-institutes-2027-01-22",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-club-raum-amsterdam-2027-01-22",
   "club": "club-raum-amsterdam",
   "date": "2027-01-22",
@@ -15666,6 +16228,20 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-climax-institutes-stuttgart-2027-01-23",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "HSTLR SERIES",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605847",
+  "url": "https://www.technoairlines.com/event/hstlr-series-climax-institutes-2027-01-23",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-club-john-doe-amsterdam-2027-01-23",
   "club": "club-john-doe-amsterdam",
   "date": "2027-01-23",
@@ -15867,6 +16443,20 @@
   "url": "https://www.technoairlines.com/event/labyrinth-presents-ame-dj-all-night-long-fold-2027-01-23",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-01-23",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "RAZZIA x PLÖTZLICH",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608339",
+  "url": "https://www.technoairlines.com/event/razzia-x-plotzlich-fridas-pier-2027-01-23",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-gewolbe-koln-2027-01-23",
@@ -17358,6 +17948,20 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-romantica-stuttgart-2027-01-29",
+  "club": "romantica-stuttgart",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "Entrance",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607733",
+  "url": "https://www.technoairlines.com/event/entrance-romantica-2027-01-29",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
   "id": "p-shelter-amsterdam-2027-01-29",
   "club": "shelter-amsterdam",
   "date": "2027-01-29",
@@ -17970,6 +18574,24 @@
   "url": "https://www.technoairlines.com/event/cartulis-new-era-fold-2027-01-30",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-01-30",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "TRANCEPORT",
+  "djs": [
+   "DJ DRECKISCH",
+   "DIXI",
+   "crystal crimez (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589043",
+  "url": "https://www.technoairlines.com/event/tranceport-fridas-pier-2027-01-30",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-gate-milano-mailand-2027-01-30",
@@ -19129,6 +19751,26 @@
   "url": "https://www.technoairlines.com/event/klub-verboten-x-fold-x-london-fold-2027-02-05",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-02-05",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-02-05",
+  "time": "ab 22:00",
+  "title": "DACHSESSION",
+  "djs": [
+   "CHIEF QUEEF",
+   "LEXII.",
+   "Gina Demarchi",
+   "Joy Boy",
+   "DJ BREXIT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607104",
+  "url": "https://www.technoairlines.com/event/dachsession-fridas-pier-2027-02-05",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
  },
  {
   "id": "p-gate-milano-mailand-2027-02-05",
