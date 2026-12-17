@@ -9804,6 +9804,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-kassablanca-jena-2026-12-27",
+  "club": "kassablanca-jena",
+  "date": "2026-12-27",
+  "time": "ab 23:00",
+  "title": "FAT-Jahresabschluss 2026",
+  "djs": [
+   "AliA",
+   "Dyslecta"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2574504",
+  "url": "https://www.technoairlines.com/event/fat-jahresabschluss-2026-kassablanca-2026-12-27",
+  "addedAt": 1797505149205,
+  "updatedAt": 1797505149205
+ },
+ {
   "id": "p-kitkatclub-berlin-2026-12-27",
   "club": "kitkatclub-berlin",
   "date": "2026-12-27",
@@ -20501,6 +20518,23 @@
   "url": "https://www.technoairlines.com/event/emily-nash-samantha-neal-elvoa-free-party-joshua-brooks-2027-01-23",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-kassablanca-jena-2027-01-23",
+  "club": "kassablanca-jena",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "Aroma + Gala: DJs: Gerd Janson - Alba - Marlis - Carlo Bonanza",
+  "djs": [
+   "Gerd Janson",
+   "Carlo Bonanza"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583635",
+  "url": "https://www.technoairlines.com/event/aroma-gala-djs-gerd-janson-alba-marlis-carlo-bonanza-kassablanca-2027-01-23",
+  "addedAt": 1797505149205,
+  "updatedAt": 1797505149205
  },
  {
   "id": "p-kater-blau-berlin-2027-01-23",
