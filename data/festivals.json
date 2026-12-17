@@ -489,16 +489,19 @@
   "id": "awakenings-festival",
   "name": "Awakenings Festival",
   "start": "2027-07-09",
-  "dateText": "09.–11.07.",
+  "dateText": "Fr 09. – So 11.07.2027",
   "days": 3,
   "loc": "Beekse Bergen, Hilvarenbeek",
   "country": "NL",
   "typ": "Camping",
   "sound": "Techno",
   "fit": 2,
-  "lineup": "2026 dabei: Kettama",
+  "lineup": "2027 bestätigt: Pegassi, Chris Stussy, Ueberrest (+ Ben Klock, Marcel Dettmann, Charlotte de Witte, Adam Beyer, Joris Voorn, DJ Rush, Freddy K, Dax J, Alarico, Daria Kolosova, 999999999, KI/KI …) · Vorjahr (2026): Kettama",
   "note": "Camping-Pässe",
-  "url": "https://www.awakenings.com"
+  "url": "https://www.awakenings.com",
+  "ticketUrl": "https://shop.awakenings.com/en/awakenings-festival-2027",
+  "saleNote": "Vorverkauf läuft (Preise nicht angegeben)",
+  "changedAt": 1797488829484
  },
  {
   "id": "stone-techno-festival",
@@ -560,9 +563,10 @@
   "typ": "Camping",
   "sound": "EDM, Techno, Hard Techno, Trance",
   "fit": 1,
-  "lineup": "Keiner aus deiner Liste gefunden (2026 u. a. Schrotthagen, SHOKI287)",
+  "lineup": "2027 noch kein Crew-DJ (bisher Steve Aoki, Lost Frequencies, Don Diablo, BUNT.) · Vorjahr (2026): keiner aus der Crew (u. a. Schrotthagen, SHOKI287)",
   "note": "Teilweise schon ausverkauft",
-  "url": "https://www.parookaville.com"
+  "url": "https://www.parookaville.com",
+  "changedAt": 1797488829484
  },
  {
   "id": "sea-you-festival",
