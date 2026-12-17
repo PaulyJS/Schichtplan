@@ -4652,6 +4652,23 @@
   "updatedAt": 1797504825463
  },
  {
+  "id": "p-klokgebouw-eindhoven-2026-12-19",
+  "club": "klokgebouw-eindhoven",
+  "date": "2026-12-19",
+  "time": "ab 16:00",
+  "title": "Joris Voorn / Bart Skils",
+  "djs": [
+   "Joris Voorn",
+   "Bart Skils"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2553713",
+  "url": "https://www.technoairlines.com/event/joris-voorn-bart-skils-klokgebouw-2026-12-19",
+  "addedAt": 1797505285839,
+  "updatedAt": 1797505285839
+ },
+ {
   "id": "p-klunkerkranich-berlin-2026-12-19",
   "club": "klunkerkranich-berlin",
   "date": "2026-12-19",
