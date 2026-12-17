@@ -3295,6 +3295,24 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-amp-munster-2026-12-19",
+  "club": "amp-munster",
+  "date": "2026-12-19",
+  "time": "ab 23:59",
+  "title": "PANORAMA pres BAUGRUPPE90, Valeby & Luzinka",
+  "djs": [
+   "BAUGRUPPE90",
+   "Valeby",
+   "Luzinka"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571711",
+  "url": "https://www.technoairlines.com/event/panorama-amp-2026-12-19",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
+ },
+ {
   "id": "p-amt-berlin-2026-12-19",
   "club": "amt-berlin",
   "date": "2026-12-19",
@@ -8360,6 +8378,26 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-fusion-club-munster-2026-12-26",
+  "club": "fusion-club-munster",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "TECHNO RULEZ! PRES. Chris Liebing",
+  "djs": [
+   "Chris Liebing",
+   "Drumcomplex",
+   "Tiko",
+   "SeKond SKin",
+   "Sven Kerkhoff"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2549684",
+  "url": "https://www.technoairlines.com/event/techno-rulez-pres-chris-liebing-fusion-club-2026-12-26",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
+ },
+ {
   "id": "p-gate-milano-mailand-2026-12-26",
   "club": "gate-milano-mailand",
   "date": "2026-12-26",
@@ -10702,6 +10740,24 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-amp-munster-2026-12-31",
+  "club": "amp-munster",
+  "date": "2026-12-31",
+  "time": "ab 23:59",
+  "title": "Amp Silvester with Amp Soundsystem",
+  "djs": [
+   "Matzubi",
+   "Vinur",
+   "RED MOJO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572641",
+  "url": "https://www.technoairlines.com/event/amp-silvester-with-amp-soundsystem-amp-2026-12-31",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
+ },
+ {
   "id": "p-audiodrome-alive-club-turin-2026-12-31",
   "club": "audiodrome-alive-club-turin",
   "date": "2026-12-31",
@@ -11147,6 +11203,25 @@
   "url": "https://www.technoairlines.com/event/silvester-randale-im-fundi-fundbureau-2026-12-31",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-fusion-club-munster-2026-12-31",
+  "club": "fusion-club-munster",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "Die Abfahrt - Silvester Rave",
+  "djs": [
+   "AINA.KRU",
+   "ALYF",
+   "ZOMBIE1000",
+   "Demontime"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589313",
+  "url": "https://www.technoairlines.com/event/die-abfahrt-silvester-rave-fusion-club-2026-12-31",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
  },
  {
   "id": "p-gashouder-amsterdam-2026-12-31",
@@ -13760,6 +13835,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-fusion-club-munster-2027-01-02",
+  "club": "fusion-club-munster",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Wir Kinder vom Hawerkamp - Keller Ediiton",
+  "djs": [
+   "Dennis Siemion",
+   "Ulla"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589315",
+  "url": "https://www.technoairlines.com/event/wir-kinder-vom-hawerkamp-keller-ediiton-fusion-club-2027-01-02",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
+ },
+ {
   "id": "p-gewolbe-koln-2027-01-02",
   "club": "gewolbe-koln",
   "date": "2027-01-02",
@@ -15253,6 +15345,20 @@
   "url": "https://www.technoairlines.com/event/fabric-demi-riquisimo-roi-perez-lulah-francs-ady-toledano-niks-h-fabric-2027-01-09",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-fusion-club-munster-2027-01-09",
+  "club": "fusion-club-munster",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Richtig dick Techno with Tiefundton, Felix Reichelt, Sagezza",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593568",
+  "url": "https://www.technoairlines.com/event/richtig-dick-techno-with-tiefundton-felix-reichelt-sagezza-fusion-club-2027-01-09",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
  },
  {
   "id": "p-gewolbe-koln-2027-01-09",
@@ -16962,6 +17068,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-amp-munster-2027-01-16",
+  "club": "amp-munster",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "PANORAMA",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604735",
+  "url": "https://www.technoairlines.com/event/panorama-amp-2027-01-16",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
+ },
+ {
   "id": "p-baalsaal-hamburg-2027-01-16",
   "club": "baalsaal-hamburg",
   "date": "2027-01-16",
@@ -17331,6 +17451,25 @@
   "url": "https://www.technoairlines.com/event/aotm-x-fundbureau-with-shawty-fundbureau-2027-01-16",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-fusion-club-munster-2027-01-16",
+  "club": "fusion-club-munster",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Wir Sind Die Nacht with Noise Not War, PRAKAS a.m",
+  "djs": [
+   "Noise Not War",
+   "PRAKAS",
+   "FLEXTASY",
+   "Illuminati_Techno"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604839",
+  "url": "https://www.technoairlines.com/event/wir-sind-die-nacht-with-noise-not-war-prakas-a-m-fusion-club-2027-01-16",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
  },
  {
   "id": "p-gate-milano-mailand-2027-01-16",
@@ -19338,6 +19477,20 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-amp-munster-2027-01-23",
+  "club": "amp-munster",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "SHIFT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587831",
+  "url": "https://www.technoairlines.com/event/shift-amp-2027-01-23",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
+ },
+ {
   "id": "p-artheater-koln-2027-01-23",
   "club": "artheater-koln",
   "date": "2027-01-23",
@@ -20679,6 +20832,20 @@
   "url": "https://www.technoairlines.com/event/ambers-presents-dillinja-kahn-neek-vs-gorgon-sound-mixtress-ambers-2027-01-29",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-amp-munster-2027-01-29",
+  "club": "amp-munster",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "ENDSTATION SEHNSUCHT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589022",
+  "url": "https://www.technoairlines.com/event/endstation-sehnsucht-amp-2027-01-29",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
  },
  {
   "id": "p-apollo-club-mailand-2027-01-29",
@@ -24426,6 +24593,26 @@
   "url": "https://www.technoairlines.com/event/tech-couture-7-years-of-sxc-techno-fold-2027-02-06",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-fusion-club-munster-2027-02-06",
+  "club": "fusion-club-munster",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Techno Rulez! x Bassgeflüster",
+  "djs": [
+   "Klanglos",
+   "Mark Dekoda",
+   "Sylvie Miles",
+   "OLEA",
+   "Tiko"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586332",
+  "url": "https://www.technoairlines.com/event/techno-rulez-x-bassgefluster-fusion-club-2027-02-06",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
  },
  {
   "id": "p-hangar-34-liverpool-2027-02-06",
