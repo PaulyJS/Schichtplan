@@ -2827,6 +2827,23 @@
   "updatedAt": 1797425109745
  },
  {
+  "id": "p-volks-brighton-2026-12-18",
+  "club": "volks-brighton",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "N4 Records & Aftershock Xmas Party",
+  "djs": [
+   "Pete Cannon",
+   "Natural Selection"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602141",
+  "url": "https://www.technoairlines.com/event/n4-records-aftershock-xmas-party-volks-2026-12-18",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
+ },
+ {
   "id": "p-volt-mailand-2026-12-18",
   "club": "volt-mailand",
   "date": "2026-12-18",
@@ -5587,6 +5604,23 @@
   "url": "https://www.void-club.de",
   "addedAt": 1797425109745,
   "updatedAt": 1797425109745
+ },
+ {
+  "id": "p-volks-brighton-2026-12-19",
+  "club": "volks-brighton",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Canvas Cuts",
+  "djs": [
+   "Aries",
+   "Deefa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602143",
+  "url": "https://www.technoairlines.com/event/canvas-cuts-volks-2026-12-19",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
  },
  {
   "id": "p-volt-mailand-2026-12-19",
@@ -8698,6 +8732,23 @@
   "updatedAt": 1797425109745
  },
  {
+  "id": "p-volks-brighton-2026-12-26",
+  "club": "volks-brighton",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "30 Years of Volks: Album Launch",
+  "djs": [
+   "Unglued",
+   "IYRE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602145",
+  "url": "https://www.technoairlines.com/event/30-years-of-volks-album-launch-volks-2026-12-26",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
+ },
+ {
   "id": "p-xoyo-london-2026-12-26",
   "club": "xoyo-london",
   "date": "2026-12-26",
@@ -10425,6 +10476,27 @@
   "updatedAt": 1797504894354
  },
  {
+  "id": "p-concorde-2-brighton-2026-12-31",
+  "club": "concorde-2-brighton",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "Moody Disco NYE Brighton: Job de Jong, Danny Snowden, Ryan Resso, Chopper + more",
+  "djs": [
+   "Job de Jong",
+   "Danny Snowden",
+   "Ryan Resso",
+   "Chopper (UK)",
+   "Odela Sound",
+   "Sway-B"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604515",
+  "url": "https://www.technoairlines.com/event/moody-disco-nye-brighton-job-de-jong-danny-snowden-ryan-resso-chop-concorde-2-2026-12-31",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2026-12-31",
   "club": "der-weisse-hase-berlin",
   "date": "2026-12-31",
@@ -11034,6 +11106,22 @@
   "updatedAt": 1797504719610
  },
  {
+  "id": "p-patterns-brighton-2026-12-31",
+  "club": "patterns-brighton",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "New Year's Eve with Badger",
+  "djs": [
+   "Badger (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/Patterns-Brighton/New-Years-Eve-w-BADGER/43122260/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/new-years-eve-with-badger-patterns-2026-12-31",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
+ },
+ {
   "id": "p-pkh-warehouse-berlin-2026-12-31",
   "club": "pkh-warehouse-berlin",
   "date": "2026-12-31",
@@ -11073,6 +11161,28 @@
   "url": "https://www.technoairlines.com/event/home-again-x-koffain-nye-prince-charles-coco-boule-prince-charles-2026-12-31",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-quarters-brighton-2026-12-31",
+  "club": "quarters-brighton",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "Quarters NYE",
+  "djs": [
+   "Darius Syrossian",
+   "Funk Cartel",
+   "FLORENTIA",
+   "B2B The Movement",
+   "BLAYZE",
+   "Georgie Barr",
+   "Rian Mahandru"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/Quarters-Brighton/Quarters-NYE/43053870/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/quarters-nye-quarters-2026-12-31",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
  },
  {
   "id": "p-radion-amsterdam-2026-12-31",
@@ -11667,6 +11777,23 @@
   "url": "https://www.void-club.de",
   "addedAt": 1797425109745,
   "updatedAt": 1797425109745
+ },
+ {
+  "id": "p-volks-brighton-2026-12-31",
+  "club": "volks-brighton",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "30 Years of Volks presents: Fabio & Grooverider (Up Close & Personal) NYE",
+  "djs": [
+   "Fabio",
+   "Grooverider"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/Volks-NYE-2026-12-Hour-Rave-with-Fabio--Grooverider/43124924/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/30-years-of-volks-presents-fabio-grooverider-up-close-personal-volks-2026-12-31",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
  },
  {
   "id": "p-weekend-club-berlin-2026-12-31",
@@ -12316,6 +12443,22 @@
   "url": "https://www.technoairlines.com/event/moquette-paloma-2027-01-01",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-patterns-brighton-2027-01-01",
+  "club": "patterns-brighton",
+  "date": "2027-01-01",
+  "time": "ab 17:00",
+  "title": "Horse Meat Disco: New Year's Daytime Disco",
+  "djs": [
+   "Horse Meat Disco"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/Patterns-Brighton/Horse-Meat-Disco-New-Years-Daytime-Disco/43222160/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/horse-meat-disco-new-years-daytime-disco-patterns-2027-01-01",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
  },
  {
   "id": "p-phonox-london-2027-01-01",
@@ -15804,6 +15947,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-quarters-brighton-2027-01-15",
+  "club": "quarters-brighton",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Free The Rave with Benny Page + Doktor",
+  "djs": [
+   "Benny Page",
+   "Doktor"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/Quarters-Brighton/Free-The-Rave-w-Benny-Page--Doktor/43193904/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/free-the-rave-with-benny-page-doktor-quarters-2027-01-15",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
+ },
+ {
   "id": "p-radial-london-2027-01-15",
   "club": "radial-london",
   "date": "2027-01-15",
@@ -16009,6 +16169,27 @@
   "url": "https://www.technoairlines.com/event/trauma-unit-tba-venue-mot-2027-01-15",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-volks-brighton-2027-01-15",
+  "club": "volks-brighton",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Novo Speed - 8hrs of Techno, Acid & Trance",
+  "djs": [
+   "Markus Saarländer",
+   "Josie Tabb",
+   "Bil-Sol",
+   "Spinks",
+   "Lebby",
+   "Acid Carbon"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586520",
+  "url": "https://www.technoairlines.com/event/novo-speed-8hrs-of-techno-acid-trance-volks-2027-01-15",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
  },
  {
   "id": "p-weekend-club-berlin-2027-01-15",
@@ -18231,6 +18412,28 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-volks-brighton-2027-01-22",
+  "club": "volks-brighton",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "City Wall x Saytek Live",
+  "djs": [
+   "Acid Carbon",
+   "DJ_Auri",
+   "Gosia",
+   "Nathan Godolphin",
+   "PETRU",
+   "Ross Harper",
+   "Saytek"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/The-Volks-Nightclub/City-Wall-x-Saytek-Live/43184413/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/city-wall-x-saytek-live-volks-2027-01-22",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
+ },
+ {
   "id": "p-weekend-club-berlin-2027-01-22",
   "club": "weekend-club-berlin",
   "date": "2027-01-22",
@@ -19040,6 +19243,22 @@
   "url": "https://www.technoairlines.com/event/the-north-quarter-fd-fox-redeyes-steo-styke-total-science-phonox-2027-01-23",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-quarters-brighton-2027-01-23",
+  "club": "quarters-brighton",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "GROUNDWORK 004: Smokey Bubblin B",
+  "djs": [
+   "Smokey Bubblin' B"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/Quarters-Brighton/GROUNDWORK-004-Smokey-Bubblin-B/43198209/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/groundwork-004-smokey-bubblin-b-quarters-2027-01-23",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
  },
  {
   "id": "p-shelter-amsterdam-2027-01-23",
@@ -20251,6 +20470,26 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-quarters-brighton-2027-01-29",
+  "club": "quarters-brighton",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Simula presents Dance Macabre",
+  "djs": [
+   "Simula",
+   "Jakes",
+   "Skantia",
+   "SMG (UK)",
+   "GAIA (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/Quarters-Brighton/Simula-Presents-Dance-Macabre/43223173/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/simula-presents-dance-macabre-quarters-2027-01-29",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
+ },
+ {
   "id": "p-radial-london-2027-01-29",
   "club": "radial-london",
   "date": "2027-01-29",
@@ -21415,6 +21654,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-patterns-brighton-2027-01-30",
+  "club": "patterns-brighton",
+  "date": "2027-01-30",
+  "time": "ab 16:00",
+  "title": "Low Steppa UK Tour: Brighton",
+  "djs": [
+   "Low Steppa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/Patterns-Brighton/Low-Steppa-UK-Tour-Brighton/43197074/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/low-steppa-uk-tour-brighton-patterns-2027-01-30",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
+ },
+ {
   "id": "p-phonox-london-2027-01-30",
   "club": "phonox-london",
   "date": "2027-01-30",
@@ -21769,6 +22024,20 @@
   "url": "https://www.technoairlines.com/event/dorisburg-live-yu-su-sam-goku-stella-z-flipped-village-underground-2027-01-30",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-volks-brighton-2027-01-30",
+  "club": "volks-brighton",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Metalheadz: Blue Note Sessions (Brighton)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585345",
+  "url": "https://www.technoairlines.com/event/metalheadz-blue-note-sessions-brighton-volks-2027-01-30",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
  },
  {
   "id": "p-xoyo-london-2027-01-30",
@@ -22652,6 +22921,40 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-quarters-brighton-2027-02-05",
+  "club": "quarters-brighton",
+  "date": "2027-02-05",
+  "time": "ab 18:00",
+  "title": "Gilles Peterson",
+  "djs": [
+   "Gilles Peterson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/Quarters-Brighton/Gilles-Peterson/43248122/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/gilles-peterson-quarters-2027-02-05",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
+ },
+ {
+  "id": "p-quarters-brighton-2027-02-05-2",
+  "club": "quarters-brighton",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "20 Years Of Symmetry with Break, DLR, Zero T & Kira",
+  "djs": [
+   "Break",
+   "DLR",
+   "Zero T"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/Quarters-Brighton/20-Years-Of-Symmetry-w-Break--more-TBA/43195024/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/20-years-of-symmetry-with-break-more-tba-quarters-2027-02-05",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
+ },
+ {
   "id": "p-radion-amsterdam-2027-02-05",
   "club": "radion-amsterdam",
   "date": "2027-02-05",
@@ -23489,6 +23792,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-quarters-brighton-2027-02-06",
+  "club": "quarters-brighton",
+  "date": "2027-02-06",
+  "time": "ab 16:00",
+  "title": "Quarters & LWE present: Touch Of Funk",
+  "djs": [
+   "Touch Of Funk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604815",
+  "url": "https://www.technoairlines.com/event/quarters-lwe-present-touch-of-funk-quarters-2027-02-06",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
+ },
+ {
   "id": "p-schrotty-koln-2027-02-06",
   "club": "schrotty-koln",
   "date": "2027-02-06",
@@ -23826,6 +24145,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-patterns-brighton-2027-02-07",
+  "club": "patterns-brighton",
+  "date": "2027-02-07",
+  "time": "ab 14:00",
+  "title": "Brighton Sundae with Lady Jane Bongo",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/Patterns-Brighton/Brighton-Sundae-w-Lady-Jane-Bongo/43238021/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/brighton-sundae-with-lady-jane-bongo-patterns-2027-02-07",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
+ },
+ {
   "id": "p-sneaky-pete-s-edinburgh-2027-02-07",
   "club": "sneaky-pete-s-edinburgh",
   "date": "2027-02-07",
@@ -23985,6 +24318,20 @@
   "url": "https://www.technoairlines.com/event/london-concrete-ormside-projects-2027-02-11",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-patterns-brighton-2027-02-11",
+  "club": "patterns-brighton",
+  "date": "2027-02-11",
+  "time": "ab 19:30",
+  "title": "Bexblu & Paul Stephan World Tour - Brighton",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/Patterns-Brighton/Bexblu--Paul-Stephan-World-Tour---Brighton/43123648/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/bexblu-paul-stephan-world-tour-brighton-patterns-2027-02-11",
+  "addedAt": 1797504978714,
+  "updatedAt": 1797504978714
  },
  {
   "id": "p-the-loft-manchester-2027-02-11",
