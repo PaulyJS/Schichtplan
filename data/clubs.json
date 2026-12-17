@@ -10563,5 +10563,78 @@
    "technoairlines": "https://www.technoairlines.com/club/yellow-arch-studios-sheffield"
   },
   "addedAt": 1797421580444
+ },
+ {
+  "id": "sissis-amsterdam",
+  "name": "SISSI'S",
+  "city": "Amsterdam",
+  "country": "NL",
+  "area": "Schinkelbuurt (Zuid)",
+  "address": "Anthony Fokkerweg 3, Amsterdam",
+  "sound": "House · Techno",
+  "aliases": [
+   "Sissi's",
+   "Sissi's Expo-Resto",
+   "SISSI'S Amsterdam"
+  ],
+  "sources": {
+   "ade": "https://www.amsterdam-dance-event.nl/en/venues/sissis-expo-resto/1507913/"
+  },
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797488604619
+ },
+ {
+  "id": "parallel-amsterdam",
+  "name": "Parallel",
+  "city": "Amsterdam",
+  "country": "NL",
+  "area": "Noord",
+  "address": "Buiksloterweg 5C, Amsterdam",
+  "sound": "Techno · House",
+  "aliases": [
+   "Parallel Amsterdam"
+  ],
+  "sources": {
+   "ade": "https://www.amsterdam-dance-event.nl/en/venues/parallel/1632125",
+   "ra_news": "https://ra.co/news/76980"
+  },
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797488604619
+ },
+ {
+  "id": "ancienne-belgique-brussel",
+  "name": "Ancienne Belgique",
+  "city": "Brüssel",
+  "cityAlt": "Brussels",
+  "country": "BE",
+  "area": "Zentrum",
+  "address": "Anspachlaan 110, 1000 Brussel",
+  "lat": 50.8481,
+  "lng": 4.3486,
+  "website": "https://www.abconcerts.be",
+  "sound": "Konzerte · Electronic",
+  "type": "Konzerthalle",
+  "aliases": [
+   "AB",
+   "Ancienne Belgique (AB)"
+  ],
+  "sources": {},
+  "addedAt": 1797488604619
+ },
+ {
+  "id": "universiteit-twente-enschede",
+  "name": "Universiteit Twente",
+  "city": "Enschede",
+  "country": "NL",
+  "address": "Drienerlolaan 5, 7522 NB Enschede",
+  "sound": "Festival-Gelände (De Reactie)",
+  "type": "Open-Air-Gelände",
+  "aliases": [
+   "University of Twente",
+   "UT Campus"
+  ],
+  "sources": {},
+  "note": "Campus-Gelände, Austragungsort von De Reactie. Koordinaten folgen.",
+  "addedAt": 1797488604619
  }
 ]
