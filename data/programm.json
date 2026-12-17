@@ -1934,6 +1934,20 @@
   "updatedAt": 1797425125100
  },
  {
+  "id": "p-oma-doris-dortmund-2026-12-18",
+  "club": "oma-doris-dortmund",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "kadō",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601819",
+  "url": "https://www.technoairlines.com/event/kado-oma-doris-2026-12-18",
+  "addedAt": 1797504956666,
+  "updatedAt": 1797504956666
+ },
+ {
   "id": "p-oxi-berlin-2026-12-18",
   "club": "oxi-berlin",
   "date": "2026-12-18",
@@ -5344,6 +5358,32 @@
   "updatedAt": 1797424976674
  },
  {
+  "id": "p-tresor-west-dortmund-2026-12-19",
+  "club": "tresor-west-dortmund",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "Tresor.West Closing",
+  "djs": [
+   "909 Schneider",
+   "Anuli",
+   "BORGBORG",
+   "Dychromatic",
+   "Elli Acula",
+   "Justine Perry",
+   "makahaun",
+   "Medea",
+   "Rostøm",
+   "Schiela",
+   "Shaleen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577316",
+  "url": "https://www.technoairlines.com/event/tresor-west-closing-tresor-west-2026-12-19",
+  "addedAt": 1797504956666,
+  "updatedAt": 1797504956666
+ },
+ {
   "id": "p-tunnel-mailand-2026-12-19",
   "club": "tunnel-mailand",
   "date": "2026-12-19",
@@ -7906,6 +7946,22 @@
   "url": "https://www.technoairlines.com/event/solardo-boxing-day-joshua-brooks-2026-12-26",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-junkyard-dortmund-2026-12-26",
+  "club": "junkyard-dortmund",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Faster w/ Somewhen",
+  "djs": [
+   "Somewhen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/faster-w-somewhen/01a1ad8d-4fd7-77bd-9dc9-13f8becf7de7?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/faster-w-somewhen-junkyard-2026-12-26",
+  "addedAt": 1797504956666,
+  "updatedAt": 1797504956666
  },
  {
   "id": "p-kindergarten-bologna-2026-12-26",
@@ -20796,6 +20852,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-junkyard-dortmund-2027-01-30",
+  "club": "junkyard-dortmund",
+  "date": "2027-01-30",
+  "time": "ab 22:59",
+  "title": "Faster w/ Ueberrest b2b Azzel 447",
+  "djs": [
+   "Ueberrest",
+   "AZZEL 447"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/faster-w-ueberrest-b2b-azzel-447/01a1ad8d-4df1-7e2c-8464-f3a46f3ebe78?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/faster-w-ueberrest-b2b-azzel-447-junkyard-2027-01-30",
+  "addedAt": 1797504956666,
+  "updatedAt": 1797504956666
+ },
+ {
   "id": "p-la-cheetah-club-glasgow-2027-01-30",
   "club": "la-cheetah-club-glasgow",
   "date": "2027-01-30",
@@ -20955,6 +21028,20 @@
   "url": "https://www.technoairlines.com/event/paul-woolford-fletch-laura-de-greef-ministry-of-sound-2027-01-30",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-oma-doris-dortmund-2027-01-30",
+  "club": "oma-doris-dortmund",
+  "date": "2027-01-30",
+  "time": "ab 17:00",
+  "title": "Feiern Wie Früher, Nur Früher",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2566462",
+  "url": "https://www.technoairlines.com/event/feiern-wie-fruher-nur-fruher-oma-doris-2027-01-30",
+  "addedAt": 1797504956666,
+  "updatedAt": 1797504956666
  },
  {
   "id": "p-outernet-live-london-2027-01-30",
