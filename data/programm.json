@@ -4345,6 +4345,28 @@
   "updatedAt": 1797425059840
  },
  {
+  "id": "p-graf-karl-kassel-2026-12-19",
+  "club": "graf-karl-kassel",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "COLLUDE",
+  "djs": [
+   "amber (DE)",
+   "Atréju Mensah",
+   "JVN",
+   "Naomi (Berlin)",
+   "Phil Berg",
+   "ÜBERKIKZ",
+   "Überkikz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596252",
+  "url": "https://www.technoairlines.com/event/collude-graf-karl-2026-12-19",
+  "addedAt": 1797505158536,
+  "updatedAt": 1797505158536
+ },
+ {
   "id": "p-gut-level-sheffield-2026-12-19",
   "club": "gut-level-sheffield",
   "date": "2026-12-19",
@@ -8688,6 +8710,26 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-graf-karl-kassel-2026-12-26",
+  "club": "graf-karl-kassel",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Weihnachten im Graf Karl",
+  "djs": [
+   "ANDATA",
+   "Der Schmeisser",
+   "DJ GUESTLIST",
+   "DJ SPORTSCHUH",
+   "JVN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2559298",
+  "url": "https://www.technoairlines.com/event/weihnachten-mit-graf-karl-graf-karl-2026-12-26",
+  "addedAt": 1797505158536,
+  "updatedAt": 1797505158536
+ },
+ {
   "id": "p-gut-level-sheffield-2026-12-26",
   "club": "gut-level-sheffield",
   "date": "2026-12-26",
@@ -11611,6 +11653,33 @@
   "url": "https://www.technoairlines.com/event/one-last-night-with-amsl-anatoli-dchm-vlizz-marcus-worgull-ole-gewolbe-2026-12-31",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-graf-karl-kassel-2026-12-31",
+  "club": "graf-karl-kassel",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "Silvester im Graf Karl",
+  "djs": [
+   "BAUGRUPPE90",
+   "BUFFY (2)",
+   "Daniel Jaeger",
+   "Der Schmeisser",
+   "DJANINA",
+   "Elon Bass",
+   "Joseph Disco",
+   "JVN",
+   "Kite",
+   "Ozzy Osmaker",
+   "Talia Dorr",
+   "t e s t p r e s s"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2559301",
+  "url": "https://www.technoairlines.com/event/silvester-im-graf-karl-graf-karl-2026-12-31",
+  "addedAt": 1797505158536,
+  "updatedAt": 1797505158536
  },
  {
   "id": "p-helios37-koln-2026-12-31",
