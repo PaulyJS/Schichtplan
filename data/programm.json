@@ -1,5 +1,21 @@
 [
  {
+  "id": "p-bahnwarter-thiel-munchen-2026-12-17",
+  "club": "bahnwarter-thiel-munchen",
+  "date": "2026-12-17",
+  "time": "ab 22:00",
+  "title": "135+ mit Nuketekk & Tanzwut Kollektiv",
+  "djs": [
+   "Overload"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587205",
+  "url": "https://www.technoairlines.com/event/135-mit-nuketekk-tanzwut-kollektiv-bahnwarter-thiel-2026-12-17",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-basing-house-london-2026-12-17",
   "club": "basing-house-london",
   "date": "2026-12-17",
@@ -210,6 +226,22 @@
   "url": "https://ohmberlin.com",
   "addedAt": 1797425125100,
   "updatedAt": 1797425125100
+ },
+ {
+  "id": "p-pimpernel-munchen-2026-12-17",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-17",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "Siggatunez"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598308",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-17",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-radial-london-2026-12-17",
@@ -439,6 +471,23 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-bahnwarter-thiel-munchen-2026-12-18",
+  "club": "bahnwarter-thiel-munchen",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "Freitag mit Sahra Bass",
+  "djs": [
+   "Sahra Bass",
+   "TIMO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587215",
+  "url": "https://www.technoairlines.com/event/freitag-mit-sahra-bass-bahnwarter-thiel-2026-12-18",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-basing-house-london-2026-12-18",
   "club": "basing-house-london",
   "date": "2026-12-18",
@@ -509,6 +558,24 @@
   "url": "https://www.technoairlines.com/event/intaresu-aggy-isaac-elejalde-kirill-kernel-bulbul-berlin-2026-12-18",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-charlie-munchen-2026-12-18",
+  "club": "charlie-munchen",
+  "date": "2026-12-18",
+  "time": "ab 22:30",
+  "title": "Ground Control presents White Christmas",
+  "djs": [
+   "Kabasa",
+   "Foreign Affair",
+   "Le TIZI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581570",
+  "url": "https://www.technoairlines.com/event/ground-control-presents-white-christmas-charlie-2026-12-18",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-club-cheek-london-2026-12-18",
@@ -1233,6 +1300,36 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-pacha-munchen-munchen-2026-12-18",
+  "club": "pacha-munchen-munchen",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "FreitagNacht with Fritz Kalkbrenner, Fabrice",
+  "djs": [
+   "Fritz Kalkbrenner"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593706",
+  "url": "https://www.technoairlines.com/event/freitagnacht-with-fritz-kalkbrenner-fabrice-pacha-munchen-2026-12-18",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-palais-club-bar-munchen-2026-12-18",
+  "club": "palais-club-bar-munchen",
+  "date": "2026-12-18",
+  "time": "ab 21:00",
+  "title": "SYNTH INVASION",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600989",
+  "url": "https://www.technoairlines.com/event/synth-invasion-palais-club-bar-2026-12-18",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-palais-london-2026-12-18",
   "club": "palais-london",
   "date": "2026-12-18",
@@ -1354,6 +1451,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-pimpernel-munchen-2026-12-18",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "Roberto Sotgia"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598312",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-18",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-radial-london-2026-12-18",
   "club": "radial-london",
   "date": "2026-12-18",
@@ -1410,6 +1523,25 @@
   "url": "https://club.ritterbutzke.com/event/181226-DeborahDeLuca",
   "addedAt": 1797425059840,
   "updatedAt": 1797425059840
+ },
+ {
+  "id": "p-rote-sonne-munchen-2026-12-18",
+  "club": "rote-sonne-munchen",
+  "date": "2026-12-18",
+  "time": "ab 23:00",
+  "title": "Rote Sonne pres",
+  "djs": [
+   "Karina Schneider",
+   "Reduks",
+   "Tauceti (FR)",
+   "VSSL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598222",
+  "url": "https://www.technoairlines.com/event/rote-sonne-pres-rote-sonne-2026-12-18",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-shelter-amsterdam-2026-12-18",
@@ -1876,6 +2008,43 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-bahnwarter-thiel-munchen-2026-12-19",
+  "club": "bahnwarter-thiel-munchen",
+  "date": "2026-12-19",
+  "time": "ab 16:00",
+  "title": "Toon Weihnachtsmarkt Open Air [Eintritt frei]",
+  "djs": [
+   "Kamo",
+   "SHAJAN",
+   "TONA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609933",
+  "url": "https://www.technoairlines.com/event/toon-weihnachtsmarkt-open-air-eintritt-frei-bahnwarter-thiel-2026-12-19",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-bahnwarter-thiel-munchen-2026-12-19-2",
+  "club": "bahnwarter-thiel-munchen",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Moritz Butschek invites",
+  "djs": [
+   "back2beanie",
+   "Cottí Larje",
+   "Dario Milkovic",
+   "Moritz Butschek"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581575",
+  "url": "https://www.technoairlines.com/event/moritz-butschek-invites-bahnwarter-thiel-2026-12-19",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-basing-house-london-2026-12-19",
   "club": "basing-house-london",
   "date": "2026-12-19",
@@ -1975,6 +2144,22 @@
   "url": "https://www.technoairlines.com/event/bulbul-x-giselle-polschi-alex-grebe-more-bulbul-berlin-2026-12-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-charlie-munchen-2026-12-19",
+  "club": "charlie-munchen",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "NIGHT LIGHTS with Tereza b/w Jamie Schmerz",
+  "djs": [
+   "Tereza"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599358",
+  "url": "https://www.technoairlines.com/event/night-lights-with-tereza-b-w-jamie-schmerz-charlie-2026-12-19",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-circolo-amelia-mailand-2026-12-19",
@@ -2584,6 +2769,27 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-lieberscholli-munchen-2026-12-19",
+  "club": "lieberscholli-munchen",
+  "date": "2026-12-19",
+  "time": "ab 15:00",
+  "title": "TeamTURBO presents Kaufmann (Day & Night)",
+  "djs": [
+   "Kaufmann",
+   "Karlo Kurbel",
+   "Lazykid",
+   "Rad.Lez",
+   "Shabiki",
+   "Till Antonio"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2563321",
+  "url": "https://www.technoairlines.com/event/teamturbo-presents-kaufmann-day-night-lieberscholli-2026-12-19",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-lofi-amsterdam-2026-12-19",
   "club": "lofi-amsterdam",
   "date": "2026-12-19",
@@ -2760,6 +2966,36 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-pacha-munchen-munchen-2026-12-19",
+  "club": "pacha-munchen-munchen",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "AANTA presents: Novak Munich",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2574628",
+  "url": "https://www.technoairlines.com/event/aanta-presents-novak-munich-pacha-munchen-2026-12-19",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-palais-club-bar-munchen-2026-12-19",
+  "club": "palais-club-bar-munchen",
+  "date": "2026-12-19",
+  "time": "ab 01:00",
+  "title": "THIS IS TECHNOPUNK #03 MORNING GLITCH",
+  "djs": [
+   "SYNTA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600924",
+  "url": "https://www.technoairlines.com/event/this-is-technopunk-03-morning-glitch-palais-club-bar-2026-12-19",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-palais-london-2026-12-19",
   "club": "palais-london",
   "date": "2026-12-19",
@@ -2866,6 +3102,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-pimpernel-munchen-2026-12-19",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-19",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "David Kochs",
+   "Thomas Herb"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598324",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-19",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-pkh-warehouse-berlin-2026-12-19",
   "club": "pkh-warehouse-berlin",
   "date": "2026-12-19",
@@ -2916,6 +3169,27 @@
   "url": "https://www.technoairlines.com/event/radion-invites-spandau20-radion-2026-12-19",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-rote-sonne-munchen-2026-12-19",
+  "club": "rote-sonne-munchen",
+  "date": "2026-12-19",
+  "time": "ab 23:00",
+  "title": "slippy series CARGO & Jacky invites",
+  "djs": [
+   "CARGO (DE)",
+   "Jacky Ickx",
+   "DJ Yugo",
+   "Jan Minnerup",
+   "NIA (4)",
+   "nordcorreia.mp3"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598227",
+  "url": "https://www.technoairlines.com/event/slippy-series-cargo-jacky-invites-rote-sonne-2026-12-19",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-schrotty-koln-2026-12-19",
@@ -3694,6 +3968,22 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-palais-club-bar-munchen-2026-12-20",
+  "club": "palais-club-bar-munchen",
+  "date": "2026-12-20",
+  "time": "ab 03:00",
+  "title": "BAVARIABEATS CLUB NIGHT",
+  "djs": [
+   "Marc Antero"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600935",
+  "url": "https://www.technoairlines.com/event/bavariabeats-club-night-palais-club-bar-2026-12-20",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-panama-amsterdam-2026-12-20",
   "club": "panama-amsterdam",
   "date": "2026-12-20",
@@ -3706,6 +3996,20 @@
   "url": "https://www.technoairlines.com/event/radio-javan-party-panama-2026-12-20",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-pimpernel-munchen-2026-12-20",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-20",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598327",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-20",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-the-glove-that-fits-london-2026-12-20",
@@ -3803,6 +4107,22 @@
   "url": "https://www.technoairlines.com/event/cheeky-monday-x-junglism-melkweg-2026-12-21",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-pimpernel-munchen-2026-12-21",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-21",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "Thomas Stieler"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598337",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-21",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-tresor-berlin-2026-12-21",
@@ -3944,6 +4264,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-pimpernel-munchen-2026-12-22",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-22",
+  "time": "ab 23:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "Michael Nowak"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601639",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-22",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-egg-london-london-2026-12-23",
   "club": "egg-london-london",
   "date": "2026-12-23",
@@ -3989,6 +4325,22 @@
   "url": "https://www.technoairlines.com/event/symbiotikka-at-kitkat-berlin-kitkatclub-2026-12-23",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-pimpernel-munchen-2026-12-23",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-23",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "ROBOTIQ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601640",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-23",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-tresor-berlin-2026-12-23",
@@ -4185,6 +4537,39 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-palais-club-bar-munchen-2026-12-24",
+  "club": "palais-club-bar-munchen",
+  "date": "2026-12-24",
+  "time": "ab 23:59",
+  "title": "WEIHNACHTSFEIER",
+  "djs": [
+   "Basti Rauch",
+   "George Bleicher"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600941",
+  "url": "https://www.technoairlines.com/event/weihnachtsfeier-palais-club-bar-2026-12-24",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-pimpernel-munchen-2026-12-24",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-24",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "Sonson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601648",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-24",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-amnesia-milano-mailand-2026-12-25",
   "club": "amnesia-milano-mailand",
   "date": "2026-12-25",
@@ -4232,6 +4617,25 @@
   "url": "https://www.technoairlines.com/event/take-it-easy-xmas-party-arca-2026-12-25",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-bahnwarter-thiel-munchen-2026-12-25",
+  "club": "bahnwarter-thiel-munchen",
+  "date": "2026-12-25",
+  "time": "ab 22:00",
+  "title": "Freitag mit Dominik Eulberg",
+  "djs": [
+   "Dominik Eulberg",
+   "Francesca",
+   "MRTI",
+   "Wanda Wild"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596866",
+  "url": "https://www.technoairlines.com/event/freitag-mit-dominik-eulberg-bahnwarter-thiel-2026-12-25",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-berghain-berlin-2026-12-25",
@@ -4443,6 +4847,29 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-lieberscholli-munchen-2026-12-25",
+  "club": "lieberscholli-munchen",
+  "date": "2026-12-25",
+  "time": "ab 15:00",
+  "title": "Ritual II / Rhythm is Ritual",
+  "djs": [
+   "Ignez",
+   "IZZYA",
+   "Melchiorr",
+   "Montague",
+   "Punktmidi",
+   "Nepōmuk",
+   "Seva Rosendorfer",
+   "tanjuesch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594770",
+  "url": "https://www.technoairlines.com/event/ritual-ii-rhythm-is-ritual-lieberscholli-2026-12-25",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2026-12-25",
   "club": "lokschuppen-berlin-berlin",
   "date": "2026-12-25",
@@ -4503,6 +4930,38 @@
   "url": "https://www.technoairlines.com/event/odonien-winter-rave-25-12-1-weihnachtstag-odonien-2026-12-25",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-palais-club-bar-munchen-2026-12-25",
+  "club": "palais-club-bar-munchen",
+  "date": "2026-12-25",
+  "time": "ab 23:59",
+  "title": "CALIFORNIA DREAMING X PERMANENT TON",
+  "djs": [
+   "Karim"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600943",
+  "url": "https://www.technoairlines.com/event/california-dreaming-x-permanent-ton-palais-club-bar-2026-12-25",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-pimpernel-munchen-2026-12-25",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-25",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "JAN RIEG"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601651",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-25",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-shelter-amsterdam-2026-12-25",
@@ -4594,6 +5053,26 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-bahnwarter-thiel-munchen-2026-12-26",
+  "club": "bahnwarter-thiel-munchen",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "Samstag mit Fabian Krooss",
+  "djs": [
+   "Bonjour Ben",
+   "Fabian Krooss",
+   "Karlo Kurbel",
+   "lisa luka",
+   "SAXØNWAX"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600246",
+  "url": "https://www.technoairlines.com/event/samstag-mit-fabian-krooss-bahnwarter-thiel-2026-12-26",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-basing-house-london-2026-12-26",
   "club": "basing-house-london",
   "date": "2026-12-26",
@@ -4649,6 +5128,22 @@
   "url": "https://www.technoairlines.com/event/fresh-faces-free-entry-bulbul-berlin-2026-12-26",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-charlie-munchen-2026-12-26",
+  "club": "charlie-munchen",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "the basement revue with DJ Split b/w TBA",
+  "djs": [
+   "DJ Split"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610698",
+  "url": "https://www.technoairlines.com/event/the-basement-revue-with-dj-split-b-w-tba-charlie-2026-12-26",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-club-john-doe-amsterdam-2026-12-26",
@@ -5200,6 +5695,22 @@
   "updatedAt": 1797504582792
  },
  {
+  "id": "p-pimpernel-munchen-2026-12-26",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "Steffen Lengler"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601654",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-26",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-radion-amsterdam-2026-12-26",
   "club": "radion-amsterdam",
   "date": "2026-12-26",
@@ -5711,6 +6222,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-palais-club-bar-munchen-2026-12-27",
+  "club": "palais-club-bar-munchen",
+  "date": "2026-12-27",
+  "time": "ab 02:00",
+  "title": "HO-HO-HOLY HOMIES",
+  "djs": [
+   "Sandra Gold",
+   "Dj Sonic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600948",
+  "url": "https://www.technoairlines.com/event/ho-ho-holey-homies-palais-2026-12-27",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-panama-amsterdam-2026-12-27",
   "club": "panama-amsterdam",
   "date": "2026-12-27",
@@ -5723,6 +6251,20 @@
   "url": "https://www.technoairlines.com/event/persian-afterparty-panama-2026-12-27",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-pimpernel-munchen-2026-12-27",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-27",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601669",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-27",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-radial-london-2026-12-27",
@@ -5930,6 +6472,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-pimpernel-munchen-2026-12-28",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-28",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "Thomas Stieler"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601674",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-28",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-tresor-berlin-2026-12-28",
   "club": "tresor-berlin",
   "date": "2026-12-28",
@@ -6082,6 +6640,36 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-palais-club-bar-munchen-2026-12-29",
+  "club": "palais-club-bar-munchen",
+  "date": "2026-12-29",
+  "time": "ab 19:00",
+  "title": "DEPECHE MODE AFTERWORK",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600955",
+  "url": "https://www.technoairlines.com/event/depeche-mode-afterwork-palais-club-bar-2026-12-29",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
+  "id": "p-pimpernel-munchen-2026-12-29",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-29",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "Michael Nowak"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601679",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-29",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-tresor-berlin-2026-12-29",
   "club": "tresor-berlin",
   "date": "2026-12-29",
@@ -6193,6 +6781,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-pimpernel-munchen-2026-12-30",
+  "club": "pimpernel-munchen",
+  "date": "2026-12-30",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601681",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-30",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-tresor-berlin-2026-12-30",
   "club": "tresor-berlin",
   "date": "2026-12-30",
@@ -6297,6 +6899,30 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-bahnwarter-thiel-munchen-2026-12-31",
+  "club": "bahnwarter-thiel-munchen",
+  "date": "2026-12-31",
+  "time": "ab 20:00",
+  "title": "Bahnsteig Silvesterfestival - 7 Floors - Club & Open Air",
+  "djs": [
+   "9LALEY",
+   "Alex Volta",
+   "ANXA",
+   "Elleyza",
+   "ENERGY TAPE",
+   "Nothing But Love",
+   "Sabura",
+   "sayuara",
+   "Sekt auf Eis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582784",
+  "url": "https://www.technoairlines.com/event/bahnsteig-silvesterfestival-7-floors-club-open-air-bahnwarter-thiel-2026-12-31",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-bootshaus-koln-2026-12-31",
   "club": "bootshaus-koln",
   "date": "2026-12-31",
@@ -6335,6 +6961,26 @@
   "url": "https://www.technoairlines.com/event/bulbuls-new-years-eve-bulbul-berlin-2026-12-31",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-charlie-munchen-2026-12-31",
+  "club": "charlie-munchen",
+  "date": "2026-12-31",
+  "time": "ab 23:59",
+  "title": "NEW YEARS EVE - wonder what they do all night",
+  "djs": [
+   "sianza",
+   "Super Sound Global",
+   "Nic Jalusi",
+   "Balearic Eric",
+   "Benjamin Roeder"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2559834",
+  "url": "https://www.technoairlines.com/event/new-years-eve-wonder-what-they-do-all-night-charlie-2026-12-31",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-circolo-amelia-mailand-2026-12-31",
@@ -6628,6 +7274,29 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-lieberscholli-munchen-2026-12-31",
+  "club": "lieberscholli-munchen",
+  "date": "2026-12-31",
+  "time": "ab 18:00",
+  "title": "Lieber Scholli an Silvester",
+  "djs": [
+   "Cottí Larje",
+   "Gizmo",
+   "Jan Minnerup",
+   "Lazykid",
+   "Rad.Lez",
+   "Sarica",
+   "Shabiki",
+   "Thilo Who"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584901",
+  "url": "https://www.technoairlines.com/event/lieber-scholli-an-silvester-lieberscholli-2026-12-31",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-lofi-amsterdam-2026-12-31",
   "club": "lofi-amsterdam",
   "date": "2026-12-31",
@@ -6728,6 +7397,24 @@
   "url": "https://www.technoairlines.com/event/oxi-nye-60-hours-oxi-2026-12-31",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-pacha-munchen-munchen-2026-12-31",
+  "club": "pacha-munchen-munchen",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "Pacha Silvester 2026 with AWEN, René Vaitl, Chrissi D, Tonio Barrientos",
+  "djs": [
+   "AWEN",
+   "Chrissi D!",
+   "Tonio Barrientos"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600587",
+  "url": "https://www.technoairlines.com/event/pacha-silvester-2026-with-awen-rene-vaitl-chrissi-d-tonio-barriento-pacha-munchen-2026-12-31",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-panama-amsterdam-2026-12-31",
@@ -7575,6 +8262,24 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-pimpernel-munchen-2027-01-01",
+  "club": "pimpernel-munchen",
+  "date": "2027-01-01",
+  "time": "ab 00:30",
+  "title": "NEW YEAR'S EVE WITH Pimpernel",
+  "djs": [
+   "JAN RIEG",
+   "Sonson",
+   "Thomas Herb"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601689",
+  "url": "https://www.technoairlines.com/event/new-years-eve-with-pimpernel-pimpernel-2027-01-01",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-radion-amsterdam-2027-01-01",
   "club": "radion-amsterdam",
   "date": "2027-01-01",
@@ -8279,6 +8984,25 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-bahnwarter-thiel-munchen-2027-01-05",
+  "club": "bahnwarter-thiel-munchen",
+  "date": "2027-01-05",
+  "time": "ab 22:00",
+  "title": "Sachsentrance Showcase",
+  "djs": [
+   "Die Tektonische Plattenverschiebung",
+   "Karlo Kurbel",
+   "RaverPik",
+   "The Jakob Sister"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605978",
+  "url": "https://www.technoairlines.com/event/sachsentrance-showcase-bahnwarter-thiel-2027-01-05",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2027-01-05",
   "club": "der-weisse-hase-berlin",
   "date": "2027-01-05",
@@ -8449,6 +9173,25 @@
   "url": "https://www.technoairlines.com/event/time-to-move-presents-time-to-show-female-art-amt-2027-01-08",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-bahnwarter-thiel-munchen-2027-01-08",
+  "club": "bahnwarter-thiel-munchen",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "135+ mit Grooveraiderz & Sonara",
+  "djs": [
+   "avely",
+   "DJ HOT",
+   "Leon Haller",
+   "Philipp Lüers"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609938",
+  "url": "https://www.technoairlines.com/event/135-mit-grooveraiderz-sonara-bahnwarter-thiel-2027-01-08",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-bootshaus-koln-2027-01-08",
@@ -8697,6 +9440,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-pacha-munchen-munchen-2027-01-08",
+  "club": "pacha-munchen-munchen",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "FreitagNacht with Joëlla Jackson",
+  "djs": [
+   "Joëlla Jackson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610735",
+  "url": "https://www.technoairlines.com/event/freitagnacht-with-joella-jackson-pacha-munchen-2027-01-08",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
+ },
+ {
   "id": "p-palais-london-2027-01-08",
   "club": "palais-london",
   "date": "2027-01-08",
@@ -8939,6 +9698,23 @@
   "url": "https://www.technoairlines.com/event/camo-krooked-koven-burr-oak-grafix-pres-by-radar-bootshaus-2027-01-09",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-charlie-munchen-2027-01-09",
+  "club": "charlie-munchen",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Charlie-O-RAMA with XDB b/w Bogus",
+  "djs": [
+   "XDB",
+   "Bogus Trumper"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600942",
+  "url": "https://www.technoairlines.com/event/charlie-o-rama-with-xdb-b-w-bogus-charlie-2027-01-09",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-circolo-amelia-mailand-2027-01-09",
@@ -9233,6 +10009,20 @@
   "url": "https://www.technoairlines.com/event/home-rooted-ministry-of-sound-2027-01-09",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-pacha-munchen-munchen-2027-01-09",
+  "club": "pacha-munchen-munchen",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "Saturday with Mishell",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606185",
+  "url": "https://www.technoairlines.com/event/saturday-with-mishell-pacha-munchen-2027-01-09",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-palais-london-2027-01-09",
@@ -10070,6 +10860,24 @@
   "url": "https://www.technoairlines.com/event/drips-lokschuppen-berlin-2027-01-15",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-pacha-munchen-munchen-2027-01-15",
+  "club": "pacha-munchen-munchen",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "FreitagNacht with The Bausa, Cirillo, Michael Nowak",
+  "djs": [
+   "The Bausa",
+   "Cirillo",
+   "Michael Nowak"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600608",
+  "url": "https://www.technoairlines.com/event/freitagnacht-with-the-bausa-pacha-munchen-2027-01-15",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-palais-london-2027-01-15",
@@ -12225,6 +13033,20 @@
   "url": "https://www.technoairlines.com/event/koko-electronic-alex-wann-koko-2027-01-23",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-lieberscholli-munchen-2027-01-23",
+  "club": "lieberscholli-munchen",
+  "date": "2027-01-23",
+  "time": "ab 12:00",
+  "title": "SECCO DAY CLUB: (NOT SO?) DRY JANUARY SPECIAL powered by daenz",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601037",
+  "url": "https://www.technoairlines.com/event/secco-day-club-not-so-dry-january-special-powered-by-daenz-lieberscholli-2027-01-23",
+  "addedAt": 1797504719610,
+  "updatedAt": 1797504719610
  },
  {
   "id": "p-lofi-amsterdam-2027-01-23",
