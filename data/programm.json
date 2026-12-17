@@ -1432,6 +1432,23 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-galerie-kurzweil-darmstadt-2026-12-18",
+  "club": "galerie-kurzweil-darmstadt",
+  "date": "2026-12-18",
+  "time": "ab 22:00",
+  "title": "FID with Acid Pauli & Jonathan Kaspar",
+  "djs": [
+   "Acid Pauli",
+   "Jonathan Kaspar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560355",
+  "url": "https://www.technoairlines.com/event/fid-with-acid-pauli-galerie-kurzweil-2026-12-18",
+  "addedAt": 1797505120205,
+  "updatedAt": 1797505120205
+ },
+ {
   "id": "p-garage-noord-amsterdam-2026-12-18",
   "club": "garage-noord-amsterdam",
   "date": "2026-12-18",
@@ -7524,6 +7541,22 @@
   "updatedAt": 1797504873288
  },
  {
+  "id": "p-galerie-kurzweil-darmstadt-2026-12-25",
+  "club": "galerie-kurzweil-darmstadt",
+  "date": "2026-12-25",
+  "time": "ab 22:00",
+  "title": "Hometown Love with KIM SWIM",
+  "djs": [
+   "KIM SWIM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603129",
+  "url": "https://www.technoairlines.com/event/hometown-love-with-kim-swim-galerie-kurzweil-2026-12-25",
+  "addedAt": 1797505120205,
+  "updatedAt": 1797505120205
+ },
+ {
   "id": "p-garage-noord-amsterdam-2026-12-25",
   "club": "garage-noord-amsterdam",
   "date": "2026-12-25",
@@ -8529,6 +8562,24 @@
   "url": "https://www.technoairlines.com/event/techno-rulez-pres-chris-liebing-fusion-club-2026-12-26",
   "addedAt": 1797505056102,
   "updatedAt": 1797505056102
+ },
+ {
+  "id": "p-galerie-kurzweil-darmstadt-2026-12-26",
+  "club": "galerie-kurzweil-darmstadt",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "X-MAS SPEZIAL with Roman Flügel & Wolfram",
+  "djs": [
+   "Roman Flügel",
+   "Wolfram",
+   "Thomas Hammann"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560492",
+  "url": "https://www.technoairlines.com/event/x-mas-spezial-with-roman-flugel-galerie-kurzweil-2026-12-26",
+  "addedAt": 1797505120205,
+  "updatedAt": 1797505120205
  },
  {
   "id": "p-gate-milano-mailand-2026-12-26",
@@ -11418,6 +11469,22 @@
   "url": "https://www.technoairlines.com/event/die-abfahrt-silvester-rave-fusion-club-2026-12-31",
   "addedAt": 1797505056102,
   "updatedAt": 1797505056102
+ },
+ {
+  "id": "p-galerie-kurzweil-darmstadt-2026-12-31",
+  "club": "galerie-kurzweil-darmstadt",
+  "date": "2026-12-31",
+  "time": "ab 23:59",
+  "title": "NYE at Kurzweil with Ata",
+  "djs": [
+   "Ata"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596000",
+  "url": "https://www.technoairlines.com/event/nye-at-kurzweil-with-ata-galerie-kurzweil-2026-12-31",
+  "addedAt": 1797505120205,
+  "updatedAt": 1797505120205
  },
  {
   "id": "p-gashouder-amsterdam-2026-12-31",
