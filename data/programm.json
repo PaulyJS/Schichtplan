@@ -504,6 +504,23 @@
   "updatedAt": 1797505047324
  },
  {
+  "id": "p-cabaret-aleatoire-marseille-2026-12-18",
+  "club": "cabaret-aleatoire-marseille",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "CLUB CABARET: WINTER WONDERLAND X TOUPIE SOUND",
+  "djs": [
+   "stargurl",
+   "Dj Koyla"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611019",
+  "url": "https://www.technoairlines.com/event/club-cabaret-winter-wonderland-x-toupie-sound-cabaret-aleatoire-2026-12-18",
+  "addedAt": 1797591473777,
+  "updatedAt": 1797591473777
+ },
+ {
   "id": "p-cabaret-sauvage-paris-2026-12-18",
   "club": "cabaret-sauvage-paris",
   "date": "2026-12-18",
@@ -3029,6 +3046,23 @@
   "updatedAt": 1797591028811
  },
  {
+  "id": "p-petit-cab-marseille-2026-12-18",
+  "club": "petit-cab-marseille",
+  "date": "2026-12-18",
+  "time": "23:30–05:30",
+  "title": "Mad Rey b2b Mezigue [All Night Long] @ Petit Cab",
+  "djs": [
+   "Mad Rey",
+   "Mézigue"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2522678",
+  "url": "https://www.technoairlines.com/event/mad-rey-b2b-mezigue-all-night-long-petit-cab-petit-cab-2026-12-18",
+  "addedAt": 1797591473777,
+  "updatedAt": 1797591473777
+ },
+ {
   "id": "p-phonox-london-2026-12-18",
   "club": "phonox-london",
   "date": "2026-12-18",
@@ -4143,6 +4177,22 @@
   "url": "https://www.technoairlines.com/event/planka-records-with-borja-s-b2b-natural-goofy-betamax-comik-sans-under-bron-2026-12-18",
   "addedAt": 1797591285911,
   "updatedAt": 1797591285911
+ },
+ {
+  "id": "p-unite-22-marseille-2026-12-18",
+  "club": "unite-22-marseille",
+  "date": "2026-12-18",
+  "time": "23:59–05:59",
+  "title": "U.22 X Twerkistan: Tash LC, Twerkistan Djs",
+  "djs": [
+   "Tash LC"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595606",
+  "url": "https://www.technoairlines.com/event/u-22-x-twerkistan-tash-lc-twerkistan-djs-unite-22-2026-12-18",
+  "addedAt": 1797591473777,
+  "updatedAt": 1797591473777
  },
  {
   "id": "p-venue-mot-london-2026-12-18",
@@ -7091,6 +7141,20 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-le-chapiteau-marseille-2026-12-19",
+  "club": "le-chapiteau-marseille",
+  "date": "2026-12-19",
+  "time": "22:00–04:00",
+  "title": "DRUM&DUB W/ HMENOU, DJ MENOS, TUMULTE & LA ZOUAVERIE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593828",
+  "url": "https://www.technoairlines.com/event/drumdub-w-hmenou-dj-menos-tumulte-la-zouaverie-le-chapiteau-2026-12-19",
+  "addedAt": 1797591473777,
+  "updatedAt": 1797591473777
+ },
+ {
   "id": "p-le-sucre-lyon-2026-12-19",
   "club": "le-sucre-lyon",
   "date": "2026-12-19",
@@ -7895,6 +7959,22 @@
   "url": "https://www.technoairlines.com/event/discoton-with-mousse-t-tom-bug-hrwo-e-peti-kupe-2026-12-19",
   "addedAt": 1797591437030,
   "updatedAt": 1797591437030
+ },
+ {
+  "id": "p-petit-cab-marseille-2026-12-19",
+  "club": "petit-cab-marseille",
+  "date": "2026-12-19",
+  "time": "23:30–05:30",
+  "title": "DJ Schnake [All Night Long] @ Petit Cab",
+  "djs": [
+   "Dj Schnake"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2522683",
+  "url": "https://www.technoairlines.com/event/dj-schnake-all-night-long-petit-cab-petit-cab-2026-12-19",
+  "addedAt": 1797591473777,
+  "updatedAt": 1797591473777
  },
  {
   "id": "p-phonox-london-2026-12-19",
@@ -9263,6 +9343,24 @@
   "url": "https://www.technoairlines.com/event/anthony-linell-all-night-long-under-bron-2026-12-19",
   "addedAt": 1797591285911,
   "updatedAt": 1797591285911
+ },
+ {
+  "id": "p-unite-22-marseille-2026-12-19",
+  "club": "unite-22-marseille",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "U.22 X Temǝt Label Night: Less-O, Brodinski, Simo Cell",
+  "djs": [
+   "Less-O",
+   "Brodinski",
+   "Simo Cell"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606020",
+  "url": "https://www.technoairlines.com/event/u-22-x-temet-label-night-less-o-brodinski-simo-cell-unite-22-2026-12-19",
+  "addedAt": 1797591473777,
+  "updatedAt": 1797591473777
  },
  {
   "id": "p-venue-mot-london-2026-12-19",
@@ -18391,6 +18489,20 @@
   "updatedAt": 1797591324291
  },
  {
+  "id": "p-cabaret-aleatoire-marseille-2026-12-31",
+  "club": "cabaret-aleatoire-marseille",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "Omerta & Cabaret Aléatoire Présentent: NEW YEAR XXL ACT II",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2550740",
+  "url": "https://www.technoairlines.com/event/omerta-cabaret-aleatoire-presentent-new-year-xxl-act-ii-cabaret-aleatoire-2026-12-31",
+  "addedAt": 1797591473777,
+  "updatedAt": 1797591473777
+ },
+ {
   "id": "p-cabaret-sauvage-paris-2026-12-31",
   "club": "cabaret-sauvage-paris",
   "date": "2026-12-31",
@@ -19882,6 +19994,20 @@
   "url": "https://www.technoairlines.com/event/laut-cap-dany-with-nathalie-seres-cosmo-laut-2026-12-31",
   "addedAt": 1797591161301,
   "updatedAt": 1797591161301
+ },
+ {
+  "id": "p-le-chapiteau-marseille-2026-12-31",
+  "club": "le-chapiteau-marseille",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "Nouvel An 2027: Fete Vos Jeux",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605015",
+  "url": "https://www.technoairlines.com/event/nouvel-an-2027-fete-vos-jeux-le-chapiteau-2026-12-31",
+  "addedAt": 1797591473777,
+  "updatedAt": 1797591473777
  },
  {
   "id": "p-le-sucre-lyon-2026-12-31",
@@ -26074,6 +26200,23 @@
   "updatedAt": 1797591231720
  },
  {
+  "id": "p-unite-22-marseille-2027-01-08",
+  "club": "unite-22-marseille",
+  "date": "2027-01-08",
+  "time": "23:59–05:59",
+  "title": "Unité.22: Perc B2b Randomer - All Night Long",
+  "djs": [
+   "Perc",
+   "Randomer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606024",
+  "url": "https://www.technoairlines.com/event/unite-22-perc-b2b-randomer-all-night-long-unite-22-2027-01-08",
+  "addedAt": 1797591473777,
+  "updatedAt": 1797591473777
+ },
+ {
   "id": "p-venue-mot-london-2027-01-08",
   "club": "venue-mot-london",
   "date": "2027-01-08",
@@ -26346,6 +26489,22 @@
   "url": "https://www.technoairlines.com/event/meloko-boris-club-x-valhalla-boris-club-2027-01-09",
   "addedAt": 1797591161301,
   "updatedAt": 1797591161301
+ },
+ {
+  "id": "p-cabaret-aleatoire-marseille-2027-01-09",
+  "club": "cabaret-aleatoire-marseille",
+  "date": "2027-01-09",
+  "time": "23:00–05:00",
+  "title": "TECHNO RESISTANCE • SHDW • CABARET ALÉATOIRE MARSEILLE",
+  "djs": [
+   "SHDW"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606755",
+  "url": "https://www.technoairlines.com/event/techno-resistance-shdw-cabaret-aleatoire-marseille-cabaret-aleatoire-2027-01-09",
+  "addedAt": 1797591473777,
+  "updatedAt": 1797591473777
  },
  {
   "id": "p-cadavra-madrid-2027-01-09",
@@ -32444,6 +32603,20 @@
   "updatedAt": 1797591028811
  },
  {
+  "id": "p-petit-cab-marseille-2027-01-22",
+  "club": "petit-cab-marseille",
+  "date": "2027-01-22",
+  "time": "19:30–01:30",
+  "title": "55asky + 1ère partie @ Petit Cab",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2535199",
+  "url": "https://www.technoairlines.com/event/55asky-1ere-partie-petit-cab-petit-cab-2027-01-22",
+  "addedAt": 1797591473777,
+  "updatedAt": 1797591473777
+ },
+ {
   "id": "p-phonox-london-2027-01-22",
   "club": "phonox-london",
   "date": "2027-01-22",
@@ -37932,6 +38105,20 @@
   "url": "https://www.technoairlines.com/event/low-steppa-uk-tour-brighton-patterns-2027-01-30",
   "addedAt": 1797504978714,
   "updatedAt": 1797504978714
+ },
+ {
+  "id": "p-petit-cab-marseille-2027-01-30",
+  "club": "petit-cab-marseille",
+  "date": "2027-01-30",
+  "time": "23:30–05:30",
+  "title": "Festival Parallèle 2027",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610009",
+  "url": "https://www.technoairlines.com/event/festival-parallele-2027-petit-cab-2027-01-30",
+  "addedAt": 1797591473777,
+  "updatedAt": 1797591473777
  },
  {
   "id": "p-phantom-paris-2027-01-30",
