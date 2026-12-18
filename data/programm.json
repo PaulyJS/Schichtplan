@@ -4586,6 +4586,25 @@
   "updatedAt": 1797504816791
  },
  {
+  "id": "p-b2-riga-riga-2026-12-19",
+  "club": "b2-riga-riga",
+  "date": "2026-12-19",
+  "time": "23:30–05:30",
+  "title": "Keepeesch 013: B2 Takeover",
+  "djs": [
+   "Golden Habit",
+   "ANASI",
+   "Riposte",
+   "zulfree"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595272",
+  "url": "https://www.technoairlines.com/event/keepeesch-013-b2-takeover-pre-register-for-free-entry-b2-riga-2026-12-19",
+  "addedAt": 1797591407712,
+  "updatedAt": 1797591407712
+ },
+ {
   "id": "p-baalsaal-hamburg-2026-12-19",
   "club": "baalsaal-hamburg",
   "date": "2026-12-19",
@@ -6788,6 +6807,20 @@
   "url": "https://www.technoairlines.com/event/luigi-max-presents-op-001-sonic-evolution-lakota-2026-12-19",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-laska-v21-riga-2026-12-19",
+  "club": "laska-v21-riga",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "Saldais Krējums (LV)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605826",
+  "url": "https://www.technoairlines.com/event/saldais-krejums-lv-laska-v21-2026-12-19",
+  "addedAt": 1797591407712,
+  "updatedAt": 1797591407712
  },
  {
   "id": "p-laut-barcelona-2026-12-19",
@@ -9628,6 +9661,20 @@
   "url": "https://www.technoairlines.com/event/bristol-sound-check-pt-54-lakota-2026-12-20",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-laska-v21-riga-2026-12-20",
+  "club": "laska-v21-riga",
+  "date": "2026-12-20",
+  "time": "19:00–01:00",
+  "title": "Vinyl Open Decks",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596863",
+  "url": "https://www.technoairlines.com/event/vinyl-open-decks-laska-v21-2026-12-20",
+  "addedAt": 1797591407712,
+  "updatedAt": 1797591407712
  },
  {
   "id": "p-laut-barcelona-2026-12-20",
@@ -15861,6 +15908,20 @@
   "updatedAt": 1797504938084
  },
  {
+  "id": "p-laska-v21-riga-2026-12-27",
+  "club": "laska-v21-riga",
+  "date": "2026-12-27",
+  "time": "19:00–01:00",
+  "title": "Vinyl Open Decks",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596865",
+  "url": "https://www.technoairlines.com/event/vinyl-open-decks-laska-v21-2026-12-27",
+  "addedAt": 1797591407712,
+  "updatedAt": 1797591407712
+ },
+ {
   "id": "p-lofi-amsterdam-2026-12-27",
   "club": "lofi-amsterdam",
   "date": "2026-12-27",
@@ -17546,6 +17607,25 @@
   "updatedAt": 1797504816791
  },
  {
+  "id": "p-b2-riga-riga-2026-12-31",
+  "club": "b2-riga-riga",
+  "date": "2026-12-31",
+  "time": "23:59–05:59",
+  "title": "Takka: New Year's techno night (start at 00:30 am)",
+  "djs": [
+   "RAF [ LT ]",
+   "Ikss",
+   "Ze Ivarzz",
+   "Gretjane"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599751",
+  "url": "https://www.technoairlines.com/event/takka-new-years-techno-night-b2-riga-2027-01-01",
+  "addedAt": 1797591407712,
+  "updatedAt": 1797591407712
+ },
+ {
   "id": "p-baalsaal-hamburg-2026-12-31",
   "club": "baalsaal-hamburg",
   "date": "2026-12-31",
@@ -19154,6 +19234,26 @@
   "url": "https://www.technoairlines.com/event/lakota-new-years-eve-2026-lakota-2026-12-31",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-laska-v21-riga-2026-12-31",
+  "club": "laska-v21-riga",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "House In Chaos - NYE Celebration",
+  "djs": [
+   "SIRDSAPES",
+   "ALIS.",
+   "Queer On Acid",
+   "Nina Elektrichka",
+   "Judzhen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585666",
+  "url": "https://www.technoairlines.com/event/house-in-chaos-nye-celebration-laska-v21-2026-12-31",
+  "addedAt": 1797591407712,
+  "updatedAt": 1797591407712
  },
  {
   "id": "p-laut-barcelona-2026-12-31",
@@ -28231,6 +28331,20 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-teritorija-riga-2027-01-15",
+  "club": "teritorija-riga",
+  "date": "2027-01-15",
+  "time": "23:00–05:00",
+  "title": "COSMO RAVE: POLARIS",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2544027",
+  "url": "https://www.technoairlines.com/event/cosmo-rave-polaris-teritorija-2027-01-15",
+  "addedAt": 1797591407712,
+  "updatedAt": 1797591407712
+ },
+ {
   "id": "p-the-glove-that-fits-london-2027-01-15",
   "club": "the-glove-that-fits-london",
   "date": "2027-01-15",
@@ -32554,6 +32668,25 @@
   "url": "https://www.technoairlines.com/event/emily-nash-samantha-neal-elvoa-free-party-joshua-brooks-2027-01-23",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-kanepes-kulturas-centrs-riga-2027-01-23",
+  "club": "kanepes-kulturas-centrs-riga",
+  "date": "2027-01-23",
+  "time": "23:00–05:00",
+  "title": "Takka with Developer (Modularz/US)",
+  "djs": [
+   "Developer",
+   "Ikss",
+   "Giuseppe Amodeo",
+   "LETRIX"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592952",
+  "url": "https://www.technoairlines.com/event/takka-with-developer-modularz-us-kanepes-kulturas-centrs-2027-01-23",
+  "addedAt": 1797591407712,
+  "updatedAt": 1797591407712
  },
  {
   "id": "p-kassablanca-jena-2027-01-23",
