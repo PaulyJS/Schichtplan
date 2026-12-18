@@ -1120,6 +1120,25 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-fuse-brussel-2026-12-18",
+  "club": "fuse-brussel",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Fuse presents: Weval (DJ set) & NIKS",
+  "djs": [
+   "Weval",
+   "NIKS",
+   "séa (BE)",
+   "Bona Léa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578346",
+  "url": "https://www.technoairlines.com/event/fuse-presents-weval-dj-set-ross-from-friends-fuse-2026-12-18",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-gaffe-london-2026-12-18",
   "club": "gaffe-london",
   "date": "2026-12-18",
@@ -1650,6 +1669,23 @@
   "url": "https://www.technoairlines.com/event/hart-last-hart-dance-2026-la-cova-2026-12-18",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-la-fabriek-brussel-2026-12-18",
+  "club": "la-fabriek-brussel",
+  "date": "2026-12-18",
+  "time": "23:59–05:59",
+  "title": "BAILE TRAMA with IAMLOPE$$, T.NO, RAQL, GUS",
+  "djs": [
+   "T.NO",
+   "GUS (4)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582778",
+  "url": "https://www.technoairlines.com/event/baile-trama-with-iamlope-t-no-raql-gus-la-fabriek-2026-12-18",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-la-java-paris-2026-12-18",
@@ -3804,6 +3840,25 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-c12-brussel-2026-12-19",
+  "club": "c12-brussel",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "C12 x Stanislawa with Maruwa, Miguel De Bois, Henry Keller",
+  "djs": [
+   "Maruwa",
+   "Stanislawa",
+   "Miguel De Bois",
+   "Henry Keller"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587393",
+  "url": "https://www.technoairlines.com/event/c12-x-stanislawa-with-maruwa-miguel-de-bois-henry-keller-c12-2026-12-19",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-c2-ost-karlsruhe-2026-12-19",
   "club": "c2-ost-karlsruhe",
   "date": "2026-12-19",
@@ -4610,6 +4665,27 @@
   "updatedAt": 1797591089441
  },
  {
+  "id": "p-fuse-brussel-2026-12-19",
+  "club": "fuse-brussel",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "Fuse presents: Blawan (DJ set), Speedy J & Vladimir Ivkovic",
+  "djs": [
+   "Blawan",
+   "Speedy J",
+   "Phara",
+   "Vladimir Ivkovic",
+   "upsammy",
+   "Mankiyan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581743",
+  "url": "https://www.technoairlines.com/event/fuse-presents-blawan-dj-set-speedy-j-vladimir-ivkovic-fuse-2026-12-19",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-garage-noord-amsterdam-2026-12-19",
   "club": "garage-noord-amsterdam",
   "date": "2026-12-19",
@@ -4789,6 +4865,20 @@
   "url": "https://www.technoairlines.com/event/ame-dj-all-day-long-het-sieraad-2026-12-19",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-hexagon-brussels-brussel-2026-12-19",
+  "club": "hexagon-brussels-brussel",
+  "date": "2026-12-19",
+  "time": "17:00–23:00",
+  "title": "Shab-e Yalda",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588496",
+  "url": "https://www.technoairlines.com/event/shab-e-yalda-hexagon-brussels-2026-12-19",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-hidden-manchester-2026-12-19",
@@ -6648,6 +6738,23 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-umi-brussel-2026-12-19",
+  "club": "umi-brussel",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "19.12 BLUR with Aroh DJ (all night), Nikos (live), Ampe, Brexx",
+  "djs": [
+   "Ampe",
+   "Aroh"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589297",
+  "url": "https://www.technoairlines.com/event/19-12-blur-with-aroh-dj-all-night-nikos-live-ampe-brexx-umi-2026-12-19",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-venue-mot-london-2026-12-19",
   "club": "venue-mot-london",
   "date": "2026-12-19",
@@ -7549,6 +7656,23 @@
   "url": "https://www.technoairlines.com/event/20-dec-thuishaven-with-mall-grab-milion-lucky-done-gone-thuishaven-2026-12-20",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-umi-brussel-2026-12-20",
+  "club": "umi-brussel",
+  "date": "2026-12-20",
+  "time": "17:00–23:00",
+  "title": "Los Ninos: Daytime",
+  "djs": [
+   "Afonso Peixoto",
+   "Kathleen C"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595039",
+  "url": "https://www.technoairlines.com/event/los-ninos-daytime-umi-2026-12-20",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-club-john-doe-amsterdam-2026-12-21",
@@ -9856,6 +9980,25 @@
   "url": "https://www.technoairlines.com/event/technobureau-w-yannick-muller-invaria-kenz-with-friends-fundbureau-2026-12-26",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-fuse-brussel-2026-12-26",
+  "club": "fuse-brussel",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Fuse presents: Imprint night with Deniro, Markus Suckut, Border One & Downside",
+  "djs": [
+   "Deniro",
+   "Markus Suckut",
+   "Border One",
+   "Downside"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584008",
+  "url": "https://www.technoairlines.com/event/fuse-presents-imprint-night-with-deniro-markus-suckut-border-one-fuse-2026-12-26",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-fusion-club-munster-2026-12-26",
@@ -13374,6 +13517,27 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-fuse-brussel-2026-12-31",
+  "club": "fuse-brussel",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "Fuse presents: NYE with Len Faki & Steffi",
+  "djs": [
+   "Len Faki",
+   "Steffi",
+   "Altinbas",
+   "Marie-Julie",
+   "DC Salas",
+   "Innershades"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560022",
+  "url": "https://www.technoairlines.com/event/fuse-presents-nye-with-len-faki-steffi-fuse-2026-12-31",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-fusion-club-munster-2026-12-31",
   "club": "fusion-club-munster",
   "date": "2026-12-31",
@@ -13555,6 +13719,28 @@
   "url": "https://www.technoairlines.com/event/nye-olivier-weiter-b2b-miss-melera-het-sieraad-2026-12-31",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-hexagon-brussels-brussel-2026-12-31",
+  "club": "hexagon-brussels-brussel",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "Hexagon x PLATINE - NYE",
+  "djs": [
+   "King Kami",
+   "Fonzo",
+   "Mandana",
+   "TORI ANN",
+   "Yu Mi",
+   "Camiflage",
+   "Gunni"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589582",
+  "url": "https://www.technoairlines.com/event/hexagon-x-platine-nye-hexagon-brussels-2026-12-31",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-humboldthain-club-berlin-2026-12-31",
@@ -13797,6 +13983,33 @@
   "url": "https://www.technoairlines.com/event/trance-with-friends-silvester-special-la-cova-2026-12-31",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-la-fabriek-brussel-2026-12-31",
+  "club": "la-fabriek-brussel",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "NYE Warehouse Rave",
+  "djs": [
+   "BISOUX",
+   "John Gilliot",
+   "DJ IP",
+   "Downside",
+   "Initial Code",
+   "Formella",
+   "Hyas",
+   "Pura Pura",
+   "KŌMA",
+   "Amor Satyr",
+   "Niko Hoke",
+   "Maliman"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2567547",
+  "url": "https://www.technoairlines.com/event/nye-warehouse-rave-la-fabriek-2026-12-31",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-la-station-gare-des-mines-paris-2026-12-31",
@@ -15211,6 +15424,33 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-c12-brussel-2027-01-01",
+  "club": "c12-brussel",
+  "date": "2027-01-01",
+  "time": "00:30–06:30",
+  "title": "NYE MARATHON 24H",
+  "djs": [
+   "Aroh",
+   "Azo",
+   "Disjoli",
+   "Clara D",
+   "Initial Code",
+   "JEKKAMAÏ",
+   "Miss Kittin",
+   "KŌMA",
+   "Maemm",
+   "MARRØN",
+   "Phemia",
+   "NVST"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575670",
+  "url": "https://www.technoairlines.com/event/nye-marathon-24h-c12-2027-01-01",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-climax-institutes-stuttgart-2027-01-01",
   "club": "climax-institutes-stuttgart",
   "date": "2027-01-01",
@@ -16333,6 +16573,33 @@
   "url": "https://tresorberlin.com/event/20270101-tresor-new-years-day-2027/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-umi-brussel-2027-01-01",
+  "club": "umi-brussel",
+  "date": "2027-01-01",
+  "time": "00:30–06:30",
+  "title": "31.12 BLUR NYE · 18 hours non-stop",
+  "djs": [
+   "Casper (FIN)",
+   "Anthony Rother",
+   "Audrey Danza",
+   "Exuvie",
+   "Marvin",
+   "Leef",
+   "Innuendo",
+   "DJ Rino",
+   "Alexia Glensy",
+   "SVS (1)",
+   "Poppy (BE)",
+   "Nikita"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589302",
+  "url": "https://www.technoairlines.com/event/31-12-blur-nye-%c2%b7-18-hours-non-stop-umi-2027-01-01",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-was-utrecht-2027-01-01",
@@ -19300,6 +19567,24 @@
   "updatedAt": 1797505009467
  },
  {
+  "id": "p-umi-brussel-2027-01-09",
+  "club": "umi-brussel",
+  "date": "2027-01-09",
+  "time": "23:59–05:59",
+  "title": "Blur With Adi B2b Unai Trotti, Lola Haro B2b Ben Kamal",
+  "djs": [
+   "Ben Kamal",
+   "Lola Haro",
+   "Unai Trotti"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/blur-with-adi-b2b-unai-trotti-lola-haro-b2b-ben-kamal/01a27d08-7d92-750f-9849-ee7d5e60671a?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/blur-with-adi-b2b-unai-trotti-lola-haro-b2b-ben-kamal-umi-2027-01-09",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-venue-mot-london-2027-01-09",
   "club": "venue-mot-london",
   "date": "2027-01-09",
@@ -20103,6 +20388,25 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-fuse-brussel-2027-01-15",
+  "club": "fuse-brussel",
+  "date": "2027-01-15",
+  "time": "23:00–05:00",
+  "title": "Fuse presents: Main Phase & Cormac",
+  "djs": [
+   "Main Phase",
+   "Cormac",
+   "ttyfal",
+   "Sarah Wanita"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608022",
+  "url": "https://www.technoairlines.com/event/fuse-presents-main-phase-cormac-fuse-2027-01-15",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-gate-milano-mailand-2027-01-15",
   "club": "gate-milano-mailand",
   "date": "2027-01-15",
@@ -20536,6 +20840,24 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-recyclart-brussel-2027-01-15",
+  "club": "recyclart-brussel",
+  "date": "2027-01-15",
+  "time": "22:00–04:00",
+  "title": "Kiosk Radio at Recyclart",
+  "djs": [
+   "Dua Lity",
+   "Grandmixxer",
+   "Queen Paramount"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603086",
+  "url": "https://www.technoairlines.com/event/kiosk-radio-at-recyclart-recyclart-2027-01-15",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-robert-johnson-offenbach-am-main-2027-01-15",
   "club": "robert-johnson-offenbach-am-main",
   "date": "2027-01-15",
@@ -20932,6 +21254,25 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-c12-brussel-2027-01-16",
+  "club": "c12-brussel",
+  "date": "2027-01-16",
+  "time": "23:00–05:00",
+  "title": "C12 x Deep in House with Nosedrip & Diamin, Karla Böhm & Yentl, NVST & Yokin",
+  "djs": [
+   "Nosedrip",
+   "Diamin",
+   "Karla Böhm",
+   "NVST"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606221",
+  "url": "https://www.technoairlines.com/event/c12-x-deep-in-house-with-nosedrip-diamin-karla-bohm-yentl-nvst-c12-2027-01-16",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-cabaret-sauvage-paris-2027-01-16",
   "club": "cabaret-sauvage-paris",
   "date": "2027-01-16",
@@ -21232,6 +21573,26 @@
   "url": "https://www.technoairlines.com/event/aotm-x-fundbureau-with-shawty-fundbureau-2027-01-16",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-fuse-brussel-2027-01-16",
+  "club": "fuse-brussel",
+  "date": "2027-01-16",
+  "time": "23:00–05:00",
+  "title": "Fuse presents: Ron Albrecht & XDB, Tobias (live)",
+  "djs": [
+   "Ron Albrecht",
+   "XDB",
+   "Tobias.",
+   "STDJ",
+   "Nina Welch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608023",
+  "url": "https://www.technoairlines.com/event/fuse-presents-ron-albrecht-xdb-tobias-live-fuse-2027-01-16",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-fusion-club-munster-2027-01-16",
@@ -22036,6 +22397,29 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-umi-brussel-2027-01-16",
+  "club": "umi-brussel",
+  "date": "2027-01-16",
+  "time": "23:59–05:59",
+  "title": "Blur X Zouzibabe & Vtt Double Birthday Party",
+  "djs": [
+   "Ava Eva",
+   "Bjeor",
+   "DTM Funk",
+   "Donna Bummer",
+   "Oko Stellar",
+   "Paulo Sea",
+   "Timmerman",
+   "Zouzibabe"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/blur-x-zouzibabe-vtt-double-birthday-party/01a27d08-7fea-7e39-80fd-f5308fa0e062?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/blur-x-zouzibabe-vtt-double-birthday-party-umi-2027-01-16",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-venue-mot-london-2027-01-16",
   "club": "venue-mot-london",
   "date": "2027-01-16",
@@ -22574,6 +22958,25 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-c12-brussel-2027-01-22",
+  "club": "c12-brussel",
+  "date": "2027-01-22",
+  "time": "23:00–05:00",
+  "title": "C12 x VICIOSA with Manuka Honey & Florentino, Ricky Corazón, Vera Moro",
+  "djs": [
+   "Manuka Honey",
+   "Florentino",
+   "Ricky Corazón",
+   "Vera Moro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609621",
+  "url": "https://www.technoairlines.com/event/c12-x-viciosa-with-manuka-honey-florentino-ricky-corazon-vera-moro-c12-2027-01-22",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-cabaret-voltaire-edinburgh-2027-01-22",
   "club": "cabaret-voltaire-edinburgh",
   "date": "2027-01-22",
@@ -22799,6 +23202,26 @@
   "url": "https://www.technoairlines.com/event/oldboy-prozak-x-hulahoop-fuchs2-2027-01-22",
   "addedAt": 1797591089441,
   "updatedAt": 1797591089441
+ },
+ {
+  "id": "p-fuse-brussel-2027-01-22",
+  "club": "fuse-brussel",
+  "date": "2027-01-22",
+  "time": "23:00–05:00",
+  "title": "Fuse presents: Spekki Webu, Marius Bø & Timnah",
+  "djs": [
+   "Spekki Webu",
+   "Marius Bø",
+   "Timnah",
+   "Hysteria temple Foundation",
+   "Ampe"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608027",
+  "url": "https://www.technoairlines.com/event/fuse-presents-spekki-webu-marius-bo-timnah-fuse-2027-01-22",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-gate-milano-mailand-2027-01-22",
@@ -23835,6 +24258,24 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-c12-brussel-2027-01-23",
+  "club": "c12-brussel",
+  "date": "2027-01-23",
+  "time": "23:59–05:59",
+  "title": "C12 Nite with Setaoc Mass, Adriana Lopex, su:zy & C11 x Cocoon with Slowriders",
+  "djs": [
+   "Setaoc Mass",
+   "Adriana Lopez",
+   "su:zy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610781",
+  "url": "https://www.technoairlines.com/event/c12-nite-with-setaoc-mass-adriana-lopex-suzy-c11-x-cocoon-with-sl-c12-2027-01-23",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-climax-institutes-stuttgart-2027-01-23",
   "club": "climax-institutes-stuttgart",
   "date": "2027-01-23",
@@ -24100,6 +24541,25 @@
   "url": "https://www.technoairlines.com/event/shift-fuchs2-2028-01-23",
   "addedAt": 1797591089441,
   "updatedAt": 1797591089441
+ },
+ {
+  "id": "p-fuse-brussel-2027-01-23",
+  "club": "fuse-brussel",
+  "date": "2027-01-23",
+  "time": "23:00–05:00",
+  "title": "Fuse presents: Colin Benders (live all night long)",
+  "djs": [
+   "Colin Benders",
+   "Fais Le Beau",
+   "Ava Eva",
+   "Shoplifter"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593593",
+  "url": "https://www.technoairlines.com/event/fuse-presents-colin-benders-live-all-night-long-fuse-2027-01-23",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-gewolbe-koln-2027-01-23",
@@ -25424,6 +25884,28 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-botanique-brussel-2027-01-29",
+  "club": "botanique-brussel",
+  "date": "2027-01-29",
+  "time": "20:00–02:00",
+  "title": "The Sound of the Belgian Underground",
+  "djs": [
+   "VINESSETT",
+   "Bulie Jordeaux",
+   "DJ Straight Again",
+   "Hysope",
+   "Jano",
+   "Joliiah",
+   "Queen Paramount"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564410",
+  "url": "https://www.technoairlines.com/event/the-sound-of-the-belgian-underground-botanique-2027-01-29",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-bret-amsterdam-2027-01-29",
   "club": "bret-amsterdam",
   "date": "2027-01-29",
@@ -25438,6 +25920,22 @@
   "url": "https://www.technoairlines.com/event/shonky-all-night-long-bret-2027-01-29",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-c12-brussel-2027-01-29",
+  "club": "c12-brussel",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "C12 x FURIE",
+  "djs": [
+   "LOV (1)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611897",
+  "url": "https://www.technoairlines.com/event/c12-x-furie-c12-2027-01-29",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-cieloterra-rom-2027-01-29",
@@ -25739,6 +26237,28 @@
   "url": "https://www.technoairlines.com/event/boudica-hiroko-yamamura-kiddy-smile-more-fold-2027-01-29",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-fuse-brussel-2027-01-29",
+  "club": "fuse-brussel",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "Fuse presents: Nicolas Lutz, Sugar Free & Carl H",
+  "djs": [
+   "Nicolas Lutz",
+   "Sugar Free",
+   "Emma Caers",
+   "Dana Kuehr",
+   "Carl H",
+   "DC Salas",
+   "Maito"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608034",
+  "url": "https://www.technoairlines.com/event/fuse-presents-nicolas-lutz-sugar-free-carl-h-fuse-2027-01-29",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-gewolbe-koln-2027-01-29",
@@ -26789,6 +27309,22 @@
   "updatedAt": 1797504858901
  },
  {
+  "id": "p-botanique-brussel-2027-01-30",
+  "club": "botanique-brussel",
+  "date": "2027-01-30",
+  "time": "18:30–00:30",
+  "title": "Panteros666 live 100% Eurotrance",
+  "djs": [
+   "Panteros666"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589452",
+  "url": "https://www.technoairlines.com/event/panteros666-live-100-eurotrance-le-botanique-witloof-bar-2027-01-30",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-bret-amsterdam-2027-01-30",
   "club": "bret-amsterdam",
   "date": "2027-01-30",
@@ -27096,6 +27632,25 @@
   "url": "https://www.technoairlines.com/event/tranceport-fridas-pier-2027-01-30",
   "addedAt": 1797504873288,
   "updatedAt": 1797504873288
+ },
+ {
+  "id": "p-fuse-brussel-2027-01-30",
+  "club": "fuse-brussel",
+  "date": "2027-01-30",
+  "time": "23:00–05:00",
+  "title": "Fuse presents: HEISSS with Phil Berg & Disguised",
+  "djs": [
+   "Phil Berg",
+   "Disguised",
+   "Kim She",
+   "Hadone"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608036",
+  "url": "https://www.technoairlines.com/event/fuse-presents-heisss-with-phil-berg-disguised-fuse-2027-01-30",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-gate-milano-mailand-2027-01-30",
@@ -28107,6 +28662,22 @@
   "updatedAt": 1797504731451
  },
  {
+  "id": "p-botanique-brussel-2027-01-31",
+  "club": "botanique-brussel",
+  "date": "2027-01-31",
+  "time": "17:30–23:30",
+  "title": "Baba Stiltz",
+  "djs": [
+   "Baba Stiltz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2576034",
+  "url": "https://www.technoairlines.com/event/baba-stiltz-botanique-2027-01-31",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
+ },
+ {
   "id": "p-club-cheek-london-2027-01-31",
   "club": "club-cheek-london",
   "date": "2027-01-31",
@@ -28572,6 +29143,24 @@
   "url": "https://www.technoairlines.com/event/%e2%98%85-bruxa-%e2%98%85-honey-for-your-ears-and-soul-%e2%98%85-ankali-2027-02-05",
   "addedAt": 1797591089441,
   "updatedAt": 1797591089441
+ },
+ {
+  "id": "p-c12-brussel-2027-02-05",
+  "club": "c12-brussel",
+  "date": "2027-02-05",
+  "time": "23:00–05:00",
+  "title": "Los Ninos: XL dreams",
+  "djs": [
+   "Kathleen C",
+   "Angel D'lite",
+   "DJ Petite"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601974",
+  "url": "https://www.technoairlines.com/event/los-ninos-xl-dreams-c12-2027-02-05",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-das-zimmer-mannheim-2027-02-05",
@@ -30599,6 +31188,22 @@
   "url": "https://www.technoairlines.com/event/smash-hart-%e2%97%a2%e2%97%a4-tuesday-rave-der-weise-hase-2027-02-09",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-botanique-brussel-2027-02-10",
+  "club": "botanique-brussel",
+  "date": "2027-02-10",
+  "time": "18:30–00:30",
+  "title": "Lewis OfMan",
+  "djs": [
+   "Lewis OfMan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2540471",
+  "url": "https://www.technoairlines.com/event/lewis-ofman-botanique-2027-02-10",
+  "addedAt": 1797591119341,
+  "updatedAt": 1797591119341
  },
  {
   "id": "p-club-john-doe-amsterdam-2027-02-10",
