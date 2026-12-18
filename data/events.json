@@ -2334,7 +2334,12 @@
   "venue": "RSO.BERLIN",
   "city": "Berlin",
   "country": "DE",
-  "djs": [],
+  "djs": [
+   "Cleopard2000",
+   "Two Dots",
+   "Faster Horses",
+   "Fenrick"
+  ],
   "labels": [
    "Polyamor"
   ],
@@ -2345,7 +2350,7 @@
   "url": "https://ra.co/promoters/119317",
   "note": "Line-up TBA",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1797575131840
  },
  {
   "id": "2027-04-09-paris-mia-mao-fluid",
@@ -5633,5 +5638,31 @@
   "note": "",
   "addedAt": 1797574989878,
   "updatedAt": 1797574989878
+ },
+ {
+  "id": "2027-02-05-budapest-arzenal-elysium-44",
+  "title": "Elysium invites Aiden (44 Front Row), O.B.I., Sikztah",
+  "date": "2027-02-05",
+  "time": "",
+  "venue": "Arzenál",
+  "city": "Budapest",
+  "country": "HU",
+  "djs": [
+   "Aiden (DE)",
+   "O.B.I. (DE)",
+   "Sikztah"
+  ],
+  "labels": [
+   "44 Label"
+  ],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596543",
+  "url": "https://www.technoairlines.com/event/elysium-invites-aiden-44-front-row-o-b-i-de-sikztah-arzenal-2027-02-05",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797575131840,
+  "updatedAt": 1797575131840
  }
 ]
