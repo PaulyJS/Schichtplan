@@ -555,5 +555,58 @@
   ],
   "note": "Sonne Mond Sterne 2027 hat die ersten 24 Acts veröffentlicht, darunter acht Crew-DJs, Kombiticket 214 €.",
   "url": "https://www.festivalhopper.de/festival/sonne-mond-sterne-2027"
+ },
+ {
+  "id": "2026-12-18-waves-open-air-lineup",
+  "at": 1797575157579,
+  "kind": "lineup",
+  "festival": "Waves Open Air",
+  "festivalId": "waves-open-air",
+  "event": "Sa 12.06.2027 · Spaßbad Wedemark",
+  "djs": [
+   "Callush",
+   "Kø:lab"
+  ],
+  "note": "Face 2 Face Hannover Waves Open Air 2027 (Spaßbad Wedemark) nennt Callush und Kø:lab im Line-up.",
+  "url": "https://www.technoairlines.com/event/face-2-face-hannover-waves-open-air-spasbad-wedemark-2027-06-12"
+ },
+ {
+  "id": "2026-12-18-arena-rave-hamburg-lineup",
+  "at": 1797575157579,
+  "kind": "lineup",
+  "festival": "Arena Rave Hamburg",
+  "festivalId": "arena-rave-hamburg",
+  "event": "Fr 19.03.2027 · Barclays Arena",
+  "djs": [
+   "DJ Dreckisch"
+  ],
+  "note": "Arena Rave Hamburg ergänzt DJ Dreckisch im Line-up.",
+  "url": "https://www.technoairlines.com/event/arena-rave-hamburg-barclays-2027-03-19"
+ },
+ {
+  "id": "2026-12-18-marvellous-island-lineup",
+  "at": 1797575157579,
+  "kind": "lineup",
+  "festival": "Marvellous Island",
+  "festivalId": "marvellous-island",
+  "event": "So 16.05.2027 · Plage de Torcy",
+  "djs": [
+   "Somewhen"
+  ],
+  "note": "Marvellous Island 2027 hat Somewhen für Tag 2 (16.05.) bestätigt.",
+  "url": "https://www.technoairlines.com/event/marvellous-island-2027-day-2-15th-anniversary-plage-de-torcy-2027-05-16"
+ },
+ {
+  "id": "2026-12-18-arena-rave-stendal-lineup",
+  "at": 1797575157579,
+  "kind": "lineup",
+  "festival": "Arena Rave Stendal",
+  "festivalId": "arena-rave-stendal",
+  "event": "23.–24.04.2027 · Flugplatz Stendal-Borstel",
+  "djs": [
+   "Ueberrest"
+  ],
+  "note": "Arena Rave Stendal ergänzt Ueberrest im Line-up.",
+  "url": "https://www.technoairlines.com/event/arena-rave-stendal-flugplatz-stendal-borstel-2027-04-23"
  }
 ]

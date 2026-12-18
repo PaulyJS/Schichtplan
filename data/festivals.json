@@ -29,11 +29,11 @@
   "typ": "Stadt",
   "sound": "Hard Techno",
   "fit": 2,
-  "lineup": "2027 bestätigt: Kobosil (+ I Hate Models, Schrotthagen, A.N.I., Natte Visstick, Nico Moreno, Onlynumbers)",
+  "lineup": "2027 bestätigt: Kobosil, DJ Dreckisch (+ I Hate Models, Schrotthagen, A.N.I., Natte Visstick, Nico Moreno, Onlynumbers, Kyanu, Luke Madness, Nicolas Julian …)",
   "note": "Ab 17:30 Uhr",
   "ticketUrl": "https://tickets.arena-rave.de/b8ba31c5483b4466a7273f691a27ddcb/tickets",
   "url": "https://www.darkxnash.de/en/pages/techno-calendar",
-  "changedAt": 1797257265091
+  "changedAt": 1797575157579
  },
  {
   "id": "modul-air-festival",
@@ -96,11 +96,11 @@
   "typ": "Stadt",
   "sound": "Hard Techno",
   "fit": 2,
-  "lineup": "2027 bestätigt: Nikolina, WILDERÍCH (KYANU x Wilderích) (+ Jazzy, Natte Visstick, Negitiv)",
+  "lineup": "2027 bestätigt: Nikolina, Ueberrest, WILDERÍCH (KYANU x Wilderích) (+ Jazzy, Natte Visstick, Negitiv, Klofama)",
   "note": "19–05 Uhr",
   "ticketUrl": "https://tickets.arena-rave.de/a435aefa1933447885720cd35954143d/tickets",
   "url": "https://www.darkxnash.de/en/pages/techno-calendar",
-  "changedAt": 1797257265091
+  "changedAt": 1797575157579
  },
  {
   "id": "alps-view-festival",
@@ -323,8 +323,9 @@
   "typ": "Stadt",
   "sound": "Techno, Schranz",
   "fit": 2,
-  "lineup": "2026 dabei: Kuko",
-  "url": "https://www.festivalhopper.de/festivals/genre/techno"
+  "lineup": "2027 bestätigt: Callush, Kø:lab (+ Aiden, O.B.I., Angerfist, Mad Dog, Neon Graveyard, HOOM, SAIKA, Negitiv …) · Vorjahr (2026): Kuko",
+  "url": "https://www.festivalhopper.de/festivals/genre/techno",
+  "changedAt": 1797575157579
  },
  {
   "id": "hive-festival",
@@ -1017,8 +1018,8 @@
   "url": "https://www.technoairlines.com/artist/kobosil",
   "tba": false,
   "expected": "",
-  "lineup": "2027 bestätigt: Kobosil",
-  "changedAt": 1797488724130,
+  "lineup": "2027 bestätigt: Kobosil, Somewhen (Sonntag, 16.05.) (+ Worakls, Schrotthagen, Petit Biscuit, Eczodia, Etienne de Crécy, Alycia Bezgo, 2HOT2PLAY, Acid Arab …)",
+  "changedAt": 1797575157579,
   "price": null,
   "priceMin": null,
   "ticketUrl": "",
