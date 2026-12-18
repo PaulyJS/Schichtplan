@@ -589,6 +589,24 @@
   "updatedAt": 1797591324291
  },
  {
+  "id": "p-channel-zero-ljubljana-2026-12-18",
+  "club": "channel-zero-ljubljana",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "DE/FRAGMENT VA Vol.6 Release Party x Loose Lips",
+  "djs": [
+   "P-Hocto",
+   "Medallion Man",
+   "Stagnat"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590139",
+  "url": "https://www.technoairlines.com/event/de-fragment-va-vol-6-release-party-x-loose-lips-channel-zero-2026-12-18",
+  "addedAt": 1797591427828,
+  "updatedAt": 1797591427828
+ },
+ {
   "id": "p-charlie-munchen-2026-12-18",
   "club": "charlie-munchen",
   "date": "2026-12-18",
@@ -2127,6 +2145,22 @@
   "url": "https://www.technoairlines.com/event/belgradenbass-at-20-44-klub-20-44-2026-12-18",
   "addedAt": 1797591361844,
   "updatedAt": 1797591361844
+ },
+ {
+  "id": "p-klub-k4-ljubljana-2026-12-18",
+  "club": "klub-k4-ljubljana",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "RED ROOM with RUIZ OSC1",
+  "djs": [
+   "RUIZ OSC1"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599600",
+  "url": "https://www.technoairlines.com/event/red-room-with-ruiz-osc1-klub-k4-2026-12-18",
+  "addedAt": 1797591427828,
+  "updatedAt": 1797591427828
  },
  {
   "id": "p-koko-london-2026-12-18",
@@ -6589,6 +6623,22 @@
   "url": "https://www.technoairlines.com/event/joris-voorn-bart-skils-klokgebouw-2026-12-19",
   "addedAt": 1797505285839,
   "updatedAt": 1797505285839
+ },
+ {
+  "id": "p-klub-k4-ljubljana-2026-12-19",
+  "club": "klub-k4-ljubljana",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "GRAND PRIX: SPECIAL DELIVERY",
+  "djs": [
+   "RotorMotor"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594101",
+  "url": "https://www.technoairlines.com/event/grand-prix-special-delivery-klub-k4-2026-12-19",
+  "addedAt": 1797591427828,
+  "updatedAt": 1797591427828
  },
  {
   "id": "p-klunkerkranich-berlin-2026-12-19",
@@ -14018,6 +14068,23 @@
   "updatedAt": 1797504825463
  },
  {
+  "id": "p-klub-k4-ljubljana-2026-12-26",
+  "club": "klub-k4-ljubljana",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Luckison Domačka with Ian F, Tim Kern, Tzena",
+  "djs": [
+   "Ian F",
+   "Tim Kern"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607939",
+  "url": "https://www.technoairlines.com/event/luckison-domacka-with-ian-f-tim-kern-tzena-klub-k4-2026-12-26",
+  "addedAt": 1797591427828,
+  "updatedAt": 1797591427828
+ },
+ {
   "id": "p-koko-london-2026-12-26",
   "club": "koko-london",
   "date": "2026-12-26",
@@ -17936,6 +18003,22 @@
   "updatedAt": 1797591140542
  },
  {
+  "id": "p-channel-zero-ljubljana-2026-12-31",
+  "club": "channel-zero-ljubljana",
+  "date": "2026-12-31",
+  "time": "23:59–05:59",
+  "title": "CH0 NYE",
+  "djs": [
+   "Marka San"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599307",
+  "url": "https://www.technoairlines.com/event/ch0-nye-channel-zero-2026-12-31",
+  "addedAt": 1797591427828,
+  "updatedAt": 1797591427828
+ },
+ {
   "id": "p-charlie-munchen-2026-12-31",
   "club": "charlie-munchen",
   "date": "2026-12-31",
@@ -19166,6 +19249,20 @@
   "url": "https://www.technoairlines.com/event/nye-2027-klub-20-44-2026-12-31",
   "addedAt": 1797591361844,
   "updatedAt": 1797591361844
+ },
+ {
+  "id": "p-klub-k4-ljubljana-2026-12-31",
+  "club": "klub-k4-ljubljana",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "K4 X NYE RAVE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587517",
+  "url": "https://www.technoairlines.com/event/k4-x-nye-rave-klub-k4-2026-12-31",
+  "addedAt": 1797591427828,
+  "updatedAt": 1797591427828
  },
  {
   "id": "p-kult-belgrad-2026-12-31",
@@ -34774,6 +34871,26 @@
   "url": "https://www.technoairlines.com/event/piepshow-januarypiep-kitkatclub-2027-01-29",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-klub-k4-ljubljana-2027-01-29",
+  "club": "klub-k4-ljubljana",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "10 YEARS OF BIPOLAR DISORDER hosted by Human Nature",
+  "djs": [
+   "Lars Huismann",
+   "The Chronics",
+   "GLIA",
+   "Chi (5)",
+   "Venj (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595183",
+  "url": "https://www.technoairlines.com/event/human-nature-klub-k4-2027-01-29",
+  "addedAt": 1797591427828,
+  "updatedAt": 1797591427828
  },
  {
   "id": "p-kuudes-linja-helsinki-2027-01-29",
