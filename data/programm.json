@@ -166,6 +166,24 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-astron-club-athen-2026-12-18",
+  "club": "astron-club-athen",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "ACN with Ayshel // Everlyn // Flokosh",
+  "djs": [
+   "Ayshel",
+   "Everlyn",
+   "FlökosH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599285",
+  "url": "https://www.technoairlines.com/event/acn-with-ayshel-everlyn-flokosh-astron-club-2026-12-18",
+  "addedAt": 1797591319684,
+  "updatedAt": 1797591319684
+ },
+ {
   "id": "p-audiodrome-alive-club-turin-2026-12-18",
   "club": "audiodrome-alive-club-turin",
   "date": "2026-12-18",
@@ -4213,6 +4231,25 @@
   "updatedAt": 1797591231720
  },
  {
+  "id": "p-astron-club-athen-2026-12-19",
+  "club": "astron-club-athen",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "TROPISM with Afra",
+  "djs": [
+   "Afra",
+   "Piece of Kate",
+   "Yorz",
+   "Kazteins"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584371",
+  "url": "https://www.technoairlines.com/event/tropism-with-dj-overdose-astron-club-2026-12-19",
+  "addedAt": 1797591319684,
+  "updatedAt": 1797591319684
+ },
+ {
   "id": "p-audiodrome-alive-club-turin-2026-12-19",
   "club": "audiodrome-alive-club-turin",
   "date": "2026-12-19",
@@ -6760,6 +6797,26 @@
   "url": "https://www.technoairlines.com/event/noc-x-electric-alps-x-oczki-dj-lab-oczki-2026-12-19",
   "addedAt": 1797591215725,
   "updatedAt": 1797591215725
+ },
+ {
+  "id": "p-oddity-club-athen-2026-12-19",
+  "club": "oddity-club-athen",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "[CANCELLED] ALEMAO x R E J UV",
+  "djs": [
+   "Parfait",
+   "Enjoint",
+   "CHEX",
+   "MAXImum",
+   "Clowl"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2530352",
+  "url": "https://www.technoairlines.com/event/alemao-x-r-e-j-uv-tba-2026-12-19",
+  "addedAt": 1797591319684,
+  "updatedAt": 1797591319684
  },
  {
   "id": "p-ohm-berlin-2026-12-19",
@@ -9837,6 +9894,20 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-oddity-club-athen-2026-12-23",
+  "club": "oddity-club-athen",
+  "date": "2026-12-23",
+  "time": "22:00–04:00",
+  "title": "UNI - PARTARA || CHRISTMAS || Oddity Club ATHENS",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601693",
+  "url": "https://www.technoairlines.com/event/uni-partara-christmas-oddity-club-athens-oddity-club-2026-12-23",
+  "addedAt": 1797591319684,
+  "updatedAt": 1797591319684
+ },
+ {
   "id": "p-pimpernel-munchen-2026-12-23",
   "club": "pimpernel-munchen",
   "date": "2026-12-23",
@@ -9987,6 +10058,24 @@
   "url": "https://www.technoairlines.com/event/holy-x-mas-resident-night-airport-wurzburg-2026-12-24",
   "addedAt": 1797505200367,
   "updatedAt": 1797505200367
+ },
+ {
+  "id": "p-astron-club-athen-2026-12-24",
+  "club": "astron-club-athen",
+  "date": "2026-12-24",
+  "time": "23:00–05:00",
+  "title": "ACN XMAS with Restive Plaggona(Live) // Reka // 3.14",
+  "djs": [
+   "Restive Plaggona",
+   "Reka",
+   "3.14"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595564",
+  "url": "https://www.technoairlines.com/event/acn-xmas-astron-club-2026-12-24",
+  "addedAt": 1797591319684,
+  "updatedAt": 1797591319684
  },
  {
   "id": "p-bikini-barcelona-barcelona-2026-12-24",
@@ -10590,6 +10679,24 @@
   "url": "https://www.technoairlines.com/event/take-it-easy-xmas-party-arca-2026-12-25",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-astron-club-athen-2026-12-25",
+  "club": "astron-club-athen",
+  "date": "2026-12-25",
+  "time": "23:00–05:00",
+  "title": "ACN with Bekha Mujiri // Mavridis // Reaktiv (live) // Mint",
+  "djs": [
+   "Bekha Mujiri",
+   "Mavridis",
+   "Reaktiv"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602053",
+  "url": "https://www.technoairlines.com/event/acn-with-bekha-mujiri-mavridis-reaktiv-mint-astron-club-2026-12-25",
+  "addedAt": 1797591319684,
+  "updatedAt": 1797591319684
  },
  {
   "id": "p-audiodrome-alive-club-turin-2026-12-25",
@@ -11877,6 +11984,24 @@
   "url": "https://www.technoairlines.com/event/xmass-rave-hard-techno-schranz-koln-artheater-2026-12-26",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-astron-club-athen-2026-12-26",
+  "club": "astron-club-athen",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "ACN with Greta // Cherry Distress // Loopa // Kera",
+  "djs": [
+   "GRETA (GR)",
+   "Cherry Distress",
+   "LOOPA (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602058",
+  "url": "https://www.technoairlines.com/event/acn-with-greta-cherry-distress-loopa-kera-astron-club-2026-12-26",
+  "addedAt": 1797591319684,
+  "updatedAt": 1797591319684
  },
  {
   "id": "p-audiodrome-alive-club-turin-2026-12-26",
@@ -16232,6 +16357,23 @@
   "updatedAt": 1797591231720
  },
  {
+  "id": "p-astron-club-athen-2026-12-31",
+  "club": "astron-club-athen",
+  "date": "2026-12-31",
+  "time": "23:59–05:59",
+  "title": "ACN NYE with Sawf // ANFS",
+  "djs": [
+   "ANFS",
+   "Sawf"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596845",
+  "url": "https://www.technoairlines.com/event/acn-nye-astron-club-2026-12-31",
+  "addedAt": 1797591319684,
+  "updatedAt": 1797591319684
+ },
+ {
   "id": "p-audiodrome-alive-club-turin-2026-12-31",
   "club": "audiodrome-alive-club-turin",
   "date": "2026-12-31",
@@ -17964,6 +18106,25 @@
   "url": "https://www.technoairlines.com/event/second-speed-new-years-eve-nx-newcastle-2026-12-31",
   "addedAt": 1797590895122,
   "updatedAt": 1797590895122
+ },
+ {
+  "id": "p-oddity-club-athen-2026-12-31",
+  "club": "oddity-club-athen",
+  "date": "2026-12-31",
+  "time": "23:59–05:59",
+  "title": "NYE 2027: Adiel B2B QUEST (5-hour special) at ODDITY",
+  "djs": [
+   "Adiel",
+   "Quest (IT)",
+   "Mikee (Athens)",
+   "Manolaco"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584300",
+  "url": "https://www.technoairlines.com/event/nye-2027-adiel-b2b-quest-5-hour-special-at-oddity-oddity-club-2026-12-31",
+  "addedAt": 1797591319684,
+  "updatedAt": 1797591319684
  },
  {
   "id": "p-open-ground-wuppertal-2026-12-31",
@@ -20936,6 +21097,25 @@
   "updatedAt": 1797505200367
  },
  {
+  "id": "p-astron-club-athen-2027-01-02",
+  "club": "astron-club-athen",
+  "date": "2027-01-02",
+  "time": "23:00–05:00",
+  "title": "Slam",
+  "djs": [
+   "ClubKid",
+   "The Dreamer",
+   "Dora Mask",
+   ".Fro."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610140",
+  "url": "https://www.technoairlines.com/event/slam-astron-club-2027-01-02",
+  "addedAt": 1797591319684,
+  "updatedAt": 1797591319684
+ },
+ {
   "id": "p-badaboum-paris-2027-01-02",
   "club": "badaboum-paris",
   "date": "2027-01-02",
@@ -23197,6 +23377,26 @@
   "url": "https://www.technoairlines.com/event/%e2%98%85-lowkey-stars-%e2%98%86-about-blank-2027-01-09",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-astron-club-athen-2027-01-09",
+  "club": "astron-club-athen",
+  "date": "2027-01-09",
+  "time": "23:00–05:00",
+  "title": "AKOE x ASTRON with Reeko / Atypikal (Live) / BMSK / KOKETAMC b2b Devika",
+  "djs": [
+   "Reeko",
+   "Atypikal",
+   "BMSK",
+   "KOKETAMC",
+   "Devika"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609544",
+  "url": "https://www.technoairlines.com/event/akoe-x-astron-with-reeko-atypikal-live-bmsk-koketamc-b2b-devik-astron-club-2027-01-09",
+  "addedAt": 1797591319684,
+  "updatedAt": 1797591319684
  },
  {
   "id": "p-azimut-turin-2027-01-09",
