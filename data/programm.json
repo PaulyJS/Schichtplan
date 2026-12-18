@@ -3120,6 +3120,20 @@
   "updatedAt": 1797591089441
  },
  {
+  "id": "p-radost-music-club-bratislava-2026-12-18",
+  "club": "radost-music-club-bratislava",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "SOLARDEATH w Dewon   Daishe (CZ) + San_tech",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594043",
+  "url": "https://www.technoairlines.com/event/solardeath-w-dewon-san_tech-daishe-cz-moko-iiggyk-radost-music-club-2026-12-18",
+  "addedAt": 1797591443966,
+  "updatedAt": 1797591443966
+ },
+ {
   "id": "p-razzmatazz-barcelona-2026-12-18",
   "club": "razzmatazz-barcelona",
   "date": "2026-12-18",
@@ -3276,6 +3290,20 @@
   "url": "https://www.technoairlines.com/event/sacre-presente-p-rallel-demm-deep-dredda-sacre-2026-12-18",
   "addedAt": 1797591028811,
   "updatedAt": 1797591028811
+ },
+ {
+  "id": "p-safko-klub-bratislava-2026-12-18",
+  "club": "safko-klub-bratislava",
+  "date": "2026-12-18",
+  "time": "22:00–04:00",
+  "title": "Tepláreň Xmas Party",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610501",
+  "url": "https://www.technoairlines.com/event/teplaren-xmas-party-safko-klub-2026-12-18",
+  "addedAt": 1797591443966,
+  "updatedAt": 1797591443966
  },
  {
   "id": "p-sala-el-sol-madrid-2026-12-18",
@@ -7897,6 +7925,24 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-radost-music-club-bratislava-2026-12-19",
+  "club": "radost-music-club-bratislava",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "DELICATE w. PAPCO  Gretka B + Zemmco + Dellary  Konik",
+  "djs": [
+   "PAPCO",
+   "Gretka B",
+   "Konik"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594054",
+  "url": "https://www.technoairlines.com/event/delicate-w-papco-gretka-b-zemmco-dellary-konik-radost-music-club-2026-12-19",
+  "addedAt": 1797591443966,
+  "updatedAt": 1797591443966
+ },
+ {
   "id": "p-razzmatazz-barcelona-2026-12-19",
   "club": "razzmatazz-barcelona",
   "date": "2026-12-19",
@@ -8056,6 +8102,20 @@
   "url": "https://www.technoairlines.com/event/sacre-presente-coeo-all-night-long-sacre-2026-12-19",
   "addedAt": 1797591028811,
   "updatedAt": 1797591028811
+ },
+ {
+  "id": "p-safko-klub-bratislava-2026-12-19",
+  "club": "safko-klub-bratislava",
+  "date": "2026-12-19",
+  "time": "22:00–04:00",
+  "title": "NOIR FREQUENCY",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610502",
+  "url": "https://www.technoairlines.com/event/noir-frequency-safko-klub-2026-12-19",
+  "addedAt": 1797591443966,
+  "updatedAt": 1797591443966
  },
  {
   "id": "p-sala-apolo-barcelona-2026-12-19",
@@ -14934,6 +14994,23 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-radost-music-club-bratislava-2026-12-26",
+  "club": "radost-music-club-bratislava",
+  "date": "2026-12-26",
+  "time": "22:00–04:00",
+  "title": "NIGHT DIVISION w. Toky + Drahosh + Kubo King + Makepeace + Charlie Brown",
+  "djs": [
+   "Red Meat Therapy",
+   "Makepeace"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599655",
+  "url": "https://www.technoairlines.com/event/night-division-w-toky-drahosh-kubo-king-makepeace-charlie-bro-radost-music-club-2026-12-26",
+  "addedAt": 1797591443966,
+  "updatedAt": 1797591443966
+ },
+ {
   "id": "p-razzmatazz-barcelona-2026-12-26",
   "club": "razzmatazz-barcelona",
   "date": "2026-12-26",
@@ -20177,6 +20254,28 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-radost-music-club-bratislava-2026-12-31",
+  "club": "radost-music-club-bratislava",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "NEW YEAR'S EVE w. all stars",
+  "djs": [
+   "MELIMEKO",
+   "PAUNA",
+   "Hasky (SK)",
+   "Majsko",
+   "Leia Drex",
+   "MICHKX",
+   "DUNIK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599683",
+  "url": "https://www.technoairlines.com/event/new-years-eve-w-all-stars-radost-music-club-2026-12-31",
+  "addedAt": 1797591443966,
+  "updatedAt": 1797591443966
+ },
+ {
   "id": "p-renate-berlin-2026-12-31",
   "club": "renate-berlin",
   "date": "2026-12-31",
@@ -20335,6 +20434,23 @@
   "url": "https://www.technoairlines.com/event/nye-2026-modern-disco-club-special-french-touch-by-baccus-sacre-2026-12-31",
   "addedAt": 1797591028811,
   "updatedAt": 1797591028811
+ },
+ {
+  "id": "p-safko-klub-bratislava-2026-12-31",
+  "club": "safko-klub-bratislava",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "TEPLÁREŇ SILVESTER × NEW YEAR'S EVE",
+  "djs": [
+   "TAPCUE",
+   "Vesnu"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610505",
+  "url": "https://www.technoairlines.com/event/teplaren-silvester-x-new-years-eve-safko-klub-2026-12-31",
+  "addedAt": 1797591443966,
+  "updatedAt": 1797591443966
  },
  {
   "id": "p-sala-el-sol-madrid-2026-12-31",
@@ -20621,6 +20737,26 @@
   "url": "https://www.technoairlines.com/event/subculture-nye-2026-10-30pm-5am-sub-club-2026-12-31",
   "addedAt": 1797504938084,
   "updatedAt": 1797504938084
+ },
+ {
+  "id": "p-subdeck-bratislava-2026-12-31",
+  "club": "subdeck-bratislava",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "SilMäster - Mäsokombinát New Year's Eve",
+  "djs": [
+   "KRISTIE KARDIO",
+   "MIKLEI",
+   "FVLCRVM",
+   "DJ KING KOBRA",
+   "LIIA (3)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608291",
+  "url": "https://www.technoairlines.com/event/silmaster-masokombinat-new-years-eve-subdeck-2026-12-31",
+  "addedAt": 1797591443966,
+  "updatedAt": 1797591443966
  },
  {
   "id": "p-supermarket-zurich-2026-12-31",
@@ -33392,6 +33528,20 @@
   "url": "https://www.technoairlines.com/event/sacre-presente-in-parallel-sacre-2027-01-23",
   "addedAt": 1797591028811,
   "updatedAt": 1797591028811
+ },
+ {
+  "id": "p-safko-klub-bratislava-2027-01-23",
+  "club": "safko-klub-bratislava",
+  "date": "2027-01-23",
+  "time": "22:00–04:00",
+  "title": "DEVIL'S HOUSE: THE BODY CLUB NIGHT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610506",
+  "url": "https://www.technoairlines.com/event/devils-house-the-body-club-night-safko-klub-2027-01-23",
+  "addedAt": 1797591443966,
+  "updatedAt": 1797591443966
  },
  {
   "id": "p-shelter-amsterdam-2027-01-23",
