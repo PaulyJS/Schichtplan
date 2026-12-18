@@ -198,6 +198,24 @@
   "updatedAt": 1797591319684
  },
  {
+  "id": "p-audio-club-genf-2026-12-18",
+  "club": "audio-club-genf",
+  "date": "2026-12-18",
+  "time": "23:59–05:59",
+  "title": "Adam Beyer · CHLOÉ MARTINEZ · Christelle Angela",
+  "djs": [
+   "Adam Beyer",
+   "Chloe Martinez",
+   "Christelle Angela"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596222",
+  "url": "https://www.technoairlines.com/event/adam-beyer-%c2%b7-chloe-martinez-%c2%b7-christelle-angela-audio-club-2026-12-18",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
+ },
+ {
   "id": "p-audiodrome-alive-club-turin-2026-12-18",
   "club": "audiodrome-alive-club-turin",
   "date": "2026-12-18",
@@ -2401,6 +2419,20 @@
   "updatedAt": 1797591119341
  },
  {
+  "id": "p-la-graviere-genf-2026-12-18",
+  "club": "la-graviere-genf",
+  "date": "2026-12-18",
+  "time": "23:59–05:59",
+  "title": "[DERESTRICT] Aestr · GRMY · New Hedonism",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594873",
+  "url": "https://www.technoairlines.com/event/derestrict-aestr-%c2%b7-grmy-%c2%b7-new-hedonism-la-graviere-2026-12-18",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
+ },
+ {
   "id": "p-la-java-paris-2026-12-18",
   "club": "la-java-paris",
   "date": "2026-12-18",
@@ -2520,6 +2552,26 @@
   "url": "https://www.technoairlines.com/event/club-x-monochrome-le-sucre-2026-12-18",
   "addedAt": 1797591455583,
   "updatedAt": 1797591455583
+ },
+ {
+  "id": "p-le-zoo-genf-2026-12-18",
+  "club": "le-zoo-genf",
+  "date": "2026-12-18",
+  "time": "23:59–05:59",
+  "title": "GRÜV: Antigone • Felicie • Rebecca Delle Piane • Alex Nantaya b2b Gioski",
+  "djs": [
+   "Antigone",
+   "Félicie",
+   "Rebecca Delle Piane",
+   "Alex Nantaya",
+   "Gioski"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582741",
+  "url": "https://www.technoairlines.com/event/gruv-antigone-felicie-rebecca-delle-piane-alex-nantaya-b2b-gios-le-zoo-2026-12-18",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
  },
  {
   "id": "p-left-bank-tiflis-2026-12-18",
@@ -5059,6 +5111,24 @@
   "updatedAt": 1797591319684
  },
  {
+  "id": "p-audio-club-genf-2026-12-19",
+  "club": "audio-club-genf",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "Laolu · Floyd Lavine · La Forêt · S2CRETO",
+  "djs": [
+   "Laolu",
+   "Floyd Lavine",
+   "La Forêt"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596223",
+  "url": "https://www.technoairlines.com/event/laolu-%c2%b7-floyd-lavine-%c2%b7-la-foret-%c2%b7-s2creto-audio-club-2026-12-19",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
+ },
+ {
   "id": "p-audiodrome-alive-club-turin-2026-12-19",
   "club": "audiodrome-alive-club-turin",
   "date": "2026-12-19",
@@ -7366,6 +7436,23 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-la-graviere-genf-2026-12-19",
+  "club": "la-graviere-genf",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "[DANCEHALL FUSION] Candela · Bony Fly · Flowerz · OKRASHH · Ras Mali · Akrav",
+  "djs": [
+   "Bony Fly",
+   "OKRASHH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609874",
+  "url": "https://www.technoairlines.com/event/dancehall-fusion-candela-%c2%b7-bony-fly-%c2%b7-flowerz-%c2%b7-okrashh-%c2%b7-ras-mali-%c2%b7-la-graviere-2026-12-19",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
+ },
+ {
   "id": "p-la-java-paris-2026-12-19",
   "club": "la-java-paris",
   "date": "2026-12-19",
@@ -7538,6 +7625,22 @@
   "url": "https://www.technoairlines.com/event/club-laurent-garnier-novopol-le-sucre-2026-12-19",
   "addedAt": 1797591455583,
   "updatedAt": 1797591455583
+ },
+ {
+  "id": "p-le-zoo-genf-2026-12-19",
+  "club": "le-zoo-genf",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "Dubquake Xmas Special",
+  "djs": [
+   "O.B.F"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587400",
+  "url": "https://www.technoairlines.com/event/dubquake-xmas-special-le-zoo-2026-12-19",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
  },
  {
   "id": "p-left-bank-tiflis-2026-12-19",
@@ -8013,6 +8116,23 @@
   "url": "https://www.technoairlines.com/event/javi-gon-moog-2026-12-19",
   "addedAt": 1797591161301,
   "updatedAt": 1797591161301
+ },
+ {
+  "id": "p-motel-campo-genf-2026-12-19",
+  "club": "motel-campo-genf",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "Motel ✰ FENIM0RE",
+  "djs": [
+   "FENIM0RE",
+   "Runde"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592715",
+  "url": "https://www.technoairlines.com/event/motel-%e2%9c%b0-fenim0re-motel-campo-2026-12-19",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
  },
  {
   "id": "p-ms-stubnitz-hamburg-2026-12-19",
@@ -10599,6 +10719,20 @@
   "updatedAt": 1797591455583
  },
  {
+  "id": "p-le-zoo-genf-2026-12-20",
+  "club": "le-zoo-genf",
+  "date": "2026-12-20",
+  "time": "17:00–23:00",
+  "title": "LE T-DANSANT SE LA JOUE VILAINE [POUR FÊTER NOËL]",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591297",
+  "url": "https://www.technoairlines.com/event/le-t-dansant-se-la-joue-vilaine-pour-feter-noel-le-zoo-2026-12-20",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2026-12-20",
   "club": "lokschuppen-berlin-berlin",
   "date": "2026-12-20",
@@ -13159,6 +13293,24 @@
   "updatedAt": 1797591455583
  },
  {
+  "id": "p-le-zoo-genf-2026-12-25",
+  "club": "le-zoo-genf",
+  "date": "2026-12-25",
+  "time": "23:59–05:59",
+  "title": "LOCAL HEADZ: AIEAIEAIE b2b Rebelo • Camille VMZ b2b Ecar [VJ Babyblazer]",
+  "djs": [
+   "AIEAIEAIE",
+   "Rebelo",
+   "Ecar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591779",
+  "url": "https://www.technoairlines.com/event/local-headz-aieaieaie-b2b-rebelo-camille-vmz-b2b-ecar-le-zoo-2026-12-25",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
+ },
+ {
   "id": "p-left-bank-tiflis-2026-12-25",
   "club": "left-bank-tiflis",
   "date": "2026-12-25",
@@ -13938,6 +14090,22 @@
   "url": "https://www.technoairlines.com/event/acn-with-greta-cherry-distress-loopa-kera-astron-club-2026-12-26",
   "addedAt": 1797591319684,
   "updatedAt": 1797591319684
+ },
+ {
+  "id": "p-audio-club-genf-2026-12-26",
+  "club": "audio-club-genf",
+  "date": "2026-12-26",
+  "time": "23:59–05:59",
+  "title": "Jonathan Kaspar [ALL NIGHT LONG]",
+  "djs": [
+   "Jonathan Kaspar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596224",
+  "url": "https://www.technoairlines.com/event/jonathan-kaspar-all-night-long-audio-club-2026-12-26",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
  },
  {
   "id": "p-audiodrome-alive-club-turin-2026-12-26",
@@ -15333,6 +15501,22 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-la-graviere-genf-2026-12-26",
+  "club": "la-graviere-genf",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "[La Graverie de Noël] Mulah · Angel Dust · Awuni · Amobea · Sativayiza · Britneycestmoi · Shems",
+  "djs": [
+   "Sativayiza"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609880",
+  "url": "https://www.technoairlines.com/event/la-graverie-de-noel-mulah-%c2%b7-angel-dust-%c2%b7-awuni-%c2%b7-amobea-%c2%b7-sativayiza-la-graviere-2026-12-26",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
+ },
+ {
   "id": "p-la-station-gare-des-mines-paris-2026-12-26",
   "club": "la-station-gare-des-mines-paris",
   "date": "2026-12-26",
@@ -15414,6 +15598,20 @@
   "url": "https://www.technoairlines.com/event/club-radar-b2b-asil-cedot-b2b-dj-salle-defaite-le-sucre-2026-12-26",
   "addedAt": 1797591455583,
   "updatedAt": 1797591455583
+ },
+ {
+  "id": "p-le-zoo-genf-2026-12-26",
+  "club": "le-zoo-genf",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Zoo ALL STARS: SOUS LES PAILLETTES, LA RÉVOLUTION",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611060",
+  "url": "https://www.technoairlines.com/event/zoo-all-stars-sous-les-paillettes-la-revolution-le-zoo-2026-12-26",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
  },
  {
   "id": "p-left-bank-tiflis-2026-12-26",
@@ -15772,6 +15970,26 @@
   "url": "https://www.technoairlines.com/event/javi-gon-moog-2026-12-26",
   "addedAt": 1797591161301,
   "updatedAt": 1797591161301
+ },
+ {
+  "id": "p-motel-campo-genf-2026-12-26",
+  "club": "motel-campo-genf",
+  "date": "2026-12-26",
+  "time": "23:59–05:59",
+  "title": "Motel ✰ Noël Selectors",
+  "djs": [
+   "SERRATI",
+   "AUBE",
+   "Buds Buzzy",
+   "Rōse (CH)",
+   "Elina (CH)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605945",
+  "url": "https://www.technoairlines.com/event/motel-%e2%9c%b0-noel-selectors-motel-campo-2026-12-26",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
  },
  {
   "id": "p-mtkvarze-tiflis-2026-12-26",
@@ -20869,6 +21087,25 @@
   "updatedAt": 1797591455583
  },
  {
+  "id": "p-le-zoo-genf-2026-12-31",
+  "club": "le-zoo-genf",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "NYE: SIAMO 7U77I 2027 [Rez+Zoo+Douze]",
+  "djs": [
+   "HANAA",
+   "Somniac One",
+   "Gioski",
+   "La Biche"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607754",
+  "url": "https://www.technoairlines.com/event/nye-siamo-7u77i-2027-rezzoodouze-le-zoo-2026-12-31",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
+ },
+ {
   "id": "p-left-bank-tiflis-2026-12-31",
   "club": "left-bank-tiflis",
   "date": "2026-12-31",
@@ -23774,6 +24011,20 @@
   "url": "https://www.technoairlines.com/event/nye-extended-lammer-kim-swim-b2b-gerardo-niva-tbc-mondo-disko-2026-12-31",
   "addedAt": 1797591140542,
   "updatedAt": 1797591140542
+ },
+ {
+  "id": "p-motel-campo-genf-2027-01-01",
+  "club": "motel-campo-genf",
+  "date": "2027-01-01",
+  "time": "01:00–07:00",
+  "title": "Motel ✰ New Year 2027 ✰",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611862",
+  "url": "https://www.technoairlines.com/event/motel-%e2%9c%b0-new-year-2027-%e2%9c%b0-motel-campo-2027-01-01",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
  },
  {
   "id": "p-mtkvarze-tiflis-2027-01-01",
@@ -35495,6 +35746,22 @@
   "url": "https://www.technoairlines.com/event/mas-que-nada-dimmish-ronnie-spiteri-emma-b-more-ministry-of-sound-2027-01-23",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-motel-campo-genf-2027-01-23",
+  "club": "motel-campo-genf",
+  "date": "2027-01-23",
+  "time": "23:59–05:59",
+  "title": "Motel ✰ Oscar Mulero",
+  "djs": [
+   "Oscar Mulero"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594667",
+  "url": "https://www.technoairlines.com/event/motel-%e2%9c%b0-oscar-mulero-motel-campo-2027-01-23",
+  "addedAt": 1797591529374,
+  "updatedAt": 1797591529374
  },
  {
   "id": "p-oczki-warschau-2027-01-23",
