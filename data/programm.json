@@ -2739,6 +2739,25 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-noce-krk-krakau-2026-12-18",
+  "club": "noce-krk-krakau",
+  "date": "2026-12-18",
+  "time": "22:00–04:00",
+  "title": "Garage Ravvers V10: Freakshow",
+  "djs": [
+   "AB",
+   "Monica Gash",
+   "WPIERDOLL",
+   "TRAGOS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577974",
+  "url": "https://www.technoairlines.com/event/garage-ravvers-v10-freakshow-noce-krk-2026-12-18",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
+ },
+ {
   "id": "p-now-wow-rotterdam-2026-12-18",
   "club": "now-wow-rotterdam",
   "date": "2026-12-18",
@@ -3044,6 +3063,25 @@
   "updatedAt": 1797591106742
  },
  {
+  "id": "p-prozak-2-0-krakau-2026-12-18",
+  "club": "prozak-2-0-krakau",
+  "date": "2026-12-18",
+  "time": "22:30–04:30",
+  "title": "SPEEDUP FRIDAY - URODZINY PROZAK 2.0 DAY I",
+  "djs": [
+   "Meg (PL)",
+   "Kuriozum",
+   "Forest (PL)",
+   "Yona Azura"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606779",
+  "url": "https://www.technoairlines.com/event/speedup-friday-urodziny-prozak-2-0-day-i-prozak-2-0-2026-12-18",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
+ },
+ {
   "id": "p-prst-wien-2026-12-18",
   "club": "prst-wien",
   "date": "2026-12-18",
@@ -3340,6 +3378,22 @@
   "updatedAt": 1797591055369
  },
  {
+  "id": "p-sekta-selekta-krakau-2026-12-18",
+  "club": "sekta-selekta-krakau",
+  "date": "2026-12-18",
+  "time": "21:00–03:00",
+  "title": "Sekta Selekta: Badalian Birthday All Nighter with Friends",
+  "djs": [
+   "Badalian"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610399",
+  "url": "https://www.technoairlines.com/event/sekta-selekta-badalian-birthday-all-nighter-with-friends-sekta-selekta-2026-12-18",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
+ },
+ {
   "id": "p-shelter-amsterdam-2026-12-18",
   "club": "shelter-amsterdam",
   "date": "2026-12-18",
@@ -3510,6 +3564,22 @@
   "url": "https://www.technoairlines.com/event/beatnik-collective-dale-mussington-connect-music-residents-stage-radio-2026-12-18",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2026-12-18",
+  "club": "stk47-warehouse-krakau",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Sept All NIgh Long - STK Warehouse, Cracow",
+  "djs": [
+   "Sept"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601048",
+  "url": "https://www.technoairlines.com/event/sept-all-nigh-long-stk-warehouse-cracow-stk47-warehouse-2026-12-18",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
  },
  {
   "id": "p-strange-brew-bristol-2026-12-18",
@@ -7888,6 +7958,23 @@
   "updatedAt": 1797591106742
  },
  {
+  "id": "p-prozak-2-0-krakau-2026-12-19",
+  "club": "prozak-2-0-krakau",
+  "date": "2026-12-19",
+  "time": "22:30–04:30",
+  "title": "LOVE MESSAGE - 14 URODZINY Prozak 2.0 DAY II",
+  "djs": [
+   "Meg (PL)",
+   "Kuriozum"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606782",
+  "url": "https://www.technoairlines.com/event/love-message-14-urodziny-prozak-2-0-day-ii-prozak-2-0-2026-12-19",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
+ },
+ {
   "id": "p-prst-wien-2026-12-19",
   "club": "prst-wien",
   "date": "2026-12-19",
@@ -8252,6 +8339,24 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-sekta-selekta-krakau-2026-12-19",
+  "club": "sekta-selekta-krakau",
+  "date": "2026-12-19",
+  "time": "21:00–03:00",
+  "title": "Sekta Selekta: zenwerk, Meke, Aist",
+  "djs": [
+   "zenwerk",
+   "Meke",
+   "aist (LT)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609743",
+  "url": "https://www.technoairlines.com/event/sekta-selekta-zenwerk-meke-aist-sekta-selekta-2026-12-19",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
+ },
+ {
   "id": "p-shelter-amsterdam-2026-12-19",
   "club": "shelter-amsterdam",
   "date": "2026-12-19",
@@ -8443,6 +8548,26 @@
   "url": "https://www.technoairlines.com/event/max-waterhouse-friends-all-night-long-stage-radio-2026-12-19",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2026-12-19",
+  "club": "stk47-warehouse-krakau",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "HANGAR x TECHNO WIR w. Dual Pistols [Khidi/Tbilisi/GE]",
+  "djs": [
+   "Dual Pistols",
+   "AregV",
+   "MRV (1)",
+   "PRVR",
+   "RAJZ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604517",
+  "url": "https://www.technoairlines.com/event/hangar-x-techno-wir-w-dual-pistols-khidi-tbilisi-ge-stk47-warehouse-2026-12-19",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
  },
  {
   "id": "p-strange-brew-bristol-2026-12-19",
@@ -12613,6 +12738,20 @@
   "updatedAt": 1797504719610
  },
  {
+  "id": "p-prozak-2-0-krakau-2026-12-25",
+  "club": "prozak-2-0-krakau",
+  "date": "2026-12-25",
+  "time": "23:59–05:59",
+  "title": "𝓱𝓪𝓹𝓹𝔂 𝗥𝗔𝗩𝗘 - Prozak 2.0",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603842",
+  "url": "https://www.technoairlines.com/event/%f0%9d%93%b1%f0%9d%93%aa%f0%9d%93%b9%f0%9d%93%b9%f0%9d%94%82-%f0%9d%97%a5%f0%9d%97%94%f0%9d%97%a9%f0%9d%97%98-prozak-2-0-prozak-2-0-2026-12-25",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
+ },
+ {
   "id": "p-razzmatazz-barcelona-2026-12-25",
   "club": "razzmatazz-barcelona",
   "date": "2026-12-25",
@@ -14953,6 +15092,23 @@
   "updatedAt": 1797505277667
  },
  {
+  "id": "p-prozak-2-0-krakau-2026-12-26",
+  "club": "prozak-2-0-krakau",
+  "date": "2026-12-26",
+  "time": "23:59–05:59",
+  "title": "HARD HOUSE ME - Prozak 2.0",
+  "djs": [
+   "Meg (PL)",
+   "Kuriozum"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603856",
+  "url": "https://www.technoairlines.com/event/hard-house-me-prozak-2-0-prozak-2-0-2026-12-26",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
+ },
+ {
   "id": "p-prst-wien-2026-12-26",
   "club": "prst-wien",
   "date": "2026-12-26",
@@ -15100,6 +15256,26 @@
   "url": "https://www.technoairlines.com/event/gusano-club-pres-gabriel-belabbas-posada-lucien-sala-siroco-2026-12-26",
   "addedAt": 1797591140542,
   "updatedAt": 1797591140542
+ },
+ {
+  "id": "p-sekta-selekta-krakau-2026-12-26",
+  "club": "sekta-selekta-krakau",
+  "date": "2026-12-26",
+  "time": "21:00–03:00",
+  "title": "Sekta Selekta: Chino(b-day set), adrenogroove, Dyktando, Olivia, Leona Jacewska",
+  "djs": [
+   "Chino",
+   "adrenogroove",
+   "Dyktando",
+   "Olivia",
+   "Leona Jacewska"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610407",
+  "url": "https://www.technoairlines.com/event/sekta-selekta-chinob-day-set-adrenogroove-dyktando-olivia-leona-sekta-selekta-2026-12-26",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
  },
  {
   "id": "p-shelter-amsterdam-2026-12-26",
@@ -19957,6 +20133,33 @@
   "updatedAt": 1797591352831
  },
  {
+  "id": "p-noce-krk-krakau-2026-12-31",
+  "club": "noce-krk-krakau",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "NYE 26/27 - SYLWESTER W NOCACH | KRAKÓW",
+  "djs": [
+   "Adnable",
+   "Aetha",
+   "diabot",
+   "Gabi Bury",
+   "Hellix",
+   "Lepia",
+   "MON BLAZEER",
+   "Piotr Figiel",
+   "Semprey",
+   "WPIERDOLL",
+   "ZANDRA",
+   "2LAV"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592601",
+  "url": "https://www.technoairlines.com/event/nye-26-27-sylwester-w-nocach-noce-krk-2026-12-31",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
+ },
+ {
   "id": "p-nx-newcastle-2026-12-31",
   "club": "nx-newcastle",
   "date": "2026-12-31",
@@ -20179,6 +20382,24 @@
   "url": "https://www.technoairlines.com/event/home-again-x-koffain-nye-prince-charles-coco-boule-prince-charles-2026-12-31",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-prozak-2-0-krakau-2026-12-31",
+  "club": "prozak-2-0-krakau",
+  "date": "2026-12-31",
+  "time": "21:00–03:00",
+  "title": "24-H NEW YEAR'S EVE 2.027 PARTY - Prozak 2.0",
+  "djs": [
+   "Meg (PL)",
+   "Matthaus (2)",
+   "Forest (PL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608040",
+  "url": "https://www.technoairlines.com/event/24-h-new-years-eve-2-027-party-prozak-2-0-prozak-2-0-2026-12-31",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
  },
  {
   "id": "p-prst-wien-2026-12-31",
@@ -20700,6 +20921,30 @@
   "url": "https://www.technoairlines.com/event/hit-run-friends-fam-nye-stage-radio-2026-12-31",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2026-12-31",
+  "club": "stk47-warehouse-krakau",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "STK pres. SYLWESTECH 24H NYE RAVE",
+  "djs": [
+   "A.C.",
+   "Andre",
+   "AregV",
+   "C Razey",
+   "Firefly",
+   "Grymek",
+   "KRZ (PL)",
+   "Mike Lopo",
+   "Soprano"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606611",
+  "url": "https://www.technoairlines.com/event/stk-pres-sylwestech-24h-nye-rave-stk47-warehouse-2026-12-31",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
  },
  {
   "id": "p-strange-brew-bristol-2026-12-31",
@@ -22532,6 +22777,24 @@
   "url": "https://www.technoairlines.com/event/plot-22-nye-afters-plot-22-2027-01-01",
   "addedAt": 1797504948880,
   "updatedAt": 1797504948880
+ },
+ {
+  "id": "p-prozak-2-0-krakau-2027-01-01",
+  "club": "prozak-2-0-krakau",
+  "date": "2027-01-01",
+  "time": "02:00–08:00",
+  "title": "24-H NEW YEAR'S EVE 2.027 PARTY AFTERHOURS",
+  "djs": [
+   "Meg (PL)",
+   "Matthaus (2)",
+   "Forest (PL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608041",
+  "url": "https://www.technoairlines.com/event/24-h-new-years-eve-2-027-party-afterhours-prozak-2-0-2027-01-01",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
  },
  {
   "id": "p-radion-amsterdam-2027-01-01",
@@ -25473,6 +25736,26 @@
   "updatedAt": 1797591140542
  },
  {
+  "id": "p-stk47-warehouse-krakau-2027-01-08",
+  "club": "stk47-warehouse-krakau",
+  "date": "2027-01-08",
+  "time": "23:00–05:00",
+  "title": "UNITY.PL",
+  "djs": [
+   "Forest (PL)",
+   "Francesca (PL)",
+   "SYS.END",
+   "KASPROWI.CZ",
+   "TECHNOVY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606918",
+  "url": "https://www.technoairlines.com/event/unity-pl-stk47-warehouse-2027-01-08",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
+ },
+ {
   "id": "p-sub-club-glasgow-2027-01-08",
   "club": "sub-club-glasgow",
   "date": "2027-01-08",
@@ -26778,6 +27061,23 @@
   "url": "https://www.technoairlines.com/event/vieze-asbak-by-artofurbanlife-onlyraves-k-o-r-e-floor-schrotty-2027-01-09",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-sekta-selekta-krakau-2027-01-09",
+  "club": "sekta-selekta-krakau",
+  "date": "2027-01-09",
+  "time": "23:00–05:00",
+  "title": "Electronic Live Sessions",
+  "djs": [
+   "Internal Observer",
+   "Pocket Rave"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604393",
+  "url": "https://www.technoairlines.com/event/electronic-live-sessions-sekta-selekta-2027-01-09",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
  },
  {
   "id": "p-shelter-amsterdam-2027-01-09",
@@ -28377,6 +28677,22 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-noce-krk-krakau-2027-01-15",
+  "club": "noce-krk-krakau",
+  "date": "2027-01-15",
+  "time": "22:00–04:00",
+  "title": "ZORYATEK: Zorya Project V",
+  "djs": [
+   "Adam Vandal"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602463",
+  "url": "https://www.technoairlines.com/event/zoryatek-zorya-project-v-noce-krk-2027-01-15",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
+ },
+ {
   "id": "p-o-der-klub-wien-2027-01-15",
   "club": "o-der-klub-wien",
   "date": "2027-01-15",
@@ -28722,6 +29038,20 @@
   "url": "https://www.technoairlines.com/event/just-jane-skillis-clubbings-not-dead-x-headset-sneaky-petes-2027-01-15",
   "addedAt": 1797504920836,
   "updatedAt": 1797504920836
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2027-01-15",
+  "club": "stk47-warehouse-krakau",
+  "date": "2027-01-15",
+  "time": "23:00–05:00",
+  "title": "HARD NIGHT PRESENTS V Ø R T A K",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2567923",
+  "url": "https://www.technoairlines.com/event/hard-night-presents-v-o-r-t-a-k-stk47-warehouse-2027-01-15",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
  },
  {
   "id": "p-studionotte-mailand-2027-01-15",
@@ -40036,6 +40366,23 @@
   "url": "https://www.technoairlines.com/event/de-binnenstad-sissis-amsterdam-2027-02-06",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2027-02-06",
+  "club": "stk47-warehouse-krakau",
+  "date": "2027-02-06",
+  "time": "23:00–05:00",
+  "title": "Citadel invtes:AXEL KARAKASİS (GR)",
+  "djs": [
+   "Axel Karakasis",
+   "Forest (PL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577539",
+  "url": "https://www.technoairlines.com/event/citadel-invitesaxel-karakasis-gr-stk47-warehouse-2027-02-06",
+  "addedAt": 1797591448289,
+  "updatedAt": 1797591448289
  },
  {
   "id": "p-sub-club-glasgow-2027-02-06",
