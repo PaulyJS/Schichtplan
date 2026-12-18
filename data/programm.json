@@ -69,6 +69,22 @@
   "updatedAt": 1797425125100
  },
  {
+  "id": "p-akvarium-klub-budapest-2026-12-18",
+  "club": "akvarium-klub-budapest",
+  "date": "2026-12-18",
+  "time": "23:30–05:30",
+  "title": "Akvawaves pres.: Massano",
+  "djs": [
+   "Massano"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603980",
+  "url": "https://www.technoairlines.com/event/akvawaves-pres-massano-akvarium-klub-2026-12-18",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-amt-berlin-2026-12-18",
   "club": "amt-berlin",
   "date": "2026-12-18",
@@ -854,6 +870,22 @@
   "url": "https://www.technoairlines.com/event/harmonia-artist-t-b-a-duel-club-2026-12-18",
   "addedAt": 1797504835547,
   "updatedAt": 1797504835547
+ },
+ {
+  "id": "p-durer-kert-budapest-2026-12-18",
+  "club": "durer-kert-budapest",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Totem Tribe",
+  "djs": [
+   "Audiophile"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600564",
+  "url": "https://www.technoairlines.com/event/totem-tribe-durer-kert-2026-12-18",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-duro-mailand-2026-12-18",
@@ -2672,6 +2704,22 @@
   "updatedAt": 1797505064087
  },
  {
+  "id": "p-rodeo-klub-budapest-2026-12-18",
+  "club": "rodeo-klub-budapest",
+  "date": "2026-12-18",
+  "time": "22:00–04:00",
+  "title": "KASIA (Drumcode) pres by Budapest Calling x IAM Productions",
+  "djs": [
+   "Kasia (OFC)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584609",
+  "url": "https://www.technoairlines.com/event/kasia-drumcode-pres-by-budapest-calling-x-iam-productions-rodeo-klub-2026-12-18",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-romantica-stuttgart-2026-12-18",
   "club": "romantica-stuttgart",
   "date": "2026-12-18",
@@ -3705,6 +3753,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-a38-budapest-2026-12-19",
+  "club": "a38-budapest",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "Technokunst pres. Acidmoon with Luigi Tozzi",
+  "djs": [
+   "Luigi Tozzi",
+   "isu"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582405",
+  "url": "https://www.technoairlines.com/event/technokunst-pres-acidmoon-with-luigi-tozzi-a38-2026-12-19",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-about-blank-berlin-2026-12-19",
   "club": "about-blank-berlin",
   "date": "2026-12-19",
@@ -3794,6 +3859,20 @@
   "url": "https://www.technoairlines.com/event/17-years-abfahrt-wurzburg-airport-wurzburg-2026-12-19",
   "addedAt": 1797505200367,
   "updatedAt": 1797505200367
+ },
+ {
+  "id": "p-akvarium-klub-budapest-2026-12-19",
+  "club": "akvarium-klub-budapest",
+  "date": "2026-12-19",
+  "time": "23:30–05:30",
+  "title": "Bladerunnaz pres. Metrik - goddard. - Emily Makis",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2579595",
+  "url": "https://www.technoairlines.com/event/bladerunnaz-pres-metrik-goddard-emily-makis-akvarium-klub-2026-12-19",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-amber-s-manchester-2026-12-19",
@@ -3930,6 +4009,25 @@
   "url": "https://www.technoairlines.com/event/vortech-liverpool-presents-caged-up-arts-club-2026-12-19",
   "addedAt": 1797504858901,
   "updatedAt": 1797504858901
+ },
+ {
+  "id": "p-arzenal-budapest-2026-12-19",
+  "club": "arzenal-budapest",
+  "date": "2026-12-19",
+  "time": "22:00–04:00",
+  "title": "Jauri F2F ALL NIGHT LONG by OUTBREAK",
+  "djs": [
+   "Jauri",
+   "Sikztah",
+   "Kamafaka",
+   "Daniel Moritz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575138",
+  "url": "https://www.technoairlines.com/event/jauri-f2f-all-night-long-by-outbreak-arzenal-2026-12-19",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-audiodrome-alive-club-turin-2026-12-19",
@@ -6756,6 +6854,23 @@
   "updatedAt": 1797505064087
  },
  {
+  "id": "p-rodeo-klub-budapest-2026-12-19",
+  "club": "rodeo-klub-budapest",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "Casa Ata × Rodeo Klub x Astro House",
+  "djs": [
+   "Franc Fala",
+   "Levi Gava"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590182",
+  "url": "https://www.technoairlines.com/event/casa-ata-x-rodeo-klub-x-astro-house-rodeo-klub-2026-12-19",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-romantica-stuttgart-2026-12-19",
   "club": "romantica-stuttgart",
   "date": "2026-12-19",
@@ -7686,6 +7801,23 @@
   "url": "https://www.technoairlines.com/event/tunnel-club-after-hours-tunnel-2026-12-19",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-turbina-budapest-2026-12-19",
+  "club": "turbina-budapest",
+  "date": "2026-12-19",
+  "time": "22:00–04:00",
+  "title": "raum…musik showcase: Dorian Paic & Jaffa Surfa All Night Long",
+  "djs": [
+   "Dorian Paic",
+   "Jaffa Surfa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607901",
+  "url": "https://www.technoairlines.com/event/raummusik-showcase-dorian-paic-jaffa-surfa-all-night-long-turbina-2026-12-19",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-uebel-gefahrlich-hamburg-2026-12-19",
@@ -8646,6 +8778,22 @@
   "updatedAt": 1797591028811
  },
  {
+  "id": "p-rodeo-klub-budapest-2026-12-20",
+  "club": "rodeo-klub-budapest",
+  "date": "2026-12-20",
+  "time": "23:00–05:00",
+  "title": "[UNREAL] CHRISTMAS x Rodeo Klub",
+  "djs": [
+   "VINI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607531",
+  "url": "https://www.technoairlines.com/event/unreal-christmas-x-rodeo-klub-rodeo-klub-2026-12-20",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-romantica-stuttgart-2026-12-20",
   "club": "romantica-stuttgart",
   "date": "2026-12-20",
@@ -9137,6 +9285,22 @@
   "url": "https://www.technoairlines.com/event/rare-club-nightmare-before-christmas-sneaky-petes-2026-12-22",
   "addedAt": 1797504920836,
   "updatedAt": 1797504920836
+ },
+ {
+  "id": "p-toldi-klub-budapest-2026-12-22",
+  "club": "toldi-klub-budapest",
+  "date": "2026-12-22",
+  "time": "22:00–04:00",
+  "title": "DAY4NIGHT - Film Crew Christmas Party at TOLDI",
+  "djs": [
+   "Chrom"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582527",
+  "url": "https://www.technoairlines.com/event/day4night-film-crew-christmas-party-at-toldi-toldi-klub-2026-12-22",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-city-hall-barcelona-2026-12-23",
@@ -12898,6 +13062,22 @@
   "updatedAt": 1797505064087
  },
  {
+  "id": "p-rodeo-klub-budapest-2026-12-26",
+  "club": "rodeo-klub-budapest",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Rodeo Klub Christmas",
+  "djs": [
+   "Mylo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602370",
+  "url": "https://www.technoairlines.com/event/rodeo-klub-christmas-rodeo-klub-2026-12-26",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-romantica-stuttgart-2026-12-26",
   "club": "romantica-stuttgart",
   "date": "2026-12-26",
@@ -13250,6 +13430,23 @@
   "updatedAt": 1797505341252
  },
  {
+  "id": "p-turbina-budapest-2026-12-26",
+  "club": "turbina-budapest",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Turbina & Aktrecords pres. X-Mass Seance with Pablo Bolivar",
+  "djs": [
+   "Pablo Bolivar",
+   "isu"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595348",
+  "url": "https://www.technoairlines.com/event/turbina-aktrecords-pres-x-mass-seance-with-pablo-bolivar-turbina-2026-12-26",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-ulster-sports-club-belfast-2026-12-26",
   "club": "ulster-sports-club-belfast",
   "date": "2026-12-26",
@@ -13385,6 +13582,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-arzenal-budapest-2026-12-27",
+  "club": "arzenal-budapest",
+  "date": "2026-12-27",
+  "time": "22:00–04:00",
+  "title": "New Generation x Arzenal: Holiday Special",
+  "djs": [
+   "ädene"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605030",
+  "url": "https://www.technoairlines.com/event/new-generation-x-arzenal-holiday-special-arzenal-2026-12-27",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-basing-house-london-2026-12-27",
   "club": "basing-house-london",
   "date": "2026-12-27",
@@ -13506,6 +13719,22 @@
   "url": "https://www.technoairlines.com/event/no-boundaries-christmas-special-distrikt-2026-12-27",
   "addedAt": 1797504849991,
   "updatedAt": 1797504849991
+ },
+ {
+  "id": "p-durer-kert-budapest-2026-12-27",
+  "club": "durer-kert-budapest",
+  "date": "2026-12-27",
+  "time": "17:30–23:30",
+  "title": "Téli Zaj 2026",
+  "djs": [
+   "fllozz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600569",
+  "url": "https://www.technoairlines.com/event/teli-zaj-2026-durer-kert-2026-12-27",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-egg-london-london-2026-12-27-2",
@@ -14109,6 +14338,23 @@
   "url": "https://www.technoairlines.com/event/thuishaven-with-prunk-benny-rodrigues-boss-priester-thuishaven-2026-12-27",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-toldi-klub-budapest-2026-12-27",
+  "club": "toldi-klub-budapest",
+  "date": "2026-12-27",
+  "time": "23:00–05:00",
+  "title": "LavaLava Christmas Allnighter",
+  "djs": [
+   "Tolo",
+   "Falcao"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598503",
+  "url": "https://www.technoairlines.com/event/lavalava-christmas-allnighter-toldi-klub-2026-12-27",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-vespers-club-london-2026-12-27",
@@ -14758,6 +15004,22 @@
   "updatedAt": 1797424976674
  },
  {
+  "id": "p-turbina-budapest-2026-12-29",
+  "club": "turbina-budapest",
+  "date": "2026-12-29",
+  "time": "22:00–04:00",
+  "title": "The Portal x Starving Billionaires",
+  "djs": [
+   "Sterea"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596546",
+  "url": "https://www.technoairlines.com/event/the-portal-x-starving-billionaires-turbina-2026-12-29",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-ankali-prag-2026-12-30",
   "club": "ankali-prag",
   "date": "2026-12-30",
@@ -15217,6 +15479,26 @@
   "url": "https://www.technoairlines.com/event/nye_extended-24h-ankali-2026-12-31",
   "addedAt": 1797591089441,
   "updatedAt": 1797591089441
+ },
+ {
+  "id": "p-arzenal-budapest-2026-12-31",
+  "club": "arzenal-budapest",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "Arzenal NYE w/ Adam Beyer + Nicole Moudaber + Japau",
+  "djs": [
+   "Adam Beyer",
+   "Nicole Moudaber",
+   "JAPAU",
+   "Goblin",
+   "YANA ETC"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598365",
+  "url": "https://www.technoairlines.com/event/arzenal-nye-w-adam-beyer-nicole-moudaber-japau-arzenal-2026-12-31",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-audiodrome-alive-club-turin-2026-12-31",
@@ -17166,6 +17448,24 @@
   "updatedAt": 1797591028811
  },
  {
+  "id": "p-rodeo-klub-budapest-2026-12-31",
+  "club": "rodeo-klub-budapest",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "NYE - 2026.12.31",
+  "djs": [
+   "MANDIN",
+   "ADEM (AT)",
+   "MoMa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607534",
+  "url": "https://www.technoairlines.com/event/nye-2026-12-31-rodeo-klub-2026-12-31",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-romantica-stuttgart-2026-12-31",
   "club": "romantica-stuttgart",
   "date": "2026-12-31",
@@ -17890,6 +18190,33 @@
   "url": "https://www.technoairlines.com/event/triebwerk-triebwerk-2026-12-31",
   "addedAt": 1797504991542,
   "updatedAt": 1797504991542
+ },
+ {
+  "id": "p-turbina-budapest-2026-12-31",
+  "club": "turbina-budapest",
+  "date": "2026-12-31",
+  "time": "19:00–01:00",
+  "title": "Turbina 36 HOURS NYE MARATHON",
+  "djs": [
+   "Arash Ete",
+   "Kiuz",
+   "bagocs",
+   "Bencsama",
+   "Atashi",
+   "CRB",
+   "CRIME",
+   "Cvrdwell",
+   "BLZS",
+   "Daniel Moritz",
+   "Rovizz",
+   "Erro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610000",
+  "url": "https://www.technoairlines.com/event/turbina-36-hours-nye-marathon-turbina-2026-12-31",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-uebel-gefahrlich-hamburg-2026-12-31",
@@ -19114,6 +19441,23 @@
   "url": "https://www.technoairlines.com/event/new-years-eve-alinka-bennet-b2b-naomi-inkasso-b2b-zszs-robert-johnson-2027-01-01",
   "addedAt": 1797505064087,
   "updatedAt": 1797505064087
+ },
+ {
+  "id": "p-rodeo-klub-budapest-2027-01-01",
+  "club": "rodeo-klub-budapest",
+  "date": "2027-01-01",
+  "time": "23:00–05:00",
+  "title": "2026+1 - 2027.01.02",
+  "djs": [
+   "MoMa",
+   "Riccardo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607536",
+  "url": "https://www.technoairlines.com/event/20261-2027-01-02-rodeo-klub-2027-01-01",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-roxy-prag-2027-01-01",
@@ -21568,6 +21912,20 @@
   "updatedAt": 1797591028811
  },
  {
+  "id": "p-rodeo-klub-budapest-2027-01-08",
+  "club": "rodeo-klub-budapest",
+  "date": "2027-01-08",
+  "time": "23:00–05:00",
+  "title": "Rodeo Radio 002 with ADEM, Fury & Geopard Tourist",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611761",
+  "url": "https://www.technoairlines.com/event/rodeo-radio-002-with-adem-fury-geopard-tourist-rodeo-klub-2027-01-08",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-sacre-paris-2027-01-08",
   "club": "sacre-paris",
   "date": "2027-01-08",
@@ -21715,6 +22073,29 @@
   "url": "https://tresorberlin.com/event/20270108-tresor-true-spirt/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-turbina-budapest-2027-01-08",
+  "club": "turbina-budapest",
+  "date": "2027-01-08",
+  "time": "22:30–04:30",
+  "title": "QUASAR x KRAVE",
+  "djs": [
+   "AGA2L",
+   "Kozma",
+   "Rovizz",
+   "SABBER",
+   "Droidecca",
+   "IPAR",
+   "Simrana",
+   "SLYM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607840",
+  "url": "https://www.technoairlines.com/event/quasar-x-krave-turbina-2027-01-08",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-venue-mot-london-2027-01-08",
@@ -22731,6 +23112,20 @@
   "url": "https://www.technoairlines.com/event/3-ans-deepsea-grooves-mad-rey-maruwa-sto-unagi-rex-club-2027-01-09",
   "addedAt": 1797591028811,
   "updatedAt": 1797591028811
+ },
+ {
+  "id": "p-rodeo-klub-budapest-2027-01-09",
+  "club": "rodeo-klub-budapest",
+  "date": "2027-01-09",
+  "time": "23:00–05:00",
+  "title": "Canyon House with George Jr., Matu, Mystic Matt",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611819",
+  "url": "https://www.technoairlines.com/event/canyon-house-with-george-jr-matu-mystic-matt-rodeo-klub-2027-01-09",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-sacre-paris-2027-01-09",
@@ -24659,6 +25054,23 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-akvarium-klub-budapest-2027-01-16",
+  "club": "akvarium-klub-budapest",
+  "date": "2027-01-16",
+  "time": "23:30–05:30",
+  "title": "Hungarian Techno Night",
+  "djs": [
+   "Belocca",
+   "NoNameLeft"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2557282",
+  "url": "https://www.technoairlines.com/event/hungarian-techno-night-akvarium-klub-2027-01-16",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-amp-munster-2027-01-16",
   "club": "amp-munster",
   "date": "2027-01-16",
@@ -25980,6 +26392,20 @@
   "url": "https://www.technoairlines.com/event/toffler-present-anderdox-and-friends-toffler-2027-01-16",
   "addedAt": 1797504808151,
   "updatedAt": 1797504808151
+ },
+ {
+  "id": "p-toldi-klub-budapest-2027-01-16",
+  "club": "toldi-klub-budapest",
+  "date": "2027-01-16",
+  "time": "22:00–04:00",
+  "title": "TOLDI x Back To Basics with Budai",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611188",
+  "url": "https://www.technoairlines.com/event/toldi-x-back-to-basics-with-budai-toldi-klub-2027-01-16",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-tresor-berlin-2027-01-16",
@@ -27617,6 +28043,22 @@
   "url": "https://tresorberlin.com/event/20270122-tresor-meets-nousklaer/",
   "addedAt": 1797424976674,
   "updatedAt": 1797424976674
+ },
+ {
+  "id": "p-turbina-budapest-2027-01-22",
+  "club": "turbina-budapest",
+  "date": "2027-01-22",
+  "time": "23:00–05:00",
+  "title": "Kamafaka All Night Long ⋆｡𖦹°",
+  "djs": [
+   "Kamafaka"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602533",
+  "url": "https://www.technoairlines.com/event/kamafaka-all-night-long-%e2%8b%86%ef%bd%a1%f0%96%a6%b9-turbina-2027-01-22",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-uebel-gefahrlich-hamburg-2027-01-22",
@@ -29535,6 +29977,22 @@
   "updatedAt": 1797505200367
  },
  {
+  "id": "p-akvarium-klub-budapest-2027-01-29",
+  "club": "akvarium-klub-budapest",
+  "date": "2027-01-29",
+  "time": "23:30–05:30",
+  "title": "Alignment & NagyHall",
+  "djs": [
+   "Alignment"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571408",
+  "url": "https://www.technoairlines.com/event/alignment-nagyhall-akvarium-klub-2027-01-29",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-amber-s-manchester-2027-01-29",
   "club": "amber-s-manchester",
   "date": "2027-01-29",
@@ -29586,6 +30044,26 @@
   "url": "https://www.technoairlines.com/event/visionari-%c2%b7-balearic-dreams-apollo-club-2027-01-29",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-arzenal-budapest-2027-01-29",
+  "club": "arzenal-budapest",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "☆ Paralich Birthday Bash with GEA, SZG at Arzenál ☆",
+  "djs": [
+   "SZG",
+   "Paralich",
+   "Valenthin",
+   "96zen",
+   "Solange (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611925",
+  "url": "https://www.technoairlines.com/event/%e2%98%86-paralich-birthday-bash-with-gea-szg-at-arzenal-%e2%98%86-arzenal-2027-01-29",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-basis-utrecht-2027-01-29",
@@ -30788,6 +31266,25 @@
   "updatedAt": 1797504808151
  },
  {
+  "id": "p-toldi-klub-budapest-2027-01-29",
+  "club": "toldi-klub-budapest",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "ROOTZ x Toldi // Toobris",
+  "djs": [
+   "Toobris",
+   "Cvrdwell",
+   "Bencsama",
+   "Indirect Movement"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611051",
+  "url": "https://www.technoairlines.com/event/rootz-x-toldi-toobris-toldi-klub-2027-01-29",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-tresor-berlin-2027-01-29",
   "club": "tresor-berlin",
   "date": "2027-01-29",
@@ -31001,6 +31498,34 @@
   "updatedAt": 1797504731451
  },
  {
+  "id": "p-akvarium-klub-budapest-2027-01-30",
+  "club": "akvarium-klub-budapest",
+  "date": "2027-01-30",
+  "time": "23:30–05:30",
+  "title": "Bladerunnaz presents: Mozey",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2566319",
+  "url": "https://www.technoairlines.com/event/bladerunnaz-presents-mozey-akvarium-klub-2027-01-30",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
+  "id": "p-akvarium-klub-budapest-2027-01-30-2",
+  "club": "akvarium-klub-budapest",
+  "date": "2027-01-30",
+  "time": "23:30–05:30",
+  "title": "Bladerunnaz pres. Mozey",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2579596",
+  "url": "https://www.technoairlines.com/event/bladerunnaz-pres-mozey-akvarium-klub-2027-01-30",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
+ },
+ {
   "id": "p-amber-s-manchester-2027-01-30",
   "club": "amber-s-manchester",
   "date": "2027-01-30",
@@ -31038,6 +31563,27 @@
   "url": "https://www.technoairlines.com/event/toolboxxx-presents-claudio-prc-nastia-reigel-artheater-2027-01-30",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-arzenal-budapest-2027-01-30",
+  "club": "arzenal-budapest",
+  "date": "2027-01-30",
+  "time": "23:00–05:00",
+  "title": "&YOU AGENCY Launch x Arzenal, Budapest - Saturday 30.01.2027",
+  "djs": [
+   "AMANTRA",
+   "Jauri",
+   "NICE KEED",
+   "Rian Wood",
+   "S*Y*N*K",
+   "siasios"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608936",
+  "url": "https://www.technoairlines.com/event/you-agency-launch-x-arzenal-budapest-saturday-30-01-2027-arzenal-2027-01-30",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-basis-utrecht-2027-01-30",
@@ -33052,6 +33598,22 @@
   "url": "https://www.technoairlines.com/event/dualism-with-paracek-distillery-2027-02-05",
   "addedAt": 1797504741518,
   "updatedAt": 1797504741518
+ },
+ {
+  "id": "p-durer-kert-budapest-2027-02-05",
+  "club": "durer-kert-budapest",
+  "date": "2027-02-05",
+  "time": "23:30–05:30",
+  "title": "RAWE Pres. Hades I AZDAT",
+  "djs": [
+   "Hades"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581613",
+  "url": "https://www.technoairlines.com/event/rawe-pres-hades-i-azdat-durer-kert-2027-02-05",
+  "addedAt": 1797591231720,
+  "updatedAt": 1797591231720
  },
  {
   "id": "p-e1-london-2027-02-05",
