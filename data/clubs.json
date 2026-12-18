@@ -10656,5 +10656,418 @@
   "sources": {},
   "note": "Koordinaten folgen.",
   "addedAt": 1797488797823
+ },
+ {
+  "id": "aviva-studios-manchester",
+  "name": "Aviva Studios",
+  "city": "Manchester",
+  "country": "UK",
+  "type": "Kulturzentrum",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "rockhal-esch-sur-alzette",
+  "name": "Rockhal",
+  "city": "Esch-sur-Alzette",
+  "country": "LU",
+  "type": "Halle",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "festsaal-kreuzberg-berlin",
+  "name": "Festsaal Kreuzberg",
+  "city": "Berlin",
+  "country": "DE",
+  "type": "Konzerthalle",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "nx-newcastle",
+  "name": "NX Newcastle",
+  "city": "Newcastle",
+  "country": "UK",
+  "lat": 54.97044,
+  "lng": -1.61841,
+  "sources": {
+   "technoairlines": "https://www.technoairlines.com/club/nx-newcastle"
+  },
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "depot-mayfield-manchester",
+  "name": "Depot Mayfield",
+  "city": "Manchester",
+  "country": "UK",
+  "type": "Halle",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "soundbox-blackpool",
+  "name": "Soundbox Blackpool",
+  "city": "Blackpool",
+  "country": "UK",
+  "address": "North Promenade, Blackpool FY1 1RE",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "o2-academy-brixton-london",
+  "name": "O2 Academy Brixton",
+  "city": "London",
+  "country": "UK",
+  "type": "Konzerthalle",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "gaffe-london",
+  "name": "Gaffe",
+  "city": "London",
+  "country": "UK",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "the-roundhouse-london",
+  "name": "The Roundhouse",
+  "city": "London",
+  "country": "UK",
+  "type": "Konzerthalle",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "sala-independance-club-madrid",
+  "name": "Sala Independance Club",
+  "city": "Madrid",
+  "country": "ES",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "the-loft-wien",
+  "name": "The Loft",
+  "city": "Wien",
+  "cityAlt": "Vienna",
+  "country": "AT",
+  "lat": 48.20891,
+  "lng": 16.33815,
+  "sources": {
+   "technoairlines": "https://www.technoairlines.com/club/the-loft-vienna"
+  },
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "kaufleuten-zurich",
+  "name": "Kaufleuten",
+  "city": "Zürich",
+  "country": "CH",
+  "lat": 47.37163,
+  "lng": 8.53636,
+  "sources": {
+   "technoairlines": "https://www.technoairlines.com/club/kaufleuten-zurich"
+  },
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "inter-expo-centre-sofia",
+  "name": "Inter Expo Centre",
+  "city": "Sofia",
+  "country": "BG",
+  "type": "Messe",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "hall-padova-padua",
+  "name": "Hall Padova",
+  "city": "Padua",
+  "cityAlt": "Venice",
+  "country": "IT",
+  "type": "Halle",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "pavilhao-carlos-lopes-lissabon",
+  "name": "Pavilhão Carlos Lopes",
+  "city": "Lissabon",
+  "cityAlt": "Lisbon",
+  "country": "PT",
+  "type": "Halle",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "helgas-stadtpalast-rostock",
+  "name": "Helgas Stadtpalast",
+  "city": "Rostock",
+  "cityAlt": "Mecklenburg-Vorpommern",
+  "country": "DE",
+  "lat": 53.61265,
+  "lng": 12.4296,
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "schlachthof-wiesbaden",
+  "name": "Schlachthof Wiesbaden",
+  "city": "Wiesbaden",
+  "cityAlt": "Frankfurt",
+  "country": "DE",
+  "type": "Kulturzentrum",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "kaiserlounge-ellmau",
+  "name": "Kaiserlounge Ellmau",
+  "city": "Ellmau",
+  "country": "AT",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "parktheater-kempten",
+  "name": "Parktheater Kempten",
+  "city": "Kempten",
+  "cityAlt": "Bavaria",
+  "country": "DE",
+  "lat": 48.79045,
+  "lng": 11.49789,
+  "type": "Veranstaltungshalle",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "sonder-munchen",
+  "name": "SONDER",
+  "city": "München",
+  "cityAlt": "Munich",
+  "country": "DE",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "afas-live-amsterdam",
+  "name": "Afas Live",
+  "city": "Amsterdam",
+  "country": "NL",
+  "type": "Konzerthalle",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "centraal-station-antwerp-antwerpen",
+  "name": "Centraal Station Antwerp",
+  "city": "Antwerpen",
+  "cityAlt": "Antwerp",
+  "country": "BE",
+  "type": "Bahnhof",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "cco-la-rayonne-lyon",
+  "name": "CCO La Rayonne",
+  "city": "Lyon",
+  "country": "FR",
+  "type": "Kulturzentrum",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "son-fusteret-palma",
+  "name": "Son Fusteret",
+  "city": "Palma",
+  "cityAlt": "Mallorca",
+  "country": "ES",
+  "lat": 39.61667,
+  "lng": 2.98333,
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "clwd-sofia",
+  "name": "Clwd",
+  "city": "Sofia",
+  "country": "BG",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "das-viertel-basel",
+  "name": "Das Viertel",
+  "city": "Basel",
+  "country": "CH",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "e-werk-kulturzentrum-nurnberg",
+  "name": "E-Werk Kulturzentrum",
+  "city": "Nürnberg",
+  "country": "DE",
+  "lat": 49.44999,
+  "lng": 11.07999,
+  "type": "Kulturzentrum",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "cvetlicarna-ljubljana",
+  "name": "Cvetličarna",
+  "city": "Ljubljana",
+  "country": "SI",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "lokschuppen-bielefeld",
+  "name": "Lokschuppen Bielefeld",
+  "city": "Bielefeld",
+  "country": "DE",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "boris-club-barcelona",
+  "name": "BORIS CLUB",
+  "city": "Barcelona",
+  "country": "ES",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "opium-club-vilnius",
+  "name": "Opium Club",
+  "city": "Vilnius",
+  "country": "LT",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "gietijzer-utrecht",
+  "name": "Gietijzer",
+  "city": "Utrecht",
+  "country": "NL",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "petit-cab-marseille",
+  "name": "Petit CAB",
+  "city": "Marseille",
+  "country": "FR",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "antwerp-expo-antwerpen",
+  "name": "Antwerp Expo",
+  "city": "Antwerpen",
+  "cityAlt": "Antwerp",
+  "country": "BE",
+  "type": "Messe",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "ahoy-rotterdam",
+  "name": "Ahoy Rotterdam",
+  "city": "Rotterdam",
+  "country": "NL",
+  "type": "Arena",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "de-vereeniging-nijmegen",
+  "name": "De Vereeniging",
+  "city": "Nijmegen",
+  "country": "NL",
+  "lat": 51.8475,
+  "lng": 5.8625,
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "alcatraz-milano-mailand",
+  "name": "Alcatraz Milano",
+  "city": "Mailand",
+  "cityAlt": "Milan",
+  "country": "IT",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "le-transbordeur-lyon",
+  "name": "Le Transbordeur",
+  "city": "Lyon",
+  "country": "FR",
+  "type": "Konzerthalle",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "goja-music-hall-prag",
+  "name": "GOJA Music Hall",
+  "city": "Prag",
+  "cityAlt": "Prague",
+  "country": "CZ",
+  "type": "Konzerthalle",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "romaero-baneasa-bukarest",
+  "name": "Romaero - Baneasa",
+  "city": "Bukarest",
+  "cityAlt": "Bucharest",
+  "country": "RO",
+  "type": "Halle",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "pettelaarse-schans-s-hertogenbosch",
+  "name": "Pettelaarse Schans",
+  "city": "'s-Hertogenbosch",
+  "country": "NL",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "friche-belle-de-mai-marseille",
+  "name": "Friche Belle de Mai",
+  "city": "Marseille",
+  "country": "FR",
+  "type": "Kulturzentrum",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "bernexpo-halle",
+  "name": "Bernexpo Halle",
+  "city": "Bern",
+  "country": "CH",
+  "type": "Messe",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797575091330
+ },
+ {
+  "id": "bosc-tancat-diverbosc-barcelona",
+  "name": "Bosc Tancat / Diverbosc",
+  "city": "Barcelona",
+  "country": "ES",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330
  }
 ]

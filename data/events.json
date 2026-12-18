@@ -2831,7 +2831,7 @@
   "ticketUrl": "https://ra.co/events/2546063",
   "url": "https://www.technoairlines.com/event/onyx-mayday-dstrkt-2027-05-01",
   "saleNote": "",
-  "note": "",
+  "note": "Zuordnung unsicher: NYCO – Quelle unterscheidet nicht zwischen Nyco (FR) und NYCO (NL).",
   "addedAt": 1797574989878,
   "updatedAt": 1797574989878
  },
@@ -2936,7 +2936,7 @@
   "ticketUrl": "https://ra.co/events/2589012",
   "url": "https://www.technoairlines.com/event/lost-christmas-special-wigwam-2026-12-22",
   "saleNote": "",
-  "note": "",
+  "note": "Zuordnung unsicher: evtl. anderer DJ namens Pagan (Dublin).",
   "addedAt": 1797574989878,
   "updatedAt": 1797574989878
  },
@@ -2945,7 +2945,7 @@
   "title": "Alta Vita Boxing Day - KELLAR",
   "date": "2026-12-26",
   "time": "ab 20:00",
-  "venue": "Soundbox Blackpool, North Promenade, Blackpool FY1 1RE",
+  "venue": "Soundbox Blackpool",
   "city": "Blackpool",
   "country": "UK",
   "djs": [
@@ -3821,7 +3821,7 @@
   "ticketUrl": "https://ra.co/events/2561159",
   "url": "https://www.technoairlines.com/event/fluid-nye-majes-andata-adb-betises-kuki-b2b-amrk-mia-mao-2026-12-31",
   "saleNote": "",
-  "note": "",
+  "note": "Zuordnung unsicher: Line-up nennt „Adb“ / „ADB (FR)“ – evtl. anderer Künstler.",
   "addedAt": 1797574989878,
   "updatedAt": 1797574989878
  },
@@ -4746,7 +4746,7 @@
   "title": "Hungry4 with DJ Heartstring & More",
   "date": "2027-02-06",
   "time": "ab 16:00",
-  "venue": "Lisbon",
+  "venue": "TBA",
   "city": "Lissabon",
   "country": "PT",
   "djs": [
@@ -4759,7 +4759,7 @@
   "ticketUrl": "https://ra.co/events/2590015",
   "url": "https://www.technoairlines.com/event/hungry4-with-dj-heartstring-more-tba-2027-02-06",
   "saleNote": "",
-  "note": "",
+  "note": "Venue noch nicht bekannt.",
   "addedAt": 1797574989878,
   "updatedAt": 1797574989878
  },
@@ -5115,7 +5115,7 @@
   "title": "AOS W/ MCR-T & MANY MORE",
   "date": "2027-02-26",
   "time": "ab 23:00",
-  "venue": "Hannover",
+  "venue": "WDM",
   "city": "Hannover",
   "country": "DE",
   "djs": [
