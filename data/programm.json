@@ -1593,6 +1593,28 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-jasna-1-warschau-2026-12-18",
+  "club": "jasna-1-warschau",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "J1 - HUMAN DYNAMICS x SWITCH",
+  "djs": [
+   "Fadi Mohem",
+   "Marcal",
+   "Contakt",
+   "Milena Glowacka",
+   "Danté",
+   "Humain",
+   "Lotus Reaction"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588186",
+  "url": "https://www.technoairlines.com/event/j1-human-dynamics-x-switch-jasna-1-2026-12-18",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
   "id": "p-jolene-kopenhagen-2026-12-18",
   "club": "jolene-kopenhagen",
   "date": "2026-12-18",
@@ -1960,6 +1982,23 @@
   "updatedAt": 1797591205861
  },
  {
+  "id": "p-luzztro-warschau-2026-12-18",
+  "club": "luzztro-warschau",
+  "date": "2026-12-18",
+  "time": "23:59–05:59",
+  "title": "Banglamour",
+  "djs": [
+   "Daro",
+   "Oscar Rockenberg"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603793",
+  "url": "https://www.technoairlines.com/event/banglamour-luzztro-2026-12-18",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
   "id": "p-m-bia-berlin-2026-12-18",
   "club": "m-bia-berlin",
   "date": "2026-12-18",
@@ -2007,6 +2046,23 @@
   "url": "https://www.technoairlines.com/event/musex-industries-macarena-club-2026-12-18",
   "addedAt": 1797591161301,
   "updatedAt": 1797591161301
+ },
+ {
+  "id": "p-mastak-warschau-2026-12-18",
+  "club": "mastak-warschau",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Plastik / Be.roo / Alex S",
+  "djs": [
+   "Plastik (1)",
+   "Be.roo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580589",
+  "url": "https://www.technoairlines.com/event/plastik-be-roo-alex-s-mastak-2026-12-18",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-mia-mao-paris-2026-12-18",
@@ -2126,6 +2182,20 @@
   "url": "https://www.technoairlines.com/event/subotnik-pt15-trance-bounce-neue-welle-2026-12-18",
   "addedAt": 1797504741518,
   "updatedAt": 1797504741518
+ },
+ {
+  "id": "p-niebo-warschau-2026-12-18",
+  "club": "niebo-warschau",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "OLDSCHOOL vs. NEWSCHOOL",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610886",
+  "url": "https://www.technoairlines.com/event/oldschool-vs-newschool-niebo-2026-12-18",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-nitsa-barcelona-2026-12-18",
@@ -2752,6 +2822,25 @@
   "url": "https://www.technoairlines.com/event/sissis-friday-with-the-flexican-all-night-long-sissis-amsterdam-2026-12-18",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-smolna-warschau-2026-12-18",
+  "club": "smolna-warschau",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Smolna: In Verruf",
+  "djs": [
+   "In Verruf",
+   "Lukas What?!",
+   "Tony Bellotti",
+   "kaj garage"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560014",
+  "url": "https://www.technoairlines.com/event/uberkikz-smolna-2026-12-18",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-sneaky-pete-s-edinburgh-2026-12-18",
@@ -5386,6 +5475,24 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-jasna-1-warschau-2026-12-19",
+  "club": "jasna-1-warschau",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "J1 - Héctor Oaks, MAGDALENA MAY, MATRIX3K",
+  "djs": [
+   "Héctor Oaks",
+   "MAGDALENA MAY",
+   "MATRIX3K"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572511",
+  "url": "https://www.technoairlines.com/event/j1-hector-oaks-magdalena-may-matrix3k-jasna-1-2026-12-19",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
   "id": "p-jolene-kopenhagen-2026-12-19",
   "club": "jolene-kopenhagen",
   "date": "2026-12-19",
@@ -5935,6 +6042,22 @@
   "updatedAt": 1797591205861
  },
  {
+  "id": "p-luzztro-warschau-2026-12-19",
+  "club": "luzztro-warschau",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "PLACEBO & GUESTS x Luzztro",
+  "djs": [
+   "Kilarska"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606205",
+  "url": "https://www.technoairlines.com/event/placebo-guests-x-luzztro-luzztro-2026-12-19",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
   "id": "p-m-bia-berlin-2026-12-19",
   "club": "m-bia-berlin",
   "date": "2026-12-19",
@@ -6030,6 +6153,23 @@
   "url": "https://www.technoairlines.com/event/s-l-a-n-g-macarena-club-2026-12-19",
   "addedAt": 1797591161301,
   "updatedAt": 1797591161301
+ },
+ {
+  "id": "p-mastak-warschau-2026-12-19",
+  "club": "mastak-warschau",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "II Years of Arya: Vertical Spectrum, Adrian Skiba, KOSAA",
+  "djs": [
+   "Adrian Skiba",
+   "KOSAA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573719",
+  "url": "https://www.technoairlines.com/event/ii-years-of-arya-vertical-spectrum-adrian-skiba-kosaa-mastak-2026-12-19",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-melkweg-amsterdam-2026-12-19",
@@ -6199,6 +6339,27 @@
   "url": "https://www.technoairlines.com/event/less-drama-more-techno-december-nouveau-casino-2026-12-19",
   "addedAt": 1797591028811,
   "updatedAt": 1797591028811
+ },
+ {
+  "id": "p-oczki-warschau-2026-12-19",
+  "club": "oczki-warschau",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "NOC x ELECTRIC ALPS x OCZKI DJ LAB",
+  "djs": [
+   "Jerry M",
+   "Joana",
+   "Korenberg",
+   "Kasia DVD",
+   "Sincz",
+   "WEIKUM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610835",
+  "url": "https://www.technoairlines.com/event/noc-x-electric-alps-x-oczki-dj-lab-oczki-2026-12-19",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-ohm-berlin-2026-12-19",
@@ -6883,6 +7044,26 @@
   "url": "https://www.technoairlines.com/event/sissis-saturday-with-jael-b2b-tins-aems-b2b-maysa-chahbari-studio-sissis-amsterdam-2026-12-19",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-smolna-warschau-2026-12-19",
+  "club": "smolna-warschau",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "Smolna x Schissma: JAAX",
+  "djs": [
+   "SCHELLT",
+   "Józef Keuner",
+   "marcelitumelis",
+   "ERNST (UA)",
+   "xcessive"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593121",
+  "url": "https://www.technoairlines.com/event/smolna-x-schissma-jaax-smolna-2026-12-19",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-sneaky-pete-s-edinburgh-2026-12-19",
@@ -8367,6 +8548,23 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-mastak-warschau-2026-12-20",
+  "club": "mastak-warschau",
+  "date": "2026-12-20",
+  "time": "20:00–02:00",
+  "title": "SUNDAY: Body Marcus & Metallicblue",
+  "djs": [
+   "Body Marcus",
+   "Metallicblue"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590351",
+  "url": "https://www.technoairlines.com/event/sunday-body-marcus-metallicblue-mastak-2026-12-20",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
   "id": "p-mia-mao-paris-2026-12-20",
   "club": "mia-mao-paris",
   "date": "2026-12-20",
@@ -9490,6 +9688,25 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-jasna-1-warschau-2026-12-24",
+  "club": "jasna-1-warschau",
+  "date": "2026-12-24",
+  "time": "22:30–04:30",
+  "title": "J1 - Pasterka w/ Blazej Malinowski",
+  "djs": [
+   "Blazej Malinowski",
+   "MANALI",
+   "Pean",
+   "Michalec"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584143",
+  "url": "https://www.technoairlines.com/event/j1-pasterka-jasna-1-2026-12-24",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
   "id": "p-lab-theclub-madrid-2026-12-24",
   "club": "lab-theclub-madrid",
   "date": "2026-12-24",
@@ -9690,6 +9907,23 @@
   "url": "https://www.technoairlines.com/event/housetiere-sass-music-club-2026-12-24",
   "addedAt": 1797591055369,
   "updatedAt": 1797591055369
+ },
+ {
+  "id": "p-smolna-warschau-2026-12-24",
+  "club": "smolna-warschau",
+  "date": "2026-12-24",
+  "time": "23:00–05:00",
+  "title": "Pasterka na Smolnej: vitcat",
+  "djs": [
+   "Józef Keuner",
+   "CZART"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560028",
+  "url": "https://www.technoairlines.com/event/pasterka-smolna-2026-12-24",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-the-bassement-madrid-2026-12-24",
@@ -10468,6 +10702,25 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-mastak-warschau-2026-12-25",
+  "club": "mastak-warschau",
+  "date": "2026-12-25",
+  "time": "23:00–05:00",
+  "title": "Christmas Records",
+  "djs": [
+   "beccs",
+   "zenwerk",
+   "Samogulov",
+   "zeroday"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580884",
+  "url": "https://www.technoairlines.com/event/christmas-records-mastak-2026-12-25",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
   "id": "p-mondo-disko-madrid-2026-12-25",
   "club": "mondo-disko-madrid",
   "date": "2026-12-25",
@@ -10668,6 +10921,25 @@
   "url": "https://www.technoairlines.com/event/kyra-khaldi-sam-girling-b2b-julian-anthony-shelter-2026-12-25",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-smolna-warschau-2026-12-25",
+  "club": "smolna-warschau",
+  "date": "2026-12-25",
+  "time": "23:00–05:00",
+  "title": "Christmas Day 1: Razjeb",
+  "djs": [
+   "Anela",
+   "iLAN",
+   "KASSANDRA",
+   "BBN (PL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560030",
+  "url": "https://www.technoairlines.com/event/i-dzien-swiat-smolna-2026-12-25",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-sound-department-taranto-2026-12-25",
@@ -11848,6 +12120,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-jasna-1-warschau-2026-12-26",
+  "club": "jasna-1-warschau",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "J1 - SALON with PEOPLE OF KOMO",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608315",
+  "url": "https://www.technoairlines.com/event/j1-salon-with-people-of-komo-jasna-1-2026-12-26",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
   "id": "p-joshua-brooks-manchester-2026-12-26",
   "club": "joshua-brooks-manchester",
   "date": "2026-12-26",
@@ -12206,6 +12492,25 @@
   "url": "https://www.technoairlines.com/event/pennyroyal-masada-oriana-enrica-falqui-masada-2026-12-26",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-mastak-warschau-2026-12-26",
+  "club": "mastak-warschau",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Christmas Afterparty",
+  "djs": [
+   "Bohan",
+   "user228322",
+   "zeroday",
+   "JESS.mp5"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610198",
+  "url": "https://www.technoairlines.com/event/christmas-afterparty-mastak-2026-12-26",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-mia-mao-paris-2026-12-26",
@@ -12666,6 +12971,24 @@
   "url": "https://www.technoairlines.com/event/passion-deez-friends-cinnaman-rachel-green-dengdeng-sissis-amsterdam-2026-12-26",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-smolna-warschau-2026-12-26",
+  "club": "smolna-warschau",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Christmas Day 2: Theviacya invites",
+  "djs": [
+   "AZDRA",
+   "Theviacya",
+   "MROZ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2562304",
+  "url": "https://www.technoairlines.com/event/ii-dzien-swiat-smolna-2026-12-26",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-specka-madrid-2026-12-26",
@@ -13556,6 +13879,22 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-mastak-warschau-2026-12-27",
+  "club": "mastak-warschau",
+  "date": "2026-12-27",
+  "time": "20:00–02:00",
+  "title": "SUNDAY: Shieeld",
+  "djs": [
+   "Shieeld"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590355",
+  "url": "https://www.technoairlines.com/event/sunday-shieeld-mastak-2026-12-27",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
   "id": "p-ministry-of-sound-london-2026-12-27",
   "club": "ministry-of-sound-london",
   "date": "2026-12-27",
@@ -14237,6 +14576,22 @@
   "url": "https://www.technoairlines.com/event/vanish-x-volveste-x-accelerate-end-of-year-bash-la-cheetah-club-2026-12-29",
   "addedAt": 1797504938084,
   "updatedAt": 1797504938084
+ },
+ {
+  "id": "p-luzztro-warschau-2026-12-29",
+  "club": "luzztro-warschau",
+  "date": "2026-12-29",
+  "time": "23:59–05:59",
+  "title": "One Man Show - das techno: ONIMAL",
+  "djs": [
+   "ONIMAL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610854",
+  "url": "https://www.technoairlines.com/event/one-man-show-das-techno-onimal-luzztro-2026-12-29",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-melkweg-amsterdam-2026-12-29",
@@ -15939,6 +16294,32 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-jasna-1-warschau-2026-12-31",
+  "club": "jasna-1-warschau",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "✧ JASNA 1 NYE ✧",
+  "djs": [
+   "CJ Bolland",
+   "Estella Boersma",
+   "daisy cutter",
+   "dtekk",
+   "Kovvalsky",
+   "MKO (PL)",
+   "Slowmode",
+   "user228322",
+   "Yunis",
+   "Kacha",
+   "dj neurospicy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584145",
+  "url": "https://www.technoairlines.com/event/jasna-1-nye-jasna-1-2026-12-31",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
   "id": "p-jolene-kopenhagen-2026-12-31",
   "club": "jolene-kopenhagen",
   "date": "2026-12-31",
@@ -16361,6 +16742,28 @@
   "url": "https://www.technoairlines.com/event/tiktak-nye-indoor-festival-maassilo-2026-12-31",
   "addedAt": 1797504808151,
   "updatedAt": 1797504808151
+ },
+ {
+  "id": "p-mastak-warschau-2026-12-31",
+  "club": "mastak-warschau",
+  "date": "2026-12-31",
+  "time": "21:00–03:00",
+  "title": "NYE at Mastak",
+  "djs": [
+   "Shjva",
+   "Samogulov",
+   "Puha",
+   "Haathi",
+   "ira mos",
+   "JESS.mp5",
+   "zeroday"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600654",
+  "url": "https://www.technoairlines.com/event/nye-at-mastak-mastak-2026-12-31",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-ministerium-club-lissabon-2026-12-31",
@@ -16927,6 +17330,29 @@
   "url": "https://www.technoairlines.com/event/shelter-new-years-eve-shelter-2026-12-31",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-smolna-warschau-2026-12-31",
+  "club": "smolna-warschau",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "NYE NON STOP: DAY 1 w/ Ben Klock",
+  "djs": [
+   "Ben Klock",
+   "Saint Peter",
+   "ONIMAL",
+   "Sabre",
+   "Santi",
+   "ATARMAL",
+   "Horus",
+   "KLAUDIA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560033",
+  "url": "https://www.technoairlines.com/event/non-stop-nye-smolna-2026-12-31",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-sneaky-pete-s-edinburgh-2026-12-31",
@@ -18425,6 +18851,27 @@
   "updatedAt": 1797504668679
  },
  {
+  "id": "p-mastak-warschau-2027-01-01",
+  "club": "mastak-warschau",
+  "date": "2027-01-01",
+  "time": "23:00–05:00",
+  "title": "NEW YEAR - DAY ONE",
+  "djs": [
+   "Adrian Skiba",
+   "Inhaberin (2)",
+   "koktelbel",
+   "Pean",
+   "zeroday",
+   "NOSAL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600661",
+  "url": "https://www.technoairlines.com/event/new-year-day-one-mastak-2027-01-01",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
   "id": "p-ministry-of-sound-london-2027-01-01",
   "club": "ministry-of-sound-london",
   "date": "2027-01-01",
@@ -18757,6 +19204,32 @@
   "url": "https://www.technoairlines.com/event/sissis-nye-sissis-amsterdam-2027-01-01",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-smolna-warschau-2027-01-01",
+  "club": "smolna-warschau",
+  "date": "2027-01-01",
+  "time": "08:00–14:00",
+  "title": "NYE NON STOP: DAY 1",
+  "djs": [
+   "EARGASM GOD",
+   "vitcat (3)",
+   "Tony Bellotti",
+   "GRAŻYNA",
+   "Lukas What?!",
+   "Edvvin",
+   "Viennaus",
+   "Eddy Cooler",
+   "Kasia DVD",
+   "Claude Degas",
+   "long w"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560035",
+  "url": "https://www.technoairlines.com/event/smolna-non-stop-nye-smolna-2027-01-01",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-sneaky-pete-s-edinburgh-2027-01-01",
@@ -19519,6 +19992,20 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-jasna-1-warschau-2027-01-02",
+  "club": "jasna-1-warschau",
+  "date": "2027-01-02",
+  "time": "23:00–05:00",
+  "title": "AVANTI 5.0 - Benefit for Feminoteka",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595621",
+  "url": "https://www.technoairlines.com/event/avanti-benefit-for-feminoteka-tba-2027-01-02",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
   "id": "p-koko-london-2027-01-02",
   "club": "koko-london",
   "date": "2027-01-02",
@@ -19590,6 +20077,27 @@
   "url": "https://www.technoairlines.com/event/goa-magic-1st-proggy-night-m-bia-2027-01-02",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-mastak-warschau-2027-01-02",
+  "club": "mastak-warschau",
+  "date": "2027-01-02",
+  "time": "23:00–05:00",
+  "title": "NEW YEAR - DAY TWO",
+  "djs": [
+   "AilinDeSha*",
+   "Gagarin",
+   "Dima Kachan",
+   "Slava Bernat",
+   "Dim Rive",
+   "sporra"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600673",
+  "url": "https://www.technoairlines.com/event/new-year-day-two-mastak-2027-01-02",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-ministry-of-sound-london-2027-01-02",
@@ -19922,6 +20430,59 @@
   "url": "https://www.technoairlines.com/event/wieder-boiler-room-setup-marketplace-lokschuppen-berlin-2027-01-03",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-mastak-warschau-2027-01-03",
+  "club": "mastak-warschau",
+  "date": "2027-01-03",
+  "time": "20:00–02:00",
+  "title": "NEW YEAR - DAY THREE",
+  "djs": [
+   "Body Marcus",
+   "Metallicblue"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600674",
+  "url": "https://www.technoairlines.com/event/new-year-day-three-mastak-2027-01-03",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
+  "id": "p-smolna-warschau-2027-01-03",
+  "club": "smolna-warschau",
+  "date": "2027-01-03",
+  "time": "08:00–14:00",
+  "title": "NYE Non Stop: Day 3",
+  "djs": [
+   "Indecorum",
+   "Jake Fill",
+   "Tia Petite",
+   "BBN (PL)",
+   "TAMIRISS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580066",
+  "url": "https://www.technoairlines.com/event/nye-non-stop-day-4-smolna-2027-01-03",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
+  "id": "p-smolna-warschau-2027-01-04",
+  "club": "smolna-warschau",
+  "date": "2027-01-04",
+  "time": "08:00–14:00",
+  "title": "NYE Non Stop: Day 4",
+  "djs": [
+   "VIVØ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580068",
+  "url": "https://www.technoairlines.com/event/nye-non-stop-day-5-smolna-2027-01-04",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-alcatraz-milano-mailand-2027-01-05",
@@ -20657,6 +21218,25 @@
   "url": "https://www.technoairlines.com/event/once-upon-a-time-hafenklang-2027-01-08",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-jasna-1-warschau-2027-01-08",
+  "club": "jasna-1-warschau",
+  "date": "2027-01-08",
+  "time": "23:00–05:00",
+  "title": "J1 - EMAHO! presents: Raär, Archypness, KOSAA, nuarrrrr",
+  "djs": [
+   "Raär",
+   "Archypness",
+   "KOSAA",
+   "nuarrrrr"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589162",
+  "url": "https://www.technoairlines.com/event/j1-emaho-presents-raar-archypness-kosaa-nuarrrrr-jasna-1-2027-01-08",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-joshua-brooks-manchester-2027-01-08",
@@ -21777,6 +22357,27 @@
   "updatedAt": 1797505039855
  },
  {
+  "id": "p-jasna-1-warschau-2027-01-09",
+  "club": "jasna-1-warschau",
+  "date": "2027-01-09",
+  "time": "23:00–05:00",
+  "title": "J1 - MUGSHOT 3RD BDAY X SWITCH: Deetron PRES. SOULMATE (CH) [VINYL ONLY]",
+  "djs": [
+   "Deetron",
+   "max whatever",
+   "Abrew",
+   "DOMEL",
+   "MATRIX3K",
+   "toutestmagnifique"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601490",
+  "url": "https://www.technoairlines.com/event/j1-mugshot-3rd-bday-x-switch-deetron-pres-soulmate-ch-vinyl-onl-jasna-1-2027-01-09",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
+ },
+ {
   "id": "p-joshua-brooks-manchester-2027-01-09",
   "club": "joshua-brooks-manchester",
   "date": "2027-01-09",
@@ -21872,6 +22473,23 @@
   "url": "https://www.technoairlines.com/event/mixmag-x-lokschuppen-with-stinny-stone-more-lokschuppen-berlin-2027-01-09",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-luzztro-warschau-2027-01-09",
+  "club": "luzztro-warschau",
+  "date": "2027-01-09",
+  "time": "23:59–05:59",
+  "title": "ONIMAL PLANET VOL 2",
+  "djs": [
+   "Daro",
+   "ONIMAL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599420",
+  "url": "https://www.technoairlines.com/event/onimal-planet-vol-2-luzztro-2027-01-09",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-masada-mailand-2027-01-09",
@@ -27971,6 +28589,23 @@
   "url": "https://www.technoairlines.com/event/mas-que-nada-dimmish-ronnie-spiteri-emma-b-more-ministry-of-sound-2027-01-23",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-oczki-warschau-2027-01-23",
+  "club": "oczki-warschau",
+  "date": "2027-01-23",
+  "time": "23:00–05:00",
+  "title": "PLATFORM: 2 YEARS",
+  "djs": [
+   "BØĘRY",
+   "MIKASO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597676",
+  "url": "https://www.technoairlines.com/event/platform-2-years-oczki-2027-01-23",
+  "addedAt": 1797591215725,
+  "updatedAt": 1797591215725
  },
  {
   "id": "p-open-ground-wuppertal-2027-01-23",
