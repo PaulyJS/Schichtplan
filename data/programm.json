@@ -2954,6 +2954,23 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-slakthuset-stockholm-2026-12-18",
+  "club": "slakthuset-stockholm",
+  "date": "2026-12-18",
+  "time": "22:00–04:00",
+  "title": "The Magician",
+  "djs": [
+   "The Magician",
+   "Rikky Disco"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585555",
+  "url": "https://www.technoairlines.com/event/the-magician-slakthuset-2026-12-18",
+  "addedAt": 1797591285911,
+  "updatedAt": 1797591285911
+ },
+ {
   "id": "p-smolna-warschau-2026-12-18",
   "club": "smolna-warschau",
   "date": "2026-12-18",
@@ -3549,6 +3566,25 @@
   "url": "https://www.technoairlines.com/event/the-night-institute-xmas-bash-ulster-sports-club-2026-12-18",
   "addedAt": 1797505009467,
   "updatedAt": 1797505009467
+ },
+ {
+  "id": "p-under-bron-stockholm-2026-12-18",
+  "club": "under-bron-stockholm",
+  "date": "2026-12-18",
+  "time": "22:00–04:00",
+  "title": "PLANKA RECORDS with Borja S B2B Natural Goofy, Betamax & Comik Sans",
+  "djs": [
+   "Borja S",
+   "Natural Goofy",
+   "Betamax_",
+   "Comik Sans"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2557775",
+  "url": "https://www.technoairlines.com/event/planka-records-with-borja-s-b2b-natural-goofy-betamax-comik-sans-under-bron-2026-12-18",
+  "addedAt": 1797591285911,
+  "updatedAt": 1797591285911
  },
  {
   "id": "p-venue-mot-london-2026-12-18",
@@ -8060,6 +8096,22 @@
   "updatedAt": 1797591119341
  },
  {
+  "id": "p-under-bron-stockholm-2026-12-19",
+  "club": "under-bron-stockholm",
+  "date": "2026-12-19",
+  "time": "22:00–04:00",
+  "title": "Anthony Linell all night long",
+  "djs": [
+   "Anthony Linell"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584799",
+  "url": "https://www.technoairlines.com/event/anthony-linell-all-night-long-under-bron-2026-12-19",
+  "addedAt": 1797591285911,
+  "updatedAt": 1797591285911
+ },
+ {
   "id": "p-venue-mot-london-2026-12-19",
   "club": "venue-mot-london",
   "date": "2026-12-19",
@@ -11372,6 +11424,23 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-slaktkyrkan-stockholm-2026-12-25",
+  "club": "slaktkyrkan-stockholm",
+  "date": "2026-12-25",
+  "time": "22:00–04:00",
+  "title": "Hjafri + Friends I Christmas Day Pop-Up",
+  "djs": [
+   "Hjafri",
+   "JONOS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606451",
+  "url": "https://www.technoairlines.com/event/hjafri-friends-i-christmas-day-pop-up-slaktkyrkan-2026-12-25",
+  "addedAt": 1797591285911,
+  "updatedAt": 1797591285911
+ },
+ {
   "id": "p-smolna-warschau-2026-12-25",
   "club": "smolna-warschau",
   "date": "2026-12-25",
@@ -11579,6 +11648,22 @@
   "url": "https://www.technoairlines.com/event/circle-winter-bloom-tokonoma-club-2026-12-25",
   "addedAt": 1797504731451,
   "updatedAt": 1797504731451
+ },
+ {
+  "id": "p-under-bron-stockholm-2026-12-25",
+  "club": "under-bron-stockholm",
+  "date": "2026-12-25",
+  "time": "22:00–04:00",
+  "title": "XMAS SPECIAL: Markus Sommer, PD, Joli",
+  "djs": [
+   "Markus Sommer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588112",
+  "url": "https://www.technoairlines.com/event/xmas-special-markus-sommer-pd-joli-under-bron-2026-12-25",
+  "addedAt": 1797591285911,
+  "updatedAt": 1797591285911
  },
  {
   "id": "p-void-club-hall-berlin-2026-12-25",
@@ -13866,6 +13951,24 @@
   "url": "https://www.technoairlines.com/event/cromby-b2b-swoose-all-night-long-ulster-sports-club-2026-12-26",
   "addedAt": 1797505009467,
   "updatedAt": 1797505009467
+ },
+ {
+  "id": "p-under-bron-stockholm-2026-12-26",
+  "club": "under-bron-stockholm",
+  "date": "2026-12-26",
+  "time": "22:00–04:00",
+  "title": "XMAS SPECIAL pt 2: Joel Mull, STERAC aka Steve Rachmad",
+  "djs": [
+   "Joel Mull",
+   "STERAC",
+   "Steve Rachmad"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588114",
+  "url": "https://www.technoairlines.com/event/xmas-special-pt-2-joel-mull-sterac-aka-steve-rachmad-under-bron-2026-12-26",
+  "addedAt": 1797591285911,
+  "updatedAt": 1797591285911
  },
  {
   "id": "p-venue-mot-london-2026-12-26",
@@ -18102,6 +18205,34 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-slakthuset-stockholm-2026-12-31",
+  "club": "slakthuset-stockholm",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "Last New Years Eve",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606446",
+  "url": "https://www.technoairlines.com/event/last-new-years-eve-slakthuset-2026-12-31",
+  "addedAt": 1797591285911,
+  "updatedAt": 1797591285911
+ },
+ {
+  "id": "p-slaktkyrkan-stockholm-2026-12-31",
+  "club": "slaktkyrkan-stockholm",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "New Year's Eve with Techno Stockholm",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583650",
+  "url": "https://www.technoairlines.com/event/new-years-eve-with-techno-stockholm-slaktkyrkan-2026-12-31",
+  "addedAt": 1797591285911,
+  "updatedAt": 1797591285911
+ },
+ {
   "id": "p-smolna-warschau-2026-12-31",
   "club": "smolna-warschau",
   "date": "2026-12-31",
@@ -18755,6 +18886,25 @@
   "url": "https://www.technoairlines.com/event/twitch-nye-logan-fisher-jack-tiraquon-ulster-sports-club-2026-12-31",
   "addedAt": 1797505009467,
   "updatedAt": 1797505009467
+ },
+ {
+  "id": "p-under-bron-stockholm-2026-12-31",
+  "club": "under-bron-stockholm",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "★ NYÅR PÅ Under Bron ★",
+  "djs": [
+   "Kornél Kovács",
+   "DJ HAYDN",
+   "Julian Artur",
+   "dj døden"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2567615",
+  "url": "https://www.technoairlines.com/event/%e2%98%85-nyar-pa-under-bron-%e2%98%85-under-bron-2026-12-31",
+  "addedAt": 1797591285911,
+  "updatedAt": 1797591285911
  },
  {
   "id": "p-village-underground-lisboa-lissabon-2026-12-31",
