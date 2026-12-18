@@ -1984,6 +1984,25 @@
   "updatedAt": 1797504894354
  },
  {
+  "id": "p-kaiku-helsinki-2026-12-18",
+  "club": "kaiku-helsinki",
+  "date": "2026-12-18",
+  "time": "22:00–04:00",
+  "title": "Kaiku presents: BLANKA (ES) + Carmen Electro All-Night House Set",
+  "djs": [
+   "BLANKA",
+   "CEB (FI)",
+   "Lil Tony",
+   "Carmen Electro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596991",
+  "url": "https://www.technoairlines.com/event/kaiku-presents-blanka-es-carmen-electro-all-night-house-set-kaiku-2026-12-18",
+  "addedAt": 1797591402070,
+  "updatedAt": 1797591402070
+ },
+ {
   "id": "p-karmakoma-belgrad-2026-12-18",
   "club": "karmakoma-belgrad",
   "date": "2026-12-18",
@@ -6372,6 +6391,26 @@
   "url": "https://www.technoairlines.com/event/soenda-presents-dion-all-day-long-kabul-a-gogo-2026-12-19",
   "addedAt": 1797504894354,
   "updatedAt": 1797504894354
+ },
+ {
+  "id": "p-kaiku-helsinki-2026-12-19",
+  "club": "kaiku-helsinki",
+  "date": "2026-12-19",
+  "time": "22:00–04:00",
+  "title": "Kaiku presents: DJ BORING (AU)",
+  "djs": [
+   "DJ BORING",
+   "DJ Aleksi",
+   "Hanna Ojanen",
+   "Leila T",
+   "der Professor"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601426",
+  "url": "https://www.technoairlines.com/event/kaiku-presents-dj-boring-au-kaiku-2026-12-19",
+  "addedAt": 1797591402070,
+  "updatedAt": 1797591402070
  },
  {
   "id": "p-karmakoma-belgrad-2026-12-19",
@@ -17313,6 +17352,29 @@
   "updatedAt": 1797504858901
  },
  {
+  "id": "p-aaniwalli-helsinki-2026-12-31",
+  "club": "aaniwalli-helsinki",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "Club Zero NYE",
+  "djs": [
+   "Woesum",
+   "Courtesy",
+   "Glayden",
+   "Prof. Stranger",
+   "MFM (FI)",
+   "TRYCE",
+   "Saint Nia",
+   "KOFU"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601132",
+  "url": "https://www.technoairlines.com/event/club-zero-nye-aaniwalli-2026-12-31",
+  "addedAt": 1797591402070,
+  "updatedAt": 1797591402070
+ },
+ {
   "id": "p-about-blank-berlin-2026-12-31",
   "club": "about-blank-berlin",
   "date": "2026-12-31",
@@ -18801,6 +18863,24 @@
   "url": "https://www.technoairlines.com/event/new-years-eve-joshua-brooks-2026-12-31",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-kaiku-helsinki-2026-12-31",
+  "club": "kaiku-helsinki",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "Kaiku NYE: Orkidea b2b Lil Tony All Night Long",
+  "djs": [
+   "Lil Tony",
+   "Sala (3)",
+   "babybel"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589370",
+  "url": "https://www.technoairlines.com/event/kaiku-nye-orkidea-b2b-lil-tony-all-night-long-kaiku-2026-12-31",
+  "addedAt": 1797591402070,
+  "updatedAt": 1797591402070
  },
  {
   "id": "p-kalif-storch-erfurt-2026-12-31",
@@ -26967,6 +27047,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-aaniwalli-helsinki-2027-01-15",
+  "club": "aaniwalli-helsinki",
+  "date": "2027-01-15",
+  "time": "23:00–05:00",
+  "title": "Point Break presents:19:26",
+  "djs": [
+   "19:26",
+   "Guzy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596126",
+  "url": "https://www.technoairlines.com/event/point-break-presents1926-aaniwalli-2027-01-15",
+  "addedAt": 1797591402070,
+  "updatedAt": 1797591402070
+ },
+ {
   "id": "p-airport-wurzburg-wurzburg-2027-01-15",
   "club": "airport-wurzburg-wurzburg",
   "date": "2027-01-15",
@@ -34469,6 +34566,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-kuudes-linja-helsinki-2027-01-29",
+  "club": "kuudes-linja-helsinki",
+  "date": "2027-01-29",
+  "time": "19:00–01:00",
+  "title": "Sara Parkman",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2550665",
+  "url": "https://www.technoairlines.com/event/sara-parkman-kuudes-linja-2027-01-29",
+  "addedAt": 1797591402070,
+  "updatedAt": 1797591402070
+ },
+ {
   "id": "p-la-machine-du-moulin-rouge-paris-2027-01-29",
   "club": "la-machine-du-moulin-rouge-paris",
   "date": "2027-01-29",
@@ -35314,6 +35425,20 @@
   "url": "https://www.technoairlines.com/event/tricky-frankfurt-zoom-club-2027-01-29",
   "addedAt": 1797504731451,
   "updatedAt": 1797504731451
+ },
+ {
+  "id": "p-aaniwalli-helsinki-2027-01-30",
+  "club": "aaniwalli-helsinki",
+  "date": "2027-01-30",
+  "time": "22:00–04:00",
+  "title": "Alppimuisto - Winter Edition",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597160",
+  "url": "https://www.technoairlines.com/event/alppimuisto-winter-edition-aaniwalli-2027-01-30",
+  "addedAt": 1797591402070,
+  "updatedAt": 1797591402070
  },
  {
   "id": "p-about-blank-berlin-2027-01-30",
@@ -39635,6 +39760,22 @@
   "url": "https://www.technoairlines.com/event/tengu-presents-mano-le-toughs-residency-with-the-drifter-sara-mill-yamamori-tengu-2027-02-06",
   "addedAt": 1797591324291,
   "updatedAt": 1797591324291
+ },
+ {
+  "id": "p-aaniwalli-helsinki-2027-02-07",
+  "club": "aaniwalli-helsinki",
+  "date": "2027-02-07",
+  "time": "18:00–00:00",
+  "title": "Scientist - 'Rids The World Of The Evil Curse Of The Vampires'",
+  "djs": [
+   "The Scientist"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2550661",
+  "url": "https://www.technoairlines.com/event/scientist-rids-the-world-of-the-evil-curse-of-the-vampires-aaniwalli-2027-02-07",
+  "addedAt": 1797591402070,
+  "updatedAt": 1797591402070
  },
  {
   "id": "p-lofi-amsterdam-2027-02-07",
