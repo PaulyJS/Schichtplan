@@ -1961,6 +1961,23 @@
   "updatedAt": 1797504894354
  },
  {
+  "id": "p-karmakoma-belgrad-2026-12-18",
+  "club": "karmakoma-belgrad",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Onur Özer, Marko Nastić",
+  "djs": [
+   "Onur Özer",
+   "Marko Nastic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589233",
+  "url": "https://www.technoairlines.com/event/onur-ozer-marko-nastic-karmakoma-2026-12-18",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-kater-blau-berlin-2026-12-18",
   "club": "kater-blau-berlin",
   "date": "2026-12-18",
@@ -2017,6 +2034,20 @@
   "url": "https://www.technoairlines.com/event/hertz-kindergarten-2026-12-18",
   "addedAt": 1797504825463,
   "updatedAt": 1797504825463
+ },
+ {
+  "id": "p-klub-20-44-belgrad-2026-12-18",
+  "club": "klub-20-44-belgrad",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "BELGRADE'N'BASS at 20/44",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611108",
+  "url": "https://www.technoairlines.com/event/belgradenbass-at-20-44-klub-20-44-2026-12-18",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
  },
  {
   "id": "p-koko-london-2026-12-18",
@@ -5387,6 +5418,25 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-drugstore-belgrad-2026-12-19",
+  "club": "drugstore-belgrad",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "ARCTO XX w Ancient Methods, SHXCXCHCXSH, Aneri, Sariim",
+  "djs": [
+   "Ancient Methods",
+   "SHXCXCHCXSH",
+   "Aneri",
+   "Sariim"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582556",
+  "url": "https://www.technoairlines.com/event/arcto-xx-drugstore-2026-12-19",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-duel-club-neapel-2026-12-19",
   "club": "duel-club-neapel",
   "date": "2026-12-19",
@@ -6208,6 +6258,24 @@
   "updatedAt": 1797504894354
  },
  {
+  "id": "p-karmakoma-belgrad-2026-12-19",
+  "club": "karmakoma-belgrad",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "YES with Pariah",
+  "djs": [
+   "Pariah",
+   "Stevie Whisper",
+   "XMXMXMXM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589281",
+  "url": "https://www.technoairlines.com/event/yes-invites-pariah-karmakoma-2026-12-19",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-kater-blau-berlin-2026-12-19",
   "club": "kater-blau-berlin",
   "date": "2026-12-19",
@@ -6385,6 +6453,22 @@
   "url": "https://kreuzwerk.club/event/191226-OVERLOAD",
   "addedAt": 1797425109745,
   "updatedAt": 1797425109745
+ },
+ {
+  "id": "p-kult-belgrad-2026-12-19",
+  "club": "kult-belgrad",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "KULT pres. Silicone Soul",
+  "djs": [
+   "Silicone Soul"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585728",
+  "url": "https://www.technoairlines.com/event/kult-pres-silicone-soul-kult-2026-12-19",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
  },
  {
   "id": "p-la-cheetah-club-glasgow-2026-12-19",
@@ -9996,6 +10080,20 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-karmakoma-belgrad-2026-12-22",
+  "club": "karmakoma-belgrad",
+  "date": "2026-12-22",
+  "time": "19:30–01:30",
+  "title": "Gamelan experience",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600334",
+  "url": "https://www.technoairlines.com/event/gamelan-experience-karmakoma-2026-12-22",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-macarena-club-barcelona-2026-12-22",
   "club": "macarena-club-barcelona",
   "date": "2026-12-22",
@@ -10213,6 +10311,25 @@
   "url": "https://www.technoairlines.com/event/symbiotikka-at-kitkat-berlin-kitkatclub-2026-12-23",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-kult-belgrad-2026-12-23",
+  "club": "kult-belgrad",
+  "date": "2026-12-23",
+  "time": "21:00–03:00",
+  "title": "KULT TALENTS",
+  "djs": [
+   "Stashha",
+   "cmic.akk",
+   "Umique",
+   "Yellow Minute"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596356",
+  "url": "https://www.technoairlines.com/event/kult-talents-kult-2026-12-23",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
  },
  {
   "id": "p-la-cheetah-club-glasgow-2026-12-23",
@@ -11360,6 +11477,24 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-drugstore-belgrad-2026-12-25",
+  "club": "drugstore-belgrad",
+  "date": "2026-12-25",
+  "time": "23:00–05:00",
+  "title": "HAD x WWA with Nastia Reigel",
+  "djs": [
+   "Nastia Reigel",
+   "Mamavitae",
+   ".rigid"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611779",
+  "url": "https://www.technoairlines.com/event/had-x-wwa-with-nastia-reigel-drugstore-2026-12-25",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-el-sotano-madrid-2026-12-25",
   "club": "el-sotano-madrid",
   "date": "2026-12-25",
@@ -11559,6 +11694,24 @@
   "url": "https://www.technoairlines.com/event/christmas-groove-by-cologne-sessions-alaaf-and-kickin-jaki-2026-12-25",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-karmakoma-belgrad-2026-12-25",
+  "club": "karmakoma-belgrad",
+  "date": "2026-12-25",
+  "time": "23:00–05:00",
+  "title": "Lift Birthday with Gigi Testa, Nikola Vemić, Ali Guney",
+  "djs": [
+   "Gigi Testa",
+   "Nikola Vemic",
+   "Ali Guney"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590195",
+  "url": "https://www.technoairlines.com/event/lift-birthday-with-gigi-testa-nikola-vemic-ali-guney-karmakoma-2026-12-25",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
  },
  {
   "id": "p-kauz-zurich-2026-12-25",
@@ -13465,6 +13618,23 @@
   "updatedAt": 1797504956666
  },
  {
+  "id": "p-karmakoma-belgrad-2026-12-26",
+  "club": "karmakoma-belgrad",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Tijana T, Stellarcompanion",
+  "djs": [
+   "Tijana T",
+   "Stellarcompanion"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591546",
+  "url": "https://www.technoairlines.com/event/tijana-t-karmakoma-2026-12-26",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-kauz-zurich-2026-12-26",
   "club": "kauz-zurich",
   "date": "2026-12-26",
@@ -13556,6 +13726,24 @@
   "url": "https://kreuzwerk.club/event/261226-VaultSessionsxPrimalInstinct-32HRWKNDR",
   "addedAt": 1797425109745,
   "updatedAt": 1797425109745
+ },
+ {
+  "id": "p-kult-belgrad-2026-12-26",
+  "club": "kult-belgrad",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "KULT x Dvica pres JAMIE 3:26",
+  "djs": [
+   "Jamie 3:26",
+   "Benjamin.",
+   "TOMÆ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598871",
+  "url": "https://www.technoairlines.com/event/kult-x-dvica-pres-jamie-326-kult-2026-12-26",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
  },
  {
   "id": "p-la-cheetah-club-glasgow-2026-12-26",
@@ -16598,6 +16786,28 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-kult-belgrad-2026-12-30",
+  "club": "kult-belgrad",
+  "date": "2026-12-30",
+  "time": "21:00–03:00",
+  "title": "KULT TALENTS",
+  "djs": [
+   "Bonita",
+   "Bebé",
+   "Srđan Raković",
+   "all.me",
+   "Wrong Call",
+   "MEILANI",
+   "Pehpeyh"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596357",
+  "url": "https://www.technoairlines.com/event/kult-talents-kult-2026-12-30",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-la-cheetah-club-glasgow-2026-12-30",
   "club": "la-cheetah-club-glasgow",
   "date": "2026-12-30",
@@ -17616,6 +17826,30 @@
   "updatedAt": 1797504849991
  },
  {
+  "id": "p-drugstore-belgrad-2026-12-31",
+  "club": "drugstore-belgrad",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "MRAK NYE 2027 with Metaraph",
+  "djs": [
+   "Metaraph",
+   "Isabel Soto",
+   "Filip Xavi",
+   "Impedance",
+   "Essio",
+   "Balša",
+   "Dažbog",
+   "SLVC024",
+   "illillillillill"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581760",
+  "url": "https://www.technoairlines.com/event/mrak-nye-2027-drugstore-2026-12-31",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-duplex-prag-2026-12-31",
   "club": "duplex-prag",
   "date": "2026-12-31",
@@ -18279,6 +18513,25 @@
   "updatedAt": 1797504991542
  },
  {
+  "id": "p-karmakoma-belgrad-2026-12-31",
+  "club": "karmakoma-belgrad",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "Karmakoma NYE2027 with DJ Hell",
+  "djs": [
+   "DJ Hell",
+   "mdngt",
+   "Aneri",
+   "Mamavitae"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575714",
+  "url": "https://www.technoairlines.com/event/karmakoma-nye2027-with-dj-hell-karmakoma-2026-12-31",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-kater-blau-berlin-2026-12-31",
   "club": "kater-blau-berlin",
   "date": "2026-12-31",
@@ -18358,6 +18611,42 @@
   "url": "https://www.technoairlines.com/event/nye-hard-bounce-vs-hard-techno-kindergarten-2026-12-31",
   "addedAt": 1797504825463,
   "updatedAt": 1797504825463
+ },
+ {
+  "id": "p-klub-20-44-belgrad-2026-12-31",
+  "club": "klub-20-44-belgrad",
+  "date": "2026-12-31",
+  "time": "21:00–03:00",
+  "title": "NYE 2027",
+  "djs": [
+   "Luton",
+   "Scepa",
+   "Dejan Milicevic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602903",
+  "url": "https://www.technoairlines.com/event/nye-2027-klub-20-44-2026-12-31",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
+  "id": "p-kult-belgrad-2026-12-31",
+  "club": "kult-belgrad",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "KULT NYE 2027 MARATHON: Cristina Lazic",
+  "djs": [
+   "Cristina Lazic",
+   "Dakman",
+   "Nemax"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585723",
+  "url": "https://www.technoairlines.com/event/kult-nye-2027-marathon-cristina-lazic-kult-2026-12-31",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
  },
  {
   "id": "p-la-belle-angele-edinburgh-2026-12-31",
@@ -20852,6 +21141,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-kult-belgrad-2027-01-01",
+  "club": "kult-belgrad",
+  "date": "2027-01-01",
+  "time": "23:00–05:00",
+  "title": "KULT NYE2027 REPRISE: Kevin Saunderson",
+  "djs": [
+   "Kevin Saunderson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590046",
+  "url": "https://www.technoairlines.com/event/kult-nye2027-reprise-kevin-saunderson-kult-2027-01-01",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-la-belle-angele-edinburgh-2027-01-01",
   "club": "la-belle-angele-edinburgh",
   "date": "2027-01-01",
@@ -22222,6 +22527,37 @@
   "updatedAt": 1797591215725
  },
  {
+  "id": "p-karmakoma-belgrad-2027-01-02",
+  "club": "karmakoma-belgrad",
+  "date": "2027-01-02",
+  "time": "20:00–02:00",
+  "title": "Proto tip live support Logička greška",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605247",
+  "url": "https://www.technoairlines.com/event/proto-tip-live-support-logicka-greska-karmakoma-2027-01-02",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
+  "id": "p-karmakoma-belgrad-2027-01-02-2",
+  "club": "karmakoma-belgrad",
+  "date": "2027-01-02",
+  "time": "23:00–05:00",
+  "title": "Diamin, Sacha Mambo",
+  "djs": [
+   "Diamin",
+   "Sacha Mambo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591471",
+  "url": "https://www.technoairlines.com/event/diamin-sacha-mambo-karmakoma-2027-01-02",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-koko-london-2027-01-02",
   "club": "koko-london",
   "date": "2027-01-02",
@@ -22236,6 +22572,23 @@
   "url": "https://www.technoairlines.com/event/koko-electronic-kaytranada-koko-2027-01-02",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-02",
+  "club": "kult-belgrad",
+  "date": "2027-01-02",
+  "time": "23:00–05:00",
+  "title": "KULT pres. Mihai Popoviciu",
+  "djs": [
+   "Mihai Popoviciu",
+   "Shoxy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610077",
+  "url": "https://www.technoairlines.com/event/kult-pres-mihai-popoviciu-kult-2027-01-02",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
  },
  {
   "id": "p-les-enfants-brillants-barcelona-2027-01-02",
@@ -22984,6 +23337,22 @@
   "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2027-01-06",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-06",
+  "club": "kult-belgrad",
+  "date": "2027-01-06",
+  "time": "21:00–03:00",
+  "title": "KULT TALENTS",
+  "djs": [
+   "TBA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596358",
+  "url": "https://www.technoairlines.com/event/kult-talents-kult-2027-01-06",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-06",
@@ -24961,6 +25330,23 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-kult-belgrad-2027-01-09",
+  "club": "kult-belgrad",
+  "date": "2027-01-09",
+  "time": "23:00–05:00",
+  "title": "KULT pres. Bart Skils",
+  "djs": [
+   "Bart Skils",
+   "Mancha"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610208",
+  "url": "https://www.technoairlines.com/event/kult-pres-bart-skils-kult-2027-01-09",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-la-java-paris-2027-01-09",
   "club": "la-java-paris",
   "date": "2027-01-09",
@@ -25782,6 +26168,22 @@
   "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2027-01-13",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-13",
+  "club": "kult-belgrad",
+  "date": "2027-01-13",
+  "time": "21:00–03:00",
+  "title": "KULT TALENTS",
+  "djs": [
+   "TBA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596359",
+  "url": "https://www.technoairlines.com/event/kult-talents-kult-2027-01-13",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-13",
@@ -26674,6 +27076,22 @@
   "url": "https://www.technoairlines.com/event/koko-electronic-deborah-de-luca-koko-2027-01-15",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-15",
+  "club": "kult-belgrad",
+  "date": "2027-01-15",
+  "time": "23:00–05:00",
+  "title": "KULT pres. Trent Voyage",
+  "djs": [
+   "Trent Voyage"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610199",
+  "url": "https://www.technoairlines.com/event/kult-pres-trent-voyage-kult-2027-01-15",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
  },
  {
   "id": "p-la-java-paris-2027-01-15",
@@ -29109,6 +29527,22 @@
   "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2027-01-20",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-20",
+  "club": "kult-belgrad",
+  "date": "2027-01-20",
+  "time": "21:00–03:00",
+  "title": "KULT TALENTS",
+  "djs": [
+   "TBA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596360",
+  "url": "https://www.technoairlines.com/event/kult-talents-kult-2027-01-20",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-20",
@@ -32445,6 +32879,22 @@
   "updatedAt": 1797591089441
  },
  {
+  "id": "p-kult-belgrad-2027-01-27",
+  "club": "kult-belgrad",
+  "date": "2027-01-27",
+  "time": "21:00–03:00",
+  "title": "KULT TALENTS",
+  "djs": [
+   "TBA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596362",
+  "url": "https://www.technoairlines.com/event/kult-talents-kult-2027-01-27",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2027-01-27",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-01-27",
@@ -33418,6 +33868,22 @@
   "url": "https://www.technoairlines.com/event/fraedag-blawan-dj-set-jaeger-2027-01-29",
   "addedAt": 1797591296387,
   "updatedAt": 1797591296387
+ },
+ {
+  "id": "p-karmakoma-belgrad-2027-01-29",
+  "club": "karmakoma-belgrad",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "Kangding Ray",
+  "djs": [
+   "Kangding Ray"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591479",
+  "url": "https://www.technoairlines.com/event/kangding-ray-karmakoma-2027-01-29",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
  },
  {
   "id": "p-kater-blau-berlin-2027-01-29",
@@ -36818,6 +37284,22 @@
   "updatedAt": 1797591296387
  },
  {
+  "id": "p-karmakoma-belgrad-2027-02-05",
+  "club": "karmakoma-belgrad",
+  "date": "2027-02-05",
+  "time": "23:00–05:00",
+  "title": "DJ Deep",
+  "djs": [
+   "DJ Deep"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591492",
+  "url": "https://www.technoairlines.com/event/dj-deep-karmakoma-2027-02-05",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-kitkatclub-berlin-2027-02-05",
   "club": "kitkatclub-berlin",
   "date": "2027-02-05",
@@ -37689,6 +38171,22 @@
   "updatedAt": 1797504858901
  },
  {
+  "id": "p-hangar-belgrad-2027-02-06",
+  "club": "hangar-belgrad",
+  "date": "2027-02-06",
+  "time": "20:30–02:30",
+  "title": "A Techno Ballet Odyssey",
+  "djs": [
+   "Marko Nastic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603722",
+  "url": "https://www.technoairlines.com/event/a-techno-ballet-odyssey-hangar-2027-02-06",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-het-sieraad-amsterdam-2027-02-06",
   "club": "het-sieraad-amsterdam",
   "date": "2027-02-06",
@@ -37758,6 +38256,39 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-karmakoma-belgrad-2027-02-06",
+  "club": "karmakoma-belgrad",
+  "date": "2027-02-06",
+  "time": "23:00–05:00",
+  "title": "YES with Amor Satyr",
+  "djs": [
+   "Amor Satyr",
+   "Stevie Whisper"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591500",
+  "url": "https://www.technoairlines.com/event/yes-with-amor-satyr-karmakoma-2027-02-06",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
+  "id": "p-klub-20-44-belgrad-2027-02-06",
+  "club": "klub-20-44-belgrad",
+  "date": "2027-02-06",
+  "time": "19:30–01:30",
+  "title": "Laura Krieg (Live / Canada)",
+  "djs": [
+   "Laura Krieg"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587599",
+  "url": "https://www.technoairlines.com/event/laura-krieg-live-canada-klub-20-44-2027-02-06",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
+ },
+ {
   "id": "p-koko-london-2027-02-06",
   "club": "koko-london",
   "date": "2027-02-06",
@@ -37772,6 +38303,25 @@
   "url": "https://www.technoairlines.com/event/for-all-of-us-technimatic-koko-2027-02-06",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-kult-belgrad-2027-02-06",
+  "club": "kult-belgrad",
+  "date": "2027-02-06",
+  "time": "23:00–05:00",
+  "title": "KULT pres. TOYTONICS: ITALOMANIA",
+  "djs": [
+   "FIMIANI",
+   "Stump Valley",
+   "Luton",
+   "Scepa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610181",
+  "url": "https://www.technoairlines.com/event/kult-pres-toytonics-italomania-kult-2027-02-06",
+  "addedAt": 1797591361844,
+  "updatedAt": 1797591361844
  },
  {
   "id": "p-lakota-bristol-2027-02-06",
