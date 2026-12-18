@@ -1451,7 +1451,15 @@
   "city": "Berlin",
   "country": "DE",
   "djs": [
-   "Noise Mafia"
+   "HiTMiLØW",
+   "Noise Mafia",
+   "SATYS FYRE",
+   "Alba Franch",
+   "DURDENHAUER",
+   "Justin Tinderdate",
+   "juicy",
+   "Elotrance",
+   "Alas"
   ],
   "labels": [
    "Polyamor"
@@ -1462,7 +1470,7 @@
   "url": "https://www.technoairlines.com/event/polyamor-ost-2027-02-05",
   "note": "Line-up TBA; Datum unsicher (eine RA-Liste nennt Sa 06.02.)",
   "addedAt": 1797257265091,
-  "updatedAt": 1797488792191
+  "updatedAt": 1797575033177
  },
  {
   "id": "2027-02-06-amsterdam-levenslang-polyamor",
@@ -2771,5 +2779,86 @@
   "note": "Ort laut Quelle Tour & Taxis (Gare Maritime).",
   "addedAt": 1797488792191,
   "updatedAt": 1797488792191
+ },
+ {
+  "id": "2027-04-16-berlin-festsaal-kreuzberg",
+  "title": "Trancecore 2Y Special with Ueberrest, SHOKI287",
+  "date": "2027-04-16",
+  "time": "ab 23:00",
+  "venue": "Festsaal Kreuzberg",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "Ueberrest",
+   "Amøn",
+   "DICE",
+   "Achim Feuervogel",
+   "SHOKI287",
+   "Fronsi",
+   "nordcorreia.mp3",
+   "mae.ly"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2579654",
+  "url": "https://www.technoairlines.com/event/trancecore-festsaal-kreuzberg-2027-04-16",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797574989878,
+  "updatedAt": 1797574989878
+ },
+ {
+  "id": "2027-05-01-berlin-dstrkt",
+  "title": "ONYX 'MAYDAY'",
+  "date": "2027-05-01",
+  "time": "ab 22:00",
+  "venue": "DSTRKT",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "NYCO",
+   "DJ Dreckisch",
+   "Achim Feuervogel",
+   "NYCO (NL)",
+   "Eva Charley"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2546063",
+  "url": "https://www.technoairlines.com/event/onyx-mayday-dstrkt-2027-05-01",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797574989878,
+  "updatedAt": 1797574989878
+ },
+ {
+  "id": "2027-05-29-berlin-lokschuppen-berlin",
+  "title": "OBSIDIA w / Danilo Filipe, Linds, DICE, ANNIE b2b Bruno Brero, Paul Meier",
+  "date": "2027-05-29",
+  "time": "ab 23:00",
+  "venue": "Lokschuppen Berlin",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "Linds",
+   "DICE",
+   "Bruno Brero",
+   "Danilo Filipe",
+   "Paul Meier"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2546139",
+  "url": "https://www.technoairlines.com/event/obsidia-w-danilo-filipe-linds-dice-annie-b2b-bruno-brero-paul-me-lokschuppen-berlin-2027-05-29",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797574989878,
+  "updatedAt": 1797574989878
  }
 ]
