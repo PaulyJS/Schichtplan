@@ -608,6 +608,66 @@
   "updatedAt": 1797591089441
  },
  {
+  "id": "p-culture-box-kopenhagen-2026-12-18",
+  "club": "culture-box-kopenhagen",
+  "date": "2026-12-18",
+  "time": "21:00–03:00",
+  "title": "PORTALEN",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594938",
+  "url": "https://www.technoairlines.com/event/portalen-culture-box-2026-12-18",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2026-12-18-2",
+  "club": "culture-box-kopenhagen",
+  "date": "2026-12-18",
+  "time": "22:00–04:00",
+  "title": "Elevate presents Bass Rave",
+  "djs": [
+   "AMITTET",
+   "ASTA MARI",
+   "Deb Foam",
+   "JACOBXFREY",
+   "MNSTR"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2567543",
+  "url": "https://www.technoairlines.com/event/elevate-presents-bass-rave-culture-box-2026-12-18",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2026-12-18",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2026-12-18",
+  "time": "23:59–05:59",
+  "title": "Postyr and Friends: Ponygirl",
+  "djs": [
+   "Ponygirl",
+   "Milo Makua",
+   "Tino (3)",
+   "Miss Puppy",
+   "PAVI (3)",
+   "Disk jockey samson",
+   "Riesenfeld",
+   "Elliott Taguchi",
+   "Johannes Astrup",
+   "DJ 2LATE",
+   "Emma Priis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590840",
+  "url": "https://www.technoairlines.com/event/postyr-and-friends-ponygirl-den-anden-side-2026-12-18",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
   "id": "p-depot-mayfield-manchester-2026-12-18",
   "club": "depot-mayfield-manchester",
   "date": "2026-12-18",
@@ -1292,6 +1352,26 @@
   "updatedAt": 1797504705516
  },
  {
+  "id": "p-hangaren-kopenhagen-2026-12-18",
+  "club": "hangaren-kopenhagen",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Christmas Psy: Matriark, Freya Rose RunaRift, DJ Sea View, FILTH.y",
+  "djs": [
+   "Matriark",
+   "Freya Rose",
+   "RunaRift",
+   "DJ Sea View",
+   "FILTH.y"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581563",
+  "url": "https://www.technoairlines.com/event/christmas-psy-matriark-freya-rose-runarift-dj-sea-view-filth-y-hangaren-2026-12-18",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
   "id": "p-helios37-koln-2026-12-18",
   "club": "helios37-koln",
   "date": "2026-12-18",
@@ -1403,6 +1483,33 @@
   "url": "https://www.technoairlines.com/event/jaki-presents-public-amusement-jaki-2026-12-18",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-jolene-kopenhagen-2026-12-18",
+  "club": "jolene-kopenhagen",
+  "date": "2026-12-18",
+  "time": "17:00–23:00",
+  "title": "Day 1 - 19 Years of Jolene",
+  "djs": [
+   "Boogie Rookie",
+   "DJ LoveCatt",
+   "Jinsu",
+   "HIGHL4ND3R",
+   "avoN",
+   "Aerocell",
+   "Ziggy Stardubb",
+   "Anton Goltermann",
+   "DJ Estrella",
+   "Arto",
+   "DJ Nah Care",
+   "Britney Speed"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600239",
+  "url": "https://www.technoairlines.com/event/19-years-of-jolene-day-1-jolene-2026-12-18",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
  },
  {
   "id": "p-joshua-brooks-manchester-2026-12-18",
@@ -2063,6 +2170,25 @@
   "url": "https://www.technoairlines.com/event/off-me-nut-mad-friday-2026-plot-22-2026-12-18",
   "addedAt": 1797504948880,
   "updatedAt": 1797504948880
+ },
+ {
+  "id": "p-poolen-kopenhagen-2026-12-18",
+  "club": "poolen-kopenhagen",
+  "date": "2026-12-18",
+  "time": "22:00–04:00",
+  "title": "Teletech Copenhagen: KIRSTY + ARANEA + Samuel Moreiro + Vieze Azbak",
+  "djs": [
+   "KIRSTY",
+   "ARANEA",
+   "Samuel Moriero (2)",
+   "Vieze Asbak"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2513278",
+  "url": "https://www.technoairlines.com/event/teletech-copenhagen-kirsty-aranea-samuel-moreiro-vieze-azbak-poolen-2026-12-18",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
  },
  {
   "id": "p-prst-wien-2026-12-18",
@@ -3996,6 +4122,37 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-culture-box-kopenhagen-2026-12-19",
+  "club": "culture-box-kopenhagen",
+  "date": "2026-12-19",
+  "time": "19:00–01:00",
+  "title": "What Happens Christmas Extravaganza: DINNER [SOLD OUT]",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575909",
+  "url": "https://www.technoairlines.com/event/what-happens-christmas-extravaganza-dinner-culture-box-2026-12-19",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2026-12-19-2",
+  "club": "culture-box-kopenhagen",
+  "date": "2026-12-19",
+  "time": "22:00–04:00",
+  "title": "What Happens Christmas Extravaganza: Tim Andresen / Lean Robotti / Rexie Lex / Larsh / Eusherr",
+  "djs": [
+   "Tim Andresen",
+   "Rexie Lex"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575898",
+  "url": "https://www.technoairlines.com/event/what-happens-christmas-extravaganza-tim-andresen-lean-robotti-rex-culture-box-2026-12-19",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
   "id": "p-das-zimmer-mannheim-2026-12-19",
   "club": "das-zimmer-mannheim",
   "date": "2026-12-19",
@@ -4029,6 +4186,25 @@
   "url": "https://www.technoairlines.com/event/marsolo-fabe-presented-by-supersonic-das-zimmer-2026-12-19",
   "addedAt": 1797504968777,
   "updatedAt": 1797504968777
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2026-12-19",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "GAGxDAS XXXVIII",
+  "djs": [
+   "DJ BENDER",
+   "dj Joe",
+   "Kallax",
+   "Holtz (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595435",
+  "url": "https://www.technoairlines.com/event/gagxdas-xxxviii-den-anden-side-2026-12-19",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
  },
  {
   "id": "p-der-weisse-hase-berlin-2026-12-19",
@@ -4563,6 +4739,25 @@
   "updatedAt": 1797505141354
  },
  {
+  "id": "p-hangaren-kopenhagen-2026-12-19",
+  "club": "hangaren-kopenhagen",
+  "date": "2026-12-19",
+  "time": "23:30–05:30",
+  "title": "BAILE TRAMA with Kontronatura, GUS, KARLITAS WAY, JCVS",
+  "djs": [
+   "Kontronatura",
+   "GUS (4)",
+   "Karlitas Way",
+   "JCVS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582795",
+  "url": "https://www.technoairlines.com/event/baile-trama-with-kontronatura-gus-karlitas-way-jcvs-hangaren-2026-12-19",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
   "id": "p-helios37-koln-2026-12-19",
   "club": "helios37-koln",
   "date": "2026-12-19",
@@ -4666,6 +4861,33 @@
   "url": "https://www.technoairlines.com/event/korsi-feiert-yalda-wintersonnenwende-jaki-2026-12-19",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-jolene-kopenhagen-2026-12-19",
+  "club": "jolene-kopenhagen",
+  "date": "2026-12-19",
+  "time": "15:00–21:00",
+  "title": "Day 2 - 19 Years of Jolene",
+  "djs": [
+   "Low Earth",
+   "Asmus Odsat",
+   "Vika",
+   "ensure",
+   "HAKEEM (2)",
+   "Jake Mckay",
+   "Crisco",
+   "Mbizo",
+   "Alpo",
+   "Dilâ",
+   "Nygma",
+   "Vika (DK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600240",
+  "url": "https://www.technoairlines.com/event/19-years-of-jolene-day-2-jolene-2026-12-19",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
  },
  {
   "id": "p-joshua-brooks-manchester-2026-12-19",
@@ -5522,6 +5744,20 @@
   "url": "https://www.technoairlines.com/event/peachy-berlin-issue-02-queer-pop-techno-pkh-warehouse-2026-12-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-poolen-kopenhagen-2026-12-19",
+  "club": "poolen-kopenhagen",
+  "date": "2026-12-19",
+  "time": "21:00–03:00",
+  "title": "Faustix: The Harder Techno Experience",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609449",
+  "url": "https://www.technoairlines.com/event/faustix-the-harder-techno-experience-poolen-2026-12-19",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
  },
  {
   "id": "p-prst-wien-2026-12-19",
@@ -8327,6 +8563,26 @@
   "updatedAt": 1797504968777
  },
  {
+  "id": "p-den-anden-side-kopenhagen-2026-12-25",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2026-12-25",
+  "time": "23:59–05:59",
+  "title": "XXMASMAXXING",
+  "djs": [
+   "Dj Algorythm",
+   "CF682",
+   "Dennis DAFG",
+   "dj Joe",
+   "SORT SIND"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602933",
+  "url": "https://www.technoairlines.com/event/xxmasmaxxing-den-anden-side-2026-12-25",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2026-12-25",
   "club": "der-weisse-hase-berlin",
   "date": "2026-12-25",
@@ -9292,6 +9548,20 @@
   "updatedAt": 1797591089441
  },
  {
+  "id": "p-culture-box-kopenhagen-2026-12-26",
+  "club": "culture-box-kopenhagen",
+  "date": "2026-12-26",
+  "time": "22:00–04:00",
+  "title": "Open Call For Artists: a la Monte / Clara Andreis / Diego (CL) / ITB / Guille Gatti",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2536497",
+  "url": "https://www.technoairlines.com/event/open-call-for-artists-culture-box-2026-12-26",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
   "id": "p-das-werk-wien-2026-12-26",
   "club": "das-werk-wien",
   "date": "2026-12-26",
@@ -9322,6 +9592,25 @@
   "url": "https://www.technoairlines.com/event/david-lohlein-das-zimmer-2026-12-26",
   "addedAt": 1797504968777,
   "updatedAt": 1797504968777
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2026-12-26",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2026-12-26",
+  "time": "23:59–05:59",
+  "title": "Pater Noster",
+  "djs": [
+   "HyperLili",
+   "Jeans (NL)",
+   "Matriark",
+   "My Gander"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595456",
+  "url": "https://www.technoairlines.com/event/pater-noster-den-anden-side-2026-12-26",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
  },
  {
   "id": "p-der-weisse-hase-berlin-2026-12-26",
@@ -12743,6 +13032,58 @@
   "updatedAt": 1797504978714
  },
  {
+  "id": "p-culture-box-kopenhagen-2026-12-31",
+  "club": "culture-box-kopenhagen",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "Culture Box NEW YEAR'S EVE",
+  "djs": [
+   "Tim Andresen",
+   "NILU",
+   "Rexie Lex",
+   "Aja Gulris",
+   "GÆO",
+   "Ana Karla",
+   "Ryan Dank (2)",
+   "Madura",
+   "Arto",
+   "Max Finney"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2547156",
+  "url": "https://www.technoairlines.com/event/culture-box-new-years-eve-culture-box-2026-12-31",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2026-12-31",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "Club 27 Silvester: A 25 hour New Year Celebration | Den Anden Side & Pumpehuset",
+  "djs": [
+   "Teecra",
+   "B From E",
+   "Anna Logic",
+   "Shaan (2)",
+   "Britney Speed",
+   "NAT (SK)",
+   "YOON",
+   "LMN (1)",
+   "WE.LL",
+   "LOLSNAKE",
+   "Hemka",
+   "Matriark"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584063",
+  "url": "https://www.technoairlines.com/event/club-27-silvester-a-25-hour-new-year-celebration-pumpehuset-den-anden-side-2026-12-31",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
   "id": "p-depot-cardiff-2026-12-31",
   "club": "depot-cardiff",
   "date": "2026-12-31",
@@ -13158,6 +13499,26 @@
   "updatedAt": 1797591055369
  },
  {
+  "id": "p-hangaren-kopenhagen-2026-12-31",
+  "club": "hangaren-kopenhagen",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "Hangaren New Year's Eve",
+  "djs": [
+   "THELMA",
+   "Tjade",
+   "DJ 2LATE",
+   "DRABER666",
+   "Emma Priis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589107",
+  "url": "https://www.technoairlines.com/event/hangaren-new-years-eve-hangaren-2026-12-31",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
   "id": "p-helios37-koln-2026-12-31",
   "club": "helios37-koln",
   "date": "2026-12-31",
@@ -13277,6 +13638,30 @@
   "url": "https://www.technoairlines.com/event/new-years-eve-feat-good-call-berg2berg-jaki-2026-12-31",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
+ },
+ {
+  "id": "p-jolene-kopenhagen-2026-12-31",
+  "club": "jolene-kopenhagen",
+  "date": "2026-12-31",
+  "time": "21:00–03:00",
+  "title": "Our House: 22 hours NYE Party At Jolene",
+  "djs": [
+   "TS Kahuna",
+   "Jake Mckay",
+   "FILTH.y",
+   "Tania Just",
+   "Ricardo Roessel",
+   "Martin Gilleshøj",
+   "Téa",
+   "Sinéad",
+   "Soft Pxrn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599349",
+  "url": "https://www.technoairlines.com/event/our-house-nye-party-jolene-2026-12-31",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
  },
  {
   "id": "p-joshua-brooks-manchester-2026-12-31",
@@ -16209,6 +16594,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-culture-box-kopenhagen-2027-01-02",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-01-02",
+  "time": "22:00–04:00",
+  "title": "TRANCEX: Sacred Secret / Estefano Haze / Novotech / Flexus / Arya",
+  "djs": [
+   "ARYA (DK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602957",
+  "url": "https://www.technoairlines.com/event/trancex-sacred-secret-estefano-haze-novotech-flexus-arya-culture-box-2027-01-02",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
   "id": "p-das-werk-wien-2027-01-02",
   "club": "das-werk-wien",
   "date": "2027-01-02",
@@ -17173,6 +17574,26 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-culture-box-kopenhagen-2027-01-08",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-01-08",
+  "time": "22:00–04:00",
+  "title": "Roll As One: Johannes Astrup / Aerocell / avoN / HIGHL4ND3R / Ziggy Stardubb",
+  "djs": [
+   "Johannes Astrup",
+   "Aerocell",
+   "avoN",
+   "HIGHL4ND3R",
+   "Ziggy Stardubb"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572756",
+  "url": "https://www.technoairlines.com/event/roll-as-one-johannes-astrup-aerocell-avon-highl4nd3r-ziggy-st-culture-box-2027-01-08",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
   "id": "p-das-werk-wien-2027-01-08",
   "club": "das-werk-wien",
   "date": "2027-01-08",
@@ -18012,6 +18433,26 @@
   "url": "https://www.technoairlines.com/event/pulso-ana-molina-nacho-carbajal-x-no-silver-bullet-club-suave-chuk-crack-bellmer-2027-01-09",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-01-09",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-01-09",
+  "time": "22:00–04:00",
+  "title": "Spada [ALBUM TOUR] / FREDE [NO] B2B QAZI / Business Risky / BÏRDIE",
+  "djs": [
+   "Spada",
+   "Frede (NO)",
+   "Qazi",
+   "Business Risky",
+   "BÏRDIE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578156",
+  "url": "https://www.technoairlines.com/event/spada-album-tour-frede-no-b2b-qazi-business-risky-birdie-culture-box-2027-01-09",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
  },
  {
   "id": "p-das-zimmer-mannheim-2027-01-09",
@@ -19040,6 +19481,22 @@
   "updatedAt": 1797591028811
  },
  {
+  "id": "p-rust-kopenhagen-2027-01-13",
+  "club": "rust-kopenhagen",
+  "date": "2027-01-13",
+  "time": "20:00–02:00",
+  "title": "Absalon Rieper + support: Kamille Molano // RUST",
+  "djs": [
+   "Absalon Rieper"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591568",
+  "url": "https://www.technoairlines.com/event/absalon-rieper-support-kamille-molano-rust-rust-2027-01-13",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
   "id": "p-sneaky-pete-s-edinburgh-2027-01-13",
   "club": "sneaky-pete-s-edinburgh",
   "date": "2027-01-13",
@@ -19493,6 +19950,25 @@
   "url": "https://www.technoairlines.com/event/eric-cloutier-gnmr-namer-club-raum-2027-01-15",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-01-15",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-01-15",
+  "time": "22:00–04:00",
+  "title": "Ruhn Music: Ramy Hasnawe / Stefan Soare / Tr1bu / Elle / DJ Montana / avoN B2B vazkez",
+  "djs": [
+   "Ramy Hasnawe",
+   "Stefan Soare",
+   "avoN",
+   "vazkez"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589265",
+  "url": "https://www.technoairlines.com/event/ruhn-music-ramy-hasnawe-stefan-soare-tr1bu-elle-dj-montana-culture-box-2027-01-15",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
  },
  {
   "id": "p-das-zimmer-mannheim-2027-01-15",
@@ -21804,6 +22280,22 @@
   "updatedAt": 1797591028811
  },
  {
+  "id": "p-rust-kopenhagen-2027-01-20",
+  "club": "rust-kopenhagen",
+  "date": "2027-01-20",
+  "time": "20:00–02:00",
+  "title": "Tiffi M (SE) // RUST",
+  "djs": [
+   "Tiffi M"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572873",
+  "url": "https://www.technoairlines.com/event/tiffi-m-se-rust-rust-2027-01-20",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
+ },
+ {
   "id": "p-the-bongo-club-edinburgh-2027-01-20",
   "club": "the-bongo-club-edinburgh",
   "date": "2027-01-20",
@@ -24022,6 +24514,25 @@
   "url": "https://www.technoairlines.com/event/the-north-quarter-fd-fox-redeyes-steo-styke-total-science-phonox-2027-01-23",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-poolen-kopenhagen-2027-01-23",
+  "club": "poolen-kopenhagen",
+  "date": "2027-01-23",
+  "time": "22:00–04:00",
+  "title": "The Warehouse Project Copenhagen",
+  "djs": [
+   "Ben UFO",
+   "Main Phase",
+   "Ahadadream",
+   "Lou Nour"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573330",
+  "url": "https://www.technoairlines.com/event/the-warehouse-project-copenhagen-poolen-2027-01-23",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
  },
  {
   "id": "p-quarters-brighton-2027-01-23",
@@ -26654,6 +27165,23 @@
   "url": "https://www.technoairlines.com/event/dirty-funking-queers-gut-level-2027-01-30",
   "addedAt": 1797504948880,
   "updatedAt": 1797504948880
+ },
+ {
+  "id": "p-hangaren-kopenhagen-2027-01-30",
+  "club": "hangaren-kopenhagen",
+  "date": "2027-01-30",
+  "time": "23:00–05:00",
+  "title": "O/FM Presents: TWOFACED",
+  "djs": [
+   "DJ Spice",
+   "babysquid"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590796",
+  "url": "https://www.technoairlines.com/event/o-f-m-presents-twofaced-hangaren-2027-01-30",
+  "addedAt": 1797591106742,
+  "updatedAt": 1797591106742
  },
  {
   "id": "p-helios37-koln-2027-01-30",
