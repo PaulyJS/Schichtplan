@@ -924,6 +924,22 @@
   "updatedAt": 1797591106742
  },
  {
+  "id": "p-depo-klub-zagreb-2026-12-18",
+  "club": "depo-klub-zagreb",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Girls Night with Ivy Lunn, Teychee, Ankha, Nelša",
+  "djs": [
+   "Teychee"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605352",
+  "url": "https://www.technoairlines.com/event/girls-night-with-ivy-lunn-teychee-ankha-nelsa-depo-klub-2026-12-18",
+  "addedAt": 1797591437030,
+  "updatedAt": 1797591437030
+ },
+ {
   "id": "p-depot-mayfield-manchester-2026-12-18",
   "club": "depot-mayfield-manchester",
   "date": "2026-12-18",
@@ -2511,6 +2527,23 @@
   "url": "https://www.technoairlines.com/event/plastik-be-roo-alex-s-mastak-2026-12-18",
   "addedAt": 1797591215725,
   "updatedAt": 1797591215725
+ },
+ {
+  "id": "p-masters-zagreb-2026-12-18",
+  "club": "masters-zagreb",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Greenlight with Grenco, Ian Staraj, Andrija Mlacovic",
+  "djs": [
+   "Grenco",
+   "Andrija Mlacovic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610541",
+  "url": "https://www.technoairlines.com/event/greenlight-with-grenco-ian-staraj-andrija-mlacovic-masters-2026-12-18",
+  "addedAt": 1797591437030,
+  "updatedAt": 1797591437030
  },
  {
   "id": "p-mia-mao-paris-2026-12-18",
@@ -5506,6 +5539,20 @@
   "updatedAt": 1797591106742
  },
  {
+  "id": "p-depo-klub-zagreb-2026-12-19",
+  "club": "depo-klub-zagreb",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "X-MASS SCHRANZ RAVE w/GOLPE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2515608",
+  "url": "https://www.technoairlines.com/event/x-mass-schranz-rave-w-golpe-depo-klub-2026-12-19",
+  "addedAt": 1797591437030,
+  "updatedAt": 1797591437030
+ },
+ {
   "id": "p-der-weisse-hase-berlin-2026-12-19",
   "club": "der-weisse-hase-berlin",
   "date": "2026-12-19",
@@ -7239,6 +7286,22 @@
   "updatedAt": 1797591215725
  },
  {
+  "id": "p-masters-zagreb-2026-12-19",
+  "club": "masters-zagreb",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "MINDBEND with IGZ all night",
+  "djs": [
+   "IGZ (HR)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603944",
+  "url": "https://www.technoairlines.com/event/mindbend-with-igz-all-night-masters-2026-12-19",
+  "addedAt": 1797591437030,
+  "updatedAt": 1797591437030
+ },
+ {
   "id": "p-max-zurich-2026-12-19",
   "club": "max-zurich",
   "date": "2026-12-19",
@@ -7663,6 +7726,23 @@
   "url": "https://www.technoairlines.com/event/uoffu-takeover-w-gamma-intelopheeliekesslercoidokasja-grumen-panke-2026-12-19",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-peti-kupe-zagreb-2026-12-19",
+  "club": "peti-kupe-zagreb",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "Discoton with Mousse T., Tom Bug, hrwo E",
+  "djs": [
+   "Mousse T.",
+   "Tom Bug"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602898",
+  "url": "https://www.technoairlines.com/event/discoton-with-mousse-t-tom-bug-hrwo-e-peti-kupe-2026-12-19",
+  "addedAt": 1797591437030,
+  "updatedAt": 1797591437030
  },
  {
   "id": "p-phonox-london-2026-12-19",
@@ -18245,6 +18325,24 @@
   "updatedAt": 1797591106742
  },
  {
+  "id": "p-depo-klub-zagreb-2026-12-31",
+  "club": "depo-klub-zagreb",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "NEW2027YEAR",
+  "djs": [
+   "Insolate",
+   "Teo Harouda",
+   "Teychee"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588789",
+  "url": "https://www.technoairlines.com/event/new2027year-depo-klub-2026-12-31",
+  "addedAt": 1797591437030,
+  "updatedAt": 1797591437030
+ },
+ {
   "id": "p-depot-cardiff-2026-12-31",
   "club": "depot-cardiff",
   "date": "2026-12-31",
@@ -19919,6 +20017,24 @@
   "updatedAt": 1797504978714
  },
  {
+  "id": "p-peti-kupe-zagreb-2026-12-31",
+  "club": "peti-kupe-zagreb",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "NYE/ Gerd Janson, Pepi, Zuza",
+  "djs": [
+   "Gerd Janson",
+   "Pepi Jogarde",
+   "Antonio Zuza"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602907",
+  "url": "https://www.technoairlines.com/event/nye-gerd-janson-pepi-zuza-peti-kupe-2026-12-31",
+  "addedAt": 1797591437030,
+  "updatedAt": 1797591437030
+ },
+ {
   "id": "p-phantom-paris-2026-12-31",
   "club": "phantom-paris",
   "date": "2026-12-31",
@@ -21480,6 +21596,22 @@
   "url": "https://www.technoairlines.com/event/silvester-im-zimmer-das-zimmer-2027-01-01",
   "addedAt": 1797504968777,
   "updatedAt": 1797504968777
+ },
+ {
+  "id": "p-depo-klub-zagreb-2027-01-01",
+  "club": "depo-klub-zagreb",
+  "date": "2027-01-01",
+  "time": "23:00–05:00",
+  "title": "NEW YEAR'S REPRISE 2027",
+  "djs": [
+   "Pavle Phial"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598550",
+  "url": "https://www.technoairlines.com/event/new-years-reprise-2027-depo-klub-2027-01-01",
+  "addedAt": 1797591437030,
+  "updatedAt": 1797591437030
  },
  {
   "id": "p-distrikt-leeds-2027-01-01",
@@ -32507,6 +32639,20 @@
   "updatedAt": 1797504968777
  },
  {
+  "id": "p-depo-klub-zagreb-2027-01-23",
+  "club": "depo-klub-zagreb",
+  "date": "2027-01-23",
+  "time": "23:00–05:00",
+  "title": "Powercore Rave 4th Anniversary Zagreb",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584941",
+  "url": "https://www.technoairlines.com/event/powercore-rave-4th-anniversary-zagreb-depo-klub-2027-01-23",
+  "addedAt": 1797591437030,
+  "updatedAt": 1797591437030
+ },
+ {
   "id": "p-doka-amsterdam-2027-01-23",
   "club": "doka-amsterdam",
   "date": "2027-01-23",
@@ -35162,6 +35308,25 @@
   "url": "https://www.technoairlines.com/event/devils-house-the-body-club-night-panama-2027-01-29",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-peti-kupe-zagreb-2027-01-29",
+  "club": "peti-kupe-zagreb",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "GLUE x GEGEN",
+  "djs": [
+   "Buday",
+   "BOYCA",
+   "Mar/us",
+   "karbofix"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597046",
+  "url": "https://www.technoairlines.com/event/glue-x-gegen-peti-kupe-2027-01-29",
+  "addedAt": 1797591437030,
+  "updatedAt": 1797591437030
  },
  {
   "id": "p-phonox-london-2027-01-29",
