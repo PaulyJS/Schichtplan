@@ -2329,6 +2329,43 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-le-petit-salon-lyon-2026-12-18",
+  "club": "le-petit-salon-lyon",
+  "date": "2026-12-18",
+  "time": "23:30–05:30",
+  "title": "23:59 - MATRAKK All Night Long, Maudux - R2: KALNIE, MACHEROS",
+  "djs": [
+   "MATRAKK",
+   "Maudux"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2567817",
+  "url": "https://www.technoairlines.com/event/2359-matrakk-all-night-long-maudux-r2-kalnie-macheros-le-petit-salon-2026-12-18",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
+  "id": "p-le-sucre-lyon-2026-12-18",
+  "club": "le-sucre-lyon",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "club x Monochrome",
+  "djs": [
+   "Akira",
+   "Minù Jr",
+   "Tampo",
+   "Agonis",
+   "Timnah"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577244",
+  "url": "https://www.technoairlines.com/event/club-x-monochrome-le-sucre-2026-12-18",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
   "id": "p-left-bank-tiflis-2026-12-18",
   "club": "left-bank-tiflis",
   "date": "2026-12-18",
@@ -7054,6 +7091,23 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-le-sucre-lyon-2026-12-19",
+  "club": "le-sucre-lyon",
+  "date": "2026-12-19",
+  "time": "16:00–22:00",
+  "title": "club: Laurent Garnier, Novopol",
+  "djs": [
+   "Laurent Garnier",
+   "Novopol"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577247",
+  "url": "https://www.technoairlines.com/event/club-laurent-garnier-novopol-le-sucre-2026-12-19",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
   "id": "p-left-bank-tiflis-2026-12-19",
   "club": "left-bank-tiflis",
   "date": "2026-12-19",
@@ -10028,6 +10082,23 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-le-sucre-lyon-2026-12-20",
+  "club": "le-sucre-lyon",
+  "date": "2026-12-20",
+  "time": "18:00–00:00",
+  "title": "S.society: Vel b2b Patrick Mason",
+  "djs": [
+   "VEL (MA)",
+   "Patrick Mason"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2562100",
+  "url": "https://www.technoairlines.com/event/s-society-vel-b2b-patrick-mason-le-sucre-2026-12-20",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2026-12-20",
   "club": "lokschuppen-berlin-berlin",
   "date": "2026-12-20",
@@ -12421,6 +12492,24 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-le-sucre-lyon-2026-12-25",
+  "club": "le-sucre-lyon",
+  "date": "2026-12-25",
+  "time": "23:00–05:00",
+  "title": "Christmas club: Arm Aber Sexy x La Teuf de la Meuf",
+  "djs": [
+   "Cornelius Doctor",
+   "Reine Mayr",
+   "Maggy Smiss"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592921",
+  "url": "https://www.technoairlines.com/event/christmas-club-arm-aber-sexy-x-la-teuf-de-la-meuf-le-sucre-2026-12-25",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
   "id": "p-left-bank-tiflis-2026-12-25",
   "club": "left-bank-tiflis",
   "date": "2026-12-25",
@@ -14543,6 +14632,22 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-le-sucre-lyon-2026-12-26",
+  "club": "le-sucre-lyon",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "club: RADAR b2b Asil, Cedot b2b DJ Salle Défaite",
+  "djs": [
+   "Cedot"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577250",
+  "url": "https://www.technoairlines.com/event/club-radar-b2b-asil-cedot-b2b-dj-salle-defaite-le-sucre-2026-12-26",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
   "id": "p-left-bank-tiflis-2026-12-26",
   "club": "left-bank-tiflis",
   "date": "2026-12-26",
@@ -16339,6 +16444,22 @@
   "url": "https://www.technoairlines.com/event/vinyl-open-decks-laska-v21-2026-12-27",
   "addedAt": 1797591407712,
   "updatedAt": 1797591407712
+ },
+ {
+  "id": "p-le-sucre-lyon-2026-12-27",
+  "club": "le-sucre-lyon",
+  "date": "2026-12-27",
+  "time": "18:00–00:00",
+  "title": "S.society",
+  "djs": [
+   "Antigone"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600279",
+  "url": "https://www.technoairlines.com/event/s-society-le-sucre-2026-12-27",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
  },
  {
   "id": "p-lofi-amsterdam-2026-12-27",
@@ -19761,6 +19882,20 @@
   "url": "https://www.technoairlines.com/event/laut-cap-dany-with-nathalie-seres-cosmo-laut-2026-12-31",
   "addedAt": 1797591161301,
   "updatedAt": 1797591161301
+ },
+ {
+  "id": "p-le-sucre-lyon-2026-12-31",
+  "club": "le-sucre-lyon",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "Garçon Sauvage: Réveillon",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599148",
+  "url": "https://www.technoairlines.com/event/garcon-sauvage-reveillon-le-sucre-2026-12-31",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
  },
  {
   "id": "p-left-bank-tiflis-2026-12-31",
@@ -23886,6 +24021,23 @@
   "updatedAt": 1797591361844
  },
  {
+  "id": "p-le-sucre-lyon-2027-01-02",
+  "club": "le-sucre-lyon",
+  "date": "2027-01-02",
+  "time": "23:00–05:00",
+  "title": "club",
+  "djs": [
+   "Mézigue",
+   "Binary Digit"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611747",
+  "url": "https://www.technoairlines.com/event/club-le-sucre-2027-01-02",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
   "id": "p-les-enfants-brillants-barcelona-2027-01-02",
   "club": "les-enfants-brillants-barcelona",
   "date": "2027-01-02",
@@ -24312,6 +24464,23 @@
   "url": "https://www.technoairlines.com/event/keep-on-with-special-guest-the-burrell-connection-dream_e-la-cheetah-club-2027-01-03",
   "addedAt": 1797504938084,
   "updatedAt": 1797504938084
+ },
+ {
+  "id": "p-le-sucre-lyon-2027-01-03",
+  "club": "le-sucre-lyon",
+  "date": "2027-01-03",
+  "time": "18:00–00:00",
+  "title": "S.society",
+  "djs": [
+   "DJ Caline",
+   "Pawlowski"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599384",
+  "url": "https://www.technoairlines.com/event/s-society-le-sucre-2027-01-03",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-03",
@@ -25427,6 +25596,20 @@
   "url": "https://www.technoairlines.com/event/es-mi-momento-audrey-danza-zimmer-clinique-lacuna-live-rivka-b2b-la-station-gare-des-mines-2027-01-08",
   "addedAt": 1797591028811,
   "updatedAt": 1797591028811
+ },
+ {
+  "id": "p-le-sucre-lyon-2027-01-08",
+  "club": "le-sucre-lyon",
+  "date": "2027-01-08",
+  "time": "23:00–05:00",
+  "title": "club x Crush",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599391",
+  "url": "https://www.technoairlines.com/event/club-x-crush-le-sucre-2027-01-08",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
  },
  {
   "id": "p-m-bia-berlin-2027-01-08",
@@ -26740,6 +26923,23 @@
   "updatedAt": 1797591028811
  },
  {
+  "id": "p-le-sucre-lyon-2027-01-09",
+  "club": "le-sucre-lyon",
+  "date": "2027-01-09",
+  "time": "23:00–05:00",
+  "title": "club",
+  "djs": [
+   "Cinthie",
+   "Danny Parton"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599393",
+  "url": "https://www.technoairlines.com/event/club-le-sucre-2027-01-09",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
   "id": "p-lokschuppen-berlin-berlin-2027-01-09",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-01-09",
@@ -27435,6 +27635,23 @@
   "url": "https://www.technoairlines.com/event/amore-club-raum-2027-01-10",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-le-sucre-lyon-2027-01-10",
+  "club": "le-sucre-lyon",
+  "date": "2027-01-10",
+  "time": "23:00–05:00",
+  "title": "S.society",
+  "djs": [
+   "MARRØN",
+   "Maemm"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599398",
+  "url": "https://www.technoairlines.com/event/s-society-le-sucre-2027-01-10",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-10",
@@ -30037,6 +30254,41 @@
   "updatedAt": 1797504800905
  },
  {
+  "id": "p-le-sucre-lyon-2027-01-16",
+  "club": "le-sucre-lyon",
+  "date": "2027-01-16",
+  "time": "23:00–05:00",
+  "title": "Blob Party",
+  "djs": [
+   "kixaena",
+   "sanderscore"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599401",
+  "url": "https://www.technoairlines.com/event/blob-party-le-sucre-2027-01-16",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
+  "id": "p-le-sucre-lyon-2027-01-16-2",
+  "club": "le-sucre-lyon",
+  "date": "2027-01-16",
+  "time": "23:00–05:00",
+  "title": "club",
+  "djs": [
+   "Bellaire",
+   "Mely",
+   "Patxi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599403",
+  "url": "https://www.technoairlines.com/event/club-le-sucre-2027-01-16",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
   "id": "p-lofi-amsterdam-2027-01-16",
   "club": "lofi-amsterdam",
   "date": "2027-01-16",
@@ -30883,6 +31135,23 @@
   "url": "https://www.technoairlines.com/event/kinky-museum-daytime-sunday-kinky-event-1-amt-2027-01-17",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-le-sucre-lyon-2027-01-17",
+  "club": "le-sucre-lyon",
+  "date": "2027-01-17",
+  "time": "18:00–00:00",
+  "title": "S.society",
+  "djs": [
+   "Ignez",
+   "Justine Perry"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599405",
+  "url": "https://www.technoairlines.com/event/s-society-le-sucre-2027-01-17",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-17",
@@ -31993,6 +32262,23 @@
   "url": "https://www.technoairlines.com/event/lost-track-of-time-the-enchanted-forest-friday-lakota-2027-01-22",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-le-sucre-lyon-2027-01-22",
+  "club": "le-sucre-lyon",
+  "date": "2027-01-22",
+  "time": "23:00–05:00",
+  "title": "club x Silk",
+  "djs": [
+   "RUIZ OSC1",
+   "Fatima Koanda"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599412",
+  "url": "https://www.technoairlines.com/event/club-x-silk-le-sucre-2027-01-22",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
  },
  {
   "id": "p-lofi-amsterdam-2027-01-22",
@@ -33543,6 +33829,38 @@
   "updatedAt": 1797504800905
  },
  {
+  "id": "p-le-sucre-lyon-2027-01-23",
+  "club": "le-sucre-lyon",
+  "date": "2027-01-23",
+  "time": "23:00–05:00",
+  "title": "Skream (all night long)",
+  "djs": [
+   "Skream"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592465",
+  "url": "https://www.technoairlines.com/event/skream-all-night-long-le-sucre-2027-01-23",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
+  "id": "p-le-transbordeur-lyon-2027-01-23",
+  "club": "le-transbordeur-lyon",
+  "date": "2027-01-23",
+  "time": "23:00–05:00",
+  "title": "23:59: VORTEK'S ALL NIGHT LONG",
+  "djs": [
+   "Vorteks"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592421",
+  "url": "https://www.technoairlines.com/event/2359-vorteks-all-night-long-le-transbordeur-2027-01-23",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
   "id": "p-lieberscholli-munchen-2027-01-23",
   "club": "lieberscholli-munchen",
   "date": "2027-01-23",
@@ -34334,6 +34652,22 @@
   "url": "https://www.technoairlines.com/event/caya-by-fabric-unity-sound-fabric-2027-01-24",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-le-sucre-lyon-2027-01-24",
+  "club": "le-sucre-lyon",
+  "date": "2027-01-24",
+  "time": "18:00–00:00",
+  "title": "S.society",
+  "djs": [
+   "999999999"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599413",
+  "url": "https://www.technoairlines.com/event/s-society-le-sucre-2027-01-24",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-24",
@@ -36651,6 +36985,25 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-cco-la-rayonne-lyon-2027-01-30",
+  "club": "cco-la-rayonne-lyon",
+  "date": "2027-01-30",
+  "time": "17:00–23:00",
+  "title": "10 Ans De Physical Tool - Day & Night Club",
+  "djs": [
+   "Breakage",
+   "Enei",
+   "SKALAH (UK)",
+   "Turno"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609623",
+  "url": "https://www.technoairlines.com/event/10-ans-de-physical-tool-day-night-club-cco-la-rayonne-2027-01-30",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
   "id": "p-club-bahnhof-ehrenfeld-koln-2027-01-30",
   "club": "club-bahnhof-ehrenfeld-koln",
   "date": "2027-01-30",
@@ -37241,6 +37594,58 @@
   "url": "https://www.technoairlines.com/event/10o-aniversario-manfredas-momase-senda-fatal-laut-2027-01-30",
   "addedAt": 1797591161301,
   "updatedAt": 1797591161301
+ },
+ {
+  "id": "p-le-petit-salon-lyon-2027-01-30",
+  "club": "le-petit-salon-lyon",
+  "date": "2027-01-30",
+  "time": "23:30–05:30",
+  "title": "XLR Events pres. 𝗧𝗛;𝗘𝗡 & 𝗚𝗥𝗘𝗚𝗚𝗜𝗢",
+  "djs": [
+   "TH;EN",
+   "Greggio"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610068",
+  "url": "https://www.technoairlines.com/event/xlr-events-pres-%f0%9d%97%a7%f0%9d%97%9b%f0%9d%97%98%f0%9d%97%a1-%f0%9d%97%9a%f0%9d%97%a5%f0%9d%97%98%f0%9d%97%9a%f0%9d%97%9a%f0%9d%97%9c%f0%9d%97%a2-le-petit-salon-2027-01-30",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
+  "id": "p-le-sucre-lyon-2027-01-30",
+  "club": "le-sucre-lyon",
+  "date": "2027-01-30",
+  "time": "23:00–05:00",
+  "title": "club",
+  "djs": [
+   "Flo Massé",
+   "Marie Montexier",
+   "IMA:R"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609752",
+  "url": "https://www.technoairlines.com/event/club-le-sucre-2027-01-30",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
+ },
+ {
+  "id": "p-le-transbordeur-lyon-2027-01-30",
+  "club": "le-transbordeur-lyon",
+  "date": "2027-01-30",
+  "time": "23:30–05:30",
+  "title": "Hidden Club w\\ Grace Dahl & BENZA at Transbo Club",
+  "djs": [
+   "Grace Dahl",
+   "BENZA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608906",
+  "url": "https://www.technoairlines.com/event/hidden-club-w-grace-dahl-benza-at-transbo-club-le-transbordeur-2027-01-30",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
  },
  {
   "id": "p-link-bologna-2027-01-30",
@@ -39991,6 +40396,23 @@
   "url": "https://www.technoairlines.com/event/send-it-fest-vol-2-lakota-2027-02-06",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
+ },
+ {
+  "id": "p-le-petit-salon-lyon-2027-02-06",
+  "club": "le-petit-salon-lyon",
+  "date": "2027-02-06",
+  "time": "23:30–05:30",
+  "title": "23:59 - Vendex, Coil, KICKHEART, MEYA - R2: MONOCHROMI TAKE-OVER",
+  "djs": [
+   "Vendex",
+   "Coil"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600298",
+  "url": "https://www.technoairlines.com/event/2359-vendex-coil-kickheart-meya-r2-monochromi-take-over-le-petit-salon-2027-02-06",
+  "addedAt": 1797591455583,
+  "updatedAt": 1797591455583
  },
  {
   "id": "p-lofi-amsterdam-2027-02-06",
