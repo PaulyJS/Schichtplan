@@ -14,6 +14,20 @@
   "updatedAt": 1797504858901
  },
  {
+  "id": "p-74hall-istanbul-2026-12-18",
+  "club": "74hall-istanbul",
+  "date": "2026-12-18",
+  "time": "22:00–04:00",
+  "title": "MaveraLAB Presents: Creeds / Dark Society Series",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/Shz4v54N",
+  "url": "https://www.technoairlines.com/event/maveralab-presents-creeds-dark-society-series-74hall-2026-12-18",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-about-blank-berlin-2026-12-18",
   "club": "about-blank-berlin",
   "date": "2026-12-18",
@@ -1424,6 +1438,54 @@
   "updatedAt": 1797504948880
  },
  {
+  "id": "p-frankhan-selectist-istanbul-2026-12-18",
+  "club": "frankhan-selectist-istanbul",
+  "date": "2026-12-18",
+  "time": "21:00–03:00",
+  "title": "Are You Disco? at Sunset Ulus: Lovebirds",
+  "djs": [
+   "Lovebirds",
+   "Neocraft"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611851",
+  "url": "https://www.technoairlines.com/event/are-you-disco-at-sunset-ulus-lovebirds-frankhan-selectist-2026-12-18",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
+  "id": "p-frankhan-selectist-istanbul-2026-12-18-2",
+  "club": "frankhan-selectist-istanbul",
+  "date": "2026-12-18",
+  "time": "22:00–04:00",
+  "title": "Friday: Sedef Adasï + Timucin Coskun",
+  "djs": [
+   "Sedef Adasï",
+   "Sedef Adasi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/3P43aS9M",
+  "url": "https://www.technoairlines.com/event/sedef-adasi-frankhan-selectist-2026-12-18",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
+  "id": "p-frankhan-selectist-istanbul-2026-12-18-3",
+  "club": "frankhan-selectist-istanbul",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Christmas Party",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/NdpuOsms",
+  "url": "https://www.technoairlines.com/event/christmas-party-frankhan-selectist-2026-12-18",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-fridas-pier-stuttgart-2026-12-18",
   "club": "fridas-pier-stuttgart",
   "date": "2026-12-18",
@@ -2090,6 +2152,36 @@
   "updatedAt": 1797591361844
  },
  {
+  "id": "p-kastel-istanbul-2026-12-18",
+  "club": "kastel-istanbul",
+  "date": "2026-12-18",
+  "time": "22:00–04:00",
+  "title": "AEREA LIVE ISTANBUL",
+  "djs": [
+   "AEREA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/8nq6n0ZJ",
+  "url": "https://www.technoairlines.com/event/aerea-live-istanbul-kastel-2026-12-18",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
+  "id": "p-kastel-istanbul-2026-12-18-2",
+  "club": "kastel-istanbul",
+  "date": "2026-12-18",
+  "time": "22:00–04:00",
+  "title": "FRIDAY: FREQUENCY",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/JeU8SJDc",
+  "url": "https://www.technoairlines.com/event/friday-frequency-kastel-flow-2026-12-18",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-kater-blau-berlin-2026-12-18",
   "club": "kater-blau-berlin",
   "date": "2026-12-18",
@@ -2164,6 +2256,20 @@
   "url": "https://www.technoairlines.com/event/hertz-kindergarten-2026-12-18",
   "addedAt": 1797504825463,
   "updatedAt": 1797504825463
+ },
+ {
+  "id": "p-klein-phonix-istanbul-2026-12-18",
+  "club": "klein-phonix-istanbul",
+  "date": "2026-12-18",
+  "time": "21:00–03:00",
+  "title": "We Are Bloom Presents: Enrico Sangiuliano",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/7QVVzA50",
+  "url": "https://www.technoairlines.com/event/we-are-bloom-presents-enrico-sangiuliano-klein-phonix-2026-12-18",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-klub-20-44-belgrad-2026-12-18",
@@ -2617,6 +2723,24 @@
   "url": "https://www.technoairlines.com/event/tresor-%c2%b7-paris-mia-mao-2026-12-18",
   "addedAt": 1797591028811,
   "updatedAt": 1797591028811
+ },
+ {
+  "id": "p-minimuzikhol-istanbul-2026-12-18",
+  "club": "minimuzikhol-istanbul",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Reboot / Fuchs / Cervus",
+  "djs": [
+   "Reboot",
+   "Fuchs",
+   "Subsky"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608559",
+  "url": "https://www.technoairlines.com/event/reboot-fuchs-cervus-minimuzikhol-2026-12-18",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-ministerium-club-lissabon-2026-12-18",
@@ -4512,6 +4636,23 @@
   "updatedAt": 1797504858901
  },
  {
+  "id": "p-74hall-istanbul-2026-12-19",
+  "club": "74hall-istanbul",
+  "date": "2026-12-19",
+  "time": "22:00–04:00",
+  "title": "JOVYNN - M.O.H Events",
+  "djs": [
+   "PASHEX",
+   "ONI BLVCK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/QqlAxPaj",
+  "url": "https://www.technoairlines.com/event/jovynn-m-o-h-events-74hall-2026-12-19",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-93-feet-east-london-2026-12-19",
   "club": "93-feet-east-london",
   "date": "2026-12-19",
@@ -6148,6 +6289,24 @@
   "updatedAt": 1797591352831
  },
  {
+  "id": "p-frankhan-selectist-istanbul-2026-12-19",
+  "club": "frankhan-selectist-istanbul",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "Saturday: A Guy Called Gerald + SOLANA + Cem G",
+  "djs": [
+   "A Guy Called Gerald",
+   "SOLANA",
+   "Cem G"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/jE0eMG0i",
+  "url": "https://www.technoairlines.com/event/saturday-a-guy-called-gerald-solana-cem-g-frankhan-selectist-2026-12-19",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-fridas-pier-stuttgart-2026-12-19",
   "club": "fridas-pier-stuttgart",
   "date": "2026-12-19",
@@ -6735,6 +6894,36 @@
   "updatedAt": 1797591361844
  },
  {
+  "id": "p-kastel-istanbul-2026-12-19",
+  "club": "kastel-istanbul",
+  "date": "2026-12-19",
+  "time": "21:00–03:00",
+  "title": "ALI EFE DINC - Kastel",
+  "djs": [
+   "Deniz Senyer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/UdCOYvWD",
+  "url": "https://www.technoairlines.com/event/ali-efe-dinc-kastel-kastel-2026-12-19",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
+  "id": "p-kastel-istanbul-2026-12-19-2",
+  "club": "kastel-istanbul",
+  "date": "2026-12-19",
+  "time": "22:00–04:00",
+  "title": "SATURDAY: ICONIC",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/YQOxXaMk",
+  "url": "https://www.technoairlines.com/event/saturday-iconic-kastel-flow-2026-12-19",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-kater-blau-berlin-2026-12-19",
   "club": "kater-blau-berlin",
   "date": "2026-12-19",
@@ -6838,6 +7027,22 @@
   "url": "https://www.technoairlines.com/event/onlyfast-high-bpm-edition-vol-2-kindergarten-2026-12-19",
   "addedAt": 1797504825463,
   "updatedAt": 1797504825463
+ },
+ {
+  "id": "p-klein-phonix-istanbul-2026-12-19",
+  "club": "klein-phonix-istanbul",
+  "date": "2026-12-19",
+  "time": "21:00–03:00",
+  "title": "NTO // Alive presents",
+  "djs": [
+   "NTO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/t7BLYZtI",
+  "url": "https://www.technoairlines.com/event/nto-alive-presents-klein-phonix-2026-12-19",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-klokgebouw-eindhoven-2026-12-19",
@@ -11023,6 +11228,20 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-frankhan-selectist-istanbul-2026-12-23",
+  "club": "frankhan-selectist-istanbul",
+  "date": "2026-12-23",
+  "time": "21:00–03:00",
+  "title": "Ghostface Killah (Wu-Tang Clan) + After Party",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2574783",
+  "url": "https://www.technoairlines.com/event/ghostface-killah-wu-tang-clan-after-party-frankhan-selectist-2026-12-23",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-golden-pudel-club-hamburg-2026-12-23",
   "club": "golden-pudel-club-hamburg",
   "date": "2026-12-23",
@@ -11600,6 +11819,20 @@
   "updatedAt": 1797591215725
  },
  {
+  "id": "p-kastel-istanbul-2026-12-24",
+  "club": "kastel-istanbul",
+  "date": "2026-12-24",
+  "time": "22:00–04:00",
+  "title": "A TO Z PERSENT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/opC41hcb",
+  "url": "https://www.technoairlines.com/event/a-to-z-persent-kastel-flow-2026-12-24",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-kauz-zurich-2026-12-24",
   "club": "kauz-zurich",
   "date": "2026-12-24",
@@ -11856,6 +12089,20 @@
   "url": "https://www.technoairlines.com/event/nitro-pergo-tasuik-b2b-atram-jairoskun-b2b-franklin-s-many-more-the-bassement-2026-12-24",
   "addedAt": 1797591140542,
   "updatedAt": 1797591140542
+ },
+ {
+  "id": "p-74hall-istanbul-2026-12-25",
+  "club": "74hall-istanbul",
+  "date": "2026-12-25",
+  "time": "22:00–04:00",
+  "title": "Paolo Ferrara I İstanbul",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/fWx2Q4M1",
+  "url": "https://www.technoairlines.com/event/paolo-ferrara-i-istanbul-74hall-2026-12-25",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-afrobar-catania-2026-12-25",
@@ -12284,6 +12531,20 @@
   "updatedAt": 1797591140542
  },
  {
+  "id": "p-frankhan-selectist-istanbul-2026-12-25",
+  "club": "frankhan-selectist-istanbul",
+  "date": "2026-12-25",
+  "time": "22:00–04:00",
+  "title": "Friday: Es Cubells & Rendezvous",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/AkKJLh8b",
+  "url": "https://www.technoairlines.com/event/friday-es-cubells-rendezvous-frankhan-selectist-2026-12-25",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-fridas-pier-stuttgart-2026-12-25",
   "club": "fridas-pier-stuttgart",
   "date": "2026-12-25",
@@ -12487,6 +12748,38 @@
   "updatedAt": 1797591361844
  },
  {
+  "id": "p-kastel-istanbul-2026-12-25",
+  "club": "kastel-istanbul",
+  "date": "2026-12-25",
+  "time": "21:00–03:00",
+  "title": "BATU (TR) + Eren Yildiz + DENIZ TEKIN + Manendria - Kastel",
+  "djs": [
+   "BATU (TR)",
+   "Eren Yildiz",
+   "Manendria"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/pOCetgxN",
+  "url": "https://www.technoairlines.com/event/batu-tr-eren-yildiz-deniz-tekin-manendria-kastel-kastel-2026-12-25",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
+  "id": "p-kastel-istanbul-2026-12-25-2",
+  "club": "kastel-istanbul",
+  "date": "2026-12-25",
+  "time": "22:00–04:00",
+  "title": "YANKI",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/Fq800FtW",
+  "url": "https://www.technoairlines.com/event/yanki-kastel-flow-2026-12-25",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-kauz-zurich-2026-12-25",
   "club": "kauz-zurich",
   "date": "2026-12-25",
@@ -12533,6 +12826,20 @@
   "url": "https://www.technoairlines.com/event/psycho-x-mas-kitkatclub-2026-12-25",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-klein-phonix-istanbul-2026-12-25",
+  "club": "klein-phonix-istanbul",
+  "date": "2026-12-25",
+  "time": "21:00–03:00",
+  "title": "HER FREQUENCY | Klein Phönix",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/Du0aQoJU",
+  "url": "https://www.technoairlines.com/event/her-frequency-klein-phonix-klein-phonix-2026-12-25",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-la-cova-hamburg-2026-12-25",
@@ -13301,6 +13608,26 @@
   "url": "https://www.technoairlines.com/event/zw-queermess-zentralwascherei-2026-12-25",
   "addedAt": 1797591261816,
   "updatedAt": 1797591261816
+ },
+ {
+  "id": "p-74hall-istanbul-2026-12-26",
+  "club": "74hall-istanbul",
+  "date": "2026-12-26",
+  "time": "21:30–03:30",
+  "title": "NIKOLINA  & HADES - ISTANBUL 26 DEC 2026",
+  "djs": [
+   "NIKOLINA_",
+   "Hádes",
+   "Arda Yazkan",
+   "Taha Sezgin",
+   "SlREN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/KDcnz6as",
+  "url": "https://www.technoairlines.com/event/nikolina-istanbul-74hall-2026-12-26",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-about-blank-berlin-2026-12-26",
@@ -14160,6 +14487,22 @@
   "updatedAt": 1797591055369
  },
  {
+  "id": "p-frankhan-selectist-istanbul-2026-12-26",
+  "club": "frankhan-selectist-istanbul",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Saturday: Cem Ozden & Cafune",
+  "djs": [
+   "Cem Ozden"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/wybX9wHX",
+  "url": "https://www.technoairlines.com/event/saturday-cem-ozden-cafune-frankhan-selectist-2026-12-26-2611769",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-fridas-pier-stuttgart-2026-12-26",
   "club": "fridas-pier-stuttgart",
   "date": "2026-12-26",
@@ -14498,6 +14841,37 @@
   "updatedAt": 1797591361844
  },
  {
+  "id": "p-kastel-istanbul-2026-12-26",
+  "club": "kastel-istanbul",
+  "date": "2026-12-26",
+  "time": "21:00–03:00",
+  "title": "Alican - Kastel",
+  "djs": [
+   "Alican",
+   "Manendria"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/EAfAEO8Z",
+  "url": "https://www.technoairlines.com/event/alican-kastel-kastel-2026-12-26",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
+  "id": "p-kastel-istanbul-2026-12-26-2",
+  "club": "kastel-istanbul",
+  "date": "2026-12-26",
+  "time": "22:00–04:00",
+  "title": "OZZİ",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/hghBtflN",
+  "url": "https://www.technoairlines.com/event/ozzi-kastel-flow-2026-12-26",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-kauz-zurich-2026-12-26",
   "club": "kauz-zurich",
   "date": "2026-12-26",
@@ -14532,6 +14906,20 @@
   "url": "https://www.technoairlines.com/event/hard-rave-special-artifact-02-kindergarten-2026-12-26",
   "addedAt": 1797504825463,
   "updatedAt": 1797504825463
+ },
+ {
+  "id": "p-klein-phonix-istanbul-2026-12-26",
+  "club": "klein-phonix-istanbul",
+  "date": "2026-12-26",
+  "time": "21:00–03:00",
+  "title": "SUEÑOS DE ESPERANZA PRESENTS RBØR",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/ykFq6MRi",
+  "url": "https://www.technoairlines.com/event/suenos-de-esperanza-presents-rbor-klein-phonix-2026-12-26",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-klub-k4-ljubljana-2026-12-26",
@@ -18051,6 +18439,20 @@
   "updatedAt": 1797504858901
  },
  {
+  "id": "p-74hall-istanbul-2026-12-31",
+  "club": "74hall-istanbul",
+  "date": "2026-12-31",
+  "time": "21:00–03:00",
+  "title": "AS LONG AS POSSIBLE NEW YEAR",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/ZOmVx1CG",
+  "url": "https://www.technoairlines.com/event/as-long-as-possible-new-year-74hall-2026-12-31",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-aaniwalli-helsinki-2026-12-31",
   "club": "aaniwalli-helsinki",
   "date": "2026-12-31",
@@ -19709,6 +20111,20 @@
   "updatedAt": 1797591361844
  },
  {
+  "id": "p-kastel-istanbul-2026-12-31",
+  "club": "kastel-istanbul",
+  "date": "2026-12-31",
+  "time": "21:00–03:00",
+  "title": "New Year's Eve 2027 - Kastel",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/XlOPaP88",
+  "url": "https://www.technoairlines.com/event/new-years-eve-2027-kastel-kastel-2026-12-31",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-kater-blau-berlin-2026-12-31",
   "club": "kater-blau-berlin",
   "date": "2026-12-31",
@@ -19815,6 +20231,22 @@
   "url": "https://www.technoairlines.com/event/nye-hard-bounce-vs-hard-techno-kindergarten-2026-12-31",
   "addedAt": 1797504825463,
   "updatedAt": 1797504825463
+ },
+ {
+  "id": "p-klein-phonix-istanbul-2026-12-31",
+  "club": "klein-phonix-istanbul",
+  "date": "2026-12-31",
+  "time": "21:00–03:00",
+  "title": "NYE // Alive presents",
+  "djs": [
+   "Rafael Cerato"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/jzypYKsQ",
+  "url": "https://www.technoairlines.com/event/nye-alive-presents-klein-phonix-2026-12-31",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-klub-20-44-belgrad-2026-12-31",
@@ -23675,6 +24107,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-74hall-istanbul-2027-01-02",
+  "club": "74hall-istanbul",
+  "date": "2027-01-02",
+  "time": "21:00–03:00",
+  "title": "Dionysos New Year",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/2HVVls4W",
+  "url": "https://www.technoairlines.com/event/dionysos-new-year-74hall-2027-01-02",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-airport-wurzburg-wurzburg-2027-01-02",
   "club": "airport-wurzburg-wurzburg",
   "date": "2027-01-02",
@@ -24112,6 +24558,22 @@
   "url": "https://www.technoairlines.com/event/diamin-sacha-mambo-karmakoma-2027-01-02",
   "addedAt": 1797591361844,
   "updatedAt": 1797591361844
+ },
+ {
+  "id": "p-klein-phonix-istanbul-2027-01-02",
+  "club": "klein-phonix-istanbul",
+  "date": "2027-01-02",
+  "time": "21:00–03:00",
+  "title": "Coss + Menachem 26 + Raey + Ozway",
+  "djs": [
+   "Coss"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/0Ub5Kkes",
+  "url": "https://www.technoairlines.com/event/coss-menachem-26-raey-ozway-klein-phonix-2027-01-02",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-koko-london-2027-01-02",
@@ -25669,6 +26131,22 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-klein-phonix-istanbul-2027-01-08",
+  "club": "klein-phonix-istanbul",
+  "date": "2027-01-08",
+  "time": "21:00–03:00",
+  "title": "TH;EN",
+  "djs": [
+   "TH;EN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/9tGtG5So",
+  "url": "https://www.technoairlines.com/event/then-klein-phonix-2027-01-08",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-koko-london-2027-01-08",
   "club": "koko-london",
   "date": "2027-01-08",
@@ -26810,6 +27288,22 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-flux-istanbul-2027-01-09",
+  "club": "flux-istanbul",
+  "date": "2027-01-09",
+  "time": "22:00–04:00",
+  "title": "RX Clubnight: Kr!z",
+  "djs": [
+   "Kr!z"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/4WbMyTYc",
+  "url": "https://www.technoairlines.com/event/rx-clubnight-krz-flux-2027-01-09",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-forge-club-bukarest-2027-01-09",
   "club": "forge-club-bukarest",
   "date": "2027-01-09",
@@ -27794,6 +28288,20 @@
   "url": "https://www.technoairlines.com/event/amore-club-raum-2027-01-10",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-frankhan-selectist-istanbul-2027-01-10",
+  "club": "frankhan-selectist-istanbul",
+  "date": "2027-01-10",
+  "time": "02:00–08:00",
+  "title": "DJ BORING",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/N2X6vtER",
+  "url": "https://www.technoairlines.com/event/dj-boring-frankhan-selectist-2027-01-10",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-le-sucre-lyon-2027-01-10",
@@ -28835,6 +29343,22 @@
   "updatedAt": 1797504786683
  },
  {
+  "id": "p-kastel-istanbul-2027-01-15",
+  "club": "kastel-istanbul",
+  "date": "2027-01-15",
+  "time": "21:00–03:00",
+  "title": "&friends __ Presented By Pantalis Event X Celestial Music - Kastel",
+  "djs": [
+   "&friends"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/Xr2yEhkw",
+  "url": "https://www.technoairlines.com/event/friends-__-presented-by-pantalis-event-x-celestial-music-kastel-kastel-2027-01-15",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-kater-blau-berlin-2027-01-15",
   "club": "kater-blau-berlin",
   "date": "2027-01-15",
@@ -28874,6 +29398,20 @@
   "url": "https://www.technoairlines.com/event/the-mystic-rose-meets-hatikwa-happy-new-year-kitkatclub-2027-01-15",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-klein-phonix-istanbul-2027-01-15",
+  "club": "klein-phonix-istanbul",
+  "date": "2027-01-15",
+  "time": "21:00–03:00",
+  "title": "HVMORS Istanbul",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/cEin1ZSF",
+  "url": "https://www.technoairlines.com/event/hvmors-istanbul-klein-phonix-2027-01-15",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-koko-london-2027-01-15",
@@ -29600,6 +30138,20 @@
   "url": "https://www.technoairlines.com/event/push-ya-sounds-001-wigwam-2027-01-15",
   "addedAt": 1797591324291,
   "updatedAt": 1797591324291
+ },
+ {
+  "id": "p-74hall-istanbul-2027-01-16",
+  "club": "74hall-istanbul",
+  "date": "2027-01-16",
+  "time": "21:00–03:00",
+  "title": "Rift & Crow Project : KAAI",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/Lfnxu6rS",
+  "url": "https://www.technoairlines.com/event/rift-crow-project-kaai-74hall-2027-01-16",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-akvarium-klub-budapest-2027-01-16",
@@ -30379,6 +30931,20 @@
   "url": "https://www.technoairlines.com/event/urem-flave-kauz-2027-01-16",
   "addedAt": 1797591261816,
   "updatedAt": 1797591261816
+ },
+ {
+  "id": "p-klein-phonix-istanbul-2027-01-16",
+  "club": "klein-phonix-istanbul",
+  "date": "2027-01-16",
+  "time": "21:00–03:00",
+  "title": "Legends Of The Night",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/GTA83bmx",
+  "url": "https://www.technoairlines.com/event/legends-of-the-night-klein-phonix-2027-01-16",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-la-java-paris-2027-01-16",
@@ -31748,6 +32314,20 @@
   "updatedAt": 1797504858901
  },
  {
+  "id": "p-74hall-istanbul-2027-01-22",
+  "club": "74hall-istanbul",
+  "date": "2027-01-22",
+  "time": "21:00–03:00",
+  "title": "LIFEBORN PRESENTS: VORTEKS × GONZI TR FIRST TIME SERIES",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/UNRyptce",
+  "url": "https://www.technoairlines.com/event/lifeborn-presents-vorteks-x-gonzi-tr-first-time-series-74hall-2027-01-22",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-about-blank-berlin-2027-01-22",
   "club": "about-blank-berlin",
   "date": "2027-01-22",
@@ -32105,6 +32685,22 @@
   "updatedAt": 1797591352831
  },
  {
+  "id": "p-frankhan-selectist-istanbul-2027-01-22",
+  "club": "frankhan-selectist-istanbul",
+  "date": "2027-01-22",
+  "time": "23:00–05:00",
+  "title": "Egyptian Lover",
+  "djs": [
+   "Egyptian Lover"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/5e5oz5j0",
+  "url": "https://www.technoairlines.com/event/egyptian-lover-frankhan-selectist-2027-01-22",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-fuchs2-prag-2027-01-22",
   "club": "fuchs2-prag",
   "date": "2027-01-22",
@@ -32283,6 +32879,20 @@
   "url": "https://www.technoairlines.com/event/easttown-inflair-emzie-free-party-joshua-brooks-2027-01-22",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
+ },
+ {
+  "id": "p-kastel-istanbul-2027-01-22",
+  "club": "kastel-istanbul",
+  "date": "2027-01-22",
+  "time": "21:00–03:00",
+  "title": "The Falls Presents: Li|lu - Kastel",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/Mzt1Zz5E",
+  "url": "https://www.technoairlines.com/event/the-falls-presents-lilu-kastel-kastel-2027-01-22",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-kater-blau-berlin-2027-01-22",
@@ -33705,6 +34315,22 @@
   "updatedAt": 1797504688159
  },
  {
+  "id": "p-flux-istanbul-2027-01-23",
+  "club": "flux-istanbul",
+  "date": "2027-01-23",
+  "time": "22:00–04:00",
+  "title": "RX Clubnight: Phara (Live)",
+  "djs": [
+   "Phara"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/y2HU48x0",
+  "url": "https://www.technoairlines.com/event/rx-clubnight-phara-live-flux-2027-01-23",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
+ },
+ {
   "id": "p-fold-london-2027-01-23",
   "club": "fold-london",
   "date": "2027-01-23",
@@ -33733,6 +34359,20 @@
   "url": "https://www.technoairlines.com/event/labyrinth-presents-ame-dj-all-night-long-fold-2027-01-23",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-frankhan-selectist-istanbul-2027-01-23",
+  "club": "frankhan-selectist-istanbul",
+  "date": "2027-01-23",
+  "time": "22:00–04:00",
+  "title": "NEVER NOT DANCING - TRIKK ((SOUND ROOM))",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/K2mLX9tj",
+  "url": "https://www.technoairlines.com/event/never-not-dancing-trikk-sound-room-frankhan-selectist-2027-01-23",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-fridas-pier-stuttgart-2027-01-23",
@@ -34825,6 +35465,20 @@
   "url": "https://www.technoairlines.com/event/caya-by-fabric-unity-sound-fabric-2027-01-24",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-kastel-istanbul-2027-01-24",
+  "club": "kastel-istanbul",
+  "date": "2027-01-24",
+  "time": "19:00–01:00",
+  "title": "CANDELA: MALTE MARTEN",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/7uUjQIbx",
+  "url": "https://www.technoairlines.com/event/candela-malte-marten-kastel-2027-01-24",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-le-sucre-lyon-2027-01-24",
@@ -36904,6 +37558,20 @@
   "url": "https://www.technoairlines.com/event/tricky-frankfurt-zoom-club-2027-01-29",
   "addedAt": 1797504731451,
   "updatedAt": 1797504731451
+ },
+ {
+  "id": "p-74hall-istanbul-2027-01-30",
+  "club": "74hall-istanbul",
+  "date": "2027-01-30",
+  "time": "22:00–04:00",
+  "title": "MaveraLAB Presents: Kø:lab | Donchoppa & Anuuk DARK SOCIETY SERIES",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/Klae8wmD",
+  "url": "https://www.technoairlines.com/event/maveralab-presents-kolab-donchoppa-anuuk-dark-society-series-74hall-2027-01-30",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-aaniwalli-helsinki-2027-01-30",
@@ -39556,6 +40224,20 @@
   "url": "https://www.technoairlines.com/event/four-play-kitkatclub-2027-02-05",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
+ },
+ {
+  "id": "p-klein-phonix-istanbul-2027-02-05",
+  "club": "klein-phonix-istanbul",
+  "date": "2027-02-05",
+  "time": "21:00–03:00",
+  "title": "Pan-Pot I Klein Phönix",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/x0f2hSRu",
+  "url": "https://www.technoairlines.com/event/pan-pot-i-klein-phonix-klein-phonix-2027-02-05",
+  "addedAt": 1797591484254,
+  "updatedAt": 1797591484254
  },
  {
   "id": "p-koko-london-2027-02-05",
