@@ -5669,6 +5669,20 @@
   "updatedAt": 1797591055369
  },
  {
+  "id": "p-clwd-sofia-2026-12-19",
+  "club": "clwd-sofia",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "SEGÁ Pres. VORICK, EGOR & NERONE - ALL NIGHT LONG",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/sega-pres-vorick-egor-nerone-all-night-long/01a273d5-9264-7035-834d-3aa74302fdd2?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/sega-pres-vorick-egor-nerone-all-night-long-clwd-2026-12-19",
+  "addedAt": 1797591500401,
+  "updatedAt": 1797591500401
+ },
+ {
   "id": "p-cobalt-studios-newcastle-2026-12-19",
   "club": "cobalt-studios-newcastle",
   "date": "2026-12-19",
@@ -22338,6 +22352,22 @@
   "updatedAt": 1797505030056
  },
  {
+  "id": "p-yalta-club-sofia-2026-12-31",
+  "club": "yalta-club-sofia",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "YALTA CLUB pres. NYE2027 w/ CHRIS LIEBING",
+  "djs": [
+   "Chris Liebing"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/yalta-club-pres-nye2027-w-chris-liebing/01a25fe9-2611-7125-8a05-c8e6a47071c6?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/yalta-club-pres-nye2027-w-chris-liebing-yalta-club-2026-12-31",
+  "addedAt": 1797591500401,
+  "updatedAt": 1797591500401
+ },
+ {
   "id": "p-yamamori-tengu-dublin-2026-12-31",
   "club": "yamamori-tengu-dublin",
   "date": "2026-12-31",
@@ -27051,6 +27081,25 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-clwd-sofia-2027-01-09",
+  "club": "clwd-sofia",
+  "date": "2027-01-09",
+  "time": "23:00–05:00",
+  "title": "EXE & METROPOLIS pres. Sam Paganini",
+  "djs": [
+   "Sam Paganini",
+   "Miss Lidiya",
+   "Ziggy",
+   "Shade."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601299",
+  "url": "https://www.technoairlines.com/event/exe-metropolis-pres-sam-paganini-clwd-2027-01-09",
+  "addedAt": 1797591500401,
+  "updatedAt": 1797591500401
+ },
+ {
   "id": "p-colours-hoxton-london-2027-01-09",
   "club": "colours-hoxton-london",
   "date": "2027-01-09",
@@ -30140,6 +30189,25 @@
   "updatedAt": 1797591324291
  },
  {
+  "id": "p-yalta-club-sofia-2027-01-15",
+  "club": "yalta-club-sofia",
+  "date": "2027-01-15",
+  "time": "22:00–04:00",
+  "title": "Obsession III",
+  "djs": [
+   "Stameni",
+   "viktorija",
+   "Mila Wav",
+   "Razzor"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583742",
+  "url": "https://www.technoairlines.com/event/obsession-iii-yalta-club-2027-01-15",
+  "addedAt": 1797591500401,
+  "updatedAt": 1797591500401
+ },
+ {
   "id": "p-74hall-istanbul-2027-01-16",
   "club": "74hall-istanbul",
   "date": "2027-01-16",
@@ -30440,6 +30508,24 @@
   "url": "https://www.technoairlines.com/event/blanka-i-ro-norbak-club-raum-2027-01-16",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-clwd-sofia-2027-01-16",
+  "club": "clwd-sofia",
+  "date": "2027-01-16",
+  "time": "23:00–05:00",
+  "title": "EXE pres. Alignment",
+  "djs": [
+   "Alignment",
+   "Vorick",
+   "NERONE (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606774",
+  "url": "https://www.technoairlines.com/event/exe-pres-alignment-clwd-2027-01-16",
+  "addedAt": 1797591500401,
+  "updatedAt": 1797591500401
  },
  {
   "id": "p-colour-factory-london-2027-01-16",
@@ -37544,6 +37630,22 @@
   "updatedAt": 1797505030056
  },
  {
+  "id": "p-yalta-club-sofia-2027-01-29",
+  "club": "yalta-club-sofia",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "YALTA CLUB w/ YANAMASTE",
+  "djs": [
+   "Yanamaste"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/yalta-club-w-yanamaste/01a1edd7-09b0-700c-ae1e-a31c32c72896?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/yalta-club-w-yanamaste-yalta-club-2027-01-29",
+  "addedAt": 1797591500401,
+  "updatedAt": 1797591500401
+ },
+ {
   "id": "p-zoom-frankfurt-am-main-2027-01-29",
   "club": "zoom-frankfurt-am-main",
   "date": "2027-01-29",
@@ -37910,6 +38012,24 @@
   "url": "https://www.technoairlines.com/event/garcon-nera-woody92-club-raum-2027-01-30",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-clwd-sofia-2027-01-30",
+  "club": "clwd-sofia",
+  "date": "2027-01-30",
+  "time": "23:00–05:00",
+  "title": "Adam Beyer",
+  "djs": [
+   "Adam Beyer",
+   "JackRock",
+   "Peppou"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609954",
+  "url": "https://www.technoairlines.com/event/adam-beyer-clwd-2027-01-30",
+  "addedAt": 1797591500401,
+  "updatedAt": 1797591500401
  },
  {
   "id": "p-colour-factory-london-2027-01-30",
