@@ -963,6 +963,25 @@
   "updatedAt": 1797591106742
  },
  {
+  "id": "p-das-viertel-basel-2026-12-18",
+  "club": "das-viertel-basel",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Ely Oaks, Basel, Switzerland",
+  "djs": [
+   "Ely Oaks",
+   "BINA",
+   "Bouncy Bongi",
+   "IULIATSKI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610759",
+  "url": "https://www.technoairlines.com/event/ely-oaks-basel-switzerland-das-viertel-2026-12-18",
+  "addedAt": 1797591535504,
+  "updatedAt": 1797591535504
+ },
+ {
   "id": "p-den-anden-side-kopenhagen-2026-12-18",
   "club": "den-anden-side-kopenhagen",
   "date": "2026-12-18",
@@ -3019,6 +3038,26 @@
   "url": "https://www.technoairlines.com/event/garage-ravvers-v10-freakshow-noce-krk-2026-12-18",
   "addedAt": 1797591448289,
   "updatedAt": 1797591448289
+ },
+ {
+  "id": "p-nordstern-basel-2026-12-18",
+  "club": "nordstern-basel",
+  "date": "2026-12-18",
+  "time": "22:00–04:00",
+  "title": "Carl Craig, Ogazón & KENZA KAYATI",
+  "djs": [
+   "Carl Craig",
+   "Ogazón",
+   "KENZA KAYATI",
+   "Garçon",
+   "Aline (CH)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581363",
+  "url": "https://www.technoairlines.com/event/carl-craig-ogazon-kenza-kayati-nordstern-2026-12-18",
+  "addedAt": 1797591535504,
+  "updatedAt": 1797591535504
  },
  {
   "id": "p-now-wow-rotterdam-2026-12-18",
@@ -6283,6 +6322,25 @@
   "updatedAt": 1797504741518
  },
  {
+  "id": "p-elysia-basel-2026-12-19",
+  "club": "elysia-basel",
+  "date": "2026-12-19",
+  "time": "22:00–04:00",
+  "title": "Elysia 3 floors Samstag 19. Dezember",
+  "djs": [
+   "Kabelsalat",
+   "Firefly",
+   "RUIZ OSC1",
+   "Jelena (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589982",
+  "url": "https://www.technoairlines.com/event/elysia-3-floors-samstag-19-dezember-elysia-2026-12-19",
+  "addedAt": 1797591535504,
+  "updatedAt": 1797591535504
+ },
+ {
   "id": "p-essaim-paris-2026-12-19",
   "club": "essaim-paris",
   "date": "2026-12-19",
@@ -8189,6 +8247,23 @@
   "url": "https://www.technoairlines.com/event/hotties-otta-nitsa-2026-12-19",
   "addedAt": 1797591161301,
   "updatedAt": 1797591161301
+ },
+ {
+  "id": "p-nordstern-basel-2026-12-19",
+  "club": "nordstern-basel",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "Deborah De Luca",
+  "djs": [
+   "Deborah De Luca",
+   "MARCISM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582585",
+  "url": "https://www.technoairlines.com/event/deborah-de-luca-nordstern-2026-12-19",
+  "addedAt": 1797591535504,
+  "updatedAt": 1797591535504
  },
  {
   "id": "p-nouveau-casino-paris-2026-12-19",
@@ -16061,6 +16136,22 @@
   "updatedAt": 1797591161301
  },
  {
+  "id": "p-nordstern-basel-2026-12-26",
+  "club": "nordstern-basel",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Andrea Oliva All Night Long",
+  "djs": [
+   "Andrea Oliva"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2565509",
+  "url": "https://www.technoairlines.com/event/andrea-oliva-all-night-long-nordstern-2026-12-26",
+  "addedAt": 1797591535504,
+  "updatedAt": 1797591535504
+ },
+ {
   "id": "p-nx-newcastle-2026-12-26",
   "club": "nx-newcastle",
   "date": "2026-12-26",
@@ -21501,6 +21592,29 @@
   "url": "https://www.technoairlines.com/event/nye-26-27-sylwester-w-nocach-noce-krk-2026-12-31",
   "addedAt": 1797591448289,
   "updatedAt": 1797591448289
+ },
+ {
+  "id": "p-nordstern-basel-2026-12-31",
+  "club": "nordstern-basel",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "NYE",
+  "djs": [
+   "Beni Geier",
+   "Comzy",
+   "Kaleiko",
+   "Michel Sacher",
+   "Mikhu",
+   "OG Lotti",
+   "q-rt",
+   "THYORA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2568261",
+  "url": "https://www.technoairlines.com/event/nye-nordstern-2026-12-31",
+  "addedAt": 1797591535504,
+  "updatedAt": 1797591535504
  },
  {
   "id": "p-nx-newcastle-2026-12-31",
@@ -27047,6 +27161,24 @@
   "updatedAt": 1797591352831
  },
  {
+  "id": "p-nordstern-basel-2027-01-08",
+  "club": "nordstern-basel",
+  "date": "2027-01-08",
+  "time": "23:00–05:00",
+  "title": "davyboi",
+  "djs": [
+   "davyboi",
+   "Valorin",
+   "Davyboi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599182",
+  "url": "https://www.technoairlines.com/event/davyboi-nordstern-2027-01-08",
+  "addedAt": 1797591535504,
+  "updatedAt": 1797591535504
+ },
+ {
   "id": "p-ormside-projects-london-2027-01-08",
   "club": "ormside-projects-london",
   "date": "2027-01-08",
@@ -28488,6 +28620,24 @@
   "url": "https://www.technoairlines.com/event/home-rooted-ministry-of-sound-2027-01-09",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-nordstern-basel-2027-01-09",
+  "club": "nordstern-basel",
+  "date": "2027-01-09",
+  "time": "23:00–05:00",
+  "title": "Klangkarussell",
+  "djs": [
+   "Klangkarussell",
+   "THYORA",
+   "Agape Kid"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600296",
+  "url": "https://www.technoairlines.com/event/klangkarussell-nordstern-2027-01-09",
+  "addedAt": 1797591535504,
+  "updatedAt": 1797591535504
  },
  {
   "id": "p-open-ground-wuppertal-2027-01-09",
@@ -30453,6 +30603,23 @@
   "url": "https://www.technoairlines.com/event/zoryatek-zorya-project-v-noce-krk-2027-01-15",
   "addedAt": 1797591448289,
   "updatedAt": 1797591448289
+ },
+ {
+  "id": "p-nordstern-basel-2027-01-15",
+  "club": "nordstern-basel",
+  "date": "2027-01-15",
+  "time": "23:00–05:00",
+  "title": "Nachtigaller & Kotorri",
+  "djs": [
+   "Nachtigaller",
+   "PENCIL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594515",
+  "url": "https://www.technoairlines.com/event/nachtigaller-kotorri-nordstern-2027-01-15",
+  "addedAt": 1797591535504,
+  "updatedAt": 1797591535504
  },
  {
   "id": "p-o-der-klub-wien-2027-01-15",
@@ -37882,6 +38049,27 @@
   "updatedAt": 1797504554631
  },
  {
+  "id": "p-nordstern-basel-2027-01-29",
+  "club": "nordstern-basel",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "Cultura40 Clubnacht",
+  "djs": [
+   "Contec",
+   "Lety",
+   "Maeksll",
+   "Sloan",
+   "REA (AL)",
+   "ROW1"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608532",
+  "url": "https://www.technoairlines.com/event/cultura40-clubnacht-nordstern-2027-01-29",
+  "addedAt": 1797591535504,
+  "updatedAt": 1797591535504
+ },
+ {
   "id": "p-o-der-klub-wien-2027-01-29",
   "club": "o-der-klub-wien",
   "date": "2027-01-29",
@@ -39670,6 +39858,22 @@
   "url": "https://www.technoairlines.com/event/paul-woolford-fletch-laura-de-greef-ministry-of-sound-2027-01-30",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-nordstern-basel-2027-01-30",
+  "club": "nordstern-basel",
+  "date": "2027-01-30",
+  "time": "23:00–05:00",
+  "title": "Kölsch",
+  "djs": [
+   "Kölsch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604879",
+  "url": "https://www.technoairlines.com/event/kolsch-nordstern-2027-01-30",
+  "addedAt": 1797591535504,
+  "updatedAt": 1797591535504
  },
  {
   "id": "p-oma-doris-dortmund-2027-01-30",
