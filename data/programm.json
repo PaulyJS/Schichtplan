@@ -1626,6 +1626,23 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-gare-porto-porto-2026-12-18",
+  "club": "gare-porto-porto",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "#01 _ Amulador invites Enkō (FREE ENTRY)",
+  "djs": [
+   "Amulador",
+   "Enkō"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594164",
+  "url": "https://www.technoairlines.com/event/01-_-amulador-invites-enko-free-entry-gare-porto-2026-12-18",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
+ },
+ {
   "id": "p-gate-milano-mailand-2026-12-18",
   "club": "gate-milano-mailand",
   "date": "2026-12-18",
@@ -3220,6 +3237,34 @@
   "updatedAt": 1797504719610
  },
  {
+  "id": "p-plano-b-porto-2026-12-18",
+  "club": "plano-b-porto",
+  "date": "2026-12-18",
+  "time": "23:59–05:59",
+  "title": "Tiago Cruz + Montenegro",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596039",
+  "url": "https://www.technoairlines.com/event/tiago-cruz-montenegro-plano-b-2026-12-18",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
+ },
+ {
+  "id": "p-plano-b-porto-2026-12-18-2",
+  "club": "plano-b-porto",
+  "date": "2026-12-18",
+  "time": "23:59–05:59",
+  "title": "Bons Rapazes",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596040",
+  "url": "https://www.technoairlines.com/event/bons-rapazes-plano-b-2026-12-18",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
+ },
+ {
   "id": "p-plot-22-sheffield-2026-12-18",
   "club": "plot-22-sheffield",
   "date": "2026-12-18",
@@ -3897,6 +3942,23 @@
   "url": "https://www.technoairlines.com/event/bollywood-underground-swg3-2026-12-18",
   "addedAt": 1797504938084,
   "updatedAt": 1797504938084
+ },
+ {
+  "id": "p-switch-porto-2026-12-18",
+  "club": "switch-porto",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Dyed Soundorom PORTO",
+  "djs": [
+   "Dyed Soundorom",
+   "Miguel Nery"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599657",
+  "url": "https://www.technoairlines.com/event/dyed-soundorom-porto-switch-2026-12-18",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
  },
  {
   "id": "p-t7-paris-2026-12-18",
@@ -6447,6 +6509,24 @@
   "url": "https://www.technoairlines.com/event/femme-bass-mafia-w-silver-pearl-yushh-soa420-b2b-dangermami-garage-noord-2026-12-19",
   "addedAt": 1797504644928,
   "updatedAt": 1797504644928
+ },
+ {
+  "id": "p-gare-porto-porto-2026-12-19",
+  "club": "gare-porto-porto",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "Rave Paraíso with The Advent, Shcuro & Maria Amor",
+  "djs": [
+   "The Advent",
+   "Shcuro",
+   "Maria Amor"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594149",
+  "url": "https://www.technoairlines.com/event/rave-paraiso-with-the-advent-shcuro-maria-amor-gare-porto-2026-12-19",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
  },
  {
   "id": "p-gewolbe-koln-2026-12-19",
@@ -9031,6 +9111,23 @@
   "url": "https://www.technoairlines.com/event/jazzy-peace-patience-tour-swg3-2026-12-19",
   "addedAt": 1797504938084,
   "updatedAt": 1797504938084
+ },
+ {
+  "id": "p-switch-porto-2026-12-19",
+  "club": "switch-porto",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "Robert Hood PORTO",
+  "djs": [
+   "Robert Hood",
+   "Salbany"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599658",
+  "url": "https://www.technoairlines.com/event/robert-hood-porto-switch-2026-12-19",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
  },
  {
   "id": "p-tanzhaus-west-frankfurt-am-main-2026-12-19",
@@ -12605,6 +12702,39 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-gare-porto-porto-2026-12-25",
+  "club": "gare-porto-porto",
+  "date": "2026-12-25",
+  "time": "23:00–05:00",
+  "title": "DVS1 ALL NIGHT SET // LIGHTS BY STROBERT - Limited to 500 tickets",
+  "djs": [
+   "DVS1"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594172",
+  "url": "https://www.technoairlines.com/event/dvs1-extended-set-amulador-limited-to-500-tickets-gare-porto-2026-12-25",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
+ },
+ {
+  "id": "p-gare-porto-porto-2026-12-25-2",
+  "club": "gare-porto-porto",
+  "date": "2026-12-25",
+  "time": "23:00–05:00",
+  "title": "Dvs1 (Extended Set), Amulador - Limited To 500 Tickets",
+  "djs": [
+   "Amulador",
+   "DVS1"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/dvs1-extended-set-amulador-limited-to-500-tickets/01a2208c-7ebd-7757-a0ca-d8485fbe471e?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/dvs1-extended-set-amulador-limited-to-500-tickets-gare-2026-12-25",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
+ },
+ {
   "id": "p-gate-milano-mailand-2026-12-25",
   "club": "gate-milano-mailand",
   "date": "2026-12-25",
@@ -14610,6 +14740,25 @@
   "updatedAt": 1797505120205
  },
  {
+  "id": "p-gare-porto-porto-2026-12-26",
+  "club": "gare-porto-porto",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "XXIII Takeover with 3WA b2b Caucenus, Mesqit b2b Xico, Juvenil Angústia b2b CASH FROM HASH",
+  "djs": [
+   "Mesqit",
+   "XICO (2)",
+   "Juvenil Angústia",
+   "CASH FROM HASH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594167",
+  "url": "https://www.technoairlines.com/event/xxiii-takeover-with-3wa-b2b-caucenus-mesqit-b2b-xico-juvenil-angusti-gare-porto-2026-12-26",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
+ },
+ {
   "id": "p-gate-milano-mailand-2026-12-26",
   "club": "gate-milano-mailand",
   "date": "2026-12-26",
@@ -15697,6 +15846,23 @@
   "updatedAt": 1797505277667
  },
  {
+  "id": "p-plano-b-porto-2026-12-26",
+  "club": "plano-b-porto",
+  "date": "2026-12-26",
+  "time": "23:59–05:59",
+  "title": "Whitenoise + Rúben Costa",
+  "djs": [
+   "Whitenoise (PT)",
+   "Rúben Costa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596043",
+  "url": "https://www.technoairlines.com/event/whitenoise-ruben-costa-plano-b-2026-12-26",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
+ },
+ {
   "id": "p-prozak-2-0-krakau-2026-12-26",
   "club": "prozak-2-0-krakau",
   "date": "2026-12-26",
@@ -16047,6 +16213,23 @@
   "url": "https://www.technoairlines.com/event/fly-boxing-day-marsolo-swg3-2026-12-26",
   "addedAt": 1797504938084,
   "updatedAt": 1797504938084
+ },
+ {
+  "id": "p-switch-porto-2026-12-26",
+  "club": "switch-porto",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Sama' Abdulhadi PORTO",
+  "djs": [
+   "Sama' Abdulhadi",
+   "Diana Oliveira"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599667",
+  "url": "https://www.technoairlines.com/event/sama-abdulhadi-porto-switch-2026-12-26",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
  },
  {
   "id": "p-tempio-del-futuro-perduto-mailand-2026-12-26",
@@ -19699,6 +19882,25 @@
   "updatedAt": 1797505120205
  },
  {
+  "id": "p-gare-porto-porto-2026-12-31",
+  "club": "gare-porto-porto",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "New Year's Eve Marathon with Reeko",
+  "djs": [
+   "Reeko",
+   "Tauer",
+   "TM (PT)",
+   "Anna Petracca"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606129",
+  "url": "https://www.technoairlines.com/event/new-years-eve-marathon-with-reeko-gare-porto-2026-12-31",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
+ },
+ {
   "id": "p-gashouder-amsterdam-2026-12-31",
   "club": "gashouder-amsterdam",
   "date": "2026-12-31",
@@ -21064,6 +21266,20 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-plano-b-porto-2026-12-31",
+  "club": "plano-b-porto",
+  "date": "2026-12-31",
+  "time": "23:59–05:59",
+  "title": "New Year's Eve - Nuno Lopes + Paulo PG",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596035",
+  "url": "https://www.technoairlines.com/event/new-years-eve-nuno-lopes-paulo-pg-plano-b-2026-12-31",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
+ },
+ {
   "id": "p-prince-charles-berlin-2026-12-31",
   "club": "prince-charles-berlin",
   "date": "2026-12-31",
@@ -21729,6 +21945,23 @@
   "url": "https://www.technoairlines.com/event/grocery-invites-new-years-for-diggers-supermarket-2026-12-31",
   "addedAt": 1797591261816,
   "updatedAt": 1797591261816
+ },
+ {
+  "id": "p-switch-porto-2026-12-31",
+  "club": "switch-porto",
+  "date": "2026-12-31",
+  "time": "23:59–05:59",
+  "title": "NYE Switch - Josh Wink + DJ Vibe",
+  "djs": [
+   "Josh Wink",
+   "DJ Vibe"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599682",
+  "url": "https://www.technoairlines.com/event/nye-switch-josh-wink-dj-vibe-switch-2026-12-31",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
  },
  {
   "id": "p-tanzhaus-west-frankfurt-am-main-2026-12-31",
@@ -27387,6 +27620,22 @@
   "updatedAt": 1797505056102
  },
  {
+  "id": "p-gare-porto-porto-2027-01-09",
+  "club": "gare-porto-porto",
+  "date": "2027-01-09",
+  "time": "23:00–05:00",
+  "title": "Ignez",
+  "djs": [
+   "Ignez"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602379",
+  "url": "https://www.technoairlines.com/event/igne-gare-porto-2027-01-09",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
+ },
+ {
   "id": "p-gewolbe-koln-2027-01-09",
   "club": "gewolbe-koln",
   "date": "2027-01-09",
@@ -30853,6 +31102,23 @@
   "updatedAt": 1797505056102
  },
  {
+  "id": "p-gare-porto-porto-2027-01-16",
+  "club": "gare-porto-porto",
+  "date": "2027-01-16",
+  "time": "23:00–05:00",
+  "title": "DjRUM",
+  "djs": [
+   "DjRUM",
+   "Djrum"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596678",
+  "url": "https://www.technoairlines.com/event/djrum-gare-porto-2027-01-16",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
+ },
+ {
   "id": "p-gate-milano-mailand-2027-01-16",
   "club": "gate-milano-mailand",
   "date": "2027-01-16",
@@ -33508,6 +33774,22 @@
   "url": "https://www.technoairlines.com/event/unceen-with-panteros666-satys-fyre-sudpol-2027-01-22",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-switch-porto-2027-01-22",
+  "club": "switch-porto",
+  "date": "2027-01-22",
+  "time": "23:00–05:00",
+  "title": "Nova Data - Adiel - Jan 22",
+  "djs": [
+   "Adiel"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/nova-data-adiel-jan-22/01a1d84c-327d-7377-b299-edfc773b9807?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/nova-data-adiel-jan-22-switch-2027-01-22",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
  },
  {
   "id": "p-t7-paris-2027-01-22",
@@ -36525,6 +36807,22 @@
   "url": "https://www.technoairlines.com/event/fuse-presents-nicolas-lutz-sugar-free-carl-h-fuse-2027-01-29",
   "addedAt": 1797591119341,
   "updatedAt": 1797591119341
+ },
+ {
+  "id": "p-gare-porto-porto-2027-01-29",
+  "club": "gare-porto-porto",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "Dave Clarke - LIMITED TO 500 TICKETS",
+  "djs": [
+   "Dave Clarke"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606144",
+  "url": "https://www.technoairlines.com/event/dave-clarke-limited-to-500-tickets-gare-porto-2027-01-29",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
  },
  {
   "id": "p-gewolbe-koln-2027-01-29",
@@ -40176,6 +40474,28 @@
   "url": "https://www.technoairlines.com/event/dachsession-fridas-pier-2027-02-05",
   "addedAt": 1797504873288,
   "updatedAt": 1797504873288
+ },
+ {
+  "id": "p-gare-porto-porto-2027-02-05",
+  "club": "gare-porto-porto",
+  "date": "2027-02-05",
+  "time": "23:00–05:00",
+  "title": "GARE WEEKENDER",
+  "djs": [
+   "Ben Klock",
+   "Ben Sims",
+   "Gear",
+   "Roi (ES)",
+   "Soul Lazh",
+   "Valody",
+   "Viels"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606027",
+  "url": "https://www.technoairlines.com/event/gare-weekender-gare-porto-2027-02-05",
+  "addedAt": 1797591511558,
+  "updatedAt": 1797591511558
  },
  {
   "id": "p-gate-milano-mailand-2027-02-05",
