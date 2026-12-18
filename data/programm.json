@@ -1183,6 +1183,25 @@
   "updatedAt": 1797591140542
  },
  {
+  "id": "p-elastica-vilnius-2026-12-18",
+  "club": "elastica-vilnius",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "Elastica: Slim Soledad ❚ izxrrxx ❚ Probl3ma ❚ PLUSHKA",
+  "djs": [
+   "Slim Soledad",
+   "izxrrxx",
+   "Probl3ma",
+   "PLUSHKA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593603",
+  "url": "https://www.technoairlines.com/event/elastica-slim-soledad-%e2%9d%9a-izxrrxx-%e2%9d%9a-probl3ma-%e2%9d%9a-plushka-elastica-2026-12-18",
+  "addedAt": 1797591414699,
+  "updatedAt": 1797591414699
+ },
+ {
   "id": "p-elipamanoke-leipzig-2026-12-18",
   "club": "elipamanoke-leipzig",
   "date": "2026-12-18",
@@ -18332,6 +18351,29 @@
   "updatedAt": 1797591140542
  },
  {
+  "id": "p-elastica-vilnius-2026-12-31",
+  "club": "elastica-vilnius",
+  "date": "2026-12-31",
+  "time": "23:59–05:59",
+  "title": "Elastica NYE 2027",
+  "djs": [
+   "ensure",
+   "Et Cetera",
+   "Interiors",
+   "IP:VIII",
+   "Mantas T",
+   "Mirror Slave",
+   "Phase Line",
+   "Tadan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602651",
+  "url": "https://www.technoairlines.com/event/elastica-nye-2027-elastica-2026-12-31",
+  "addedAt": 1797591414699,
+  "updatedAt": 1797591414699
+ },
+ {
   "id": "p-elipamanoke-leipzig-2026-12-31",
   "club": "elipamanoke-leipzig",
   "date": "2026-12-31",
@@ -30833,6 +30875,24 @@
   "updatedAt": 1797504644928
  },
  {
+  "id": "p-elastica-vilnius-2027-01-22",
+  "club": "elastica-vilnius",
+  "date": "2027-01-22",
+  "time": "23:00–05:00",
+  "title": "Elastica: KITTIN ❚ Homemade Explosives ❚ Interiors ❚ MARIJUS KLIMAITIS",
+  "djs": [
+   "Miss Kittin",
+   "Homemade Explosives",
+   "Interiors"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589097",
+  "url": "https://www.technoairlines.com/event/elastica-kittin-%e2%9d%9a-homemade-explosives-%e2%9d%9a-interiors-%e2%9d%9a-marijus-klimaitis-elastica-2027-01-22",
+  "addedAt": 1797591414699,
+  "updatedAt": 1797591414699
+ },
+ {
   "id": "p-electric-brixton-london-2027-01-22",
   "club": "electric-brixton-london",
   "date": "2027-01-22",
@@ -34381,6 +34441,23 @@
   "url": "https://www.technoairlines.com/event/temudo-franzizca-antonio-de-angelis-e1-2027-01-29",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-elastica-vilnius-2027-01-29",
+  "club": "elastica-vilnius",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "Elastica: Egyptian Lover ❚ Mario Moretti ❚ LINK98 ❚ EROOTT",
+  "djs": [
+   "Egyptian Lover",
+   "Mario Moretti"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589098",
+  "url": "https://www.technoairlines.com/event/elastica-egyptian-lover-%e2%9d%9a-mario-moretti-%e2%9d%9a-link98-%e2%9d%9a-eroott-elastica-2027-01-29",
+  "addedAt": 1797591414699,
+  "updatedAt": 1797591414699
  },
  {
   "id": "p-electric-brixton-london-2027-01-29",
