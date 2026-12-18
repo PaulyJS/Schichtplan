@@ -1941,6 +1941,25 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-lux-fragil-lissabon-2026-12-18",
+  "club": "lux-fragil-lissabon",
+  "date": "2026-12-18",
+  "time": "23:00–05:00",
+  "title": "tINI, Rui Vargas & Jorge Caiado, Varela, NVNO",
+  "djs": [
+   "Rui Vargas",
+   "Jorge Caiado",
+   "tINI",
+   "Varela"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594666",
+  "url": "https://www.technoairlines.com/event/tini-rui-vargas-jorge-caiado-varela-nvno-lux-fragil-2026-12-18",
+  "addedAt": 1797591205861,
+  "updatedAt": 1797591205861
+ },
+ {
   "id": "p-m-bia-berlin-2026-12-18",
   "club": "m-bia-berlin",
   "date": "2026-12-18",
@@ -2007,6 +2026,22 @@
   "url": "https://www.technoairlines.com/event/tresor-%c2%b7-paris-mia-mao-2026-12-18",
   "addedAt": 1797591028811,
   "updatedAt": 1797591028811
+ },
+ {
+  "id": "p-ministerium-club-lissabon-2026-12-18",
+  "club": "ministerium-club-lissabon",
+  "date": "2026-12-18",
+  "time": "23:59–05:59",
+  "title": "Tech Takeover with h2acid, BLCK SWN, Moai & Pinel",
+  "djs": [
+   "h2acid"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611844",
+  "url": "https://www.technoairlines.com/event/tech-takeover-with-h2acid-blck-swn-moai-pinel-ministerium-club-2026-12-18",
+  "addedAt": 1797591205861,
+  "updatedAt": 1797591205861
  },
  {
   "id": "p-ministry-of-sound-london-2026-12-18",
@@ -5881,6 +5916,25 @@
   "updatedAt": 1797504800905
  },
  {
+  "id": "p-lux-fragil-lissabon-2026-12-19",
+  "club": "lux-fragil-lissabon",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "Adana Twins b2b Xinobi; MVRIA b2b Telma, Martem",
+  "djs": [
+   "Adana Twins",
+   "Xinobi",
+   "MVRIA",
+   "Telma"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592512",
+  "url": "https://www.technoairlines.com/event/adana-twins-b2b-xinobi-mvria-b2b-telma-martem-lux-fragil-2026-12-19",
+  "addedAt": 1797591205861,
+  "updatedAt": 1797591205861
+ },
+ {
   "id": "p-m-bia-berlin-2026-12-19",
   "club": "m-bia-berlin",
   "date": "2026-12-19",
@@ -6009,6 +6063,25 @@
   "url": "https://www.technoairlines.com/event/off-the-grid-dave-clarke-nastia-inigo-kennedy-kim-peers-mia-mao-2026-12-19",
   "addedAt": 1797591028811,
   "updatedAt": 1797591028811
+ },
+ {
+  "id": "p-ministerium-club-lissabon-2026-12-19",
+  "club": "ministerium-club-lissabon",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "KONDA presents: KARABA, 40D & More",
+  "djs": [
+   "40D (Dj)",
+   "KARABA",
+   "DJ Lilocox",
+   "Studio Bros"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2579543",
+  "url": "https://www.technoairlines.com/event/konda-december-19-ministerium-club-2026-12-19",
+  "addedAt": 1797591205861,
+  "updatedAt": 1797591205861
  },
  {
   "id": "p-ministry-of-sound-london-2026-12-19",
@@ -7525,6 +7598,24 @@
   "url": "https://www.technoairlines.com/event/dont-stand-still-presents-villaca-vespers-club-2026-12-19",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-village-underground-lisboa-lissabon-2026-12-19",
+  "club": "village-underground-lisboa-lissabon",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "YYY Takeover #05",
+  "djs": [
+   "DJ Dextro",
+   "Hemka",
+   "John Wick"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587438",
+  "url": "https://www.technoairlines.com/event/yyy-takeover-05-village-underground-lisboa-2026-12-19",
+  "addedAt": 1797591205861,
+  "updatedAt": 1797591205861
  },
  {
   "id": "p-village-underground-london-2026-12-19",
@@ -10301,6 +10392,25 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-lux-fragil-lissabon-2026-12-25",
+  "club": "lux-fragil-lissabon",
+  "date": "2026-12-25",
+  "time": "23:00–05:00",
+  "title": "Luxxxmas: Sama' Abdulhadi, HNRQ, Kaitlyn b2b Shcuro, Inês Duarte",
+  "djs": [
+   "HNRQ (2)",
+   "Sama' Abdulhadi",
+   "Inês Duarte",
+   "Shcuro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594746",
+  "url": "https://www.technoairlines.com/event/luxxxmas-sama-abdulhadi-hnrq-kaitlyn-b2b-shcuro-ines-duarte-lux-fragil-2026-12-25",
+  "addedAt": 1797591205861,
+  "updatedAt": 1797591205861
+ },
+ {
   "id": "p-m-bia-berlin-2026-12-25",
   "club": "m-bia-berlin",
   "date": "2026-12-25",
@@ -12004,6 +12114,25 @@
   "updatedAt": 1797504483287
  },
  {
+  "id": "p-lux-fragil-lissabon-2026-12-26",
+  "club": "lux-fragil-lissabon",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Superb: Helena Hauff, Horse Meat Disco, Lake Haze, Dexter, Grishagreg",
+  "djs": [
+   "Dexter Lux",
+   "Lake Haze",
+   "Helena Hauff",
+   "Horse Meat Disco"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594795",
+  "url": "https://www.technoairlines.com/event/superb-helena-hauff-horse-meat-disco-lake-haze-dexter-grishagreg-lux-fragil-2026-12-26",
+  "addedAt": 1797591205861,
+  "updatedAt": 1797591205861
+ },
+ {
   "id": "p-m-bia-berlin-2026-12-26",
   "club": "m-bia-berlin",
   "date": "2026-12-26",
@@ -12098,6 +12227,25 @@
   "url": "https://www.technoairlines.com/event/thunder-999999999-enfan-flkn-mia-mao-2026-12-26",
   "addedAt": 1797591028811,
   "updatedAt": 1797591028811
+ },
+ {
+  "id": "p-ministerium-club-lissabon-2026-12-26",
+  "club": "ministerium-club-lissabon",
+  "date": "2026-12-26",
+  "time": "22:00–04:00",
+  "title": "Riktus HARD-XXX-MAS with SNTS + SOBER",
+  "djs": [
+   "SNTS",
+   "SOBER (NL)",
+   "Madson Carpenter",
+   "CNG_"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582590",
+  "url": "https://www.technoairlines.com/event/riktus-hard-xxx-mas-with-snts-sober-ministerium-club-2026-12-26",
+  "addedAt": 1797591205861,
+  "updatedAt": 1797591205861
  },
  {
   "id": "p-ministry-of-sound-london-2026-12-26",
@@ -16128,6 +16276,32 @@
   "updatedAt": 1797504800905
  },
  {
+  "id": "p-lux-fragil-lissabon-2026-12-31",
+  "club": "lux-fragil-lissabon",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "NYE: 2ManyDJs, Rui Vargas, Yen Sung, Meibi, Dexter, Tiago",
+  "djs": [
+   "2ManyDJs",
+   "BILL ONAIR",
+   "Dexter",
+   "HNRQ (2)",
+   "Inês Duarte",
+   "Meibi",
+   "OITO//OITO",
+   "Rui Vargas",
+   "Tiago",
+   "Varela",
+   "Yen Sung"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606250",
+  "url": "https://www.technoairlines.com/event/nye-2manydjs-rui-vargas-yen-sung-meibi-dexter-tiago-lux-fragil-2026-12-31",
+  "addedAt": 1797591205861,
+  "updatedAt": 1797591205861
+ },
+ {
   "id": "p-m-bia-berlin-2026-12-31",
   "club": "m-bia-berlin",
   "date": "2026-12-31",
@@ -16189,6 +16363,24 @@
   "updatedAt": 1797504808151
  },
  {
+  "id": "p-ministerium-club-lissabon-2026-12-31",
+  "club": "ministerium-club-lissabon",
+  "date": "2026-12-31",
+  "time": "23:59–05:59",
+  "title": "NYE with Ben Sims, Yonti, Ketarina & More TBA",
+  "djs": [
+   "Ben Sims",
+   "Yonti",
+   "Ketarina"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2567918",
+  "url": "https://www.technoairlines.com/event/nye-with-ben-sims-more-tba-ministerium-club-2026-12-31",
+  "addedAt": 1797591205861,
+  "updatedAt": 1797591205861
+ },
+ {
   "id": "p-ms-stubnitz-hamburg-2026-12-31",
   "club": "ms-stubnitz-hamburg",
   "date": "2026-12-31",
@@ -16221,6 +16413,20 @@
   "url": "https://www.technoairlines.com/event/we-are-one-x-mtw-nye-mtw-2026-12-31",
   "addedAt": 1797505064087,
   "updatedAt": 1797505064087
+ },
+ {
+  "id": "p-nada-lissabon-2026-12-31",
+  "club": "nada-lissabon",
+  "date": "2026-12-31",
+  "time": "18:00–00:00",
+  "title": "NYE at Tiga Village",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590275",
+  "url": "https://www.technoairlines.com/event/nye-at-tiga-village-nada-2026-12-31",
+  "addedAt": 1797591205861,
+  "updatedAt": 1797591205861
  },
  {
   "id": "p-nx-newcastle-2026-12-31",
@@ -17306,6 +17512,20 @@
   "url": "https://www.technoairlines.com/event/twitch-nye-logan-fisher-jack-tiraquon-ulster-sports-club-2026-12-31",
   "addedAt": 1797505009467,
   "updatedAt": 1797505009467
+ },
+ {
+  "id": "p-village-underground-lisboa-lissabon-2026-12-31",
+  "club": "village-underground-lisboa-lissabon",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "Batida Eletrónica:  BOM SHANKA SHOWCASE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588481",
+  "url": "https://www.technoairlines.com/event/batida-eletronica-bom-shanka-showcase-village-underground-lisboa-2026-12-31",
+  "addedAt": 1797591205861,
+  "updatedAt": 1797591205861
  },
  {
   "id": "p-void-club-hall-berlin-2026-12-31",
@@ -24558,6 +24778,24 @@
   "url": "https://www.technoairlines.com/event/japan-calling-mia-mao-2nd-anniversary-mia-mao-2027-01-16",
   "addedAt": 1797591028811,
   "updatedAt": 1797591028811
+ },
+ {
+  "id": "p-ministerium-club-lissabon-2027-01-16",
+  "club": "ministerium-club-lissabon",
+  "date": "2027-01-16",
+  "time": "23:00–05:00",
+  "title": "K25 - KALIMODJO 25th Anniversary",
+  "djs": [
+   "Black Sun Empire",
+   "DJ Hybrid",
+   "Ruim"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609802",
+  "url": "https://www.technoairlines.com/event/k25-kalimodjo-25th-anniversary-tba-2027-01-16",
+  "addedAt": 1797591205861,
+  "updatedAt": 1797591205861
  },
  {
   "id": "p-ministry-of-sound-london-2027-01-16",
