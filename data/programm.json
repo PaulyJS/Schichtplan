@@ -42601,5 +42601,84 @@
   "url": "https://www.technoairlines.com/event/klub-camina-erna-paralich-euromax-dj-tba-karmen-camina-2027-01-16",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-interference-toulouse-2026-12-19",
+  "club": "interference-toulouse",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "23:59 - Lekkerfaces, ROOLER, Dimitri K feat. MC ROBS, ØNERA, GLASKEEN",
+  "djs": [
+   "Lekkerfaces",
+   "Dimitri K"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584087",
+  "url": "https://www.technoairlines.com/event/2359-lekkerfaces-rooler-dimitri-k-feat-mc-robs-onera-glaskeen-interference-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-interference-toulouse-2026-12-26",
+  "club": "interference-toulouse",
+  "date": "2026-12-26",
+  "time": "23:59–05:59",
+  "title": "Jingle RAVE: Moontrip x Interference",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571498",
+  "url": "https://www.technoairlines.com/event/jingle-rave-moontrip-x-interference-interference-2026-12-26",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-interference-toulouse-2027-01-16",
+  "club": "interference-toulouse",
+  "date": "2027-01-16",
+  "time": "23:00–05:00",
+  "title": "KLOFAMA ALL NIGHT LONG",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588214",
+  "url": "https://www.technoairlines.com/event/klofama-all-night-long-interference-2027-01-16",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-interference-toulouse-2027-01-16-2",
+  "club": "interference-toulouse",
+  "date": "2027-01-16",
+  "time": "23:59–05:59",
+  "title": "23:59 - KLOFAMA - All Night Long",
+  "djs": [
+   "KLOFAMA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587062",
+  "url": "https://www.technoairlines.com/event/2359-klofama-all-night-long-interference-2027-01-16",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-interference-toulouse-2027-02-12",
+  "club": "interference-toulouse",
+  "date": "2027-02-12",
+  "time": "23:00–05:00",
+  "title": "23:59 x THUNDER WEEKENDER - Restricted, Todiefor, ZAPRAVKA, Krowdexx & MORE",
+  "djs": [
+   "Restricted",
+   "Todiefor",
+   "Krowdexx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606260",
+  "url": "https://www.technoairlines.com/event/2359-x-thunder-weekender-restricted-todiefor-zapravka-krowdexx-interference-2027-02-12",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
