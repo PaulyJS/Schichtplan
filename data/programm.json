@@ -41680,5 +41680,55 @@
   "url": "https://www.technoairlines.com/event/kroma-klub-flow-2000-dabadaba-2027-01-19",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-pandora-sevilla-sevilla-2026-12-24",
+  "club": "pandora-sevilla-sevilla",
+  "date": "2026-12-24",
+  "time": "23:59–05:59",
+  "title": "Rebels with Rafa Barrios All Night Long",
+  "djs": [
+   "Rafa Barrios"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589124",
+  "url": "https://www.technoairlines.com/event/rebels-with-rafa-barrios-all-night-long-pandora-sevilla-2026-12-24",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-pandora-sevilla-sevilla-2027-01-01",
+  "club": "pandora-sevilla-sevilla",
+  "date": "2027-01-01",
+  "time": "22:00–04:00",
+  "title": "Rebels: Day One",
+  "djs": [
+   "Chris Liebing",
+   "Yanamaste",
+   "Anabel Arroyo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2568188",
+  "url": "https://www.technoairlines.com/event/rebels-day-one-pandora-sevilla-2027-01-01",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-pandora-sevilla-sevilla-2027-02-06",
+  "club": "pandora-sevilla-sevilla",
+  "date": "2027-02-06",
+  "time": "23:59–05:59",
+  "title": "CRVX with Winson",
+  "djs": [
+   "Winson Ngoh"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609603",
+  "url": "https://www.technoairlines.com/event/crvx-with-winson-pandora-sevilla-2027-02-06",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
