@@ -43320,5 +43320,23 @@
   "url": "https://www.technoairlines.com/event/rave-in-breslau-dj-tag-diana-d-rouz-nico-brix-lopez-transformator-2027-01-09",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-dex-moskau-2027-01-05",
+  "club": "dex-moskau",
+  "date": "2027-01-05",
+  "time": "23:00–05:00",
+  "title": "Asylum",
+  "djs": [
+   "Die+Rich",
+   "Draag",
+   "EVARCROW"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606457",
+  "url": "https://www.technoairlines.com/event/asylum-dex-2027-01-05",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
