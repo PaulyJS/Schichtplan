@@ -40882,5 +40882,95 @@
   "url": "https://www.technoairlines.com/event/lowkey-wednesday-pre-nye-edition-postgarage-2026-12-30",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-fomo-baku-2026-12-19",
+  "club": "fomo-baku",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "Âme Live - FOMO",
+  "djs": [
+   "Âme"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597234",
+  "url": "https://www.technoairlines.com/event/ame-live-fomo-fomo-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-fomo-baku-2026-12-25",
+  "club": "fomo-baku",
+  "date": "2026-12-25",
+  "time": "23:59–05:59",
+  "title": "FOMO x MARD Boston 168 [ BPITCH - IT] OTHR live / UNSEEN b2b B9RK / PORTALBONNER",
+  "djs": [
+   "Boston 168",
+   "OTHR",
+   "B9RK",
+   "UNSEEN",
+   "PORTALBONER"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587176",
+  "url": "https://www.technoairlines.com/event/fomo-x-mard-fomo-2026-12-25",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-fomo-baku-2026-12-26",
+  "club": "fomo-baku",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "FOMO x Q4U with DJ Tjizza & Helly",
+  "djs": [
+   "DJ Tjizza",
+   "Helly",
+   "Cestlek",
+   "Mozzy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602864",
+  "url": "https://www.technoairlines.com/event/fomo-x-q4u-with-dj-tjizza-helly-fomo-2026-12-26",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-fomo-baku-2026-12-31",
+  "club": "fomo-baku",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "New Year Eve",
+  "djs": [
+   "AJ Christou",
+   "DJ Stassy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604763",
+  "url": "https://www.technoairlines.com/event/new-year-eve-fomo-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-fomo-baku-2027-01-15",
+  "club": "fomo-baku",
+  "date": "2027-01-15",
+  "time": "23:59–05:59",
+  "title": "FOMO x MARD Nastia [ TECHNO UA] B9RK b2b YLEM / UNSEEN",
+  "djs": [
+   "Nastia",
+   "B9RK",
+   "UNSEEN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587178",
+  "url": "https://www.technoairlines.com/event/fomo-x-mard-fomo-2027-01-15",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
