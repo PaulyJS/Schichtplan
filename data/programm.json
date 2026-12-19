@@ -40848,5 +40848,39 @@
   "url": "https://www.technoairlines.com/event/cherry-house-disco-xoyo-xoyo-2027-02-11",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
+ },
+ {
+  "id": "p-postgarage-graz-2026-12-25",
+  "club": "postgarage-graz",
+  "date": "2026-12-25",
+  "time": "23:00–05:00",
+  "title": "Xmess Extreme Vol. 5",
+  "djs": [
+   "DJ Vibekiller",
+   "Felix Roth",
+   "Mischkonsum"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611052",
+  "url": "https://www.technoairlines.com/event/xmess-extreme-vol-5-postgarage-2026-12-25",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-postgarage-graz-2026-12-30",
+  "club": "postgarage-graz",
+  "date": "2026-12-30",
+  "time": "22:00–04:00",
+  "title": "LOWKEY WEDNESDAY - Pre-NYE Edition",
+  "djs": [
+   "URBANIST"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608555",
+  "url": "https://www.technoairlines.com/event/lowkey-wednesday-pre-nye-edition-postgarage-2026-12-30",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
