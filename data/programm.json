@@ -40972,5 +40972,214 @@
   "url": "https://www.technoairlines.com/event/fomo-x-mard-fomo-2027-01-15",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-chinastraat-gent-2026-12-20",
+  "club": "chinastraat-gent",
+  "date": "2026-12-20",
+  "time": "12:00–18:00",
+  "title": "Groove Theory x Closer Milano with Marcal",
+  "djs": [
+   "Marcal",
+   "Rorschack",
+   "Rafael Munoz",
+   "Max. (BE)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585674",
+  "url": "https://www.technoairlines.com/event/groove-theory-x-closer-milano-with-marcal-chinastraat-2026-12-20",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-chinastraat-gent-2026-12-31",
+  "club": "chinastraat-gent",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "Chinastraat NYE by Cult Collective, Anonymous Alchemists & Space Safari",
+  "djs": [
+   "Emel",
+   "wonka"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608721",
+  "url": "https://www.technoairlines.com/event/chinastraat-nye-by-cult-collective-anonymous-alchemists-space-safar-chinastraat-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-chinastraat-gent-2027-01-15",
+  "club": "chinastraat-gent",
+  "date": "2027-01-15",
+  "time": "23:00–05:00",
+  "title": "Insomnia Abyss with Exproz",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594821",
+  "url": "https://www.technoairlines.com/event/insomnia-abyss-with-exproz-chinastraat-2027-01-15",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-chinastraat-gent-2027-01-27",
+  "club": "chinastraat-gent",
+  "date": "2027-01-27",
+  "time": "22:00–04:00",
+  "title": "Alors on trance",
+  "djs": [
+   "Marco V",
+   "Phi Phi",
+   "Black Francis",
+   "Sodom"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608638",
+  "url": "https://www.technoairlines.com/event/alors-on-trance-chinastraat-2027-01-27",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-club-wintercircus-gent-2026-12-19",
+  "club": "club-wintercircus-gent",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "CLUB LAAT Season Closing",
+  "djs": [
+   "Helena Lauwaert",
+   "Keyser",
+   "trillosta",
+   "SP1N"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594706",
+  "url": "https://www.technoairlines.com/event/club-laat-season-closing-club-wintercircus-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-club-wintercircus-gent-2026-12-31",
+  "club": "club-wintercircus-gent",
+  "date": "2026-12-31",
+  "time": "23:59–05:59",
+  "title": "Midnight Sun - a New Year's Celebration at Wintercircus, Ghent",
+  "djs": [
+   "Akilla",
+   "Fais Le Beau",
+   "Maxim Lany",
+   "Zouzibabe"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575649",
+  "url": "https://www.technoairlines.com/event/midnight-sun-a-new-years-celebration-at-wintercircus-ghent-club-wintercircus-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-funke-gent-2026-12-19",
+  "club": "funke-gent",
+  "date": "2026-12-19",
+  "time": "14:00–20:00",
+  "title": "FUNKE_5Y LAB23 + Indica Labs",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594720",
+  "url": "https://www.technoairlines.com/event/funke_5y-lab23-indica-labs-funke-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-funke-gent-2026-12-26",
+  "club": "funke-gent",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "ONDA x 29 grooves: Josh Heywood, Rare Mamba, Phine, Unsung",
+  "djs": [
+   "Josh Heywood",
+   "Phine"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612780",
+  "url": "https://www.technoairlines.com/event/onda-x-29-grooves-josh-heywood-rare-mamba-phine-unsung-funke-2026-12-26",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-funke-gent-2026-12-31",
+  "club": "funke-gent",
+  "date": "2026-12-31",
+  "time": "23:59–05:59",
+  "title": "FUNKE_FU.NY INTO 2027",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608618",
+  "url": "https://www.technoairlines.com/event/funke_fu-ny-into-2027-funke-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-kompass-klub-gent-2027-01-29",
+  "club": "kompass-klub-gent",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "BØĘRY, Nicolas Julian & Raxeller at Kompass",
+  "djs": [
+   "BØĘRY",
+   "Nicolas Julian",
+   "Raxeller",
+   "Jane Muss"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606315",
+  "url": "https://www.technoairlines.com/event/boery-nicolas-julian-raxeller-at-kompass-kompass-klub-2027-01-29",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-kompass-klub-gent-2027-01-30",
+  "club": "kompass-klub-gent",
+  "date": "2027-01-30",
+  "time": "23:00–05:00",
+  "title": "Used at Kompass",
+  "djs": [
+   "Basstripper",
+   "ATMOS",
+   "Lavance",
+   "Synoxis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606317",
+  "url": "https://www.technoairlines.com/event/used-at-kompass-kompass-klub-2027-01-30",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-kompass-klub-gent-2027-02-12",
+  "club": "kompass-klub-gent",
+  "date": "2027-02-12",
+  "time": "23:00–05:00",
+  "title": "Winson, KLOFAMA & Clara Cuvé at Kompass",
+  "djs": [
+   "Clara Cuvé",
+   "KLOFAMA",
+   "Winson",
+   "Vecna"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606319",
+  "url": "https://www.technoairlines.com/event/winson-klofama-clara-cuve-at-kompass-kompass-klub-2027-02-12",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
