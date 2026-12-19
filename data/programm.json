@@ -41379,5 +41379,22 @@
   "url": "https://www.technoairlines.com/event/bliss-lea-lisa-tba-folklor-2027-01-30",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-stereorocks-bilbao-2027-01-15",
+  "club": "stereorocks-bilbao",
+  "date": "2027-01-15",
+  "time": "23:59–05:59",
+  "title": "Distopia Club - Adriana Lopez - Traversable Message",
+  "djs": [
+   "Adriana Lopez",
+   "Traversable Message"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601032",
+  "url": "https://www.technoairlines.com/event/distopia-club-adriana-lopez-traversable-message-stereorocks-2027-01-15",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
