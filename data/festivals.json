@@ -826,7 +826,10 @@
   "note": "2027 erstmals im August; Ticket inkl. RMV-Fahrschein; 2026 Early Bird ab 95 €; Erste Line-up-Welle 10.12.2026 (Sa: erste Liste, So: zweite), ein Name auf der Quelle geschwärzt („P******“), weitere folgen.",
   "ticketUrl": "https://www.lovefamilypark.com/tickets",
   "url": "https://lovefamilypark.com",
-  "changedAt": 1797417207741
+  "changedAt": 1797661592024,
+  "price": "ab 69,99 € (Tag) · Wochenende ab 109,99 €",
+  "priceMin": 69.99,
+  "saleNote": "Presale 2027: Early Bird 69,99 €/109,99 €, Phase 1 79,99 €/129,99 € (Tag/Wochenende); Reservierung mit 10 € Anzahlung möglich"
  },
  {
   "id": "lacuna-festival",
