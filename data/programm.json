@@ -42680,5 +42680,23 @@
   "url": "https://www.technoairlines.com/event/2359-x-thunder-weekender-restricted-todiefor-zapravka-krowdexx-interference-2027-02-12",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-block-33-thessaloniki-2026-12-20",
+  "club": "block-33-thessaloniki",
+  "date": "2026-12-20",
+  "time": "20:00–02:00",
+  "title": "Alarico & Estella Boersma in Thessaloniki",
+  "djs": [
+   "Alarico",
+   "Estella Boersma",
+   "Decø"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588465",
+  "url": "https://www.technoairlines.com/event/alarico-in-thessaloniki-block-33-2026-12-20",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
