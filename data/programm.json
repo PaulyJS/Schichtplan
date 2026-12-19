@@ -43006,5 +43006,109 @@
   "url": "https://www.technoairlines.com/event/kysh-fenimore-crackhouse-2027-01-23",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-schron-poznan-2026-12-19",
+  "club": "schron-poznan",
+  "date": "2026-12-19",
+  "time": "06:00–12:00",
+  "title": "AFTEREK TAMA X schron",
+  "djs": [
+   "KOTIUZYNSKI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612771",
+  "url": "https://www.technoairlines.com/event/afterek-tama-x-schron-schron-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-schron-poznan-2026-12-19-2",
+  "club": "schron-poznan",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "HORSE STATION",
+  "djs": [
+   "VRAXX",
+   "KOTIUZYNSKI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607755",
+  "url": "https://www.technoairlines.com/event/horse-station-schron-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-schron-poznan-2026-12-31",
+  "club": "schron-poznan",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "NYE schron",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607750",
+  "url": "https://www.technoairlines.com/event/nye-schron-schron-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-schron-poznan-2027-01-01",
+  "club": "schron-poznan",
+  "date": "2027-01-01",
+  "time": "06:00–12:00",
+  "title": "AFTEREK TAMA X schron",
+  "djs": [
+   "Joana",
+   "Oliver Kotiużyński"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611222",
+  "url": "https://www.technoairlines.com/event/afterek-tama-x-schron-schron-2027-01-01",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-tama-poznan-2026-12-31",
+  "club": "tama-poznan",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "Tama & SLOW NYE: DAX J - Krl Mx",
+  "djs": [
+   "DAX J",
+   "Krl Mx",
+   "Dax J"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592468",
+  "url": "https://www.technoairlines.com/event/tama-slow-nye-dax-j-krl-mx-tama-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-tama-poznan-2027-01-15",
+  "club": "tama-poznan",
+  "date": "2027-01-15",
+  "time": "23:00–05:00",
+  "title": "WIXAPOL x SCHISSMA PRES.: Angerfist: 15.01.2027, Tama",
+  "djs": [
+   "Angerfist",
+   "SCHELLT",
+   "Józef Keuner",
+   "VRAXX",
+   "Mikouaj Rejw / Wixapol S.A.",
+   "BOBAIO",
+   "TORRENTZ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581916",
+  "url": "https://www.technoairlines.com/event/wixapol-x-schissma-pres-angerfist-15-01-2027-tama-tama-2027-01-15",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
