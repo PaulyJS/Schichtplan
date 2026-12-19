@@ -41730,5 +41730,25 @@
   "url": "https://www.technoairlines.com/event/crvx-with-winson-pandora-sevilla-2027-02-06",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-barraca-sueca-2027-01-23",
+  "club": "barraca-sueca",
+  "date": "2027-01-23",
+  "time": "23:59–05:59",
+  "title": "Carlitos y Kasty - Todo el rato",
+  "djs": [
+   "K-Style",
+   "Carlos Pérez",
+   "Domen",
+   "Lucas Cabello",
+   "Sou Allen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2546326",
+  "url": "https://www.technoairlines.com/event/carlitos-y-kasty-todo-el-rato-barraca-2027-01-23",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
