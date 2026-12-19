@@ -43338,5 +43338,120 @@
   "url": "https://www.technoairlines.com/event/asylum-dex-2027-01-05",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-inkonst-malmo-2026-12-19",
+  "club": "inkonst-malmo",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "Kenopsia All Night Vol. 2",
+  "djs": [
+   "Salamanda"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599205",
+  "url": "https://www.technoairlines.com/event/kenopsia-all-night-vol-2-inkonst-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-inkonst-malmo-2026-12-25",
+  "club": "inkonst-malmo",
+  "date": "2026-12-25",
+  "time": "23:59–05:59",
+  "title": "Juldagen: ICN x Skyddsrum 4 Years",
+  "djs": [
+   "Kappen",
+   "Pentti Igor",
+   "TINDRA",
+   "Athena (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610238",
+  "url": "https://www.technoairlines.com/event/juldagen-icn-x-skyddsrum-4-years-inkonst-2026-12-25",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-inkonst-malmo-2026-12-31",
+  "club": "inkonst-malmo",
+  "date": "2026-12-31",
+  "time": "23:59–05:59",
+  "title": "NYTTÅRSAFTEN MED GODE VENNER",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610228",
+  "url": "https://www.technoairlines.com/event/nyttarsaften-med-gode-venner-inkonst-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-inkonst-malmo-2027-01-09",
+  "club": "inkonst-malmo",
+  "date": "2027-01-09",
+  "time": "23:59–05:59",
+  "title": "Inkonst Reopening Club Night",
+  "djs": [
+   "TINDRA",
+   "ENNA",
+   "Kalevi Palomäki",
+   "Bad Balance"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610234",
+  "url": "https://www.technoairlines.com/event/inkonst-reopening-club-night-inkonst-2027-01-09",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-inkonst-malmo-2027-01-16",
+  "club": "inkonst-malmo",
+  "date": "2027-01-16",
+  "time": "23:59–05:59",
+  "title": "TTNoTDB with DJ Pipe B2B Behrang Mohammadi",
+  "djs": [
+   "DJ Pipe",
+   "Behrang Mohammadi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612250",
+  "url": "https://www.technoairlines.com/event/ttnotdb-with-dj-pipe-b2b-behrang-mohammadi-inkonst-2027-01-16",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-inkonst-malmo-2027-01-17",
+  "club": "inkonst-malmo",
+  "date": "2027-01-17",
+  "time": "19:00–01:00",
+  "title": "Baba Stiltz // Inkonst",
+  "djs": [
+   "Baba Stiltz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585739",
+  "url": "https://www.technoairlines.com/event/baba-stiltz-inkonst-inkonst-2027-01-17",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-inkonst-malmo-2027-02-05",
+  "club": "inkonst-malmo",
+  "date": "2027-02-05",
+  "time": "22:00–04:00",
+  "title": "Klubb Konsti",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610232",
+  "url": "https://www.technoairlines.com/event/klubb-konsti-inkonst-2027-02-05",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
