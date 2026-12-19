@@ -42747,5 +42747,24 @@
   "url": "https://www.technoairlines.com/event/razes-naujieji-oyster-less-feeling-cport-cistema-live-hades-raze-2026-12-31",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-nod-chisinau-2026-12-25",
+  "club": "nod-chisinau",
+  "date": "2026-12-25",
+  "time": "23:00–05:00",
+  "title": "HORDE christmas",
+  "djs": [
+   "Lina K",
+   "Spaaax",
+   "KIKA (MD)",
+   "Michmillet"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612144",
+  "url": "https://www.technoairlines.com/event/horde-christmas-nod-2026-12-25",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
