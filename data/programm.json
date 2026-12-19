@@ -41181,5 +41181,23 @@
   "url": "https://www.technoairlines.com/event/winson-klofama-clara-cuve-at-kompass-kompass-klub-2027-02-12",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-gaskessel-bern-2027-02-06",
+  "club": "gaskessel-bern",
+  "date": "2027-02-06",
+  "time": "23:00–05:00",
+  "title": "SOMNIA with MARRØN",
+  "djs": [
+   "MARRØN",
+   "kso12",
+   "Kevqube"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600249",
+  "url": "https://www.technoairlines.com/event/somnia-with-marron-gaskessel-2027-02-06",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
