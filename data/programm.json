@@ -41509,5 +41509,49 @@
   "url": "https://www.technoairlines.com/event/studio-club-invites-skream-studio-club-2027-01-16",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-selva-club-palma-de-mallorca-2026-12-19",
+  "club": "selva-club-palma-de-mallorca",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "Fash & Fresh",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573531",
+  "url": "https://www.technoairlines.com/event/fash-fresh-selva-club-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-selva-club-palma-de-mallorca-2026-12-24",
+  "club": "selva-club-palma-de-mallorca",
+  "date": "2026-12-24",
+  "time": "23:59–05:59",
+  "title": "DARK ROOM Hard·War ANL VINYLS",
+  "djs": [
+   "Hard·War"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571864",
+  "url": "https://www.technoairlines.com/event/dark-room-hard%c2%b7war-anl-vinyls-selva-club-2026-12-24",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-selva-club-palma-de-mallorca-2026-12-26",
+  "club": "selva-club-palma-de-mallorca",
+  "date": "2026-12-26",
+  "time": "23:59–05:59",
+  "title": "Hard In Progress",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573535",
+  "url": "https://www.technoairlines.com/event/hard-in-progress-selva-club-2026-12-26",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
