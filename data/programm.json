@@ -41553,5 +41553,132 @@
   "url": "https://www.technoairlines.com/event/hard-in-progress-selva-club-2026-12-26",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2026-12-19",
+  "club": "dabadaba-san-sebastian",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "I.D: Marco Shuttle + Loreak + Galiano",
+  "djs": [
+   "Marco Shuttle"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594587",
+  "url": "https://www.technoairlines.com/event/i-d-marco-shuttle-loreak-galiano-dabadaba-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2026-12-26",
+  "club": "dabadaba-san-sebastian",
+  "date": "2026-12-26",
+  "time": "23:59–05:59",
+  "title": "「lotura」 & Rebels presentan THING: Akira + Adversario + Carcoma LFO + C-System + SCHRZØ",
+  "djs": [
+   "Kenya Arakama",
+   "Akira",
+   "Adversario",
+   "Carcoma LFO",
+   "C-System",
+   "SCHRZØ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556673",
+  "url": "https://www.technoairlines.com/event/%e3%80%8clotura%e3%80%8d-rebels-presentan-thing-akira-adversario-carcoma-lfo-dabadaba-2026-12-26",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2026-12-30",
+  "club": "dabadaba-san-sebastian",
+  "date": "2026-12-30",
+  "time": "22:00–04:00",
+  "title": "ÜZTA 2026 FAVS",
+  "djs": [
+   "P3z"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612544",
+  "url": "https://www.technoairlines.com/event/uzta-2026-favs-dabadaba-2026-12-30",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2026-12-31",
+  "club": "dabadaba-san-sebastian",
+  "date": "2026-12-31",
+  "time": "23:59–05:59",
+  "title": "Dabadaba Urte Zahar Gaua: Siano b2b Alias + i.rat.i + Yasser +N.E.S + Kasimiras",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604740",
+  "url": "https://www.technoairlines.com/event/dabadaba-urte-zahar-gaua-siano-b2b-alias-i-rat-i-yasser-n-e-s-dabadaba-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-02",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-02",
+  "time": "23:59–05:59",
+  "title": "Nina Casth + Anuxx + Thomas Totton + Javier Ganuza + Broken Sneakers",
+  "djs": [
+   "Nina Casth"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604745",
+  "url": "https://www.technoairlines.com/event/nina-casth-anuxx-thomas-totton-javier-ganuza-broken-sneakers-dabadaba-2027-01-02",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-05",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-05",
+  "time": "23:59–05:59",
+  "title": "KLIPP",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604742",
+  "url": "https://www.technoairlines.com/event/klipp-dabadaba-2027-01-05",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-09",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-09",
+  "time": "23:59–05:59",
+  "title": "Maria Cue + Zero b2b I.I.I + Bihotza",
+  "djs": [
+   "Maria Cue"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611748",
+  "url": "https://www.technoairlines.com/event/maria-cue-zero-b2b-i-i-i-bihotza-dabadaba-2027-01-09",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-19",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-19",
+  "time": "23:59–05:59",
+  "title": "Kroma Klub: Flow 2000",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611751",
+  "url": "https://www.technoairlines.com/event/kroma-klub-flow-2000-dabadaba-2027-01-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
