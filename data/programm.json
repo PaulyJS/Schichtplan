@@ -42011,5 +42011,39 @@
   "url": "https://www.technoairlines.com/event/tarkno-phil-berg-total-with-emilija-spook-club-2027-01-16",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-l-ostra-club-nancy-2026-12-19",
+  "club": "l-ostra-club-nancy",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "MINDSET invite ALHENA, ADELMA, BOUBOU",
+  "djs": [
+   "Alhena_"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605216",
+  "url": "https://www.technoairlines.com/event/mindset-invite-alhena-adelma-boubou-lostra-club-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-l-ostra-club-nancy-2026-12-31",
+  "club": "l-ostra-club-nancy",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "OSTRA LAST NIGHT",
+  "djs": [
+   "Hemka",
+   "Antony Adam",
+   "Imecka"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595707",
+  "url": "https://www.technoairlines.com/event/ostra-last-night-lostra-club-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
