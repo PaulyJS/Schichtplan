@@ -41750,5 +41750,266 @@
   "url": "https://www.technoairlines.com/event/carlitos-y-kasty-todo-el-rato-barraca-2027-01-23",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-oven-club-valencia-2026-12-19",
+  "club": "oven-club-valencia",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "Bar: Recho + Thelonious",
+  "djs": [
+   "Thelonious"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596768",
+  "url": "https://www.technoairlines.com/event/bar-recho-thelonious-oven-club-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-oven-club-valencia-2026-12-24",
+  "club": "oven-club-valencia",
+  "date": "2026-12-24",
+  "time": "23:59–05:59",
+  "title": "Candel + AAPAES + Lazy Step / Bar: DJ Grip b2b Oni",
+  "djs": [
+   "AAPAES",
+   "Lazystep"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596747",
+  "url": "https://www.technoairlines.com/event/candel-aapaes-lazy-step-bar-dj-grip-b2b-oni-oven-club-2026-12-24",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-oven-club-valencia-2026-12-25",
+  "club": "oven-club-valencia",
+  "date": "2026-12-25",
+  "time": "23:59–05:59",
+  "title": "FinoFino + Pizzicatto b2b Brieela + Marc Strap /Bar: Cross + Muller + Flaco Track + Pigmento S",
+  "djs": [
+   "Fino Fino",
+   "Pizzicatto",
+   "Brieela",
+   "Cross"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606857",
+  "url": "https://www.technoairlines.com/event/finofino-pizzicatto-b2b-brieela-marc-strap-bar-cross-muller-oven-club-2026-12-25",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-oven-club-valencia-2026-12-26",
+  "club": "oven-club-valencia",
+  "date": "2026-12-26",
+  "time": "17:00–23:00",
+  "title": "HOUSE OF LEY AT OVEN - XMAS EDITION",
+  "djs": [
+   "Ley DJ",
+   "AFFKT",
+   "Yahaira"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596775",
+  "url": "https://www.technoairlines.com/event/house-of-ley-at-oven-xmas-edition-oven-club-2026-12-26",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-oven-club-valencia-2026-12-26-2",
+  "club": "oven-club-valencia",
+  "date": "2026-12-26",
+  "time": "23:59–05:59",
+  "title": "Melgar / Bar: Mardi & Luisma Runaway",
+  "djs": [
+   "Melgar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596772",
+  "url": "https://www.technoairlines.com/event/melgar-bar-mardi-luisma-runaway-oven-club-2026-12-26",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-oven-club-valencia-2026-12-31",
+  "club": "oven-club-valencia",
+  "date": "2026-12-31",
+  "time": "01:00–07:00",
+  "title": "Felipe Valenzuela + Pau Pérez + Ladrillovitz / Bar: Cameron & Strange Boy",
+  "djs": [
+   "Felipe Valenzuela",
+   "Pau Pérez",
+   "Ladrillovitz",
+   "CAMMMMM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596779",
+  "url": "https://www.technoairlines.com/event/felipe-valenzuela-pau-perez-ladrillovitz-bar-cameron-strange-oven-club-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-spook-club-valencia-2026-12-19",
+  "club": "spook-club-valencia",
+  "date": "2026-12-19",
+  "time": "16:00–22:00",
+  "title": "Special-K with Alexis Cabrera live",
+  "djs": [
+   "Alexis Cabrera",
+   "Pau Pérez",
+   "Lazystep",
+   "Melgar",
+   "Varis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590553",
+  "url": "https://www.technoairlines.com/event/special-k-with-alexis-cabrera-live-spook-club-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-spook-club-valencia-2026-12-19-2",
+  "club": "spook-club-valencia",
+  "date": "2026-12-19",
+  "time": "23:00–05:00",
+  "title": "HIJOS DE LA RUTA: Andres Campo (extended set) + Special-k with Alexis Cabrera Live & 1999",
+  "djs": [
+   "Andres Campo",
+   "Alexis Cabrera"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2561438",
+  "url": "https://www.technoairlines.com/event/andres-campo-extended-set-invitados-spook-club-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-spook-club-valencia-2026-12-25",
+  "club": "spook-club-valencia",
+  "date": "2026-12-25",
+  "time": "18:00–00:00",
+  "title": "Wateke x Spook club",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587195",
+  "url": "https://www.technoairlines.com/event/wateke-x-spook-club-spook-club-2026-12-25",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-spook-club-valencia-2026-12-25-2",
+  "club": "spook-club-valencia",
+  "date": "2026-12-25",
+  "time": "19:00–01:00",
+  "title": "BUGANVILLA · 5º ANIVERSARIO: Christmas Special - Sunbox/Spook Club",
+  "djs": [
+   "Charly S",
+   "Clemente (ES)",
+   "Fes Bondat",
+   "alvar.",
+   "Gurrex"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2579551",
+  "url": "https://www.technoairlines.com/event/buganvilla-%c2%b7-5o-aniversario-christmas-special-sunbox-spook-club-spook-club-2026-12-25",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-spook-club-valencia-2026-12-26",
+  "club": "spook-club-valencia",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Alarico + invitados",
+  "djs": [
+   "Alarico"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2561442",
+  "url": "https://www.technoairlines.com/event/alarico-invitados-spook-club-2026-12-26",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-spook-club-valencia-2027-01-01",
+  "club": "spook-club-valencia",
+  "date": "2027-01-01",
+  "time": "07:00–13:00",
+  "title": "Day 1 Special-K Open air",
+  "djs": [
+   "Olga Korol",
+   "Felipe Valenzuela",
+   "Not A Headliner",
+   "Pin",
+   "Sueezo",
+   "Ladrillovitz",
+   "Caballeri",
+   "KATIA (ES)",
+   "Varis",
+   "Blanch",
+   "Pau Pérez",
+   "Koseki"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594901",
+  "url": "https://www.technoairlines.com/event/day-1-special-k-open-air-spook-club-2027-01-01",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-spook-club-valencia-2027-01-09",
+  "club": "spook-club-valencia",
+  "date": "2027-01-09",
+  "time": "23:00–05:00",
+  "title": "AFTER Universo Makina: Pastis & Buenri + Sisu + Xavi Metralla",
+  "djs": [
+   "Pastis & Buenri",
+   "Xavi Metralla",
+   "KANNO",
+   "Biondo",
+   "Dj badtrip"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606220",
+  "url": "https://www.technoairlines.com/event/after-universo-makina-pastis-buenri-sisu-xavi-metralla-spook-club-2027-01-09",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-spook-club-valencia-2027-01-16",
+  "club": "spook-club-valencia",
+  "date": "2027-01-16",
+  "time": "23:00–05:00",
+  "title": "Tarkno + Phil Berg & Total with EMILIJA",
+  "djs": [
+   "Tarkno",
+   "Phil Berg",
+   "Dj badtrip",
+   "Cubo",
+   "EMILIJA",
+   "Vera Moro",
+   "Ariezzz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606222",
+  "url": "https://www.technoairlines.com/event/tarkno-phil-berg-total-with-emilija-spook-club-2027-01-16",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
