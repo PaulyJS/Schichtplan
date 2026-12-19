@@ -41396,5 +41396,21 @@
   "url": "https://www.technoairlines.com/event/distopia-club-adriana-lopez-traversable-message-stereorocks-2027-01-15",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-industrial-copera-granada-2027-02-06",
+  "club": "industrial-copera-granada",
+  "date": "2027-02-06",
+  "time": "23:59–05:59",
+  "title": "30 Años de TECHNO, Horacio Cruz",
+  "djs": [
+   "Horacio Cruz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610640",
+  "url": "https://www.technoairlines.com/event/30-anos-de-techno-horacio-cruz-industrial-copera-2027-02-06",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
