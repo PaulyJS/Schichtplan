@@ -42045,5 +42045,301 @@
   "url": "https://www.technoairlines.com/event/ostra-last-night-lostra-club-2026-12-31",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-macadam-nantes-2026-12-19",
+  "club": "macadam-nantes",
+  "date": "2026-12-19",
+  "time": "22:00–04:00",
+  "title": "Macadam • Lola Haro ~ Roman Danilo ~ Combe - curated by Combe",
+  "djs": [
+   "Lola Haro",
+   "Roman Danilo",
+   "Combe"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583861",
+  "url": "https://www.technoairlines.com/event/macadam-lola-haro-roman-danilo-combe-curated-by-combe-macadam-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-macadam-nantes-2026-12-20",
+  "club": "macadam-nantes",
+  "date": "2026-12-20",
+  "time": "06:00–12:00",
+  "title": "Gloria • Jane Fitz ~ Théo Muller ~ Aasana ~ GTI B2B Combe ~ Youl ~ Lamoureux ~ Taytay B2B L.I",
+  "djs": [
+   "Jane Fitz",
+   "Théo Muller",
+   "GTI",
+   "Combe",
+   "Youl",
+   "L.I (1)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2553201",
+  "url": "https://www.technoairlines.com/event/gloria-jane-fitz-theo-muller-aasana-gti-b2b-combe-lamoureux-macadam-2026-12-20",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-macadam-nantes-2026-12-26",
+  "club": "macadam-nantes",
+  "date": "2026-12-26",
+  "time": "22:00–04:00",
+  "title": "Macadam • Matilda ~ Noï (live) ~ David David",
+  "djs": [
+   "matilda (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2549688",
+  "url": "https://www.technoairlines.com/event/macadam-matilda-noi-live-david-david-macadam-2026-12-26",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-macadam-nantes-2026-12-31",
+  "club": "macadam-nantes",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "NYE 2027 · DARK DECO - PEARLS & FEATHERS",
+  "djs": [
+   "Jenny Cara",
+   "Malo Z",
+   "Maï-Linh",
+   "Solma"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572621",
+  "url": "https://www.technoairlines.com/event/nye-2027-%c2%b7-dark-deco-pearls-feathers-macadam-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-01",
+  "club": "macadam-nantes",
+  "date": "2027-01-01",
+  "time": "23:00–05:00",
+  "title": "Macadam • UNIVR.S ~ Katze B2B Doe Grise ~ Vaälha",
+  "djs": [
+   "Vaälha"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564407",
+  "url": "https://www.technoairlines.com/event/macadam-univr-s-katze-b2b-doe-grise-vaalha-macadam-2027-01-01",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-02",
+  "club": "macadam-nantes",
+  "date": "2027-01-02",
+  "time": "22:00–04:00",
+  "title": "Macadam • Deeplomatie ~ La Plaisir ~ Dj Wagon Bar b2b Léo Man",
+  "djs": [
+   "Léo Man"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564437",
+  "url": "https://www.technoairlines.com/event/macadam-deeplomatie-la-plaisir-dj-wagon-bar-b2b-leo-man-macadam-2027-01-02",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-09",
+  "club": "macadam-nantes",
+  "date": "2027-01-09",
+  "time": "22:00–04:00",
+  "title": "Macadam • Marie Poppers ~ MÅTH ~ VALISE",
+  "djs": [
+   "VALISE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564466",
+  "url": "https://www.technoairlines.com/event/macadam-marie-poppers-math-valise-macadam-2027-01-09",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-15",
+  "club": "macadam-nantes",
+  "date": "2027-01-15",
+  "time": "23:00–05:00",
+  "title": "Macadam • FAAST ~ PA//RA B2B Mariotte",
+  "djs": [
+   "FAAST"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564564",
+  "url": "https://www.technoairlines.com/event/macadam-faast-pa-ra-b2b-mariotte-macadam-2027-01-15",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-16",
+  "club": "macadam-nantes",
+  "date": "2027-01-16",
+  "time": "22:00–04:00",
+  "title": "Macadam • marino2 (live) ~ SIWAL ~ Antonyme",
+  "djs": [
+   "marino2",
+   "SIWAL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564588",
+  "url": "https://www.technoairlines.com/event/macadam-marino2-live-siwal-antonyme-macadam-2027-01-16",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-17",
+  "club": "macadam-nantes",
+  "date": "2027-01-17",
+  "time": "06:00–12:00",
+  "title": "Gloria • Moksha B2B Club Devotion ~ Youl B2B Scott P. ~ Clisco B2B Niol ~ Redluved B2B Kasar",
+  "djs": [
+   "Club Devotion",
+   "Youl",
+   "Scott P",
+   "Redluved",
+   "Kasar",
+   "David David"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580386",
+  "url": "https://www.technoairlines.com/event/gloria-moksha-b2b-club-devotion-youl-b2b-scott-p-clisco-b2b-nio-macadam-2027-01-17",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-warehouse-nantes-2026-12-19",
+  "club": "warehouse-nantes",
+  "date": "2026-12-19",
+  "time": "19:00–01:00",
+  "title": "Astropolis X Club de Jour with Kittin, DJ Hell, Sonic Crew",
+  "djs": [
+   "Miss Kittin",
+   "DJ Hell"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2555890",
+  "url": "https://www.technoairlines.com/event/astropolis-x-club-de-jour-with-kittin-dj-hell-sonic-crew-warehouse-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-warehouse-nantes-2027-01-16",
+  "club": "warehouse-nantes",
+  "date": "2027-01-16",
+  "time": "19:00–01:00",
+  "title": "Club de Jour invite KÖLSCH",
+  "djs": [
+   "Kolsch",
+   "Kölsch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2518456",
+  "url": "https://www.technoairlines.com/event/club-de-jour-invite-kolsch-warehouse-2027-01-16",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-warehouse-nantes-2027-01-22",
+  "club": "warehouse-nantes",
+  "date": "2027-01-22",
+  "time": "23:59–05:59",
+  "title": "Nantes Rave Techno with Anetha, Krl Mx",
+  "djs": [
+   "Anetha",
+   "Krl Mx",
+   "Britney Speed (FR)",
+   "Etienne Nogues"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589431",
+  "url": "https://www.technoairlines.com/event/nantes-rave-techno-with-anetha-krl-mx-warehouse-2027-01-22",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-warehouse-nantes-2027-01-23",
+  "club": "warehouse-nantes",
+  "date": "2027-01-23",
+  "time": "19:00–01:00",
+  "title": "CLUB DE JOUR with Myd, Mayou Picchu & Akalex",
+  "djs": [
+   "Myd",
+   "Akalex"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556694",
+  "url": "https://www.technoairlines.com/event/club-de-jour-with-myd-mayou-picchu-akalex-warehouse-2027-01-23",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-warehouse-nantes-2027-02-05",
+  "club": "warehouse-nantes",
+  "date": "2027-02-05",
+  "time": "23:59–05:59",
+  "title": "Cult Collective x Le Diable Au Corps au Warehouse Nantes",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2551868",
+  "url": "https://www.technoairlines.com/event/cult-collective-x-le-diable-au-corps-au-warehouse-nantes-warehouse-2027-02-05",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-warehouse-nantes-2027-02-06",
+  "club": "warehouse-nantes",
+  "date": "2027-02-06",
+  "time": "19:00–01:00",
+  "title": "CLUB DE JOUR with Worakls présente OVERTURE feat. Ekaterina Shelehova & Antonin Winter",
+  "djs": [
+   "Worakls",
+   "Quentin Schneider",
+   "Dan Bono"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2551849",
+  "url": "https://www.technoairlines.com/event/club-de-jour-with-worakls-presente-overture-feat-ekaterina-shelehova-warehouse-2027-02-06",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-warehouse-nantes-2027-02-12",
+  "club": "warehouse-nantes",
+  "date": "2027-02-12",
+  "time": "23:59–05:59",
+  "title": "Nantes Rave Techno with Nikolina",
+  "djs": [
+   "NIKOLINA_",
+   "BETÏSES",
+   "Enigmatik"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589448",
+  "url": "https://www.technoairlines.com/event/nantes-rave-techno-with-nikolina-warehouse-2027-02-12",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
