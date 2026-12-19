@@ -42937,5 +42937,74 @@
   "url": "https://www.technoairlines.com/event/77cellar-1-year-birthday-anniversary-tba-liquid-club-2027-02-12",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-crackhouse-gdansk-2026-12-19",
+  "club": "crackhouse-gdansk",
+  "date": "2026-12-19",
+  "time": "22:00–04:00",
+  "title": "HUMAN DYNAMICS: Marcal",
+  "djs": [
+   "Marcal",
+   "Humain"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591912",
+  "url": "https://www.technoairlines.com/event/human-dynamics-marcal-crackhouse-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-crackhouse-gdansk-2026-12-26",
+  "club": "crackhouse-gdansk",
+  "date": "2026-12-26",
+  "time": "22:00–04:00",
+  "title": "Sept ALL NIGHT LONG",
+  "djs": [
+   "Sept"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599035",
+  "url": "https://www.technoairlines.com/event/sept-all-night-long-crackhouse-2026-12-26",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-crackhouse-gdansk-2026-12-31",
+  "club": "crackhouse-gdansk",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "NYE 2027",
+  "djs": [
+   "CRANZ",
+   "Danté",
+   "Humain",
+   "sarfarmente",
+   "Fibon"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603957",
+  "url": "https://www.technoairlines.com/event/nye-2027-crackhouse-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-crackhouse-gdansk-2027-01-23",
+  "club": "crackhouse-gdansk",
+  "date": "2027-01-23",
+  "time": "22:00–04:00",
+  "title": "KYSH: FENIMORE",
+  "djs": [
+   "CRANZ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603962",
+  "url": "https://www.technoairlines.com/event/kysh-fenimore-crackhouse-2027-01-23",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
