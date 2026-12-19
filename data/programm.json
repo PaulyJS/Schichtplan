@@ -42785,5 +42785,157 @@
   "url": "https://www.technoairlines.com/event/o-s-m-w-s-t-a-by-techno-agency-gianpula-village-2026-12-18",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-liquid-club-san-gwann-2026-12-19",
+  "club": "liquid-club-san-gwann",
+  "date": "2026-12-19",
+  "time": "22:00–04:00",
+  "title": "Disorder",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585319",
+  "url": "https://www.technoairlines.com/event/disorder-liquid-club-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-liquid-club-san-gwann-2026-12-26",
+  "club": "liquid-club-san-gwann",
+  "date": "2026-12-26",
+  "time": "22:00–04:00",
+  "title": "REVOLVER pres. SANTØS & BLURRED MOVEMENT B2B VIVU [BOXING DAY KNOCKOUT]",
+  "djs": [
+   "SANTØS",
+   "VIVU (mt)",
+   "MAMO (2)",
+   "MALISTA",
+   "Lombz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580615",
+  "url": "https://www.technoairlines.com/event/revolver-pres-santos-blurred-movement-b2b-vivu-boxing-day-knockout-liquid-club-2026-12-26",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-liquid-club-san-gwann-2026-12-29",
+  "club": "liquid-club-san-gwann",
+  "date": "2026-12-29",
+  "time": "22:30–04:30",
+  "title": "Pudina tal-Milied 2026",
+  "djs": [
+   "Manthrax",
+   "Acidulant"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608356",
+  "url": "https://www.technoairlines.com/event/pudina-tal-milied-2026-liquid-club-2026-12-29",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-liquid-club-san-gwann-2027-01-08",
+  "club": "liquid-club-san-gwann",
+  "date": "2027-01-08",
+  "time": "22:00–04:00",
+  "title": "T6E RESILIENCE - Techno Agency - O.S.M.W.S.T.A",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607638",
+  "url": "https://www.technoairlines.com/event/t6e-resilience-techno-agency-o-s-m-w-s-t-a-liquid-club-2027-01-08",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-liquid-club-san-gwann-2027-01-08-2",
+  "club": "liquid-club-san-gwann",
+  "date": "2027-01-08",
+  "time": "22:00–04:00",
+  "title": "BRUTAL RAVE PRESENTS KM3L",
+  "djs": [
+   "Aiden Lee"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591875",
+  "url": "https://www.technoairlines.com/event/brutal-rave-presents-km3l-liquid-club-2027-01-08",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-liquid-club-san-gwann-2027-01-15",
+  "club": "liquid-club-san-gwann",
+  "date": "2027-01-15",
+  "time": "22:00–04:00",
+  "title": "SPEEDRA: 909 TAKEOVER",
+  "djs": [
+   "Claude Degas",
+   "Naomi Baldacchino",
+   "SPEEDQUEEN (PL)",
+   "TRÏÏSS",
+   "NEVYALC"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608861",
+  "url": "https://www.technoairlines.com/event/speedra-909-takeover-liquid-club-2027-01-15",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-liquid-club-san-gwann-2027-01-23",
+  "club": "liquid-club-san-gwann",
+  "date": "2027-01-23",
+  "time": "22:00–04:00",
+  "title": "Neolitika Club Night // CAIVA",
+  "djs": [
+   "CAIVA",
+   "Øblivion",
+   "Molario",
+   "PHYNYKS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601910",
+  "url": "https://www.technoairlines.com/event/neolitika-club-night-caiva-liquid-club-2027-01-23",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-liquid-club-san-gwann-2027-01-30",
+  "club": "liquid-club-san-gwann",
+  "date": "2027-01-30",
+  "time": "22:00–04:00",
+  "title": "Glitch Club Series: Ignez",
+  "djs": [
+   "Ignez",
+   "dafne",
+   "Kyle Cortis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588477",
+  "url": "https://www.technoairlines.com/event/glitch-club-series-ignez-liquid-club-2027-01-30",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-liquid-club-san-gwann-2027-02-12",
+  "club": "liquid-club-san-gwann",
+  "date": "2027-02-12",
+  "time": "22:00–04:00",
+  "title": "77CELLAR: 1 Year Birthday Anniversary: TBA",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596580",
+  "url": "https://www.technoairlines.com/event/77cellar-1-year-birthday-anniversary-tba-liquid-club-2027-02-12",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
