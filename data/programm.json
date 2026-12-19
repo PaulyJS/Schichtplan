@@ -42698,5 +42698,54 @@
   "url": "https://www.technoairlines.com/event/alarico-in-thessaloniki-block-33-2026-12-20",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-raze-palanga-2026-12-25",
+  "club": "raze-palanga",
+  "date": "2026-12-25",
+  "time": "23:00–05:00",
+  "title": "RąžėS KALĖDOS || Birds ~ Nocturno ~ Snatch",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607696",
+  "url": "https://www.technoairlines.com/event/razes-kaledos-birds-nocturno-snatch-raze-2026-12-25",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-raze-palanga-2026-12-31",
+  "club": "raze-palanga",
+  "date": "2026-12-31",
+  "time": "20:00–02:00",
+  "title": "TELL MEA APRÈS SKI: NEW YEARS PRE PARTY",
+  "djs": [
+   "HADES (LT)",
+   "LeQ (LT)",
+   "Saudargas"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612090",
+  "url": "https://www.technoairlines.com/event/tell-mea-apres-ski-new-years-pre-party-raze-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-raze-palanga-2026-12-31-2",
+  "club": "raze-palanga",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "RąžėS NAUJIEJI || Oyster ~ Less Feeling ~ Cport Cistema Live ~ Hades ~ GraRo",
+  "djs": [
+   "Less Feeling",
+   "Hades"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607704",
+  "url": "https://www.technoairlines.com/event/razes-naujieji-oyster-less-feeling-cport-cistema-live-hades-raze-2026-12-31",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
