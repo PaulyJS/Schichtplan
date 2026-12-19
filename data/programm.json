@@ -41199,5 +41199,185 @@
   "url": "https://www.technoairlines.com/event/somnia-with-marron-gaskessel-2027-02-06",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-d-club-lausanne-2027-01-01",
+  "club": "d-club-lausanne",
+  "date": "2027-01-01",
+  "time": "23:00–05:00",
+  "title": "Alex Nantaya, RŌSE, DEB MCCORMICK, ELINA",
+  "djs": [
+   "Alex Nantaya",
+   "Rōse (CH)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592609",
+  "url": "https://www.technoairlines.com/event/girl-power-happy-new-year-d-club-2027-01-01",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-d-club-lausanne-2027-01-08",
+  "club": "d-club-lausanne",
+  "date": "2027-01-08",
+  "time": "23:00–05:00",
+  "title": "Deborah De Luca",
+  "djs": [
+   "Deborah De Luca"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600414",
+  "url": "https://www.technoairlines.com/event/deborah-de-luca-d-club-2027-01-08",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-d-club-lausanne-2027-01-15",
+  "club": "d-club-lausanne",
+  "date": "2027-01-15",
+  "time": "23:00–05:00",
+  "title": "Subset with Wilkinson // Lausanne",
+  "djs": [
+   "Wilkinson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2558715",
+  "url": "https://www.technoairlines.com/event/subset-with-wilkinson-lausanne-d-club-2027-01-15",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-d-club-lausanne-2027-01-15-2",
+  "club": "d-club-lausanne",
+  "date": "2027-01-15",
+  "time": "23:00–05:00",
+  "title": "Wilkinson",
+  "djs": [
+   "Wilkinson",
+   "Synapse"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2535034",
+  "url": "https://www.technoairlines.com/event/wilkinson-d-club-2027-01-15",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-d-club-lausanne-2027-01-22",
+  "club": "d-club-lausanne",
+  "date": "2027-01-22",
+  "time": "23:00–05:00",
+  "title": "999999999 => Techno with us",
+  "djs": [
+   "999999999"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606978",
+  "url": "https://www.technoairlines.com/event/999999999-techno-with-us-d-club-2027-01-22",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-d-club-lausanne-2027-01-29",
+  "club": "d-club-lausanne",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "PERCEVAL => TECHNO CAVALERIE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606969",
+  "url": "https://www.technoairlines.com/event/perceval-techno-cavalerie-d-club-2027-01-29",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-folklor-lausanne-2026-12-19",
+  "club": "folklor-lausanne",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "10 YEARS Folklor #7 x Thats' All Folks /// Alex Kassian - Madame Roche - TT",
+  "djs": [
+   "Alex Kassian",
+   "Madame Roche",
+   "TT (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606336",
+  "url": "https://www.technoairlines.com/event/10-years-folklor-7-x-thats-all-folks-alex-kassian-madame-roche-folklor-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-folklor-lausanne-2026-12-24",
+  "club": "folklor-lausanne",
+  "date": "2026-12-24",
+  "time": "23:59–05:59",
+  "title": "After Lokal /// Add - Koala S - Lucas Aliu x Felipe Acevedo",
+  "djs": [
+   "Lucas Aliu",
+   "Felipe Acevedo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608527",
+  "url": "https://www.technoairlines.com/event/after-lokal-add-koala-s-lucas-aliu-x-felipe-acevedo-folklor-2026-12-24",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-folklor-lausanne-2026-12-25",
+  "club": "folklor-lausanne",
+  "date": "2026-12-25",
+  "time": "23:59–05:59",
+  "title": "Liquid Dimensions /// Z3nkai - Alice - Amazon - Akayun - Xta'J - Absolem",
+  "djs": [
+   "Xta'J"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608545",
+  "url": "https://www.technoairlines.com/event/liquid-dimensions-z3nkai-alice-amazon-akayun-xtaj-absol-folklor-2026-12-25",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-folklor-lausanne-2026-12-26",
+  "club": "folklor-lausanne",
+  "date": "2026-12-26",
+  "time": "23:59–05:59",
+  "title": "Groove & Juicy /// Olivia x Madnax - Ines x Margaux Plays",
+  "djs": [
+   "Madnax",
+   "Margaux Plays"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608549",
+  "url": "https://www.technoairlines.com/event/groove-juicy-olivia-x-madnax-ines-x-margaux-plays-folklor-2026-12-26",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-folklor-lausanne-2027-01-30",
+  "club": "folklor-lausanne",
+  "date": "2027-01-30",
+  "time": "23:59–05:59",
+  "title": "Bliss // Lea Lisa + tba",
+  "djs": [
+   "Lea Lisa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605080",
+  "url": "https://www.technoairlines.com/event/bliss-lea-lisa-tba-folklor-2027-01-30",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
