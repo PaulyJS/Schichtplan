@@ -3885,10 +3885,10 @@
   "date": "2027-02-12",
   "time": "ab 20:00",
   "venue": "Schön & Frölich",
-  "city": "Niedersachsen",
+  "city": "Braunschweig",
   "country": "DE",
   "djs": [
-   "GEORGE RADSPORT",
+   "George Radsport",
    "JOKESONYOU",
    "Antonym",
    "Elon Bass",
@@ -3902,9 +3902,9 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2602441",
   "url": "https://ra.co/events/2602441",
-  "note": "Ort laut RA: Niedersachsen (Stadt nicht angegeben). Preis siehe RA (aus RA-Tourdaten übernommen).",
+  "note": "Preis siehe RA.",
   "addedAt": 1797323868220,
-  "updatedAt": 1797323868220
+  "updatedAt": 1797661381868
  },
  {
   "id": "2027-02-13-antwerpen-antwerp-expo",

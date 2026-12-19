@@ -1398,7 +1398,10 @@
   "area": "Mitte",
   "address": "Molkenmarkt 2, 10179 Berlin",
   "type": "Eventlocation",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "lat": 52.5157,
+  "lng": 13.4096,
+  "website": "https://www.alte-muenze-berlin.de"
  },
  {
   "id": "amt-berlin",
@@ -1525,8 +1528,12 @@
   "name": "Coco Boule",
   "city": "Berlin",
   "country": "DE",
-  "note": "Stammdaten folgen über die tägliche Kontrolle",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "address": "Prinzenstraße 85D–F, 10969 Berlin",
+  "area": "Kreuzberg · Moritzplatz",
+  "lat": 52.5022,
+  "lng": 13.4111,
+  "type": "Eventlocation"
  },
  {
   "id": "crack-bellmer-berlin",
@@ -1936,8 +1943,12 @@
   "city": "Berlin",
   "country": "DE",
   "sound": "Techno · Hard Techno",
-  "note": "Stammdaten folgen über die tägliche Kontrolle",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "address": "Dorotheenstraße 30, 10117 Berlin",
+  "area": "Mitte",
+  "sources": {
+   "ra": "https://ra.co/events/2535699"
+  }
  },
  {
   "id": "prince-charles-berlin",
@@ -1947,7 +1958,9 @@
   "area": "Kreuzberg",
   "address": "Prinzenstraße 85F, 10969 Berlin",
   "sound": "House · Techno",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "lat": 52.5022,
+  "lng": 13.4111
  },
  {
   "id": "renate-berlin",
@@ -2059,7 +2072,9 @@
   "area": "Friedrichshain · RAW-Gelände",
   "address": "Revaler Straße 99, 10245 Berlin",
   "sound": "Techno · Hard Techno",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "lat": 52.5077,
+  "lng": 13.4543
  },
  {
   "id": "tresor-berlin",
@@ -10681,8 +10696,12 @@
   "city": "Berlin",
   "country": "DE",
   "type": "Konzerthalle",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "Am Flutgraben 2, 12435 Berlin",
+  "area": "Alt-Treptow",
+  "lat": 52.4965,
+  "lng": 13.4536,
+  "website": "https://festsaal-kreuzberg.de"
  },
  {
   "id": "nx-newcastle",
@@ -11069,5 +11088,37 @@
   "country": "ES",
   "note": "Stammdaten folgen (Adresse).",
   "addedAt": 1797575091330
+ },
+ {
+  "id": "schon-frolich-braunschweig",
+  "name": "Schön & Frölich",
+  "city": "Braunschweig",
+  "country": "DE",
+  "address": "Broitzemer Straße 220, 38118 Braunschweig",
+  "aliases": [
+   "Schön & Frölich"
+  ],
+  "sources": {
+   "songkick": "https://tickets.songkick.com/venues/4626441-schon-and-frolich",
+   "ra": "https://ra.co/events/2602441"
+  },
+  "addedAt": 1797661381868
+ },
+ {
+  "id": "savski-nasip-belgrad",
+  "name": "Savski Nasip",
+  "city": "Belgrad",
+  "cityAlt": "Belgrade",
+  "country": "RS",
+  "area": "Novi Beograd",
+  "aliases": [
+   "Savski Nasip, New Belgrade"
+  ],
+  "type": "Open-Air-/Eventgelände",
+  "sources": {
+   "ra": "https://ra.co/events/2601322"
+  },
+  "note": "Gelände am Save-Damm in Neu-Belgrad; genaue Adresse folgt",
+  "addedAt": 1797661381868
  }
 ]
