@@ -41412,5 +41412,102 @@
   "url": "https://www.technoairlines.com/event/30-anos-de-techno-horacio-cruz-industrial-copera-2027-02-06",
   "addedAt": 1797677312703,
   "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-studio-club-malaga-2026-12-19",
+  "club": "studio-club-malaga",
+  "date": "2026-12-19",
+  "time": "23:59–05:59",
+  "title": "STUDIO X COCOA",
+  "djs": [
+   "HoneyLuv",
+   "Miluhska",
+   "Ssero"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587434",
+  "url": "https://www.technoairlines.com/event/studio-x-cocoa-studio-club-2026-12-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-studio-club-malaga-2027-01-01",
+  "club": "studio-club-malaga",
+  "date": "2027-01-01",
+  "time": "12:00–18:00",
+  "title": "STUDIO CLUB NEW YEAR",
+  "djs": [
+   "Alci",
+   "Auggië",
+   "Bambi-S",
+   "BELLA (NL)",
+   "Bontan",
+   "Chelina Manuhutu",
+   "Cuartero",
+   "Gabrielle Kwarteng",
+   "Felipe Bravo",
+   "Gerd Janson",
+   "Joëlla Jackson",
+   "Jean Pierre"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577415",
+  "url": "https://www.technoairlines.com/event/studio-club-new-year-studio-club-2027-01-01",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-studio-club-malaga-2027-01-08",
+  "club": "studio-club-malaga",
+  "date": "2027-01-08",
+  "time": "23:59–05:59",
+  "title": "STRUCTONE X STUDIO",
+  "djs": [
+   "Blasha & Allatt",
+   "Lacchesi",
+   "Mac Declos"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607051",
+  "url": "https://www.technoairlines.com/event/structone-x-studio-studio-club-2027-01-08",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-studio-club-malaga-2027-01-09",
+  "club": "studio-club-malaga",
+  "date": "2027-01-09",
+  "time": "23:59–05:59",
+  "title": "Studio Club Invites: Alinka, Âme Live, Fafi Abdel Nour, Procer",
+  "djs": [
+   "Alinka",
+   "Âme",
+   "Fafi Abdel Nour"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607049",
+  "url": "https://www.technoairlines.com/event/studio-club-invites-alinka-ame-live-fafi-abdel-nour-procer-studio-club-2027-01-09",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
+ },
+ {
+  "id": "p-studio-club-malaga-2027-01-16",
+  "club": "studio-club-malaga",
+  "date": "2027-01-16",
+  "time": "23:59–05:59",
+  "title": "Studio Club Invites: Skream",
+  "djs": [
+   "Skream"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605337",
+  "url": "https://www.technoairlines.com/event/studio-club-invites-skream-studio-club-2027-01-16",
+  "addedAt": 1797677312703,
+  "updatedAt": 1797677312703
  }
 ]
