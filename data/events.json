@@ -5536,6 +5536,28 @@
   "updatedAt": 1797574989878
  },
  {
+  "id": "2027-04-27-breda-oranje-zoet",
+  "title": "Oranje Zoet (Koningsdag)",
+  "date": "2027-04-27",
+  "time": "",
+  "venue": "Oranje Zoet",
+  "city": "Breda",
+  "country": "NL",
+  "djs": [
+   "Pegassi"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/festival/oranje-zoet-breda-netherlands-2027",
+  "saleNote": "",
+  "note": "Eintägiges Festival am Königstag",
+  "addedAt": 1797661522698,
+  "updatedAt": 1797661522698
+ },
+ {
   "time": "",
   "labels": [],
   "flagship": true,
@@ -5597,6 +5619,28 @@
   "note": "Zuordnung unsicher: NYCO – Quelle unterscheidet nicht zwischen Nyco (FR) und NYCO (NL).",
   "addedAt": 1797574989878,
   "updatedAt": 1797574989878
+ },
+ {
+  "id": "2027-05-05-lyon-nuits-sonores",
+  "title": "Nuits Sonores 2027",
+  "date": "2027-05-05",
+  "time": "05.–09.05.",
+  "venue": "Nuits Sonores",
+  "city": "Lyon",
+  "country": "FR",
+  "djs": [
+   "Pegassi"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/festival/nuits-sonores-lyon-france-2027",
+  "saleNote": "",
+  "note": "Festival 5.–9. Mai; Pegassis Tag noch nicht bekannt",
+  "addedAt": 1797661522698,
+  "updatedAt": 1797661522698
  },
  {
   "id": "2027-05-08-s-hertogenbosch-pettelaarse-schans",
@@ -5678,6 +5722,28 @@
   "note": "",
   "addedAt": 1797574989878,
   "updatedAt": 1797574989878
+ },
+ {
+  "id": "2027-05-29-rostock-arena-rave-summer-festival",
+  "title": "Arena Rave Summer Festival",
+  "date": "2027-05-29",
+  "time": "",
+  "venue": "Arena Rave Summer Festival",
+  "city": "Rostock",
+  "country": "DE",
+  "djs": [
+   "Somewhen"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://tickets.arena-rave.de/f29faaa814994a6f9869e4086a2ec706",
+  "url": "https://www.technoairlines.com/artist/somewhen",
+  "saleNote": "",
+  "note": "Festival-Tag; Gelände und weiteres Line-up noch offen",
+  "addedAt": 1797661522698,
+  "updatedAt": 1797661522698
  },
  {
   "id": "2027-06-12-bern-bernexpo-halle",

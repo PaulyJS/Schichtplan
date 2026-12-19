@@ -46,10 +46,11 @@
   "typ": "Stadt",
   "sound": "Hard Techno, Bounce, Techno",
   "fit": 3,
-  "lineup": "2026 dabei: Pegassi, Cara Elizabeth",
+  "lineup": "2027 (laut Artist-Kalender, offiziell noch nicht angekündigt): Serafina · Vorjahr (2026): Pegassi, Cara Elizabeth",
   "note": "14–6 Uhr, indoor + outdoor",
   "ticketUrl": "https://mdlr.be",
-  "url": "https://modul-air.com"
+  "url": "https://modul-air.com",
+  "changedAt": 1797661522746
  },
  {
   "id": "time-warp-germany",
@@ -446,11 +447,11 @@
   "typ": "Camping",
   "sound": "Techno, Power Trance, Hardstyle, EDM",
   "fit": 3,
-  "lineup": "2027 bisher: David Guetta (Monolith-Show), FiNCH · Vorjahr (2026): Cara Elizabeth, Kobosil, PRADA2000, Paraçek, Cleopard2000, Trancemaster Krause",
+  "lineup": "2027 bisher: Somewhen (laut Artist-Kalender), David Guetta (Monolith-Show), FiNCH · Vorjahr (2026): Cara Elizabeth, Kobosil, PRADA2000, Paraçek, Cleopard2000, Trancemaster Krause",
   "note": "Arena Stage für Techno",
   "ticketUrl": "https://tickets.airbeat-one.de",
   "url": "https://airbeat-one.de",
-  "changedAt": 1797315641369
+  "changedAt": 1797661522746
  },
  {
   "id": "dour-festival",
