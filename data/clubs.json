@@ -347,7 +347,9 @@
   "area": "Saint-Josse-ten-Noode",
   "address": "Rue Royale 236, 1210 Bruxelles",
   "type": "Konzerthaus",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "lat": 50.8547,
+  "lng": 4.366
  },
  {
   "id": "brussels-expo-brussel",
@@ -357,7 +359,9 @@
   "area": "Heysel",
   "address": "Place de Belgique 1, 1020 Bruxelles",
   "type": "Messe",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "lat": 50.8999,
+  "lng": 4.3392
  },
  {
   "id": "c12-brussel",
@@ -676,7 +680,9 @@
   "country": "CH",
   "address": "Messeplatz 10, 4058 Basel",
   "type": "Messe",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "lat": 47.5634,
+  "lng": 7.6008
  },
  {
   "id": "nordstern-basel",
@@ -972,7 +978,9 @@
   "area": "Oerlikon",
   "address": "Wallisellenstrasse 45, 8050 Zürich",
   "type": "Arena",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "lat": 47.4115,
+  "lng": 8.5516
  },
  {
   "id": "hive-zurich",
@@ -2358,7 +2366,9 @@
   "country": "DE",
   "address": "Arena-Straße 1, 40474 Düsseldorf",
   "type": "Arena",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "lat": 51.2617,
+  "lng": 6.7331
  },
  {
   "id": "nachtresidenz-dusseldorf",
@@ -4538,7 +4548,9 @@
   "country": "ES",
   "address": "Avenida del Partenón 5, 28042 Madrid",
   "type": "Messe",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "lat": 40.4636,
+  "lng": -3.6167
  },
  {
   "id": "lab-theclub-madrid",
@@ -9454,7 +9466,9 @@
   "country": "UK",
   "address": "Exhibition Way, Glasgow G3 8YW",
   "type": "Arena",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "lat": 55.8603,
+  "lng": -4.2862
  },
  {
   "id": "beaverworks-leeds",
@@ -10740,8 +10754,11 @@
   "city": "London",
   "country": "UK",
   "type": "Konzerthalle",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "",
+  "addedAt": 1797575091330,
+  "address": "211 Stockwell Road, London SW9 9SL",
+  "lat": 51.4651,
+  "lng": -0.1149
  },
  {
   "id": "gaffe-london",
@@ -10757,8 +10774,11 @@
   "city": "London",
   "country": "UK",
   "type": "Konzerthalle",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "",
+  "addedAt": 1797575091330,
+  "address": "Chalk Farm Road, London NW1 8EH",
+  "lat": 51.5432,
+  "lng": -0.1519
  },
  {
   "id": "sala-independance-club-madrid",
@@ -10880,8 +10900,11 @@
   "city": "Amsterdam",
   "country": "NL",
   "type": "Konzerthalle",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "",
+  "addedAt": 1797575091330,
+  "address": "Johan Cruijff Boulevard 590, 1101 DS Amsterdam",
+  "lat": 52.3122,
+  "lng": 4.9446
  },
  {
   "id": "centraal-station-antwerp-antwerpen",
@@ -11004,8 +11027,11 @@
   "city": "Rotterdam",
   "country": "NL",
   "type": "Arena",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "",
+  "addedAt": 1797575091330,
+  "address": "Ahoyweg 10, 3084 BA Rotterdam",
+  "lat": 51.8836,
+  "lng": 4.4887
  },
  {
   "id": "de-vereeniging-nijmegen",
@@ -11023,8 +11049,11 @@
   "city": "Mailand",
   "cityAlt": "Milan",
   "country": "IT",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "",
+  "addedAt": 1797575091330,
+  "address": "Via Valtellina 25, 20159 Milano",
+  "lat": 45.4924,
+  "lng": 9.1835
  },
  {
   "id": "le-transbordeur-lyon",
@@ -11032,8 +11061,11 @@
   "city": "Lyon",
   "country": "FR",
   "type": "Konzerthalle",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "note": "",
+  "addedAt": 1797575091330,
+  "address": "3 Boulevard de Stalingrad, 69100 Villeurbanne",
+  "lat": 45.7838,
+  "lng": 4.8607
  },
  {
   "id": "goja-music-hall-prag",
@@ -11069,8 +11101,11 @@
   "city": "Marseille",
   "country": "FR",
   "type": "Kulturzentrum",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "",
+  "addedAt": 1797575091330,
+  "address": "41 Rue Jobin, 13003 Marseille",
+  "lat": 43.3106,
+  "lng": 5.3906
  },
  {
   "id": "bernexpo-halle",
