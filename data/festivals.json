@@ -261,10 +261,10 @@
   "note": "Stadion-Festival mit Camping",
   "price": "ab 69 € (Tagesticket Fr), 3 Tage 159 €",
   "priceMin": 69,
-  "saleNote": "3-Tages-Ticket 159 € laut Shop nur bis Sonntag (20.12.)",
+  "saleNote": "3 Tage 159 € (Front of Stage 199 €), Tagestickets Fr 69 € / Sa 89 € / So 79 €; FOS Samstag aktuell nicht verfügbar (Stand 19.12.)",
   "ticketUrl": "https://www.worldclubdome.com/en/tickets",
   "url": "https://www.worldclubdome.com",
-  "changedAt": 1797488724130
+  "changedAt": 1797748020287
  },
  {
   "id": "verknipt-festival",
@@ -467,7 +467,11 @@
   "lineup": "2027 bestätigt: Kettama, Pegassi, Nikolina, PRADA2000, Ueberrest (+ Holy Priest, KI/KI, Novah, VTSS, Onlynumbers, Natte Visstick, Vieze Asbak, Angerfist, Lil Texas, Davyboi, Paul Kalkbrenner …) · Vorjahr (2026): Kuko, Benwal",
   "note": "Großer Campingplatz, gemischt mit Rap/Rock. Erste 44 Namen am 04.12.2026; Ticket-Welle 0 angekündigt, Shop zeitweise „offsale“.",
   "url": "https://www.dourfestival.eu",
-  "changedAt": 1797417391837
+  "changedAt": 1797748002139,
+  "price": "ab 80 € (1 Tag) · 5 Tage 200 €",
+  "priceMin": 80,
+  "ticketUrl": "https://www.dourfestival.eu/en/tickets/",
+  "saleNote": "Wave 1 im Verkauf, Preise steigen je Wave (Camping teils schon Wave 2/ausverkauft)"
  },
  {
   "id": "electric-love",

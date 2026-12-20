@@ -641,5 +641,16 @@
   "djs": [],
   "note": "Ehrnau.Rave findet noch dieses Jahr statt: Techno-Nacht am 26.12. im Schloss Ehrnau, Tickets über Stagedates.",
   "url": "https://www.technoairlines.com/festival/ehrnau-rave-mautern-in-steiermark-austria-2026"
+ },
+ {
+  "id": "2026-12-20-dour-festival-ticket",
+  "at": 1797748002139,
+  "kind": "ticket",
+  "festival": "Dour Festival",
+  "festivalId": "dour-festival",
+  "event": "7.–11.07.2027 · Dour (BE)",
+  "djs": [],
+  "note": "Dour Festival 2027: Wave 1 läuft – Tagespass ab 80 €, 5-Tage-Pass ab 200 €; die Preise steigen mit jeder Wave.",
+  "url": "https://www.dourfestival.eu/en/tickets/"
  }
 ]
