@@ -11155,5 +11155,21 @@
   },
   "note": "Gelände am Save-Damm in Neu-Belgrad; genaue Adresse folgt",
   "addedAt": 1797661381868
+ },
+ {
+  "id": "brabanthallen-s-hertogenbosch",
+  "name": "Brabanthallen",
+  "city": "'s-Hertogenbosch",
+  "cityAlt": "Den Bosch",
+  "country": "NL",
+  "type": "Halle",
+  "address": "Diezekade 2, 5222 AK 's-Hertogenbosch",
+  "lat": 51.6996,
+  "lng": 5.2961,
+  "website": "https://www.brabanthallen.nl",
+  "sound": "Hard Techno · Hardstyle (Indoor-Events)",
+  "aliases": [],
+  "note": "Messe-/Eventhallen; u. a. Tegendraads Indoor",
+  "addedAt": 1797747904691
  }
 ]

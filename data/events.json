@@ -2338,6 +2338,33 @@
   "updatedAt": 1797417110395
  },
  {
+  "labels": [],
+  "flagship": true,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://wijzijntegendraads.nl/indoor/",
+  "saleNote": "Final-Tickets zu ca. 85 % verkauft (Stand 19.12.)",
+  "note": "18+; DYEN mit Oorsprong-Set 2.0; Preis auf der Seite nicht angegeben",
+  "time": "13:00–23:00",
+  "id": "2027-01-09-s-hertogenbosch-brabanthallen-tegendraads-indoor",
+  "title": "Tegendraads Indoor 2027",
+  "date": "2027-01-09",
+  "venue": "Brabanthallen",
+  "city": "'s-Hertogenbosch",
+  "country": "NL",
+  "djs": [
+   "Kobosil",
+   "Ueberrest",
+   "Alignment",
+   "DYEN",
+   "SLVL",
+   "Vieze Asbak"
+  ],
+  "url": "https://wijzijntegendraads.nl/indoor/",
+  "addedAt": 1797747892608,
+  "updatedAt": 1797747892608
+ },
+ {
   "id": "2027-01-15-berlin-humboldthain-anechoic",
   "title": "Anechoic",
   "date": "2027-01-15",
@@ -2688,6 +2715,7 @@
   "country": "DE",
   "djs": [
    "DVAID",
+   "WILDERÍCH",
    "LILLIVEE"
   ],
   "labels": [],
@@ -2699,7 +2727,7 @@
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1797747837408
  },
  {
   "id": "2027-01-23-berlin-lokschuppen-milliampere",
