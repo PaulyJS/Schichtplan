@@ -630,5 +630,16 @@
   "djs": [],
   "note": "Der Presale für Love Family Park 2027 läuft: Early Bird ab 69,99 € (Tag) bzw. 109,99 € (Wochenende), danach Phase 1 ab 79,99 €.",
   "url": "https://www.lovefamilypark.com/tickets"
+ },
+ {
+  "id": "2026-12-20-ehrnau-rave-date",
+  "at": 1797747957687,
+  "kind": "date",
+  "festival": "Ehrnau.Rave",
+  "festivalId": "ehrnau-rave",
+  "event": "Sa, 26.12.2026 · Schloss Ehrnau, Mautern (AT)",
+  "djs": [],
+  "note": "Ehrnau.Rave findet noch dieses Jahr statt: Techno-Nacht am 26.12. im Schloss Ehrnau, Tickets über Stagedates.",
+  "url": "https://www.technoairlines.com/festival/ehrnau-rave-mautern-in-steiermark-austria-2026"
  }
 ]
