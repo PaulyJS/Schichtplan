@@ -2868,6 +2868,32 @@
   "updatedAt": 1797417110395
  },
  {
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/hoom-invites-notmytype-saltysis-shilo-vatoz-locoz-wilderich/01a1fc80-59b1-75af-93bd-568acf868e02",
+  "saleNote": "",
+  "note": "Preis noch nicht gefunden; Quell-URL enthält „dec-4“ – Datum 23.01. laut Eventseite, leicht unsicher (selber Abend wie MILLIAMPERE Berlin)",
+  "time": "ab 22:00",
+  "id": "2027-01-23-hamburg-edelfettwerk-hoom",
+  "title": "HOOM invites NOTMYTYPE, SALTYSIS, SHILO, VATOZ LOCOZ, WILDERÍCH",
+  "date": "2027-01-23",
+  "venue": "EDELFETTWERK",
+  "city": "Hamburg",
+  "country": "DE",
+  "djs": [
+   "WILDERÍCH",
+   "NOTMYTYPE",
+   "Saltysis",
+   "Shilo",
+   "Vatoz Locoz"
+  ],
+  "url": "https://www.technoairlines.com/event/hoom-invites-notmytype-saltysis-shilo-vatoz-locoz-wilderich-dec-4-edelfettwerk-2027-01-23",
+  "addedAt": 1797747697485,
+  "updatedAt": 1797747697485
+ },
+ {
   "time": "ab 23:00",
   "labels": [],
   "flagship": false,
@@ -3258,7 +3284,8 @@
   "djs": [
    "DJ Dreckisch",
    "DIXI",
-   "crystal crimez (2)"
+   "crystal crimez (2)",
+   "crystal crimez"
   ],
   "labels": [],
   "flagship": false,
@@ -3267,9 +3294,9 @@
   "ticketUrl": "https://ra.co/events/2589043",
   "url": "https://www.technoairlines.com/event/tranceport-fridas-pier-2027-01-30",
   "saleNote": "",
-  "note": "",
+  "note": "Preis noch nicht gefunden",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1797747775790
  },
  {
   "id": "2027-02-02-berlin-der-weisse-hase-smash-hart",
@@ -3478,6 +3505,33 @@
   "note": "Line-up noch nicht komplett",
   "addedAt": 1797661284633,
   "updatedAt": 1797661284633
+ },
+ {
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599099",
+  "saleNote": "",
+  "note": "Preis noch nicht gefunden",
+  "time": "ab 20:00",
+  "id": "2027-02-05-koln-schrotty-303-carnival",
+  "title": "303 presents Carnival",
+  "date": "2027-02-05",
+  "venue": "Schrotty",
+  "city": "Köln",
+  "country": "DE",
+  "djs": [
+   "DJ Dreckisch",
+   "SANTØS",
+   "SHVDZ",
+   "SUSKA",
+   "NAKAMA",
+   "Miss Rapid"
+  ],
+  "url": "https://www.technoairlines.com/event/303-presents-carnival-schrotty-2027-02-06",
+  "addedAt": 1797747739553,
+  "updatedAt": 1797747739553
  },
  {
   "id": "2027-02-06-amsterdam-levenslang-polyamor",
@@ -3746,6 +3800,33 @@
   "id": "2027-02-06-wien-grelle-forelle",
   "addedAt": 1797417110395,
   "updatedAt": 1797417110395
+ },
+ {
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612711",
+  "saleNote": "",
+  "note": "Preis noch nicht gefunden",
+  "time": "ab 21:00",
+  "id": "2027-02-06-koln-schrotty-desire",
+  "title": "Desire with Mika Heggemann, Trancy, BAUGRUPPE90, BIIANCO",
+  "date": "2027-02-06",
+  "venue": "Schrotty",
+  "city": "Köln",
+  "country": "DE",
+  "djs": [
+   "Mika Heggemann",
+   "Trancy",
+   "BAUGRUPPE90",
+   "BIIANCO",
+   "Redfocks",
+   "Robin Tasi"
+  ],
+  "url": "https://www.technoairlines.com/event/desire-with-mika-heggemann-trancy-baugruppe90-biianco-a-m-schrotty-2027-02-06",
+  "addedAt": 1797747739553,
+  "updatedAt": 1797747739553
  },
  {
   "id": "2027-02-08-koln-gewolbe",
@@ -4574,6 +4655,28 @@
   "note": "",
   "addedAt": 1797574989878,
   "updatedAt": 1797574989878
+ },
+ {
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2576311",
+  "saleNote": "",
+  "note": "Weitere Acts noch nicht bekannt; Preis noch nicht gefunden",
+  "time": "ab 18:00",
+  "id": "2027-02-27-hamburg-edelfettwerk-paracek-invites",
+  "title": "VER pres. PARAÇEK INVITES (Early Rave)",
+  "date": "2027-02-27",
+  "venue": "EDELFETTWERK",
+  "city": "Hamburg",
+  "country": "DE",
+  "djs": [
+   "Paraçek"
+  ],
+  "url": "https://www.technoairlines.com/event/ver-pres-paracek-invites-early-rave-edelfettwerk-2027-02-27",
+  "addedAt": 1797747739553,
+  "updatedAt": 1797747739553
  },
  {
   "id": "2027-02-28-muenchen-zenith-paracek-invites",
