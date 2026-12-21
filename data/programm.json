@@ -28655,13 +28655,18 @@
   "date": "2027-01-29",
   "time": "ab 23:59",
   "title": "Entrance",
-  "djs": [],
+  "djs": [
+   "Angel K",
+   "Grenouillette",
+   "Hjalte",
+   "Stereo Visions"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2607733",
   "url": "https://www.technoairlines.com/event/entrance-romantica-2027-01-29",
   "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
+  "updatedAt": 1797850290049
  },
  {
   "id": "p-roxy-prag-2027-01-29",
@@ -29875,14 +29880,15 @@
   "djs": [
    "DJ DRECKISCH",
    "DIXI",
-   "crystal crimez (2)"
+   "crystal crimez (2)",
+   "DJ Dreckisch"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2589043",
   "url": "https://www.technoairlines.com/event/tranceport-fridas-pier-2027-01-30",
   "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
+  "updatedAt": 1797850290049
  },
  {
   "id": "p-fuse-brussel-2027-01-30",
@@ -40272,5 +40278,37 @@
   "url": "https://www.technoairlines.com/event/all-day-classic-house-camp-and-furnace-2027-01-02",
   "addedAt": 1797850281449,
   "updatedAt": 1797850281449
+ },
+ {
+  "id": "p-romantica-stuttgart-2026-12-22",
+  "club": "romantica-stuttgart",
+  "date": "2026-12-22",
+  "time": "23:30–05:30",
+  "title": "MÄRCHENSTUNDE am DIENSTAG mit ALVIN KYER",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613125",
+  "url": "https://www.technoairlines.com/event/marchenstunde-am-dienstag-mit-alvin-kyer-romantica-2026-12-22",
+  "addedAt": 1797850290049,
+  "updatedAt": 1797850290049
+ },
+ {
+  "id": "p-romantica-stuttgart-2026-12-24",
+  "club": "romantica-stuttgart",
+  "date": "2026-12-24",
+  "time": "23:30–05:30",
+  "title": "HOLY KATZENGOLD an HEILIGABEND mit DIXI, Raphael Dincsoy & Femcat",
+  "djs": [
+   "DIXI",
+   "Femcat",
+   "Raphael Dincsoy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613126",
+  "url": "https://www.technoairlines.com/event/holy-katzengold-an-heiligabend-mit-dixi-raphael-dincsoy-femcat-romantica-2026-12-24",
+  "addedAt": 1797850290049,
+  "updatedAt": 1797850290049
  }
 ]
