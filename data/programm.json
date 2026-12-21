@@ -40326,5 +40326,38 @@
   "url": "https://www.technoairlines.com/event/nye-salon-des-amateurs-2027-01-01",
   "addedAt": 1797850299969,
   "updatedAt": 1797850299969
+ },
+ {
+  "id": "p-basis-utrecht-2026-12-26",
+  "club": "basis-utrecht",
+  "date": "2026-12-26",
+  "time": "23:59–05:59",
+  "title": "BASIS/ GWELDBATUN All Night Long",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/basis-gweldbatun-all-night-long/01a0f1fb-3665-75cf-97a1-58b195818a5e",
+  "url": "https://www.technoairlines.com/event/basis-gweldbatun-all-night-long-basis-2026-12-26",
+  "addedAt": 1797850303620,
+  "updatedAt": 1797850303620
+ },
+ {
+  "id": "p-kabul-a-gogo-utrecht-2027-02-13",
+  "club": "kabul-a-gogo-utrecht",
+  "date": "2027-02-13",
+  "time": "22:00–04:00",
+  "title": "FreaX - Indoor Festival",
+  "djs": [
+   "Sevenum Six",
+   "Stefan ZMK",
+   "Robbers",
+   "vexer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581466",
+  "url": "https://www.technoairlines.com/event/freax-indoor-festival-kabul-a-gogo-2027-02-13",
+  "addedAt": 1797850303620,
+  "updatedAt": 1797850303620
  }
 ]
