@@ -39680,5 +39680,24 @@
   "url": "https://www.technoairlines.com/event/kosmos-with-kosmo-elipamanoke-2027-02-06",
   "addedAt": 1797850148540,
   "updatedAt": 1797850148540
+ },
+ {
+  "id": "p-brancaleone-rom-2027-01-09",
+  "club": "brancaleone-rom",
+  "date": "2027-01-09",
+  "time": "22:30–04:30",
+  "title": "GATE NACHT",
+  "djs": [
+   "Paula Sanz",
+   "Pug.",
+   "Soffice",
+   "Jacopo Forli"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602967",
+  "url": "https://www.technoairlines.com/event/gate-tba-tba-2027-01-09",
+  "addedAt": 1797850201641,
+  "updatedAt": 1797850201641
  }
 ]
