@@ -39897,5 +39897,22 @@
   "url": "https://www.technoairlines.com/event/toffler-presents-rebekah-toffler-2027-02-12",
   "addedAt": 1797850242000,
   "updatedAt": 1797850242000
+ },
+ {
+  "id": "p-bunker-turin-2027-02-12",
+  "club": "bunker-turin",
+  "date": "2027-02-12",
+  "time": "23:00–05:00",
+  "title": "GENAU: Claudio PRC (012 - Warm Up / IT)",
+  "djs": [
+   "Claudio PRC",
+   "Gandalf"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605143",
+  "url": "https://www.technoairlines.com/event/genau-claudio-prc-012-warm-up-it-bunker-2027-02-12",
+  "addedAt": 1797850250659,
+  "updatedAt": 1797850250659
  }
 ]
