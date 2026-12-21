@@ -7754,6 +7754,7 @@
   "title": "RAVELAND: Hard Groove & Hypnotic Techno w/ Mischa Duncan, Altimetria & RUL3",
   "djs": [
    "Mischa Duncan",
+   "Altimetria",
    "RUL3"
   ],
   "price": "",
@@ -7761,7 +7762,7 @@
   "ticketUrl": "https://ra.co/events/2522135",
   "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2026-12-30",
   "addedAt": 1797504644928,
-  "updatedAt": 1797504644928
+  "updatedAt": 1797850061151
  },
  {
   "id": "p-crack-bellmer-berlin-2026-12-30",
@@ -18108,6 +18109,7 @@
   "time": "ab 23:00",
   "title": "RAVING CHARLIE: Hard Techno / Rave",
   "djs": [
+   "Zeyvers",
    "DJ Crystal Bitch"
   ],
   "price": "",
@@ -18115,7 +18117,7 @@
   "ticketUrl": "https://ra.co/events/2592852",
   "url": "https://www.technoairlines.com/event/raving-charlie-hard-techno-rave-panama-2027-01-09",
   "addedAt": 1797504644928,
-  "updatedAt": 1797504644928
+  "updatedAt": 1797850061151
  },
  {
   "id": "p-petit-bain-paris-2027-01-09",
@@ -39446,5 +39448,289 @@
   "url": "https://www.technoairlines.com/event/paradox-xoyo-2027-01-06",
   "addedAt": 1797850019885,
   "updatedAt": 1797850019885
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2026-12-23",
+  "club": "club-john-doe-amsterdam",
+  "date": "2026-12-23",
+  "time": "23:00–05:00",
+  "title": "RAVELAND: Hard Techno & Hard Bounce w/ Jason Hank, Shredder & Jungle Kitty",
+  "djs": [
+   "Jasøn Hank",
+   "Shredder (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2522131",
+  "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2026-12-23",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-club-raum-amsterdam-2027-02-12",
+  "club": "club-raum-amsterdam",
+  "date": "2027-02-12",
+  "time": "23:00–05:00",
+  "title": "12+13 FEBRUARY SPIELRAUM Weekender",
+  "djs": [
+   "Answer Code Request",
+   "Cobahn",
+   "DJ MARIA.",
+   "Fafi Abdel Nour",
+   "Katy De Jesus",
+   "Lea Occhi",
+   "Luigi Tozzi",
+   "Mary Lake",
+   "Mike Servito",
+   "RÆZA",
+   "Randomer",
+   "Rob Manga"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611656",
+  "url": "https://www.technoairlines.com/event/1213-february-spielraum-weekender-club-raum-2027-02-12",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-garage-noord-amsterdam-2026-12-26",
+  "club": "garage-noord-amsterdam",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Wedergeboorte & Kerstdiner Door Pacific Ondergronds",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611433",
+  "url": "https://www.technoairlines.com/event/wedergeboorte-kerstdiner-door-pacific-ondergronds-garage-noord-2026-12-26",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-garage-noord-amsterdam-2026-12-26-2",
+  "club": "garage-noord-amsterdam",
+  "date": "2026-12-26",
+  "time": "23:30–05:30",
+  "title": "Wedergeboorte & Kerstdiner door Pacific Ondergronds en KRUISPUNT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596411",
+  "url": "https://www.technoairlines.com/event/wedergeboorte-kerstdiner-door-pacific-ondergronds-en-kruispunt-garage-noord-2026-12-26",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-garage-noord-amsterdam-2027-01-01",
+  "club": "garage-noord-amsterdam",
+  "date": "2027-01-01",
+  "time": "02:00–08:00",
+  "title": "GN NYE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/gn-nye/01a27f5f-d7f1-7092-83d7-0904baf13c1a",
+  "url": "https://www.technoairlines.com/event/gn-nye-garage-noord-2027-01-01",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-garage-noord-amsterdam-2027-01-08",
+  "club": "garage-noord-amsterdam",
+  "date": "2027-01-08",
+  "time": "23:30–05:30",
+  "title": "UNOBSTRUCTED: [PLAYGROUND]",
+  "djs": [
+   "awhlkuhn",
+   "Candy Coup",
+   "Chucho"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613504",
+  "url": "https://www.technoairlines.com/event/unobstructed-playground-garage-noord-2027-01-08",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-het-sieraad-amsterdam-2027-02-12",
+  "club": "het-sieraad-amsterdam",
+  "date": "2027-02-12",
+  "time": "23:00–05:00",
+  "title": "Corren Cavini presents Common_Ground",
+  "djs": [
+   "Corren Cavini"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590053",
+  "url": "https://www.technoairlines.com/event/corren-cavini-presents-common_ground-het-sieraad-2027-02-12",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-lofi-amsterdam-2027-02-05",
+  "club": "lofi-amsterdam",
+  "date": "2027-02-05",
+  "time": "20:00–02:00",
+  "title": "Contrarium live AV performance [seated]",
+  "djs": [
+   "Wata Igarashi",
+   "Wallis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588353",
+  "url": "https://www.technoairlines.com/event/contrarium-live-av-performance-seated-lofi-2027-02-05",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-melkweg-amsterdam-2026-12-21",
+  "club": "melkweg-amsterdam",
+  "date": "2026-12-21",
+  "time": "23:00–05:00",
+  "title": "Cheeky Monday X Junglism",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593123",
+  "url": "https://www.technoairlines.com/event/cheeky-monday-x-junglism-melkweg-2026-12-21",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-panama-amsterdam-2026-12-26",
+  "club": "panama-amsterdam",
+  "date": "2026-12-26",
+  "time": "23:00–05:00",
+  "title": "Persian Christman Edition Party",
+  "djs": [
+   "DJ Jordan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610540",
+  "url": "https://www.technoairlines.com/event/persian-christman-edition-party-panama-2026-12-26",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-panama-amsterdam-2026-12-27",
+  "club": "panama-amsterdam",
+  "date": "2026-12-27",
+  "time": "23:00–05:00",
+  "title": "Persian Afterparty",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610542",
+  "url": "https://www.technoairlines.com/event/persian-afterparty-panama-2026-12-27",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-panama-amsterdam-2026-12-31",
+  "club": "panama-amsterdam",
+  "date": "2026-12-31",
+  "time": "21:00–03:00",
+  "title": "We All Love 90's 00's 10's",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610543",
+  "url": "https://www.technoairlines.com/event/we-all-love-90s-00s-10s-panama-2026-12-31",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-panama-amsterdam-2027-01-03",
+  "club": "panama-amsterdam",
+  "date": "2027-01-03",
+  "time": "15:00–21:00",
+  "title": "We Want The Funk",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610544",
+  "url": "https://www.technoairlines.com/event/we-want-the-funk-panama-2027-01-03",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-panama-amsterdam-2027-01-16",
+  "club": "panama-amsterdam",
+  "date": "2027-01-16",
+  "time": "22:00–04:00",
+  "title": "Steve Levi Live In Amsterdam",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610549",
+  "url": "https://www.technoairlines.com/event/steve-levi-live-in-amsterdam-panama-2027-01-16",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-thuishaven-amsterdam-2027-01-23",
+  "club": "thuishaven-amsterdam",
+  "date": "2027-01-23",
+  "time": "13:00–19:00",
+  "title": "TIJDMASJIEN Festival 2027 - Winter editie",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/tijdmasjien-festival-2027-winter-editie/01a0be26-ec32-7483-bc35-d7adf2e10f7a",
+  "url": "https://www.technoairlines.com/event/tijdmasjien-festival-2027-winter-editie-thuishaven-2027-01-23",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-thuishaven-amsterdam-2027-02-13",
+  "club": "thuishaven-amsterdam",
+  "date": "2027-02-13",
+  "time": "13:00–19:00",
+  "title": "13 FEB - Thuishaven with LP Rhythm 5HRS SOLD OUT",
+  "djs": [
+   "L.P. Rhythm"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582816",
+  "url": "https://www.technoairlines.com/event/thuishaven-with-lp-rhythm-5hrs-thuishaven-2027-02-13",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-toekomstmuziek-amsterdam-2027-02-13",
+  "club": "toekomstmuziek-amsterdam",
+  "date": "2027-02-13",
+  "time": "21:00–03:00",
+  "title": "Ritual",
+  "djs": [
+   "Spikey Tee",
+   "Gibbo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611784",
+  "url": "https://www.technoairlines.com/event/ritual-toekomstmuziek-2027-02-13",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
+ },
+ {
+  "id": "p-westweelde-amsterdam-2026-12-30",
+  "club": "westweelde-amsterdam",
+  "date": "2026-12-30",
+  "time": "20:00–02:00",
+  "title": "Summer Breeze Latin Night at WestWeelde - The Last Dance of 2026",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577077",
+  "url": "https://www.technoairlines.com/event/summer-breeze-latin-night-at-westweelde-the-last-dance-of-2026-westweelde-2026-12-30",
+  "addedAt": 1797850061151,
+  "updatedAt": 1797850061151
  }
 ]
