@@ -7667,14 +7667,15 @@
   "title": "STUD",
   "djs": [
    "Danny Roach",
-   "Nick Charles"
+   "Nick Charles",
+   "Jollyfknrotten"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2584905",
   "url": "https://www.technoairlines.com/event/stud-the-dba-2026-12-29",
   "addedAt": 1797504786683,
-  "updatedAt": 1797504786683
+  "updatedAt": 1797850210140
  },
  {
   "id": "p-tresor-berlin-2026-12-29",
@@ -16825,13 +16826,22 @@
   "date": "2027-01-08",
   "time": "ab 21:00",
   "title": "DBA x Hotline",
-  "djs": [],
+  "djs": [
+   "Danny Roach",
+   "Deventi",
+   "LEXII.",
+   "Qoqnut",
+   "SDJ (1)",
+   "Babs (3)",
+   "Marcos (HH/FQR)",
+   "mamba.exe"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2579099",
   "url": "https://www.technoairlines.com/event/dba-x-hotline-the-dba-2027-01-08",
   "addedAt": 1797504786683,
-  "updatedAt": 1797504786683
+  "updatedAt": 1797850210140
  },
  {
   "id": "p-the-loco-klub-bristol-2027-01-08",
@@ -27990,14 +28000,15 @@
   "djs": [
    "DJ Fuckoff",
    "SKALAH (UK)",
-   "Syntax (2)"
+   "Syntax (2)",
+   "Strategy"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2609937",
   "url": "https://www.technoairlines.com/event/dj-fuckoff-skalah-x-strategy-syntax-big-tone-soundsystem-presented-hidden-2027-01-29",
   "addedAt": 1797504786683,
-  "updatedAt": 1797504786683
+  "updatedAt": 1797850210140
  },
  {
   "id": "p-hive-zurich-2027-01-29",
@@ -39699,5 +39710,107 @@
   "url": "https://www.technoairlines.com/event/gate-tba-tba-2027-01-09",
   "addedAt": 1797850201641,
   "updatedAt": 1797850201641
+ },
+ {
+  "id": "p-amber-s-manchester-2027-02-12",
+  "club": "amber-s-manchester",
+  "date": "2027-02-12",
+  "time": "22:00–04:00",
+  "title": "PICNIC 15 Years: Jen Cardini / Willow / Nathalie Seres / Andy Luff + more",
+  "djs": [
+   "Jen Cardini",
+   "Willow",
+   "Nathalie Seres",
+   "Andy Luff",
+   "Zach Murray"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606167",
+  "url": "https://www.technoairlines.com/event/picnic-15-years-jen-cardini-willow-nathalie-seres-andy-luff-m-ambers-2027-02-12",
+  "addedAt": 1797850210140,
+  "updatedAt": 1797850210140
+ },
+ {
+  "id": "p-amber-s-manchester-2027-02-13",
+  "club": "amber-s-manchester",
+  "date": "2027-02-13",
+  "time": "22:00–04:00",
+  "title": "Saturdays at Amber's: Roman Flügel & Stevie Cox",
+  "djs": [
+   "Roman Flügel",
+   "Stevie Cox"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605107",
+  "url": "https://www.technoairlines.com/event/saturdays-at-ambers-roman-flugel-stevie-cox-ambers-2027-02-13",
+  "addedAt": 1797850210140,
+  "updatedAt": 1797850210140
+ },
+ {
+  "id": "p-hidden-manchester-2027-01-30",
+  "club": "hidden-manchester",
+  "date": "2027-01-30",
+  "time": "22:00–04:00",
+  "title": "GHOSTS OF GARAGE: PAST // PRESENT // FUTURE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Hidden/GHOSTS-OF-GARAGE-Past--Present--Future/43189974/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/ghosts-of-garage-past-present-future-hidden-2027-01-30",
+  "addedAt": 1797850210140,
+  "updatedAt": 1797850210140
+ },
+ {
+  "id": "p-joshua-brooks-manchester-2027-02-05",
+  "club": "joshua-brooks-manchester",
+  "date": "2027-02-05",
+  "time": "22:00–04:00",
+  "title": "John Digweed - Joshua Brooks Manchester",
+  "djs": [
+   "John Digweed",
+   "Mazayr"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Joshua-Brooks/John-Digweed--Joshua-Brooks-Manchester/43366252/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/john-digweed-joshua-brooks-manchester-joshua-brooks-2027-02-05",
+  "addedAt": 1797850210140,
+  "updatedAt": 1797850210140
+ },
+ {
+  "id": "p-stage-radio-manchester-2027-01-08",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-08",
+  "time": "23:00–05:00",
+  "title": "Reverbia Takeover - Raising Money For EatWell MCR",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613252",
+  "url": "https://www.technoairlines.com/event/reverbia-takeover-raising-money-for-eatwell-mcr-stage-radio-2027-01-08",
+  "addedAt": 1797850210140,
+  "updatedAt": 1797850210140
+ },
+ {
+  "id": "p-the-dba-manchester-2027-01-16",
+  "club": "the-dba-manchester",
+  "date": "2027-01-16",
+  "time": "22:00–04:00",
+  "title": "Swing Theory (UKG, House, Electro)",
+  "djs": [
+   "FXCKBOUT",
+   "Gatling",
+   "Nayfun",
+   "Girlfriend",
+   "CBABY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602521",
+  "url": "https://www.technoairlines.com/event/swing-theory-ukg-house-electro-the-dba-2027-01-16",
+  "addedAt": 1797850210140,
+  "updatedAt": 1797850210140
  }
 ]
