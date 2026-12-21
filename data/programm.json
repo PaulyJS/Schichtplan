@@ -39928,5 +39928,87 @@
   "url": "https://www.technoairlines.com/event/tba-link-2027-02-13",
   "addedAt": 1797850257329,
   "updatedAt": 1797850257329
+ },
+ {
+  "id": "p-basic-club-neapel-2027-01-23",
+  "club": "basic-club-neapel",
+  "date": "2027-01-23",
+  "time": "23:30–05:30",
+  "title": "TRAXMISSIONI • Teqmun + ciro S, Yayo b2b Metilammina",
+  "djs": [
+   "Teqmun",
+   "ciro S",
+   "Metilammina"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612781",
+  "url": "https://www.technoairlines.com/event/traxmissioni-teqmun-ciro-s-yayo-b2b-metilammina-basic-club-2027-01-23",
+  "addedAt": 1797850262561,
+  "updatedAt": 1797850262561
+ },
+ {
+  "id": "p-basic-club-neapel-2027-01-30",
+  "club": "basic-club-neapel",
+  "date": "2027-01-30",
+  "time": "23:30–05:30",
+  "title": "ROOF • Giammarco Orsini + Mara",
+  "djs": [
+   "Giammarco Orsini",
+   "Mara"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612726",
+  "url": "https://www.technoairlines.com/event/roof-giammarco-orsini-mara-basic-club-2027-01-30",
+  "addedAt": 1797850262561,
+  "updatedAt": 1797850262561
+ },
+ {
+  "id": "p-basic-club-neapel-2027-02-13",
+  "club": "basic-club-neapel",
+  "date": "2027-02-13",
+  "time": "23:30–05:30",
+  "title": "NEUHM • Dirty Channels + Alfonso Mauro",
+  "djs": [
+   "Dirty Channels",
+   "Alfonso Mauro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612784",
+  "url": "https://www.technoairlines.com/event/neuhm-dirty-channels-alfonso-mauro-basic-club-2027-02-13",
+  "addedAt": 1797850262561,
+  "updatedAt": 1797850262561
+ },
+ {
+  "id": "p-duel-club-neapel-2026-12-26",
+  "club": "duel-club-neapel",
+  "date": "2026-12-26",
+  "time": "23:30–05:30",
+  "title": "ADUNANZA ~ NO COMPROMISE / In Memory Of Luigi Pontillo and Paco Rinaldi",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2563374",
+  "url": "https://www.technoairlines.com/event/adunanza-no-compromise-in-memory-of-luigi-pontillo-duel-club-2026-12-26",
+  "addedAt": 1797850262561,
+  "updatedAt": 1797850262561
+ },
+ {
+  "id": "p-the-wall-club-neapel-2026-12-31",
+  "club": "the-wall-club-neapel",
+  "date": "2026-12-31",
+  "time": "23:59–05:59",
+  "title": "This is not Tendenza: NYE",
+  "djs": [
+   "Gianni Di Bernardo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613697",
+  "url": "https://www.technoairlines.com/event/this-is-not-tendenza-nye-the-wall-club-2026-12-31",
+  "addedAt": 1797850262561,
+  "updatedAt": 1797850262561
  }
 ]
