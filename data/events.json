@@ -5960,5 +5960,27 @@
   "addedAt": 1797833979677,
   "updatedAt": 1797833979677,
   "id": "2027-01-30-berlin-ost-euphorik-with-byorn-alt8-death-of-mars"
+ },
+ {
+  "title": "NOVOCAINE+: MCR-T presents IRL",
+  "date": "2027-03-13",
+  "time": "ab 23:00",
+  "venue": "Gate Milano",
+  "city": "Mailand",
+  "country": "IT",
+  "djs": [
+   "MCR-T"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599096",
+  "url": "https://www.technoairlines.com/event/novocaine-mcr-t-presents-irl-gate-milano-2027-03-13",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797834342053,
+  "updatedAt": 1797834342053,
+  "id": "2027-03-13-mailand-gate-milano-novocaine-mcr-t-presents-irl"
  }
 ]
