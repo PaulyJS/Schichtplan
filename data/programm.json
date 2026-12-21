@@ -2971,7 +2971,11 @@
   "time": "ab 23:00",
   "title": "XMASS RAVE: HARD TECHNO & SCHRANZ",
   "djs": [
+   "Mødze",
+   "Matthias Olck",
    "EDNA",
+   "Leali Ko",
+   "I.D.A",
    "Ropemaker"
   ],
   "price": "",
@@ -2979,7 +2983,7 @@
   "ticketUrl": "https://ra.co/events/2595028",
   "url": "https://www.technoairlines.com/event/xmass-rave-hard-techno-schranz-koln-artheater-2026-12-26",
   "addedAt": 1797504688159,
-  "updatedAt": 1797504688159
+  "updatedAt": 1797850103303
  },
  {
   "id": "p-astron-club-athen-2026-12-26",
@@ -17697,6 +17701,7 @@
   "time": "ab 23:00",
   "title": "Ascension with DJ Sodbrennen, DJ Rundfunk, Patrick Schumm at Helios37",
   "djs": [
+   "DJ SODBRENNEN",
    "DjRundfunk",
    "Pamela Rave",
    "Flex on Trax",
@@ -17707,7 +17712,7 @@
   "ticketUrl": "https://ra.co/events/2609319",
   "url": "https://www.technoairlines.com/event/ascension-with-dj-sodbrennen-dj-rundfunk-patrick-schumm-at-helios37-helios37-2027-01-09",
   "addedAt": 1797504688159,
-  "updatedAt": 1797504688159
+  "updatedAt": 1797850103303
  },
  {
   "id": "p-het-sieraad-amsterdam-2027-01-09",
@@ -39935,5 +39940,106 @@
   "url": "https://www.technoairlines.com/event/underpass-burnski-tunnel-2026-12-26",
   "addedAt": 1797850089985,
   "updatedAt": 1797850089985
+ },
+ {
+  "id": "p-artheater-koln-2027-01-16",
+  "club": "artheater-koln",
+  "date": "2027-01-16",
+  "time": "23:00–05:00",
+  "title": "N8SCHICHT",
+  "djs": [
+   "Aw508",
+   "Lampé",
+   "Lukas Neumann"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613206",
+  "url": "https://www.technoairlines.com/event/n8schicht-artheater-2027-01-16",
+  "addedAt": 1797850103303,
+  "updatedAt": 1797850103303
+ },
+ {
+  "id": "p-fi-koln-2026-12-25",
+  "club": "fi-koln",
+  "date": "2026-12-25",
+  "time": "23:00–05:00",
+  "title": "fi x Pan-Pot & Etage147",
+  "djs": [
+   "LALENA",
+   "Pan-Pot",
+   "Ada Luvv"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564000",
+  "url": "https://www.technoairlines.com/event/fi-x-pan-pot-etage147-fi-2026-12-25",
+  "addedAt": 1797850103303,
+  "updatedAt": 1797850103303
+ },
+ {
+  "id": "p-fi-koln-2027-02-05",
+  "club": "fi-koln",
+  "date": "2027-02-05",
+  "time": "20:00–02:00",
+  "title": "Carnival with Aura with Blasha & Allatt, Fenimore, Lobster a.m.m",
+  "djs": [
+   "Blasha & Allatt",
+   "EPHIE",
+   "FENIM0RE",
+   "Gutkind",
+   "Lobster (NL)",
+   "mae.ly",
+   "Szunflower",
+   "Tschatsching"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612752",
+  "url": "https://www.technoairlines.com/event/carnival-with-aura-with-blasha-allatt-fenimore-lobster-a-m-m-fi-2027-02-05",
+  "addedAt": 1797850103303,
+  "updatedAt": 1797850103303
+ },
+ {
+  "id": "p-helios37-koln-2027-01-22",
+  "club": "helios37-koln",
+  "date": "2027-01-22",
+  "time": "23:00–05:00",
+  "title": "Bubble Bounce - 2 Year Anniversary",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611357",
+  "url": "https://www.technoairlines.com/event/bubble-bounce-2-year-anniversary-helios37-2027-01-22",
+  "addedAt": 1797850103303,
+  "updatedAt": 1797850103303
+ },
+ {
+  "id": "p-odonien-koln-2026-12-31",
+  "club": "odonien-koln",
+  "date": "2026-12-31",
+  "time": "23:00–05:00",
+  "title": "NYE in Odonien - hosted by Odonien Records - supported by Klangheimlich",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/nye-in-odonien-hosted-by-odonien-records-supported-by-klangheimlich/01a1d01c-d693-7b80-bc3a-6410a1ed6427",
+  "url": "https://www.technoairlines.com/event/nye-in-odonien-hosted-by-odonien-records-supported-by-klangheimlic-odonien-2026-12-31",
+  "addedAt": 1797850103303,
+  "updatedAt": 1797850103303
+ },
+ {
+  "id": "p-odonien-koln-2027-02-04",
+  "club": "odonien-koln",
+  "date": "2027-02-04",
+  "time": "15:00–21:00",
+  "title": "JECK OP TEK - Weiberfastnacht Odonien 2027",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613304",
+  "url": "https://www.technoairlines.com/event/jeck-op-tek-weiberfastnacht-odonien-2027-odonien-2027-02-04",
+  "addedAt": 1797850103303,
+  "updatedAt": 1797850103303
  }
 ]
