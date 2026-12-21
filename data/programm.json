@@ -24514,14 +24514,19 @@
   "time": "ab 22:00",
   "title": "Simula presents Dance Macabre - Bristol",
   "djs": [
-   "Simula"
+   "Simula",
+   "Joker",
+   "Kasra",
+   "Skantia",
+   "SMG (UK)",
+   "Jakes"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/Crane-At-The-Prospect-Building/Simula-presents-Dance-Macabre--Bristol/43144725/?sktag=15926",
   "url": "https://www.technoairlines.com/event/simula-presents-dance-macabre-bristol-the-prospect-building-2027-01-22",
   "addedAt": 1797504800905,
-  "updatedAt": 1797504800905
+  "updatedAt": 1797850229090
  },
  {
   "id": "p-the-sound-house-dublin-2027-01-22",
@@ -39812,5 +39817,71 @@
   "url": "https://www.technoairlines.com/event/swing-theory-ukg-house-electro-the-dba-2027-01-16",
   "addedAt": 1797850210140,
   "updatedAt": 1797850210140
+ },
+ {
+  "id": "p-lakota-bristol-2027-02-13",
+  "club": "lakota-bristol",
+  "date": "2027-02-13",
+  "time": "22:00–04:00",
+  "title": "THE VALENTINE'S DANCE 3",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592531",
+  "url": "https://www.technoairlines.com/event/the-valentines-dance-3-lakota-2027-02-13",
+  "addedAt": 1797850229090,
+  "updatedAt": 1797850229090
+ },
+ {
+  "id": "p-the-love-inn-bristol-2027-01-01",
+  "club": "the-love-inn-bristol",
+  "date": "2027-01-01",
+  "time": "05:00–11:00",
+  "title": "Club Blanco NYD morning",
+  "djs": [
+   "Chez de Milo",
+   "Johnny Aux",
+   "Kyle Toole",
+   "R.E.D"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611294",
+  "url": "https://www.technoairlines.com/event/club-blanco-nyd-morning-the-love-inn-2027-01-01",
+  "addedAt": 1797850229090,
+  "updatedAt": 1797850229090
+ },
+ {
+  "id": "p-the-love-inn-bristol-2027-01-08",
+  "club": "the-love-inn-bristol",
+  "date": "2027-01-08",
+  "time": "22:00–04:00",
+  "title": "Eternal Love + Safiye",
+  "djs": [
+   "Eternal Love",
+   "Safiye"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611975",
+  "url": "https://www.technoairlines.com/event/eternal-love-safiye-the-love-inn-2027-01-08",
+  "addedAt": 1797850229090,
+  "updatedAt": 1797850229090
+ },
+ {
+  "id": "p-the-love-inn-bristol-2027-02-13",
+  "club": "the-love-inn-bristol",
+  "date": "2027-02-13",
+  "time": "22:00–04:00",
+  "title": "Reeshy [all night long]",
+  "djs": [
+   "Reeshy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599567",
+  "url": "https://www.technoairlines.com/event/reeshy-all-night-long-the-love-inn-2027-02-13",
+  "addedAt": 1797850229090,
+  "updatedAt": 1797850229090
  }
 ]
