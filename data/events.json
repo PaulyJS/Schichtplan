@@ -1366,7 +1366,7 @@
   "url": "https://ra.co/events/2393223",
   "note": "WILDERÍCH b2b GIØ",
   "addedAt": 1797257265091,
-  "updatedAt": 1797747633162
+  "updatedAt": 1797833985825
  },
  {
   "id": "2026-12-30-berlin-dstrkt-onyx-nye",
@@ -5928,5 +5928,37 @@
   "note": "",
   "addedAt": 1797574989878,
   "updatedAt": 1797574989878
+ },
+ {
+  "title": "EUPHORIK with BYORN, ALT8 & Death of Mars",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "venue": "OST",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "BYØRN",
+   "ALT8",
+   "Death of Mars",
+   "DTEXX",
+   "SIKXTO",
+   "Kimberly",
+   "Filialleiter",
+   "BENITO (DE)",
+   "NÁSSIA",
+   "Luzinka",
+   "GRMR"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593925",
+  "url": "https://www.technoairlines.com/event/euphorik-with-byorn-alt8-death-of-mars-ost-2027-01-30",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797833979677,
+  "updatedAt": 1797833979677,
+  "id": "2027-01-30-berlin-ost-euphorik-with-byorn-alt8-death-of-mars"
  }
 ]

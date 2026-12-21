@@ -1409,7 +1409,11 @@
   "addedAt": 1797421580444,
   "lat": 52.5157,
   "lng": 13.4096,
-  "website": "https://www.alte-muenze-berlin.de"
+  "website": "https://www.alte-muenze-berlin.de",
+  "aliases": [
+   "MUENZE",
+   "Münze"
+  ]
  },
  {
   "id": "amt-berlin",
