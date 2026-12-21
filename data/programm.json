@@ -21145,18 +21145,20 @@
   "time": "ab 22:00",
   "title": "Timstagram × Zischko invites",
   "djs": [
-   "Gado Gado",
    "Soela",
-   "Timstagram",
    "Zacharias",
-   "Zischko"
+   "Zischko",
+   "beccslyn",
+   "humae",
+   "Timstagram",
+   "Gado Gado"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2594276",
   "url": "https://www.technoairlines.com/event/timstagram-x-zischko-invites-distillery-2027-01-16",
   "addedAt": 1797504741518,
-  "updatedAt": 1797504741518
+  "updatedAt": 1797850148540
  },
  {
   "id": "p-doka-amsterdam-2027-01-16",
@@ -40271,5 +40273,55 @@
   "url": "https://www.technoairlines.com/event/heat-x-azzel-447-adam-riese-2027-02-12",
   "addedAt": 1797850140591,
   "updatedAt": 1797850140591
+ },
+ {
+  "id": "p-elipamanoke-leipzig-2027-01-06",
+  "club": "elipamanoke-leipzig",
+  "date": "2027-01-06",
+  "time": "23:00–05:00",
+  "title": "between x nullVier Kollektiv",
+  "djs": [
+   "quele"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611921",
+  "url": "https://www.technoairlines.com/event/between-x-nullvier-kollektiv-elipamanoke-2027-01-06",
+  "addedAt": 1797850148540,
+  "updatedAt": 1797850148540
+ },
+ {
+  "id": "p-elipamanoke-leipzig-2027-01-15",
+  "club": "elipamanoke-leipzig",
+  "date": "2027-01-15",
+  "time": "23:59–05:59",
+  "title": "Eli Invites Sektor Evolution",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611875",
+  "url": "https://www.technoairlines.com/event/eli-invites-sektor-evolution-elipamanoke-2027-01-15",
+  "addedAt": 1797850148540,
+  "updatedAt": 1797850148540
+ },
+ {
+  "id": "p-elipamanoke-leipzig-2027-02-06",
+  "club": "elipamanoke-leipzig",
+  "date": "2027-02-06",
+  "time": "23:59–05:59",
+  "title": "KOSMOS with Kos:mo",
+  "djs": [
+   "Kos:mo",
+   "Aio",
+   "Krawalle und Liebe",
+   "Aender",
+   "Adrija"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611888",
+  "url": "https://www.technoairlines.com/event/kosmos-with-kosmo-elipamanoke-2027-02-06",
+  "addedAt": 1797850148540,
+  "updatedAt": 1797850148540
  }
 ]
