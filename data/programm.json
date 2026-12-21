@@ -40010,5 +40010,132 @@
   "url": "https://www.technoairlines.com/event/this-is-not-tendenza-nye-the-wall-club-2026-12-31",
   "addedAt": 1797850262561,
   "updatedAt": 1797850262561
+ },
+ {
+  "id": "p-distrikt-leeds-2026-12-28",
+  "club": "distrikt-leeds",
+  "date": "2026-12-28",
+  "time": "18:00–00:00",
+  "title": "Strawberry Jams",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611419",
+  "url": "https://www.technoairlines.com/event/strawberry-jams-distrikt-2026-12-28",
+  "addedAt": 1797850269809,
+  "updatedAt": 1797850269809
+ },
+ {
+  "id": "p-eiger-studios-leeds-2027-01-22",
+  "club": "eiger-studios-leeds",
+  "date": "2027-01-22",
+  "time": "23:00–05:00",
+  "title": "desire line with Ehua, blu.dream & residents",
+  "djs": [
+   "Ehua",
+   "Jetsam"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589724",
+  "url": "https://www.technoairlines.com/event/desire-line-with-ehua-blu-dream-residents-eiger-studios-2027-01-22",
+  "addedAt": 1797850269809,
+  "updatedAt": 1797850269809
+ },
+ {
+  "id": "p-eiger-studios-leeds-2027-01-30",
+  "club": "eiger-studios-leeds",
+  "date": "2027-01-30",
+  "time": "23:00–05:00",
+  "title": "La Bise, Stick To The Slug & Wash Records present: Vera",
+  "djs": [
+   "Vera",
+   "Redshift (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595929",
+  "url": "https://www.technoairlines.com/event/la-bise-stick-to-the-slug-wash-records-present-vera-at-eiger-eiger-studios-2027-01-30",
+  "addedAt": 1797850269809,
+  "updatedAt": 1797850269809
+ },
+ {
+  "id": "p-eiger-studios-leeds-2027-02-13",
+  "club": "eiger-studios-leeds",
+  "date": "2027-02-13",
+  "time": "23:00–05:00",
+  "title": "The Sweaty Arms Lovers Ball",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2487080",
+  "url": "https://www.technoairlines.com/event/the-sweaty-arms-lovers-ball-eiger-studios-2027-02-13",
+  "addedAt": 1797850269809,
+  "updatedAt": 1797850269809
+ },
+ {
+  "id": "p-mint-warehouse-leeds-2026-12-27",
+  "club": "mint-warehouse-leeds",
+  "date": "2026-12-27",
+  "time": "16:00–22:00",
+  "title": "Our House Daytime Xmas & End of Year Party",
+  "djs": [
+   "Ben Stevens",
+   "Brandon Block",
+   "Rob Tissera"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/Mint-Warehouse/Our-House-Daytime-Xmas--End-of-Year-Party/43032114/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/our-house-daytime-xmas-end-of-year-party-mint-warehouse-2026-12-27",
+  "addedAt": 1797850269809,
+  "updatedAt": 1797850269809
+ },
+ {
+  "id": "p-the-warehouse-leeds-2027-02-05",
+  "club": "the-warehouse-leeds",
+  "date": "2027-02-05",
+  "time": "23:00–05:00",
+  "title": "Badger",
+  "djs": [
+   "Badger (UK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/The-Warehouse/Badger---Leeds---The-Warehouse/43384846/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/badger-the-warehouse-2027-02-05",
+  "addedAt": 1797850269809,
+  "updatedAt": 1797850269809
+ },
+ {
+  "id": "p-the-warehouse-leeds-2027-02-12",
+  "club": "the-warehouse-leeds",
+  "date": "2027-02-12",
+  "time": "22:00–04:00",
+  "title": "Euphoria: 4th Birthday w SOTA",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/The-Warehouse/Euphoria-4th-Birthday-w-SOTA/43147350/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/euphoria-4th-birthday-w-sota-the-warehouse-2027-02-12",
+  "addedAt": 1797850269809,
+  "updatedAt": 1797850269809
+ },
+ {
+  "id": "p-wharf-chambers-leeds-2027-01-23",
+  "club": "wharf-chambers-leeds",
+  "date": "2027-01-23",
+  "time": "23:59–05:59",
+  "title": "untold presents: OK Williams // Ajogawa & Tjaro",
+  "djs": [
+   "OK Williams",
+   "Tjaro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584475",
+  "url": "https://www.technoairlines.com/event/untold-presents-ok-williams-ajogawa-tjaro-wharf-chambers-2027-01-23",
+  "addedAt": 1797850269809,
+  "updatedAt": 1797850269809
  }
 ]
