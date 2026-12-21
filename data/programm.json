@@ -40255,5 +40255,21 @@
   "url": "https://www.technoairlines.com/event/drum-bass-munich-night-kickoff-2027-rote-sonne-2027-01-02",
   "addedAt": 1797850131131,
   "updatedAt": 1797850131131
+ },
+ {
+  "id": "p-adam-riese-frankfurt-am-main-2027-02-12",
+  "club": "adam-riese-frankfurt-am-main",
+  "date": "2027-02-12",
+  "time": "23:00–05:00",
+  "title": "Heat x Azzel 447",
+  "djs": [
+   "AZZEL 447"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/heat-x-azzel-447/01a14657-f587-78a6-b983-4a3226e621f1",
+  "url": "https://www.technoairlines.com/event/heat-x-azzel-447-adam-riese-2027-02-12",
+  "addedAt": 1797850140591,
+  "updatedAt": 1797850140591
  }
 ]
