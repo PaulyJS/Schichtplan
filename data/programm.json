@@ -40310,5 +40310,21 @@
   "url": "https://www.technoairlines.com/event/holy-katzengold-an-heiligabend-mit-dixi-raphael-dincsoy-femcat-romantica-2026-12-24",
   "addedAt": 1797850290049,
   "updatedAt": 1797850290049
+ },
+ {
+  "id": "p-salon-des-amateurs-dusseldorf-2027-01-01",
+  "club": "salon-des-amateurs-dusseldorf",
+  "date": "2027-01-01",
+  "time": "01:00–07:00",
+  "title": "NYE",
+  "djs": [
+   "Voltmar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613251",
+  "url": "https://www.technoairlines.com/event/nye-salon-des-amateurs-2027-01-01",
+  "addedAt": 1797850299969,
+  "updatedAt": 1797850299969
  }
 ]
