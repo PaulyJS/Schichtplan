@@ -5990,5 +5990,27 @@
   "addedAt": 1797834342053,
   "updatedAt": 1797834342053,
   "id": "2027-03-13-mailand-gate-milano-novocaine-mcr-t-presents-irl"
+ },
+ {
+  "title": "DE REACTIE (Koningsdag)",
+  "date": "2027-04-27",
+  "time": "",
+  "venue": "De Reactie",
+  "city": "Enschede",
+  "country": "NL",
+  "djs": [
+   "Adrián Mills"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/festival/de-reactie-enschede-netherlands-2027",
+  "saleNote": "",
+  "note": "Eintägiges Koningsdag-Festival; Line-up laut Technoairlines-Artistkalender, weitere Namen offen.",
+  "addedAt": 1797834843182,
+  "updatedAt": 1797834843182,
+  "id": "2027-04-27-enschede-de-reactie"
  }
 ]
