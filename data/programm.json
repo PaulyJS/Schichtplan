@@ -40041,5 +40041,154 @@
   "url": "https://www.technoairlines.com/event/jeck-op-tek-weiberfastnacht-odonien-2027-odonien-2027-02-04",
   "addedAt": 1797850103303,
   "updatedAt": 1797850103303
+ },
+ {
+  "id": "p-baalsaal-hamburg-2027-01-08",
+  "club": "baalsaal-hamburg",
+  "date": "2027-01-08",
+  "time": "23:59–05:59",
+  "title": "Groove with Steven Shade, rodmor & Jara - Groove & Techno",
+  "djs": [
+   "Steven Shade",
+   "rodmor"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556810",
+  "url": "https://www.technoairlines.com/event/groove-baalsaal-2027-01-08",
+  "addedAt": 1797850118606,
+  "updatedAt": 1797850118606
+ },
+ {
+  "id": "p-baalsaal-hamburg-2027-02-12",
+  "club": "baalsaal-hamburg",
+  "date": "2027-02-12",
+  "time": "23:59–05:59",
+  "title": "Nonchalant",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556811",
+  "url": "https://www.technoairlines.com/event/nonchalant-baalsaal-2027-02-12",
+  "addedAt": 1797850118606,
+  "updatedAt": 1797850118606
+ },
+ {
+  "id": "p-golden-pudel-club-hamburg-2026-12-25",
+  "club": "golden-pudel-club-hamburg",
+  "date": "2026-12-25",
+  "time": "22:00–04:00",
+  "title": "AROMA 11 w/ BL & Bombe, John Joses, Cynthia Matisse",
+  "djs": [
+   "Bombe",
+   "John Joses",
+   "Cynthia Matisse"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613001",
+  "url": "https://www.technoairlines.com/event/aroma-11-w-bl-bombe-john-joses-cynthia-matisse-golden-pudel-club-2026-12-25",
+  "addedAt": 1797850118606,
+  "updatedAt": 1797850118606
+ },
+ {
+  "id": "p-golden-pudel-club-hamburg-2026-12-31",
+  "club": "golden-pudel-club-hamburg",
+  "date": "2026-12-31",
+  "time": "22:00–04:00",
+  "title": "Pudeln statt Böllern",
+  "djs": [
+   "Bushfya",
+   "Nikitastern",
+   "Speckman",
+   "ROOF",
+   "DJ SOURCE",
+   "Festnacht",
+   "cmp (1)",
+   "yung_womb"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612999",
+  "url": "https://www.technoairlines.com/event/pudeln-statt-bollern-golden-pudel-club-2026-12-31",
+  "addedAt": 1797850118606,
+  "updatedAt": 1797850118606
+ },
+ {
+  "id": "p-golden-pudel-club-hamburg-2027-01-16",
+  "club": "golden-pudel-club-hamburg",
+  "date": "2027-01-16",
+  "time": "22:00–04:00",
+  "title": "AOS AT PUDEL",
+  "djs": [
+   "Anton Jonathan",
+   "DJ Babyblade",
+   "EliaHaze",
+   "T.PLAYBOI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612513",
+  "url": "https://www.technoairlines.com/event/aos-at-pudel-golden-pudel-club-2027-01-16",
+  "addedAt": 1797850118606,
+  "updatedAt": 1797850118606
+ },
+ {
+  "id": "p-hafenklang-hamburg-2027-01-29-2",
+  "club": "hafenklang-hamburg",
+  "date": "2027-01-29",
+  "time": "23:00–05:00",
+  "title": "SOKO goes ONBOARD",
+  "djs": [
+   "Captain (2)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611756",
+  "url": "https://www.technoairlines.com/event/soko-goes-onboard-hafenklang-2027-01-29",
+  "addedAt": 1797850118606,
+  "updatedAt": 1797850118606
+ },
+ {
+  "id": "p-ms-stubnitz-hamburg-2027-01-30",
+  "club": "ms-stubnitz-hamburg",
+  "date": "2027-01-30",
+  "time": "19:30–01:30",
+  "title": "Attic Ocean, The First Eloi, Catch The Breeze (dk)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611945",
+  "url": "https://www.technoairlines.com/event/attic-ocean-the-first-eloi-catch-the-breeze-dk-ms-stubnitz-2027-01-30",
+  "addedAt": 1797850118606,
+  "updatedAt": 1797850118606
+ },
+ {
+  "id": "p-ms-stubnitz-hamburg-2027-02-07",
+  "club": "ms-stubnitz-hamburg",
+  "date": "2027-02-07",
+  "time": "19:30–01:30",
+  "title": "Yegor Zabelov (by)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611950",
+  "url": "https://www.technoairlines.com/event/yegor-zabelov-by-ms-stubnitz-2027-02-07",
+  "addedAt": 1797850118606,
+  "updatedAt": 1797850118606
+ },
+ {
+  "id": "p-uebel-gefahrlich-hamburg-2027-01-08",
+  "club": "uebel-gefahrlich-hamburg",
+  "date": "2027-01-08",
+  "time": "23:00–05:00",
+  "title": "King Kong Kicks • IndiePop&Hypes + RaveIsKing• Uebel & Gefährlich • Hamburg",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2552052",
+  "url": "https://www.technoairlines.com/event/king-kong-kicks-indiepophypes-raveisking-uebel-gefahrlich-ha-uebel-gefahrlich-2027-01-08",
+  "addedAt": 1797850118606,
+  "updatedAt": 1797850118606
  }
 ]
