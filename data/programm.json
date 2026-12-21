@@ -39760,20 +39760,6 @@
   "updatedAt": 1797850210140
  },
  {
-  "id": "p-hidden-manchester-2027-01-30",
-  "club": "hidden-manchester",
-  "date": "2027-01-30",
-  "time": "22:00–04:00",
-  "title": "GHOSTS OF GARAGE: PAST // PRESENT // FUTURE",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Hidden/GHOSTS-OF-GARAGE-Past--Present--Future/43189974/?sktag=15926",
-  "url": "https://www.technoairlines.com/event/ghosts-of-garage-past-present-future-hidden-2027-01-30",
-  "addedAt": 1797850210140,
-  "updatedAt": 1797850210140
- },
- {
   "id": "p-joshua-brooks-manchester-2027-02-05",
   "club": "joshua-brooks-manchester",
   "date": "2027-02-05",
@@ -39787,20 +39773,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Joshua-Brooks/John-Digweed--Joshua-Brooks-Manchester/43366252/?sktag=15926",
   "url": "https://www.technoairlines.com/event/john-digweed-joshua-brooks-manchester-joshua-brooks-2027-02-05",
-  "addedAt": 1797850210140,
-  "updatedAt": 1797850210140
- },
- {
-  "id": "p-stage-radio-manchester-2027-01-08",
-  "club": "stage-radio-manchester",
-  "date": "2027-01-08",
-  "time": "23:00–05:00",
-  "title": "Reverbia Takeover - Raising Money For EatWell MCR",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613252",
-  "url": "https://www.technoairlines.com/event/reverbia-takeover-raising-money-for-eatwell-mcr-stage-radio-2027-01-08",
   "addedAt": 1797850210140,
   "updatedAt": 1797850210140
  },
@@ -39920,20 +39892,6 @@
   "url": "https://www.technoairlines.com/event/genau-claudio-prc-012-warm-up-it-bunker-2027-02-12",
   "addedAt": 1797850250659,
   "updatedAt": 1797850250659
- },
- {
-  "id": "p-link-bologna-2027-02-13",
-  "club": "link-bologna",
-  "date": "2027-02-13",
-  "time": "23:59–05:59",
-  "title": "Tba",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2585312",
-  "url": "https://www.technoairlines.com/event/tba-link-2027-02-13",
-  "addedAt": 1797850257329,
-  "updatedAt": 1797850257329
  },
  {
   "id": "p-basic-club-neapel-2027-01-23",
@@ -40221,33 +40179,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Liverpool/Arts-Club/The-Trip--Luke-Alessi---Modello-X-Everybody-Dance/43164117/?sktag=15926",
   "url": "https://www.technoairlines.com/event/the-trip-luke-alessi-modello-x-everybody-dance-arts-club-2027-02-12",
-  "addedAt": 1797850281449,
-  "updatedAt": 1797850281449
- },
- {
-  "id": "p-blackstone-street-warehouse-liverpool-2027-02-13",
-  "club": "blackstone-street-warehouse-liverpool",
-  "date": "2027-02-13",
-  "time": "14:00–20:00",
-  "title": "Worried About Henry - Andy C, Hedex, Hybrid Minds, Kanine + more",
-  "djs": [
-   "Andy C",
-   "Tonn Piper",
-   "Hedex",
-   "Eksman",
-   "Hybrid Minds",
-   "Tempza",
-   "Kanine",
-   "SOTA",
-   "Koven",
-   "Mandidextrous",
-   "Bou (UK)",
-   "BassLayerz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Liverpool/Blackstone-Street-Warehouse/Worried-About-Henry---Andy-C-Hedex-Hybrid-Minds-Kanine--more/43162457/?sktag=15926",
-  "url": "https://www.technoairlines.com/event/worried-about-henry-andy-c-hedex-hybrid-minds-kanine-more-blackstone-street-warehouse-2027-02-13",
   "addedAt": 1797850281449,
   "updatedAt": 1797850281449
  },
