@@ -652,5 +652,39 @@
   "djs": [],
   "note": "Dour Festival 2027: Wave 1 läuft – Tagespass ab 80 €, 5-Tage-Pass ab 200 €; die Preise steigen mit jeder Wave.",
   "url": "https://www.dourfestival.eu/en/tickets/"
+ },
+ {
+  "id": "2026-12-21-stone-festival-lineup",
+  "at": 1797834674210,
+  "kind": "lineup",
+  "festival": "Stone Techno Festival",
+  "festivalId": "stone-techno-festival",
+  "event": "9.–11.07.2027, Zeche Zollverein Essen",
+  "djs": [],
+  "note": "Erste Namen für 2027: Helena Hauff, Luke Slater, Rødhåd, Ben Klock u. a. – noch niemand aus der Crew; das Festival heißt jetzt nur noch Stone Festival.",
+  "url": "https://ra.co/news/86612"
+ },
+ {
+  "id": "2026-12-21-terminal-v-croatia-festival",
+  "at": 1797834835057,
+  "kind": "festival",
+  "festival": "Terminal V Croatia",
+  "festivalId": "terminal-v-croatia",
+  "event": "15.–19.07.2027, Tisno (HR)",
+  "djs": [
+   "Nikolina",
+   "Ueberrest",
+   "Serafina",
+   "Mischluft",
+   "Adrián Mills",
+   "Benwal",
+   "Cara Elizabeth",
+   "DJ Heartstring",
+   "Idemi",
+   "Mika Heggemann",
+   "TWOFACED"
+  ],
+  "note": "Neuer Festival-Tipp: Terminal V Croatia in Tisno mit elf Crew-DJs in der ersten Welle (u. a. Nikolina, Ueberrest, Serafina, Mischluft).",
+  "url": "https://karlobag.eu/en/music/terminal-v-croatia-2027-nina-kraviz-ben-klock-and-i-hate-models-lead-the-first-l-p7vrz/"
  }
 ]

@@ -520,12 +520,12 @@
   "typ": "Stadt",
   "sound": "Techno",
   "fit": 1,
-  "lineup": "2027 noch keins angekündigt · Vorjahr (2026): keiner aus der Crew",
-  "note": "Eher klassischer Techno",
+  "lineup": "2027 bestätigt (erste Welle): keiner aus der Crew (+ Actress, Helena Hauff, DJ Stingray 313, Luke Slater, DJ Nobu, Rødhåd, Oscar Mulero, Ben Klock, Zenker Brothers …) · Vorjahr (2026): keiner aus der Crew",
+  "note": "Eher klassischer Techno Heißt ab 2027 nur noch „Stone Festival“.",
   "url": "https://stone-techno.com",
   "ticketUrl": "https://www.stone-techno.com/#tickets",
   "saleNote": "Reguläre Tickets STF27 im Verkauf",
-  "changedAt": 1797488849931
+  "changedAt": 1797834674210
  },
  {
   "id": "verknipt-croatia",
@@ -1012,7 +1012,9 @@
   "url": "https://www.technoairlines.com/festival/ehrnau-rave-mautern-in-steiermark-austria-2026",
   "dateText": "Sa, 26.12.2026",
   "ticketUrl": "https://stagedates.com/events/ehrnau-rave-2026-schloss-ehrnau-20261219-cDmPl",
-  "changedAt": 1797747957687
+  "changedAt": 1797834674210,
+  "price": "ca. 15–25 € (unbestätigt)",
+  "priceMin": 15
  },
  {
   "id": "marvellous-island",
@@ -1035,5 +1037,27 @@
   "priceMin": null,
   "ticketUrl": "",
   "saleNote": ""
+ },
+ {
+  "id": "terminal-v-croatia",
+  "name": "Terminal V Croatia",
+  "start": "2027-07-15",
+  "dateText": "15.–19.07.2027",
+  "days": 5,
+  "loc": "The Garden Resort, Tisno",
+  "country": "HR",
+  "typ": "Camping",
+  "sound": "Techno, Hard Techno, Hard Dance",
+  "fit": 3,
+  "note": "Kroatien-Ausgabe von Terminal V: 4 Open-Air-Stages, Boat Partys und Afterpartys (separat), ab 18, cashless.",
+  "url": "https://terminalvcroatia.com/",
+  "tba": false,
+  "expected": "",
+  "lineup": "2027 bestätigt: Nikolina, Ueberrest, Serafina, Mischluft, Adrián Mills, Benwal, Cara Elizabeth, DJ Heartstring, Idemi, Mika Heggemann, TWOFACED (+ Nina Kraviz, Ben Klock, Rødhåd, I Hate Models, VTSS, Nico Moreno, Charlie Sparks, horsegiirL, Skin On Skin, AEREA, Vagabund, Johannes Schuster …)",
+  "changedAt": 1797834835057,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/festivals/terminal-v-croatia/",
+  "saleNote": "Vorverkauf seit 09.12.2026"
  }
 ]
