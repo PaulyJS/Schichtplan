@@ -5987,5 +5987,29 @@
   "note": "Line-up noch nicht angekündigt",
   "addedAt": 1797920718606,
   "updatedAt": 1797920718606
+ },
+ {
+  "id": "2027-01-28-madrid-mondo-disko",
+  "title": "TWOFACED / Gerardo Niva / doccudder",
+  "date": "2027-01-28",
+  "time": "ab 23:59",
+  "venue": "Mondo Disko",
+  "city": "Madrid",
+  "country": "ES",
+  "djs": [
+   "TWOFACED",
+   "Gerardo Niva",
+   "doccudder"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614344",
+  "url": "https://www.technoairlines.com/event/twofaced-gerardo-niva-doccudder-mondo-disko-2027-01-28",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1797920824452,
+  "updatedAt": 1797920824452
  }
 ]
