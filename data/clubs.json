@@ -3488,7 +3488,10 @@
   "area": "Freimann",
   "address": "Lilienthalallee 29, 80939 München",
   "type": "Halle",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "lat": 48.19473,
+  "lng": 11.60832,
+  "capacity": 5880
  },
  {
   "id": "amp-munster",
@@ -3981,7 +3984,11 @@
   "country": "ES",
   "area": "Montmeló",
   "type": "Festivalgelände",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "address": "Montmeló (Barcelona)",
+  "lat": 41.57,
+  "lng": 2.26111,
+  "website": "https://www.circuitcat.com"
  },
  {
   "id": "city-hall-barcelona",
@@ -6121,7 +6128,15 @@
   "city": "Catania",
   "country": "IT",
   "sound": "Tech House · House",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "address": "Viale Presidente Kennedy 47, 95121 Catania",
+  "lat": 37.4608144,
+  "lng": 15.0842395,
+  "website": "https://afrobar.eu/",
+  "sources": {
+   "ra": "https://ra.co/clubs/90005",
+   "technoairlines": "https://www.technoairlines.com/club/afrobar-catania"
+  }
  },
  {
   "id": "tenax-florenz",
@@ -7324,7 +7339,11 @@
    "ra": "https://ra.co/clubs/30689",
    "technoairlines": "https://www.technoairlines.com/club/pip-den-haag-the-hague"
   },
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "aliases": [
+   "PIP",
+   "Inter-City"
+  ]
  },
  {
   "id": "klokgebouw-eindhoven",
@@ -10696,8 +10715,12 @@
   "city": "Manchester",
   "country": "UK",
   "type": "Kulturzentrum",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "Water Street, Manchester M3 4JQ",
+  "lat": 53.477829,
+  "lng": -2.257583,
+  "website": "https://factoryinternational.org",
+  "opened": "2023"
  },
  {
   "id": "rockhal-esch-sur-alzette",
@@ -10705,8 +10728,13 @@
   "city": "Esch-sur-Alzette",
   "country": "LU",
   "type": "Halle",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "5 Avenue du Rock'n'Roll, 4361 Esch-sur-Alzette",
+  "lat": 49.4998241,
+  "lng": 5.9472513,
+  "website": "https://www.rockhal.lu",
+  "capacity": 6500,
+  "opened": "2005"
  },
  {
   "id": "festsaal-kreuzberg-berlin",
@@ -10854,9 +10882,7 @@
   "city": "Rostock",
   "cityAlt": "Mecklenburg-Vorpommern",
   "country": "DE",
-  "lat": 53.61265,
-  "lng": 12.4296,
-  "note": "Stammdaten folgen (Adresse).",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
   "addedAt": 1797575091330
  },
  {
@@ -10866,8 +10892,12 @@
   "cityAlt": "Frankfurt",
   "country": "DE",
   "type": "Kulturzentrum",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330,
+  "lat": 50.066667,
+  "lng": 8.247222,
+  "website": "https://www.schlachthof-wiesbaden.de",
+  "capacity": 2400
  },
  {
   "id": "kaiserlounge-ellmau",
@@ -10883,10 +10913,8 @@
   "city": "Kempten",
   "cityAlt": "Bavaria",
   "country": "DE",
-  "lat": 48.79045,
-  "lng": 11.49789,
   "type": "Veranstaltungshalle",
-  "note": "Stammdaten folgen (Adresse).",
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
   "addedAt": 1797575091330
  },
  {
@@ -11175,5 +11203,116 @@
   "aliases": [],
   "note": "Messe-/Eventhallen; u. a. Tegendraads Indoor",
   "addedAt": 1797747904691
+ },
+ {
+  "id": "halle-622-zurich",
+  "name": "Halle 622",
+  "city": "Zürich",
+  "country": "CH",
+  "cityAlt": "Zurich",
+  "area": "Oerlikon",
+  "address": "Therese-Giehse-Strasse 10, 8050 Zürich",
+  "website": "https://halle622.ch/",
+  "capacity": 2000,
+  "type": "Halle",
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797921205988
+ },
+ {
+  "id": "sky-club-leipzig",
+  "name": "Sky Club",
+  "city": "Leipzig",
+  "country": "DE",
+  "address": "Riesaer Straße 56, 04328 Leipzig",
+  "website": "https://www.skyclub-leipzig.de",
+  "sound": "Techno · Hard Techno · House",
+  "opened": "2009",
+  "aliases": [
+   "Sky Club Leipzig"
+  ],
+  "note": "In einer ehemaligen Lampenfabrik. Koordinaten folgen.",
+  "addedAt": 1797921205988
+ },
+ {
+  "id": "the-art-school-glasgow",
+  "name": "The Art School",
+  "city": "Glasgow",
+  "country": "UK",
+  "address": "20 Scott Street, Glasgow G3 6PE",
+  "website": "https://www.theartschool.co.uk",
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797921205988
+ },
+ {
+  "id": "galopprennbahn-munchen-riem-munchen",
+  "name": "Galopprennbahn München-Riem",
+  "city": "München",
+  "country": "DE",
+  "cityAlt": "Munich",
+  "area": "Riem",
+  "lat": 48.15,
+  "lng": 11.669444,
+  "website": "https://www.galoppriem.de",
+  "type": "Open-Air-Gelände",
+  "aliases": [
+   "Galopprennbahn",
+   "Münchner Galopprennbahn"
+  ],
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797921205988
+ },
+ {
+  "id": "iga-park-rostock",
+  "name": "IGA Park",
+  "city": "Rostock",
+  "country": "DE",
+  "address": "18106 Rostock",
+  "type": "Open-Air-Gelände",
+  "aliases": [
+   "IGA Park Rostock"
+  ],
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797921205988
+ },
+ {
+  "id": "t-zoet-breda",
+  "name": "'t Zoet",
+  "city": "Breda",
+  "country": "NL",
+  "address": "Markkade, Breda",
+  "type": "Open-Air-Gelände",
+  "aliases": [
+   "'t Zoet Breda",
+   "Oranje Zoet"
+  ],
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797921205988
+ },
+ {
+  "id": "central-sector-tirana-tirana",
+  "name": "Central Sector Tirana",
+  "city": "Tirana",
+  "country": "AL",
+  "aliases": [
+   "Central Sector"
+  ],
+  "sources": {
+   "ra": "https://ra.co/events/2614281"
+  },
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797921205988
+ },
+ {
+  "id": "aeroagriturismo-podere-sant-apollonia-florenz",
+  "name": "Aeroagriturismo Podere Sant Apollonia",
+  "city": "Florenz",
+  "country": "IT",
+  "cityAlt": "Florence",
+  "type": "Open-Air-Gelände",
+  "sources": {
+   "ra": "https://ra.co/events/2609485"
+  },
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1797921205988
  }
 ]
