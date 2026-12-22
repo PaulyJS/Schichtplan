@@ -3143,21 +3143,28 @@
   "city": "Berlin",
   "country": "DE",
   "djs": [
-   "ALT8",
    "BYØRN",
+   "ALT8",
    "Death of Mars",
    "DTEXX",
    "SIKXTO",
    "Kimberly",
-   "Filialleiter"
+   "Filialleiter",
+   "BENITO (DE)",
+   "NÁSSIA",
+   "Luzinka",
+   "GRMR"
   ],
   "labels": [],
   "flagship": false,
   "priceMin": null,
-  "url": "https://www.darkxnash.de/en/pages/techno-calendar",
-  "note": "Ticketlink/Preis noch nicht gefunden",
+  "url": "https://www.technoairlines.com/event/euphorik-with-byorn-alt8-death-of-mars-ost-2027-01-30",
+  "note": "",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1797920718606,
+  "ticketUrl": "https://ra.co/events/2593925",
+  "saleNote": "",
+  "price": null
  },
  {
   "id": "2027-01-30-bielefeld-lokschuppen-bielefeld",
@@ -5938,38 +5945,6 @@
   "updatedAt": 1797574989878
  },
  {
-  "title": "EUPHORIK with BYORN, ALT8 & Death of Mars",
-  "date": "2027-01-30",
-  "time": "ab 23:00",
-  "venue": "OST",
-  "city": "Berlin",
-  "country": "DE",
-  "djs": [
-   "BYØRN",
-   "ALT8",
-   "Death of Mars",
-   "DTEXX",
-   "SIKXTO",
-   "Kimberly",
-   "Filialleiter",
-   "BENITO (DE)",
-   "NÁSSIA",
-   "Luzinka",
-   "GRMR"
-  ],
-  "labels": [],
-  "flagship": false,
-  "price": null,
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2593925",
-  "url": "https://www.technoairlines.com/event/euphorik-with-byorn-alt8-death-of-mars-ost-2027-01-30",
-  "saleNote": "",
-  "note": "",
-  "addedAt": 1797833979677,
-  "updatedAt": 1797833979677,
-  "id": "2027-01-30-berlin-ost-euphorik-with-byorn-alt8-death-of-mars"
- },
- {
   "title": "NOVOCAINE+: MCR-T presents IRL",
   "date": "2027-03-13",
   "time": "ab 23:00",
@@ -5992,25 +5967,25 @@
   "id": "2027-03-13-mailand-gate-milano-novocaine-mcr-t-presents-irl"
  },
  {
-  "title": "DE REACTIE (Koningsdag)",
-  "date": "2027-04-27",
-  "time": "",
-  "venue": "De Reactie",
-  "city": "Enschede",
-  "country": "NL",
-  "djs": [
-   "Adrián Mills"
+  "id": "2027-05-21-berlin-lokschuppen",
+  "title": "Polyamor WEEKENDER",
+  "date": "2027-05-21",
+  "time": "ab 23:00",
+  "venue": "Lokschuppen",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [],
+  "labels": [
+   "Polyamor"
   ],
-  "labels": [],
-  "flagship": false,
+  "flagship": true,
   "price": null,
   "priceMin": null,
-  "ticketUrl": "",
-  "url": "https://www.technoairlines.com/festival/de-reactie-enschede-netherlands-2027",
+  "ticketUrl": "https://ra.co/events/2608762",
+  "url": "https://www.technoairlines.com/event/polyamor-weekender-lokschuppen-berlin-2027-05-21",
   "saleNote": "",
-  "note": "Eintägiges Koningsdag-Festival; Line-up laut Technoairlines-Artistkalender, weitere Namen offen.",
-  "addedAt": 1797834843182,
-  "updatedAt": 1797834843182,
-  "id": "2027-04-27-enschede-de-reactie"
+  "note": "Line-up noch nicht angekündigt",
+  "addedAt": 1797920718606,
+  "updatedAt": 1797920718606
  }
 ]
