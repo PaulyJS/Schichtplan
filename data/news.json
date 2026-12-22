@@ -686,5 +686,193 @@
   ],
   "note": "Neuer Festival-Tipp: Terminal V Croatia in Tisno mit elf Crew-DJs in der ersten Welle (u. a. Nikolina, Ueberrest, Serafina, Mischluft).",
   "url": "https://karlobag.eu/en/music/terminal-v-croatia-2027-nina-kraviz-ben-klock-and-i-hate-models-lead-the-first-l-p7vrz/"
+ },
+ {
+  "id": "2026-12-22-ikarus-festival-lineup",
+  "at": 1797921128228,
+  "kind": "lineup",
+  "festival": "Ikarus Festival",
+  "festivalId": "ikarus-festival",
+  "event": "25.–27.06.2027, Memmingerberg",
+  "djs": [
+   "KUKO",
+   "Ueberrest",
+   "Nikolina",
+   "Somewhen",
+   "PRADA2000",
+   "Mika Heggemann",
+   "Cara Elizabeth",
+   "Cleopard2000"
+  ],
+  "note": "Ikarus 2027 hat acht weitere Crew-DJs im Line-up, u. a. KUKO, Ueberrest b2b Azzel 447, Nikolina und PRADA2000.",
+  "url": "https://www.ikarus-festival.de"
+ },
+ {
+  "id": "2026-12-22-kappa-futurfestival-lineup",
+  "at": 1797921128228,
+  "kind": "lineup",
+  "festival": "Kappa FuturFestival",
+  "festivalId": "kappa-futurfestival",
+  "event": "02.–04.07.2027, Turin",
+  "djs": [
+   "Chris Stussy",
+   "Funk Tribu",
+   "Pegassi"
+  ],
+  "note": "Erste Welle für Kappa FuturFestival 2027: Funk Tribu b2b Pegassi und Chris Stussy b2b Mochakk sind dabei, weitere Namen folgen 2027.",
+  "url": "https://www.ravejungle.com/2026/12/20/kappa-futurfestival-2027-lineup/"
+ },
+ {
+  "id": "2026-12-22-mayday-lineup",
+  "at": 1797921128228,
+  "kind": "lineup",
+  "festival": "MAYDAY",
+  "festivalId": "mayday",
+  "event": "30.04.2027, Dortmund",
+  "djs": [
+   "Ueberrest"
+  ],
+  "note": "Ueberrest spielt bei MAYDAY 2027 b2b mit Azzel 447.",
+  "url": "https://www.festivalhopper.de/news/2026/11/30/mayday-2027-amelie-lens-dr-peacock-neelix/"
+ },
+ {
+  "id": "2026-12-22-airbeat-one-lineup",
+  "at": 1797921128228,
+  "kind": "lineup",
+  "festival": "Airbeat One",
+  "festivalId": "airbeat-one",
+  "event": "07.–11.07.2027, Neustadt-Glewe",
+  "djs": [
+   "DJ Dreckisch",
+   "Ueberrest"
+  ],
+  "note": "DJ Dreckisch und Ueberrest sind für Airbeat One 2027 gelistet.",
+  "url": "https://www.technoairlines.com/festival/airbeat-one-festival-neustadt-glewe-germany-2027"
+ },
+ {
+  "id": "2026-12-22-open-beatz-lineup",
+  "at": 1797921128228,
+  "kind": "lineup",
+  "festival": "Open Beatz",
+  "festivalId": "open-beatz",
+  "event": "23.–25.07.2027, Herzogenaurach",
+  "djs": [
+   "Paraçek"
+  ],
+  "note": "Paraçek ist für Open Beatz 2027 gelistet.",
+  "url": "https://www.technoairlines.com/festival/open-beatz-festival-herzogenaurach-germany-2027"
+ },
+ {
+  "id": "2026-12-22-marvellous-island-lineup",
+  "at": 1797921128228,
+  "kind": "lineup",
+  "festival": "Marvellous Island",
+  "festivalId": "marvellous-island",
+  "event": "15.–16.05.2027, Torcy (Paris)",
+  "djs": [
+   "NYCO"
+  ],
+  "note": "NYCO steht ebenfalls im Line-up von Marvellous Island 2027.",
+  "url": "https://www.technoairlines.com/festival/marvellous-island-festival-paris-france-2027"
+ },
+ {
+  "id": "2026-12-22-hive-festival-ticket",
+  "at": 1797921128228,
+  "kind": "ticket",
+  "festival": "HIVE Festival",
+  "festivalId": "hive-festival",
+  "event": "18.–20.06.2027, Ferropolis",
+  "djs": [],
+  "note": "HIVE 2027 ist laut Veranstalter ausverkauft; es gibt eine Warteliste und einen offiziellen Resale (Start war für den 1. Dezember angekündigt).",
+  "url": "https://www.hive-festival.de/en"
+ },
+ {
+  "id": "2026-12-22-pollerwiesen-festival-date",
+  "at": 1797921128228,
+  "kind": "date",
+  "festival": "PollerWiesen Festival",
+  "festivalId": "pollerwiesen-festival",
+  "event": "Dortmund · 2027 fällt aus",
+  "djs": [],
+  "note": "Das PollerWiesen Festival in Dortmund pausiert 2027, weil das Gelände nicht mehr für vier Bühnen nutzbar ist; das Opening in Köln am 1. Mai 2027 findet statt.",
+  "url": "https://www.technoairlines.com/blog/pollerwiesen-dortmund-2027-festival-paused-revierpark-wischlingen"
+ },
+ {
+  "id": "2026-12-22-heat-fstvl-festival",
+  "at": 1797921128228,
+  "kind": "festival",
+  "festival": "HEAT FSTVL",
+  "festivalId": "heat-fstvl",
+  "event": "01.05.2027, Frankfurt am Main",
+  "djs": [
+   "KUKO",
+   "Paraçek",
+   "DJ Dreckisch"
+  ],
+  "note": "Neuer Festival-Tipp: HEAT FSTVL im Stadionbad Frankfurt mit KUKO, Paraçek und DJ Dreckisch b2b A.N.I.",
+  "url": "https://www.darkxnash.de/en/pages/techno-calendar"
+ },
+ {
+  "id": "2026-12-22-hasardeur-festival-festival",
+  "at": 1797921128228,
+  "kind": "festival",
+  "festival": "Hasardeur Festival",
+  "festivalId": "hasardeur-festival",
+  "event": "29.05.2027, Karlsruhe",
+  "djs": [
+   "two girls one mom",
+   "Paraçek",
+   "PRADA2000"
+  ],
+  "note": "Neuer Festival-Tipp: Hasardeur Festival in Karlsruhe mit two girls one mom b2b Paraçek und PRADA2000; Phase 1 ist schon ausverkauft, jetzt ab 59,90 €.",
+  "url": "https://hasardeurfestival.ticket.io/NiH3KJPw/"
+ },
+ {
+  "id": "2026-12-22-rotterdam-rave-festival-festival",
+  "at": 1797921128228,
+  "kind": "festival",
+  "festival": "Rotterdam Rave Festival",
+  "festivalId": "rotterdam-rave-festival",
+  "event": "28.–29.08.2027, Ahoy Rotterdam",
+  "djs": [
+   "Kobosil",
+   "KUKO",
+   "Nikolina",
+   "Cloudy",
+   "Somewhen",
+   "Ueberrest"
+  ],
+  "note": "Neuer Festival-Tipp: Rotterdam Rave Festival mit sechs Crew-DJs, u. a. Kobosil, KUKO, Cloudy und Somewhen b2b Ueberrest.",
+  "url": "https://rotterdamravefestival.com/"
+ },
+ {
+  "id": "2026-12-22-dgtl-amsterdam-festival",
+  "at": 1797921128228,
+  "kind": "festival",
+  "festival": "DGTL Amsterdam",
+  "festivalId": "dgtl-amsterdam",
+  "event": "26.–28.03.2027, Amsterdam",
+  "djs": [
+   "Cloudy",
+   "DJ Gigola",
+   "Mischluft"
+  ],
+  "note": "Neuer Festival-Tipp: DGTL Amsterdam mit Cloudy, DJ Gigola und Mischluft.",
+  "url": "https://dgtl-festival.com/en/dgtl-amsterdam/"
+ },
+ {
+  "id": "2026-12-22-soenda-festival-festival",
+  "at": 1797921128228,
+  "kind": "festival",
+  "festival": "Soenda Festival",
+  "festivalId": "soenda-festival",
+  "event": "29.05.2027, Utrecht",
+  "djs": [
+   "DJ Heartstring",
+   "Nikolina",
+   "TWOFACED"
+  ],
+  "note": "Neuer Festival-Tipp: Soenda Festival in Utrecht mit DJ Heartstring, Nikolina und TWOFACED.",
+  "url": "https://www.technoairlines.com/festival/soenda-festival-utrecht-netherlands-2027"
  }
 ]
