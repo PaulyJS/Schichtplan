@@ -1166,7 +1166,8 @@
   "city": "Maastricht",
   "country": "NL",
   "djs": [
-   "KUKO"
+   "KUKO",
+   "Maudux"
   ],
   "labels": [],
   "flagship": false,
@@ -1177,7 +1178,7 @@
   "saleNote": "",
   "note": "",
   "addedAt": 1797488711183,
-  "updatedAt": 1797488711183
+  "updatedAt": 1798007330631
  },
  {
   "id": "2026-12-26-malaga-studio-club-krause-elizabeth",
@@ -1566,7 +1567,8 @@
    "myu:sa",
    "Raxeller",
    "SANTØS",
-   "SLVL"
+   "SLVL",
+   "Charlotte Preckler"
   ],
   "labels": [
    "Verknipt"
@@ -1576,7 +1578,7 @@
   "ticketUrl": "https://bit.ly/verknipt-nye-antwerp-2026",
   "url": "https://www.technoairlines.com/event/verknipt-nye-antwerp-garage-klub-2026-12-31",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1798007330631
  },
  {
   "id": "2026-12-31-basel-elysia",
@@ -2485,7 +2487,9 @@
   "country": "NL",
   "djs": [
    "Kellar",
-   "Luca v/d Hombergh"
+   "Luca v/d Hombergh",
+   "Benny2",
+   "LACATY"
   ],
   "labels": [],
   "flagship": false,
@@ -2496,7 +2500,7 @@
   "saleNote": "",
   "note": "",
   "addedAt": 1797488577117,
-  "updatedAt": 1797488577117
+  "updatedAt": 1798007330631
  },
  {
   "id": "2027-01-16-belgrad-savski-nasip-new-belgrade",
@@ -3665,7 +3669,9 @@
    "Leskus",
    "MAHA",
    "Ponygirl",
-   "Tarkan"
+   "Tarkan",
+   "Bailey Brown",
+   "DJ GARGA"
   ],
   "labels": [],
   "flagship": false,
@@ -3676,7 +3682,7 @@
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1798007330631
  },
  {
   "id": "2027-02-06-karlsruhe-gotec-verknipt-germany",
@@ -3935,7 +3941,8 @@
   "city": "Budapest",
   "country": "HU",
   "djs": [
-   "Klangkuenstler"
+   "Klangkuenstler",
+   "Svetec"
   ],
   "labels": [],
   "flagship": false,
@@ -3946,7 +3953,7 @@
   "saleNote": "",
   "note": "",
   "addedAt": 1797488711183,
-  "updatedAt": 1797488711183
+  "updatedAt": 1798007330631
  },
  {
   "id": "2027-02-12-hamburg-edelfettwerk",
@@ -4142,7 +4149,12 @@
   "city": "Warschau",
   "country": "PL",
   "djs": [
-   "Klangkuenstler"
+   "Klangkuenstler",
+   "DEAS",
+   "Felicie",
+   "Svetec",
+   "WRK",
+   "Yanamaste"
   ],
   "labels": [],
   "flagship": false,
@@ -4153,7 +4165,7 @@
   "saleNote": "",
   "note": "",
   "addedAt": 1797488711183,
-  "updatedAt": 1797488711183
+  "updatedAt": 1798007330631
  },
  {
   "id": "2027-02-19-berlin-lokschuppen-obsidia",
@@ -5715,7 +5727,8 @@
   "city": "Breda",
   "country": "NL",
   "djs": [
-   "Pegassi"
+   "Pegassi",
+   "Benwal"
   ],
   "labels": [],
   "flagship": false,
@@ -5726,7 +5739,7 @@
   "saleNote": "",
   "note": "Eintägiges Festival am Königstag",
   "addedAt": 1797661522698,
-  "updatedAt": 1797661522698
+  "updatedAt": 1798007330631
  },
  {
   "time": "",
@@ -6244,7 +6257,8 @@
    "Princess Elf Bar",
    "Panteros666",
    "TDJ",
-   "Supergloss"
+   "Supergloss",
+   "DVAID"
   ],
   "labels": [
    "Teletech"
@@ -6257,7 +6271,7 @@
   "saleNote": "",
   "note": "",
   "addedAt": 1797920862640,
-  "updatedAt": 1797920862640
+  "updatedAt": 1798007330631
  },
  {
   "id": "2027-03-12-wien-o-der-klub",
@@ -6728,7 +6742,8 @@
   "country": "DK",
   "djs": [
    "Trancemaster Krause",
-   "Alba Franch"
+   "Alba Franch",
+   "Holysss"
   ],
   "labels": [],
   "flagship": false,
@@ -6739,7 +6754,7 @@
   "saleNote": "",
   "note": "Trancemaster Krause tritt hier unter dem neuen Namen „Trancy“ auf.",
   "addedAt": 1797921128228,
-  "updatedAt": 1797921128228
+  "updatedAt": 1798007330631
  },
  {
   "id": "2027-05-19-florenz-aeroagriturismo-podere-sant-apollonia",
@@ -7052,5 +7067,267 @@
   "note": "",
   "addedAt": 1798007328903,
   "updatedAt": 1798007328903
+ },
+ {
+  "id": "2027-01-31-amsterdam-thuishaven-morgan-seatree",
+  "title": "Thuishaven w/ Morgan Seatree 5HRS",
+  "date": "2027-01-31",
+  "time": "13:00–23:00",
+  "venue": "Thuishaven",
+  "city": "Amsterdam",
+  "country": "NL",
+  "djs": [
+   "Morgan Seatree",
+   "Helena Lauwaert",
+   "Jolani Jhones",
+   "Megra",
+   "Arman John",
+   "Azzurro",
+   "DJ IP b2b HURTS",
+   "HANAA",
+   "The Rocketman"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://thuishaven.nl/31-jan-thuishaven-w-morgan-seatree-5hrs-tra/",
+  "url": "https://thuishaven.nl/31-jan-thuishaven-w-morgan-seatree-5hrs-tra/",
+  "saleNote": "",
+  "note": "Arman John und HURTS spielen in der Loods (Hard House).",
+  "addedAt": 1798007330631,
+  "updatedAt": 1798007330631
+ },
+ {
+  "id": "2027-02-06-nuernberg-z-bau-z33",
+  "title": "Z33",
+  "date": "2027-02-06",
+  "time": "",
+  "venue": "Z-Bau",
+  "city": "Nürnberg",
+  "country": "DE",
+  "djs": [
+   "DICE",
+   "KX CHR",
+   "Trypdø",
+   "Plea5urepul5e",
+   "Annie"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://ra.co/dj/dice",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007330631,
+  "updatedAt": 1798007330631
+ },
+ {
+  "id": "2027-03-13-wittenburg-alpincenter-snowbeat",
+  "title": "Snowbeat Festival",
+  "date": "2027-03-13",
+  "time": "",
+  "venue": "Alpincenter Wittenburg",
+  "city": "Wittenburg",
+  "country": "DE",
+  "djs": [
+   "DJ Dreckisch",
+   "Alfred Heinrichs",
+   "Blondee",
+   "Charleen Herzig",
+   "Dr. Sheppat",
+   "Jay Frog",
+   "TiefundTon",
+   "Aftershock",
+   "Lekkerfaces",
+   "Yoshiko"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://snowbeat.de/",
+  "url": "https://www.technoairlines.com/festival/snowbeat-festival-wittenburg-germany-2027",
+  "saleNote": "",
+  "note": "Indoor-Festival in der Skihalle, 29 Acts; Line-up gekürzt.",
+  "addedAt": 1798007330631,
+  "updatedAt": 1798007330631
+ },
+ {
+  "id": "2027-04-09-istanbul-zorlu-psm-sonar",
+  "title": "Sónar Istanbul 2027",
+  "date": "2027-04-09",
+  "time": "",
+  "venue": "Zorlu PSM",
+  "city": "Istanbul",
+  "country": "TR",
+  "djs": [
+   "Funk Tribu",
+   "Jessie Ware",
+   "Faithless Sound System",
+   "Monolink",
+   "Kittin",
+   "Anfisa Letyago",
+   "JakoJako",
+   "Ogazón b2b Ryan Elliott",
+   "FJAAK live"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/festival/sonar-istanbul-turkey-2027",
+  "saleNote": "",
+  "note": "Festival 09.–10.04.; Tag von Funk Tribu noch nicht bekannt, Line-up gekürzt.",
+  "addedAt": 1798007330631,
+  "updatedAt": 1798007330631
+ },
+ {
+  "id": "2027-05-06-vechta-stoppelmarkt-tante-mia-tanzt",
+  "title": "Tante Mia Tanzt",
+  "date": "2027-05-06",
+  "time": "",
+  "venue": "Stoppelmarkt",
+  "city": "Vechta",
+  "country": "DE",
+  "djs": [
+   "Paraçek",
+   "Holy Priest",
+   "W&W",
+   "99PRBLMZ",
+   "Alle Farben",
+   "Anna Reusch",
+   "D-Block & S-te-Fan",
+   "Da Tweekaz",
+   "Luke Madness"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://tantemiatanzt.ticket.io/",
+  "url": "https://www.technoairlines.com/festival/tante-mia-tanzt-vechta-germany-2027",
+  "saleNote": "",
+  "note": "Eintägiges Festival, 33 Acts; Line-up gekürzt.",
+  "addedAt": 1798007330631,
+  "updatedAt": 1798007330631
+ },
+ {
+  "id": "2027-05-30-istanbul-74hall-ben-techy",
+  "title": "Ben Techy, Istanbul, Razzle Dazzle",
+  "date": "2027-05-30",
+  "time": "ab 22:00",
+  "venue": "74HALL",
+  "city": "Istanbul",
+  "country": "TR",
+  "djs": [
+   "Ben Techy"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2425845",
+  "url": "https://www.technoairlines.com/event/ben-techy-istanbul-razzle-dazzle-74hall-2027-05-30",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007330631,
+  "updatedAt": 1798007330631
+ },
+ {
+  "id": "2027-07-13-magaluf-bcm-kettama",
+  "title": "KETTAMA",
+  "date": "2027-07-13",
+  "time": "ab 22:00",
+  "venue": "BCM",
+  "city": "Magaluf",
+  "country": "ES",
+  "djs": [
+   "KETTAMA"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611944",
+  "url": "https://www.technoairlines.com/event/kettama-bcm-2027-07-13",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007330631,
+  "updatedAt": 1798007330631
+ },
+ {
+  "id": "2027-07-27-magaluf-bcm-kettama",
+  "title": "KETTAMA",
+  "date": "2027-07-27",
+  "time": "ab 22:00",
+  "venue": "BCM",
+  "city": "Magaluf",
+  "country": "ES",
+  "djs": [
+   "KETTAMA"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611946",
+  "url": "https://www.technoairlines.com/event/kettama-bcm-2027-07-27",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007330631,
+  "updatedAt": 1798007330631
+ },
+ {
+  "id": "2027-07-31-muenchen-galopprennbahn-greenfields",
+  "title": "Greenfields Open Air",
+  "date": "2027-07-31",
+  "time": "",
+  "venue": "Galopprennbahn",
+  "city": "München",
+  "country": "DE",
+  "djs": [
+   "Chris Stussy",
+   "Paul Kalkbrenner",
+   "Nina Kraviz"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/festival/greenfields-open-air-munich-germany-2027",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007330631,
+  "updatedAt": 1798007330631
+ },
+ {
+  "id": "2027-08-28-belfast-titanic-slipways-emerge",
+  "title": "EMERGE",
+  "date": "2027-08-28",
+  "time": "",
+  "venue": "Titanic Slipways",
+  "city": "Belfast",
+  "country": "UK",
+  "djs": [
+   "Chris Stussy",
+   "L.P. Rhythm",
+   "Reeshy",
+   "Jake Fitz"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/festival/emerge-belfast-united-kingdom-2027",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007330631,
+  "updatedAt": 1798007330631
  }
 ]
