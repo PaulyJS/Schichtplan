@@ -874,5 +874,278 @@
   ],
   "note": "Neuer Festival-Tipp: Soenda Festival in Utrecht mit DJ Heartstring, Nikolina und TWOFACED.",
   "url": "https://www.technoairlines.com/festival/soenda-festival-utrecht-netherlands-2027"
+ },
+ {
+  "id": "2026-12-23-airbeat-one-lineup",
+  "at": 1798007430265,
+  "kind": "lineup",
+  "festival": "Airbeat One",
+  "festivalId": "airbeat-one",
+  "event": "07.–11.07.2027, Neustadt-Glewe",
+  "djs": [
+   "Kobosil",
+   "KUKO",
+   "Nikolina",
+   "Ben Techy",
+   "Cloudy",
+   "Paraçek",
+   "PRADA2000"
+  ],
+  "note": "Erstes großes Line-up für 25 Jahre Airbeat One: neu dabei sind Kobosil, KUKO, Nikolina, Ben Techy, Cloudy, Paraçek und PRADA2000.",
+  "url": "https://airbeat-one.de/line-up/"
+ },
+ {
+  "id": "2026-12-23-airbeat-one-ticket",
+  "at": 1798007430265,
+  "kind": "ticket",
+  "festival": "Airbeat One",
+  "festivalId": "airbeat-one",
+  "event": "07.–11.07.2027, Neustadt-Glewe",
+  "djs": [],
+  "note": "Preisstufe gewechselt: VVK I (186,99 €) ist ausverkauft, das 4-Tage-Ticket kostet in VVK II 208,99 €.",
+  "url": "https://airbeat-one.de"
+ },
+ {
+  "id": "2026-12-23-glitch-festival-lineup",
+  "at": 1798007430265,
+  "kind": "lineup",
+  "festival": "Glitch Festival",
+  "festivalId": "glitch-festival",
+  "event": "11.–14.08.2027, Malta",
+  "djs": [
+   "DJ Gigola",
+   "Pegassi",
+   "DJ Heartstring",
+   "Idemi",
+   "TWOFACED",
+   "Ueberrest"
+  ],
+  "note": "Erste Welle für Glitch 2027: DJ Gigola b2b Pegassi, Ueberrest b2b VTSS, DJ Heartstring, Idemi und TWOFACED.",
+  "url": "https://www.glitchfestival.com/lineup27/"
+ },
+ {
+  "id": "2026-12-23-creamfields-lineup",
+  "at": 1798007430265,
+  "kind": "lineup",
+  "festival": "Creamfields",
+  "festivalId": "creamfields",
+  "event": "26.–29.08.2027, Daresbury",
+  "djs": [
+   "KUKO",
+   "Pegassi",
+   "X CLUB.",
+   "TWOFACED",
+   "Kander"
+  ],
+  "note": "Creamfields kündigt das Teletech-Line-up an: neu sind KUKO, Pegassi b2b Armin van Buuren, X CLUB., TWOFACED und Kander.",
+  "url": "https://roovent.com/festivals/creamfields-uk/line-up/"
+ },
+ {
+  "id": "2026-12-23-echelon-festival-lineup",
+  "at": 1798007430265,
+  "kind": "lineup",
+  "festival": "Echelon Festival",
+  "festivalId": "echelon-festival",
+  "event": "13.–14.08.2027, Bad Aibling",
+  "djs": [
+   "Nikolina",
+   "Paraçek",
+   "Somewhen"
+  ],
+  "note": "Echelon 2027 laut technoairlines jetzt auch mit Nikolina, Paraçek und Somewhen.",
+  "url": "https://www.technoairlines.com/festival/echelon-festival-bad-aibling-germany-2027"
+ },
+ {
+  "id": "2026-12-23-parookaville-lineup",
+  "at": 1798007430265,
+  "kind": "lineup",
+  "festival": "PAROOKAVILLE",
+  "festivalId": "parookaville",
+  "event": "16.–18.07.2027, Weeze",
+  "djs": [
+   "Ueberrest"
+  ],
+  "note": "PAROOKAVILLE 2027 mit Ueberrest; der Ticketshop ist offen.",
+  "url": "https://www.parookaville.com/en/"
+ },
+ {
+  "id": "2026-12-23-insane-festival-lineup",
+  "at": 1798007430265,
+  "kind": "lineup",
+  "festival": "Insane Festival",
+  "festivalId": "insane-festival",
+  "event": "06.–09.05.2027, Apt",
+  "djs": [
+   "Ueberrest"
+  ],
+  "note": "Insane Festival 2027 in der Provence auch mit Ueberrest.",
+  "url": "https://shotgun.live/en/artists/ueberrest"
+ },
+ {
+  "id": "2026-12-23-unreal-catania-termin",
+  "at": 1798007430265,
+  "kind": "date",
+  "festival": "Unreal Catania (Phase 2 × Unreal)",
+  "festivalId": "unreal-catania",
+  "event": "10.07.2027, Afrobar Catania",
+  "djs": [],
+  "note": "Termin bestätigt: Unreal Catania findet am Samstag, 10. Juli 2027, in der Afrobar statt.",
+  "url": "https://www.unrealgermany.de/events/catania-afrobar"
+ },
+ {
+  "id": "2026-12-23-sea-you-festival-ticket",
+  "at": 1798007430265,
+  "kind": "ticket",
+  "festival": "Sea You Festival",
+  "festivalId": "sea-you-festival",
+  "event": "16.–18.07.2027, Freiburg",
+  "djs": [],
+  "note": "3-Tages-Ticket für 179,99 € in Preisstufe 1; Samstag VIP ist bereits ausverkauft.",
+  "url": "https://shop.seayou-festival.de/2027_presale?language=en_EN"
+ },
+ {
+  "id": "2026-12-23-isle-of-summer-wien-festival",
+  "at": 1798007430265,
+  "kind": "festival",
+  "festival": "Isle of Summer Vienna",
+  "festivalId": "isle-of-summer-wien",
+  "event": "31.07.2027, Donauinsel Wien",
+  "djs": [
+   "Kobosil",
+   "KUKO",
+   "Paraçek",
+   "PRADA2000",
+   "DJ Dreckisch",
+   "Ueberrest"
+  ],
+  "note": "Neuer Festival-Tipp: Isle of Summer auf der Wiener Donauinsel mit Kobosil, KUKO, Paraçek, PRADA2000, DJ Dreckisch und Ueberrest.",
+  "url": "https://ra.co/events/2587009"
+ },
+ {
+  "id": "2026-12-23-isle-of-summer-muenchen-festival",
+  "at": 1798007430265,
+  "kind": "festival",
+  "festival": "Isle of Summer München",
+  "festivalId": "isle-of-summer-muenchen",
+  "event": "12.06.2027, München-Riem",
+  "djs": [
+   "Kobosil",
+   "KUKO",
+   "PRADA2000",
+   "Serafina"
+  ],
+  "note": "Neuer Festival-Tipp: Isle of Summer in München mit Kobosil, KUKO, PRADA2000 und Serafina.",
+  "url": "https://www.isleofsummer.de/festival/"
+ },
+ {
+  "id": "2026-12-23-arena-rave-nethen-festival",
+  "at": 1798007430265,
+  "kind": "festival",
+  "festival": "Arena Rave Summer Festival Nethen",
+  "festivalId": "arena-rave-nethen",
+  "event": "16.05.2027, Rastede",
+  "djs": [
+   "Paraçek",
+   "PRADA2000",
+   "DJ Dreckisch",
+   "Ben Techy",
+   "KYANU"
+  ],
+  "note": "Neuer Festival-Tipp: Arena Rave Summer Festival in Nethen mit Paraçek, PRADA2000, DJ Dreckisch, Ben Techy und KYANU.",
+  "url": "https://www.regioactive.de/party/arena-rave-rastede-beachclub-nethen-2027-05-16-XSQqSf8kRp"
+ },
+ {
+  "id": "2026-12-23-hive-indoor-festival",
+  "at": 1798007430265,
+  "kind": "festival",
+  "festival": "HIVE Indoor",
+  "festivalId": "hive-indoor",
+  "event": "30.10.2027, Messe Leipzig",
+  "djs": [],
+  "note": "Neuer Festival-Tipp: HIVE Indoor in der Messe Leipzig, Vorverkauf in Phase 2 für 75 €.",
+  "url": "https://hive-indoor.ticket.io/4NUCJrCF/"
+ },
+ {
+  "id": "2026-12-23-touquet-music-beach-festival",
+  "at": 1798007430265,
+  "kind": "festival",
+  "festival": "Touquet Music Beach Festival",
+  "festivalId": "touquet-music-beach",
+  "event": "27.–29.08.2027, Le Touquet",
+  "djs": [
+   "Cloudy",
+   "DJ Gigola",
+   "Nikolina",
+   "Pegassi"
+  ],
+  "note": "Neuer Festival-Tipp: Touquet Music Beach Festival mit Cloudy, DJ Gigola, Nikolina, Pegassi.",
+  "url": "https://www.technoairlines.com/festival/touquet-music-beach-festival-le-touquet-paris-plage-france-2027"
+ },
+ {
+  "id": "2026-12-23-plages-electroniques-festival",
+  "at": 1798007430265,
+  "kind": "festival",
+  "festival": "Les Plages Electroniques",
+  "festivalId": "plages-electroniques",
+  "event": "06.–08.08.2027, Cannes",
+  "djs": [
+   "Malugi",
+   "Nikolina"
+  ],
+  "note": "Neuer Festival-Tipp: Les Plages Electroniques mit Malugi, Nikolina.",
+  "url": "https://www.technoairlines.com/festival/les-plages-electroniques-cannes-france-2027"
+ },
+ {
+  "id": "2026-12-23-wecandance-festival",
+  "at": 1798007430265,
+  "kind": "festival",
+  "festival": "WECANDANCE",
+  "festivalId": "wecandance",
+  "event": "14.–15.08.2027, Zeebrugge",
+  "djs": [
+   "Chris Stussy",
+   "Mischluft"
+  ],
+  "note": "Neuer Festival-Tipp: WECANDANCE mit Chris Stussy, Mischluft.",
+  "url": "https://www.technoairlines.com/festival/wecandance-bruges-belgium-2027"
+ },
+ {
+  "id": "2026-12-23-loveland-festival-festival",
+  "at": 1798007430265,
+  "kind": "festival",
+  "festival": "Loveland Festival",
+  "festivalId": "loveland-festival",
+  "event": "14.–15.08.2027, Amsterdam",
+  "djs": [
+   "Southstar"
+  ],
+  "note": "Neuer Festival-Tipp: Loveland Festival mit Southstar.",
+  "url": "https://www.technoairlines.com/festival/loveland-festival-amsterdam-netherlands-2027"
+ },
+ {
+  "id": "2026-12-23-embrace-ldn-festival",
+  "at": 1798007430265,
+  "kind": "festival",
+  "festival": "Embrace LDN",
+  "festivalId": "embrace-ldn",
+  "event": "02.–04.07.2027, London",
+  "djs": [
+   "KETTAMA"
+  ],
+  "note": "Neuer Festival-Tipp: Embrace LDN mit KETTAMA.",
+  "url": "https://www.technoairlines.com/festival/embrace-ldn-london-united-kingdom-2027"
+ },
+ {
+  "id": "2026-12-23-wild-gardens-festival",
+  "at": 1798007430265,
+  "kind": "festival",
+  "festival": "The Wild Gardens Festival",
+  "festivalId": "wild-gardens",
+  "event": "14.–18.07.2027, Cornwall",
+  "djs": [
+   "X CLUB."
+  ],
+  "note": "Neuer Festival-Tipp: The Wild Gardens Festival mit X CLUB..",
+  "url": "https://www.technoairlines.com/festival/the-wild-gardens-festival-saltash-united-kingdom-2027"
  }
 ]
