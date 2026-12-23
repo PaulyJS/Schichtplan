@@ -953,7 +953,15 @@
    "Kander",
    "Paul Wolf",
    "Fischmonger",
-   "jeanska"
+   "jeanska",
+   "Kizu",
+   "LAURIX",
+   "Impulsive Behaviour",
+   "Shanda",
+   "MAX KUESTERS",
+   "Nettta",
+   "BOBAZ",
+   "Chiara Fucci"
   ],
   "labels": [],
   "flagship": false,
@@ -962,7 +970,7 @@
   "url": "https://www.technoairlines.com/event/ost-christmas-3-day-free-rave-ost-2026-12-24",
   "note": "Line-up unvollständig (+ 8 weitere)",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1798007325184
  },
  {
   "id": "2026-12-24-wiesbaden-schlachthof-wiesbaden",
@@ -2384,14 +2392,15 @@
    "August Kind",
    "bbymeister",
    "jeanska",
-   "Deltapeak"
+   "Deltapeak",
+   "PLUSPUNKT"
   ],
   "labels": [],
   "flagship": false,
   "priceMin": null,
   "url": "https://www.technoairlines.com/event/anechoic-humboldthain-club-2027-01-15",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1798007325184
  },
  {
   "id": "2027-01-15-dublin-block",
@@ -4572,14 +4581,15 @@
   "djs": [
    "August Kind",
    "bbymeister",
-   "Deltapeak"
+   "Deltapeak",
+   "PLUSPUNKT"
   ],
   "labels": [],
   "flagship": false,
   "priceMin": null,
   "url": "https://www.technoairlines.com/event/anechoic-tech-trancytion-humboldthain-club-2027-02-27",
   "addedAt": 1797257560144,
-  "updatedAt": 1797257560144
+  "updatedAt": 1798007325184
  },
  {
   "id": "2027-02-27-berlin-lokschuppen-whalien",
@@ -4815,7 +4825,7 @@
   "ticketUrl": "https://bit.ly/verknipt-germany-berlin-5mar",
   "url": "https://de.ra.co/events/2596517",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1798007325184
  },
  {
   "id": "2027-03-05-berlin-rso-sesh",
@@ -6733,5 +6743,126 @@
   "note": "Angekündigt ist „SWIM (AU)“ – unsicher, ob es der SWIM aus der Crew-Liste ist.",
   "addedAt": 1797921128228,
   "updatedAt": 1797921128228
+ },
+ {
+  "id": "2027-05-01-berlin-komplex-sesh",
+  "title": "1. Mai SESH",
+  "date": "2027-05-01",
+  "time": "",
+  "venue": "Komplex Berlin",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "Clara Cuvé",
+   "davyboi"
+  ],
+  "labels": [
+   "SESH"
+  ],
+  "flagship": false,
+  "price": "ab ca. 19 €",
+  "priceMin": 19,
+  "ticketUrl": "",
+  "url": "https://www.darkxnash.de/en/pages/techno-calendar",
+  "saleNote": "",
+  "note": "Weitere Acts laut Kalender angekündigt; Line-up unvollständig.",
+  "addedAt": 1798007325184,
+  "updatedAt": 1798007325184
+ },
+ {
+  "id": "2027-07-24-berlin-dstrkt-onyx-after-pride",
+  "title": "ONYX 'AFTER PRIDE'",
+  "date": "2027-07-24",
+  "time": "ab 23:00",
+  "venue": "DSTRKT",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "Paraçek",
+   "Dj Schnake",
+   "HANÀ",
+   "DJ SUSI",
+   "DICE"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2546065",
+  "url": "https://www.technoairlines.com/event/onyx-after-pride-dstrkt-2027-07-24",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007325184,
+  "updatedAt": 1798007325184
+ },
+ {
+  "id": "2027-08-13-berlin-else-polyamor-mika-heggemann",
+  "title": "polyamor pres. Mika Heggemann ALL DAY LONG",
+  "date": "2027-08-13",
+  "time": "ab 16:00",
+  "venue": "Else",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "Mika Heggemann"
+  ],
+  "labels": [
+   "Polyamor"
+  ],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587013",
+  "url": "https://www.technoairlines.com/event/polyamor-pres-mika-heggemann-all-day-long-else-2027-08-13",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007325184,
+  "updatedAt": 1798007325184
+ },
+ {
+  "id": "2027-08-27-berlin-else-sesh",
+  "title": "SESH",
+  "date": "2027-08-27",
+  "time": "ab 16:00",
+  "venue": "Else",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "MCR-T"
+  ],
+  "labels": [
+   "SESH"
+  ],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581549",
+  "url": "https://www.technoairlines.com/event/sesh-else-2027-08-27",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007325184,
+  "updatedAt": 1798007325184
+ },
+ {
+  "id": "2027-11-20-berlin-festsaal-kreuzberg-trancecore",
+  "title": "Trancecore Special with Paraçek",
+  "date": "2027-11-20",
+  "time": "ab 23:00",
+  "venue": "Festsaal Kreuzberg",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "Paraçek"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2579655",
+  "url": "https://www.technoairlines.com/event/trancecore-festsaal-kreuzberg-2027-11-20",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007325184,
+  "updatedAt": 1798007325184
  }
 ]
