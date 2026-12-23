@@ -7022,5 +7022,35 @@
   "note": "",
   "addedAt": 1798007327197,
   "updatedAt": 1798007327197
+ },
+ {
+  "id": "2027-04-10-arnhem-gelredome-nacht-wacht",
+  "title": "Nacht Wacht GelreDome",
+  "date": "2027-04-10",
+  "time": "",
+  "venue": "GelreDome",
+  "city": "Arnhem",
+  "country": "NL",
+  "djs": [
+   "Nikolina b2b Serafina",
+   "Davyboi",
+   "DYEN b3b Karah b3b Mr. Polska",
+   "Fantasm",
+   "Klofama b3b SLVL b3b USH",
+   "NYRA",
+   "Onlynumbers b2b Vieze Asbak",
+   "Titi b2b Toxic Machinery (live)",
+   "Winson"
+  ],
+  "labels": [],
+  "flagship": true,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.nacht-wacht.nl/events/gelredome-2027",
+  "url": "https://www.technoairlines.com/festival/nacht-wacht-gelredome-arnhem-netherlands-2027",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007328903,
+  "updatedAt": 1798007328903
  }
 ]
