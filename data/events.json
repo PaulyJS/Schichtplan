@@ -2943,11 +2943,11 @@
   "updatedAt": 1797747697485
  },
  {
-  "time": "ab 23:00",
+  "time": "23:00–06:00",
   "labels": [],
   "flagship": false,
-  "price": null,
-  "priceMin": null,
+  "price": "16 €",
+  "priceMin": 16,
   "ticketUrl": null,
   "saleNote": "",
   "note": "Preis nicht angegeben.",
@@ -2962,7 +2962,7 @@
   "url": "https://www.technoairlines.com/event/klang909-with-benwal-prst-2027-01-27",
   "id": "2027-01-27-wien-prst",
   "addedAt": 1797417110395,
-  "updatedAt": 1797417110395
+  "updatedAt": 1798007476340
  },
  {
   "id": "2027-01-29-berlin-dstrkt-onyx-ueberrest-recharge",
@@ -4225,14 +4225,14 @@
   ],
   "labels": [],
   "flagship": false,
-  "price": null,
-  "priceMin": null,
+  "price": "20 €",
+  "priceMin": 20,
   "ticketUrl": "https://www.ticketswap.com/event/mcr-t-irl-promo-tour/01a23a4a-8563-7c2a-a13b-f37ab030cd79?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
   "url": "https://www.technoairlines.com/event/mcr-t-irl-promo-tour-glimmer-2027-02-19",
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1798007476340
  },
  {
   "id": "2027-02-19-marseille-petit-cab",

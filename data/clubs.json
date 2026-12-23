@@ -189,8 +189,10 @@
   "name": "PRST",
   "city": "Wien",
   "country": "AT",
-  "note": "Stammdaten folgen über die tägliche Kontrolle",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "address": "Praterstraße 18, 1020 Wien",
+  "lat": 48.21345,
+  "lng": 16.38271
  },
  {
   "id": "sass-music-club-wien",
@@ -2673,8 +2675,11 @@
   "name": "glimmer",
   "city": "Hamburg",
   "country": "DE",
-  "note": "Stammdaten folgen über die tägliche Kontrolle",
-  "addedAt": 1797421580444
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797421580444,
+  "address": "Stockmeyerstraße 43, 20457 Hamburg",
+  "website": "https://www.clubglimmer.de/",
+  "sound": "Techno · House"
  },
  {
   "id": "golden-pudel-club-hamburg",
@@ -3115,8 +3120,9 @@
   "name": "Schrotty",
   "city": "Köln",
   "country": "DE",
-  "note": "Stammdaten folgen über die tägliche Kontrolle",
-  "addedAt": 1797421580444
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797421580444,
+  "address": "Vogelsanger Straße 406, 50827 Köln"
  },
  {
   "id": "subway-koln",
@@ -5341,8 +5347,11 @@
   "city": "Paris",
   "country": "FR",
   "sound": "Techno · Hard Techno",
-  "note": "Stammdaten folgen über die tägliche Kontrolle",
-  "addedAt": 1797421580444
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797421580444,
+  "address": "8 Boulevard de Bercy, 75012 Paris",
+  "website": "https://phantom.paris/",
+  "instagram": "https://www.instagram.com/phantom.paris"
  },
  {
   "id": "rex-club-paris",
@@ -7353,7 +7362,9 @@
   "area": "Strijp-S",
   "address": "Klokgebouw 50, 5617 AB Eindhoven",
   "type": "Halle",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "lat": 51.42997,
+  "lng": 5.50002
  },
  {
   "id": "paradigm-groningen",
@@ -10686,8 +10697,10 @@
    "UT Campus"
   ],
   "sources": {},
-  "note": "Campus-Gelände, Austragungsort von De Reactie. Koordinaten folgen.",
-  "addedAt": 1797488604619
+  "note": "Campus-Gelände, Austragungsort von De Reactie.",
+  "addedAt": 1797488604619,
+  "lat": 52.23965,
+  "lng": 6.84979
  },
  {
   "id": "tour-taxis-brussel",
@@ -10973,8 +10986,10 @@
   "name": "Clwd",
   "city": "Sofia",
   "country": "BG",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1797575091330,
+  "lat": 42.69398,
+  "lng": 23.33635
  },
  {
   "id": "das-viertel-basel",
@@ -11040,8 +11055,10 @@
   "name": "Petit CAB",
   "city": "Marseille",
   "country": "FR",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "Friche La Belle de Mai, 41 Rue Jobin, 13003 Marseille",
+  "lat": 43.31048,
+  "lng": 5.39019
  },
  {
   "id": "antwerp-expo-antwerpen",
@@ -11250,8 +11267,8 @@
   "country": "DE",
   "cityAlt": "Munich",
   "area": "Riem",
-  "lat": 48.15,
-  "lng": 11.669444,
+  "lat": 48.14565,
+  "lng": 11.67422,
   "website": "https://www.galoppriem.de",
   "type": "Open-Air-Gelände",
   "aliases": [
@@ -11271,8 +11288,9 @@
   "aliases": [
    "IGA Park Rostock"
   ],
-  "note": "Koordinaten folgen.",
-  "addedAt": 1797921205988
+  "addedAt": 1797921205988,
+  "lat": 54.14155,
+  "lng": 12.08176
  },
  {
   "id": "t-zoet-breda",
@@ -11285,8 +11303,9 @@
    "'t Zoet Breda",
    "Oranje Zoet"
   ],
-  "note": "Koordinaten folgen.",
-  "addedAt": 1797921205988
+  "addedAt": 1797921205988,
+  "lat": 51.59542,
+  "lng": 4.76706
  },
  {
   "id": "central-sector-tirana-tirana",
@@ -11314,5 +11333,145 @@
   },
   "note": "Stammdaten folgen (Adresse, Koordinaten).",
   "addedAt": 1797921205988
+ },
+ {
+  "id": "komplex-berlin-berlin",
+  "name": "Komplex Berlin",
+  "city": "Berlin",
+  "country": "DE",
+  "address": "10245 Berlin",
+  "capacity": 2000,
+  "type": "Halle",
+  "note": "Ehemaliges Bahn-Werkstattgelände; genaue Adresse folgt.",
+  "addedAt": 1798007476340
+ },
+ {
+  "id": "hangar-ds-bordeaux",
+  "name": "Hangar DS",
+  "city": "Bordeaux",
+  "country": "FR",
+  "address": "17 rue Edouard Faure, 33300 Bordeaux",
+  "sound": "Hard Techno · Techno",
+  "aliases": [
+   "Espace & Hangar DS",
+   "Espace DS"
+  ],
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798007476340
+ },
+ {
+  "id": "kodz-lille",
+  "name": "KODZ",
+  "city": "Lille",
+  "country": "FR",
+  "area": "Englos",
+  "address": "Aushopping Englos Les Géants, 59320 Englos",
+  "website": "https://kodzclub.com",
+  "sound": "Techno · Hard Techno",
+  "aliases": [
+   "Kodz",
+   "KODZ Club"
+  ],
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798007476340
+ },
+ {
+  "id": "parc-des-expositions-tours",
+  "name": "Parc des Expositions de Tours",
+  "city": "Tours",
+  "country": "FR",
+  "address": "13 Avenue Camille Chautemps, 37000 Tours",
+  "type": "Messe",
+  "aliases": [
+   "Parc des expositions de Tours - Grand Hall"
+  ],
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798007476340
+ },
+ {
+  "id": "zenith-de-paris-paris",
+  "name": "Zénith de Paris",
+  "city": "Paris",
+  "country": "FR",
+  "address": "211 Avenue Jean Jaurès, 75019 Paris",
+  "type": "Halle",
+  "aliases": [
+   "Zénith Paris",
+   "Zénith de Paris – La Villette"
+  ],
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798007476340
+ },
+ {
+  "id": "gelredome-arnhem",
+  "name": "GelreDome",
+  "city": "Arnhem",
+  "country": "NL",
+  "address": "Batavierenweg 25, Arnhem",
+  "lat": 51.96289,
+  "lng": 5.89292,
+  "capacity": 30000,
+  "type": "Arena",
+  "addedAt": 1798007476340
+ },
+ {
+  "id": "alpincenter-wittenburg",
+  "name": "Alpincenter Wittenburg",
+  "city": "Wittenburg",
+  "country": "DE",
+  "lat": 53.50715,
+  "lng": 11.09524,
+  "type": "Halle",
+  "note": "Skihalle. Stammdaten folgen (Adresse).",
+  "addedAt": 1798007476340
+ },
+ {
+  "id": "zorlu-psm-istanbul",
+  "name": "Zorlu PSM",
+  "city": "Istanbul",
+  "country": "TR",
+  "lat": 41.06669,
+  "lng": 29.01624,
+  "type": "Halle",
+  "aliases": [
+   "Zorlu Performing Arts Center"
+  ],
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1798007476340
+ },
+ {
+  "id": "stoppelmarkt-vechta",
+  "name": "Stoppelmarkt",
+  "city": "Vechta",
+  "country": "DE",
+  "lat": 52.74768,
+  "lng": 8.29851,
+  "type": "Open Air",
+  "note": "Festgelände. Stammdaten folgen (Adresse).",
+  "addedAt": 1798007476340
+ },
+ {
+  "id": "bcm-magaluf",
+  "name": "BCM",
+  "city": "Magaluf",
+  "country": "ES",
+  "lat": 39.50931,
+  "lng": 2.53337,
+  "aliases": [
+   "BCM Mallorca"
+  ],
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1798007476340
+ },
+ {
+  "id": "titanic-slipways-belfast",
+  "name": "Titanic Slipways",
+  "city": "Belfast",
+  "country": "UK",
+  "lat": 54.6089,
+  "lng": -5.90947,
+  "type": "Open Air",
+  "note": "Stammdaten folgen (Adresse).",
+  "addedAt": 1798007476340
  }
 ]
