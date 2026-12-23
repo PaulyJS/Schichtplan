@@ -3845,12 +3845,16 @@
    "MCR-T",
    "GEN97",
    "Who is ela¿",
-   "BRX"
+   "BRX",
+   "Paul Mile",
+   "Aleta",
+   "COLD ASS ICE",
+   "Mischkonsum"
   ],
   "url": "https://www.technoairlines.com/event/step-forward-pres-mcr-t-grelle-forelle-2027-02-06",
   "id": "2027-02-06-wien-grelle-forelle",
   "addedAt": 1797417110395,
-  "updatedAt": 1797417110395
+  "updatedAt": 1798007327197
  },
  {
   "labels": [],
@@ -4897,16 +4901,17 @@
    "Ofenbach",
    "Chromeo",
    "Restricted",
-   "KLOFAMA"
+   "KLOFAMA",
+   "Paraçek"
   ],
   "labels": [],
   "flagship": false,
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2600461",
   "url": "https://ra.co/events/2600461",
-  "note": "Großevent, Lineup gekürzt. Preis siehe RA (aus RA-Tourdaten übernommen).",
+  "note": "Zwei Nächte (05.–06.03.), Line-up gekürzt.",
   "addedAt": 1797323868220,
-  "updatedAt": 1797323868220
+  "updatedAt": 1798007327197
  },
  {
   "id": "2027-03-06-berlin-ost-verknipt-germany",
@@ -5363,17 +5368,27 @@
   "venue": "Phantom",
   "city": "Paris",
   "country": "FR",
-  "djs": [],
+  "djs": [
+   "Dannae",
+   "esilise",
+   "Kruelty",
+   "Majes",
+   "Jaax",
+   "SLVL",
+   "TASSERY",
+   "UPHORIA"
+  ],
   "labels": [
    "Verknipt"
   ],
   "flagship": false,
-  "priceMin": null,
+  "priceMin": 19,
   "ticketUrl": "https://shotgun.live/fr/events/phantomxverknipt",
   "url": "https://www.verknipt.org/verknipt/tickets/",
-  "note": "Line-up nicht geprüft",
+  "note": "",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1798007327197,
+  "price": "ab 19 €"
  },
  {
   "id": "2027-03-28-manchester-aviva-studios",
@@ -5840,7 +5855,21 @@
    "NTO",
    "Panteros666",
    "Pata Negra Loves U",
-   "Roza Terenzi"
+   "Roza Terenzi",
+   "Dérapage",
+   "La Fièvre",
+   "Gloria",
+   "Höra",
+   "Mehdi Black Wind",
+   "Rorre Ecco",
+   "Pata Negra XXL",
+   "Anh-Hao",
+   "DJ-Menos",
+   "Drissa",
+   "Karstiq",
+   "KSU",
+   "Racing Nokia",
+   "Supacheez"
   ],
   "labels": [],
   "flagship": false,
@@ -5851,7 +5880,7 @@
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1798007327197
  },
  {
   "id": "2027-05-29-berlin-lokschuppen-berlin",
@@ -6864,5 +6893,134 @@
   "note": "",
   "addedAt": 1798007325184,
   "updatedAt": 1798007325184
+ },
+ {
+  "id": "2027-01-08-bordeaux-hangar-ds-flowers",
+  "title": "Flowers: Ueberrest, DJ Guestlist, Saphyr, Tessæ",
+  "date": "2027-01-08",
+  "time": "22:59–05:30",
+  "venue": "Hangar DS",
+  "city": "Bordeaux",
+  "country": "FR",
+  "djs": [
+   "Ueberrest",
+   "DJ Guestlist",
+   "Saphyr",
+   "Tessæ"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "ab 16,59 €",
+  "priceMin": 16.59,
+  "ticketUrl": "https://nightpass.fr/events/bordeaux/flowers-ueberrest-dj-guestlist-saphyr-tessae",
+  "url": "https://oazis.app/evenements/flowers-ueberrest-dj-guestlist-saphyr-tessae",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007327197,
+  "updatedAt": 1798007327197
+ },
+ {
+  "id": "2027-02-19-lausanne-d-club-malugi",
+  "title": "MALUGI",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "venue": "D! Club",
+  "city": "Lausanne",
+  "country": "CH",
+  "djs": [
+   "Malugi",
+   "Galopp"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614716",
+  "url": "https://www.technoairlines.com/event/malugi-d-club-2027-02-19",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007327197,
+  "updatedAt": 1798007327197
+ },
+ {
+  "id": "2027-02-26-lille-kodz-kobosil",
+  "title": "KODZ x Rebellious present: Kobosil",
+  "date": "2027-02-26",
+  "time": "23:00–06:00",
+  "venue": "KODZ",
+  "city": "Lille",
+  "country": "FR",
+  "djs": [
+   "Kobosil"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://shotgun.live/nl/events/kobosil-kodz",
+  "url": "https://shotgun.live/nl/events/kobosil-kodz",
+  "saleNote": "",
+  "note": "Club in Englos bei Lille; weitere Acts noch offen.",
+  "addedAt": 1798007327197,
+  "updatedAt": 1798007327197
+ },
+ {
+  "id": "2027-04-10-tours-parc-expo-impact-xxl",
+  "title": "Impact XXL",
+  "date": "2027-04-10",
+  "time": "20:00–06:00",
+  "venue": "Parc des Expositions de Tours",
+  "city": "Tours",
+  "country": "FR",
+  "djs": [
+   "Ueberrest",
+   "Nikolina",
+   "Vieze Asbak",
+   "Onlynumbers",
+   "Majes",
+   "Natte Visstick",
+   "Hysta",
+   "Vortek's",
+   "KX CHR",
+   "OMAKS",
+   "Samuel Moriero"
+  ],
+  "labels": [],
+  "flagship": true,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://shotgun.live/fr/events/impact-xxl-2027",
+  "url": "https://shotgun.live/fr/events/impact-xxl-2027",
+  "saleNote": "Vorregistrierung offen (Stand 17.12.)",
+  "note": "",
+  "addedAt": 1798007327197,
+  "updatedAt": 1798007327197
+ },
+ {
+  "id": "2027-04-17-paris-zenith-teletech",
+  "title": "Teletech Paris (Encore)",
+  "date": "2027-04-17",
+  "time": "23:00–05:30",
+  "venue": "Zénith de Paris",
+  "city": "Paris",
+  "country": "FR",
+  "djs": [
+   "Ueberrest",
+   "Cara Elizabeth",
+   "Winson",
+   "Samuel Moriero"
+  ],
+  "labels": [
+   "Teletech"
+  ],
+  "flagship": true,
+  "price": "ab 39 €",
+  "priceMin": 39,
+  "ticketUrl": "https://shotgun.live/fr/events/teletech-encore-paris-27",
+  "url": "https://www.totaalrez.com/agenda/encore-teletech-winson-samuel-moriero-ueberrest-cara-elizabeth-soiree-techno-paris-17-avril-2027-encore/",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798007327197,
+  "updatedAt": 1798007327197
  }
 ]
