@@ -410,8 +410,8 @@
   "after-caposile-musile-di-piave": "2026-12-24",
   "sound-department-taranto": "2026-12-24",
   "pip-den-haag-den-haag": "2026-12-23",
-  "klokgebouw-eindhoven": "2026-12-23",
-  "paradigm-groningen": "2026-12-17",
+  "klokgebouw-eindhoven": "2026-12-24",
+  "paradigm-groningen": "2026-12-24",
   "complex-maastricht-maastricht": "2026-12-23",
   "unit-51-aberdeen": "2026-12-24",
   "the-bullingdon-oxford": "2026-12-24",
@@ -438,7 +438,7 @@
   "lokschuppen-bielefeld": "2026-12-24",
   "gietijzer-utrecht": "2026-12-24",
   "ahoy-rotterdam": "2026-12-24",
-  "de-vereeniging-nijmegen": "2026-12-23",
+  "de-vereeniging-nijmegen": "2026-12-24",
   "alcatraz-milano-mailand": "2026-12-24",
   "pettelaarse-schans-s-hertogenbosch": "2026-12-18",
   "badaboum-paris": "2026-12-23",
@@ -786,7 +786,8 @@
   "mmc-studios-koln": "2026-12-24",
   "alte-funke-druckerei-erfurt": "2026-12-24",
   "millenium-event-center-braunschweig": "2026-12-24",
-  "mint-xl-leeds": "2026-12-24"
+  "mint-xl-leeds": "2026-12-24",
+  "hemkade-zaandam": "2026-12-24"
  },
  "clubRequestsDone": []
 }

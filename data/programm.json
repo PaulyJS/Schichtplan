@@ -48822,5 +48822,61 @@
   "url": "https://www.technoairlines.com/event/funhouse-the-january-edition-westweelde-2027-01-30",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-hemkade-zaandam-2027-01-23",
+  "club": "hemkade-zaandam",
+  "date": "2027-01-23",
+  "time": "ab 14:00",
+  "title": "MENESIX All day long - HEMKADE presents",
+  "djs": [
+   "MENESIX"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593890",
+  "url": "https://www.technoairlines.com/event/menesix-all-day-long-hemkade-presents-hemkade-48-2027-01-23",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-hemkade-zaandam-2027-01-30",
+  "club": "hemkade-zaandam",
+  "date": "2027-01-30",
+  "time": "ab 14:00",
+  "title": "HEMKADE presents: Padre Guilherme, Kevin de Vries & More",
+  "djs": [
+   "Aaron Hibell",
+   "Chris Avantgarde",
+   "Kevin de Vries",
+   "Mees Salomé",
+   "Ninsa",
+   "Padre Guilherme"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593903",
+  "url": "https://www.technoairlines.com/event/hemkade-presents-padre-guilherme-kevin-de-vries-more-hemkade-48-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-hemkade-zaandam-2027-02-06",
+  "club": "hemkade-zaandam",
+  "date": "2027-02-06",
+  "time": "ab 14:00",
+  "title": "Cocoon Amsterdam",
+  "djs": [
+   "Sven Vath",
+   "Mochakk",
+   "Benny Rodrigues",
+   "Dana Ruh"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592930",
+  "url": "https://www.technoairlines.com/event/cocoon-amsterdam-hemkade-48-2027-02-06",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
