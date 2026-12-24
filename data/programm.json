@@ -48503,5 +48503,22 @@
   "url": "https://www.technoairlines.com/event/cherry-house-disco-xoyo-xoyo-2027-02-18",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-stage-radio-manchester-2027-01-22-2",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "GHASTLY PRES: Mees Mattern, Brenen Ohagan",
+  "djs": [
+   "Mees Mattern",
+   "Brenen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615274",
+  "url": "https://www.technoairlines.com/event/ghastly-pres-mees-mattern-brenen-ohagan-stage-radio-2027-01-22",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
