@@ -14594,16 +14594,18 @@
   "club": "club-john-doe-amsterdam",
   "date": "2027-01-06",
   "time": "ab 23:00",
-  "title": "RAVELAND: TRANZ invites [ Hypnotic & Hard Groove Techno]",
+  "title": "RAVELAND: Curated by TRANZ [Hypnotic Techno & Hard Groove]",
   "djs": [
-   "TRANZ"
+   "TRANZ",
+   "Ahku",
+   "Y4R4"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2522138",
   "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2027-01-06",
   "addedAt": 1797504644928,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-kult-belgrad-2027-01-06",
@@ -16345,14 +16347,19 @@
   "club": "club-john-doe-amsterdam",
   "date": "2027-01-09",
   "time": "ab 23:00",
-  "title": "Amsterdam Nights: Hard Techno Rave",
-  "djs": [],
+  "title": "Amsterdam Nights: Hard Techno Rave w/ Robin Hastings [CL], Paroxyzm [DE], Shredder [UA]",
+  "djs": [
+   "Robin Hastings",
+   "Paroxyzm",
+   "Shredder",
+   "NELLIE"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2570442",
   "url": "https://www.technoairlines.com/event/amsterdam-nights-hard-techno-rave-club-john-doe-2027-01-09",
   "addedAt": 1797504644928,
-  "updatedAt": 1797504644928
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-clwd-sofia-2027-01-09",
@@ -48763,6 +48770,53 @@
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/kearnage-pdyp-06-bryan-kearney-belfast-telegraph-building-2027-02-06-ChVprk8LFRKvMkL3BViLr",
   "url": "https://www.technoairlines.com/event/kearnage-pdyp-06-bryan-kearney-telegraph-building-2027-02-06-kearnage-pdyp-06-bryan-kearney-belfast-telegraph",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-lofi-amsterdam-2027-02-05",
+  "club": "lofi-amsterdam",
+  "date": "2027-02-05",
+  "time": "ab 20:00",
+  "title": "Contrarium live AV performance [seated]",
+  "djs": [
+   "Wata Igarashi",
+   "Wallis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/contrarium-live-av-performance-seated-amsterdam-lofi-2027-02-05-ChEELievnQWkc48wUCrRQ",
+  "url": "https://www.technoairlines.com/event/contrarium-live-av-performance-seated-lofi-2027-02-05",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-westweelde-amsterdam-2027-01-29",
+  "club": "westweelde-amsterdam",
+  "date": "2027-01-29",
+  "time": "",
+  "title": "Markus Schulz at WestWeelde",
+  "djs": [
+   "Markus Schulz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.bandsintown.com/t/109284806",
+  "url": "https://www.technoairlines.com/event/markus-schulz-at-westweelde-westweelde-2027-01-29",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-westweelde-amsterdam-2027-01-30",
+  "club": "westweelde-amsterdam",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "FunHouse - The January Edition",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615671",
+  "url": "https://www.technoairlines.com/event/funhouse-the-january-edition-westweelde-2027-01-30",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  }
