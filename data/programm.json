@@ -50205,7 +50205,7 @@
    "Krowdexx",
    "Drillicit",
    "Pinotello",
-   "TOZA +1 more"
+   "TOZA"
   ],
   "price": "",
   "priceMin": null,
@@ -50267,5 +50267,21 @@
   "url": "https://www.technoairlines.com/event/holz-und-blech-the-hacker-oier-dabadaba-2027-01-30",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-max-nachttheater-kiel-2026-12-25",
+  "club": "max-nachttheater-kiel",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "Nach Vorne Rave X Max",
+  "djs": [
+   "Noah Werth"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611162",
+  "url": "https://www.technoairlines.com/event/nach-vorne-rave-x-max-max-nachttheater-2026-12-25",
+  "addedAt": 1798109623391,
+  "updatedAt": 1798109623391
  }
 ]
