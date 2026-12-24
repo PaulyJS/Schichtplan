@@ -48248,5 +48248,94 @@
   "url": "https://www.technoairlines.com/event/somewhen-parktheater-kempten-2027-01-08",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-amnesia-milano-mailand-2027-01-01",
+  "club": "amnesia-milano-mailand",
+  "date": "2027-01-01",
+  "time": "",
+  "title": "Obskür",
+  "djs": [
+   "Obskür"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://amnesiamilano.com/",
+  "url": "https://www.technoairlines.com/event/obskur-amnesia-milano-2027-01-01",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-amnesia-milano-mailand-2027-01-09",
+  "club": "amnesia-milano-mailand",
+  "date": "2027-01-09",
+  "time": "",
+  "title": "Marco Faraone",
+  "djs": [
+   "Marco Faraone",
+   "Michele Arcieri",
+   "Clelia",
+   "Donato Emme"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://amnesiamilano.com/",
+  "url": "https://www.technoairlines.com/event/marco-faraone-amnesia-milano-2027-01-09",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-circolo-amelia-mailand-2027-01-23",
+  "club": "circolo-amelia-mailand",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "BUKA",
+  "djs": [
+   "GNMR",
+   "Josey Rebelle",
+   "Nosedrip",
+   "Bluemarina"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615117",
+  "url": "https://www.technoairlines.com/event/buka-circolo-amelia-2027-01-23",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-circolo-amelia-mailand-2027-01-30",
+  "club": "circolo-amelia-mailand",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Neon_Amelia // Onur Özer - Adi - San Pedro",
+  "djs": [
+   "Onur Özer",
+   "Adi",
+   "San Pedro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615888",
+  "url": "https://www.technoairlines.com/event/neon_amelia-onur-ozer-adi-san-pedro-circolo-amelia-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-volt-mailand-2027-01-16",
+  "club": "volt-mailand",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "Maceo Plex + Alessio Cristiano",
+  "djs": [
+   "Maceo Plex",
+   "Alessio Cristiano"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613591",
+  "url": "https://www.technoairlines.com/event/maceo-plex-alessio-cristiano-volt-2027-01-16",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
