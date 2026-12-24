@@ -7329,5 +7329,62 @@
   "note": "",
   "addedAt": 1798007330631,
   "updatedAt": 1798007330631
+ },
+ {
+  "id": "2027-04-30-braunschweig-verknipt",
+  "title": "VERKNIPT Germany – Braunschweig",
+  "date": "2027-04-30",
+  "time": "22:00–06:00",
+  "venue": "Millenium Event Center",
+  "city": "Braunschweig",
+  "country": "DE",
+  "djs": [
+   "Ben Techy",
+   "Vendex",
+   "DIKKE BAAP",
+   "GO$PEL",
+   "myu:sa",
+   "NIIKITA",
+   "Nicolas Julian",
+   "Nina Kuhlmann",
+   "NOTMYTYPE",
+   "SANTØS",
+   "Nyra",
+   "Vieze Asbak"
+  ],
+  "labels": [
+   "Verknipt"
+  ],
+  "flagship": true,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615535",
+  "url": "https://ra.co/events/2615535",
+  "saleNote": "Vorverkauf startet am Di, 29.12.2026, 12:00 Uhr",
+  "note": "Ben Techy spielt b2b Vendex.",
+  "addedAt": 1798093667415,
+  "updatedAt": 1798093667415
+ },
+ {
+  "id": "2027-01-23-manchester-hidden-teletech-twofaced",
+  "title": "Teletech: TWOFACED TOUR [Manchester]",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "venue": "Hidden",
+  "city": "Manchester",
+  "country": "UK",
+  "djs": [
+   "TWOFACED"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615123",
+  "url": "https://www.technoairlines.com/event/teletech-twofaced-tour-manchester-hidden-2027-01-23",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798093667415,
+  "updatedAt": 1798093667415
  }
 ]
