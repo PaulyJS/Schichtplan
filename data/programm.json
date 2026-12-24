@@ -48126,5 +48126,55 @@
   "url": "https://www.technoairlines.com/event/introduce-x-rotes-rauschen-climax-institutes-2027-01-08",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-millenium-event-center-braunschweig-2026-12-27",
+  "club": "millenium-event-center-braunschweig",
+  "date": "2026-12-27",
+  "time": "21:00–05:00",
+  "title": "Winter Beatz Indoor Festival 2026",
+  "djs": [
+   "OGUZ808",
+   "CHRISSYJEEY",
+   "TIEFUNDTON",
+   "TAKTSTÖRER",
+   "JUSTIN POLLNIK",
+   "FAPPE & BRU",
+   "KIM AHLF",
+   "MICHAEL KLOTZ",
+   "SIMON JETZKE",
+   "F:LØW",
+   "BLUEONESTAR",
+   "ROCC.O",
+   "PERPLEXI",
+   "LSO",
+   "CAZOR",
+   "SCHLAWINER",
+   "FLAWS",
+   "FLIPZRUNNER",
+   "PRESCHURR"
+  ],
+  "price": "ab 33,82 €",
+  "priceMin": 33.82,
+  "ticketUrl": "https://www.eventim.de/event/21559481/",
+  "url": "https://www.mvp.de/braunschweig/veranstaltungen/winter-beatz-indoor-festival-millenium-event-center-braunschweig/",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-millenium-event-center-braunschweig-2027-02-13",
+  "club": "millenium-event-center-braunschweig",
+  "date": "2027-02-13",
+  "time": "22:00–04:00",
+  "title": "KomaCasper & Friends – Forever Tour 2027",
+  "djs": [
+   "KomaCasper"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://komacasper.stagedates.com",
+  "url": "https://www.regioactive.de/konzert/komacasper-friends-forever-tour-2027-mec-braunschweig-millenium-event-center-2027-02-13-dqWnG5lLDy",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
