@@ -48649,5 +48649,105 @@
   "url": "https://www.technoairlines.com/event/24-ks-presents-rtk-tarantino-roomtoo-f3rg13-24-kitchen-street-2027-01-28",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-la-cheetah-club-glasgow-2027-01-10",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2027-01-10",
+  "time": "ab 23:00",
+  "title": "KEEP ON with OOFT! & David Barbarossa",
+  "djs": [
+   "OOFT",
+   "David Barbarossa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615831",
+  "url": "https://www.technoairlines.com/event/keep-on-with-ooft-david-barbarossa-la-cheetah-club-2027-01-10",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-la-cheetah-club-glasgow-2027-01-17",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2027-01-17",
+  "time": "ab 23:00",
+  "title": "KEEP ON with OOFT! & David Barbarossa",
+  "djs": [
+   "David Barbarossa",
+   "OOFT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615842",
+  "url": "https://www.technoairlines.com/event/keep-on-with-ooft-david-barbarossa-la-cheetah-club-2027-01-17",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-la-cheetah-club-glasgow-2027-01-24",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2027-01-24",
+  "time": "ab 23:00",
+  "title": "KEEP ON with OOFT! & David Barbarossa",
+  "djs": [
+   "David Barbarossa",
+   "OOFT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615855",
+  "url": "https://www.technoairlines.com/event/keep-on-with-ooft-david-barbarossa-la-cheetah-club-2027-01-24",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-la-cheetah-club-glasgow-2027-01-31",
+  "club": "la-cheetah-club-glasgow",
+  "date": "2027-01-31",
+  "time": "ab 23:00",
+  "title": "KEEP ON with OOFT! & David Barbarossa",
+  "djs": [
+   "OOFT",
+   "David Barbarossa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615857",
+  "url": "https://www.technoairlines.com/event/keep-on-with-ooft-david-barbarossa-la-cheetah-club-2027-01-31",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-sub-club-glasgow-2026-12-27",
+  "club": "sub-club-glasgow",
+  "date": "2026-12-27",
+  "time": "ab 22:00",
+  "title": "STREETrave Festive Soiree",
+  "djs": [
+   "Todd Terry"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616306",
+  "url": "https://www.technoairlines.com/event/streetrave-festive-soiree-sub-club-2026-12-27",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-sub-club-glasgow-2027-02-18",
+  "club": "sub-club-glasgow",
+  "date": "2027-02-18",
+  "time": "ab 23:00",
+  "title": "FLY | Joss Dean",
+  "djs": [
+   "Joss Dean"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/fly-joss-dean-glasgow-sub-club-2027-02-18-CdZzNtZMqPP47MZiL1vxa",
+  "url": "https://www.technoairlines.com/event/fly-joss-dean-sub-club-2027-02-18-fly-joss-dean-glasgow-sub-club-2027-02-18-CdZzNt",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
