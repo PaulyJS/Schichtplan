@@ -2790,7 +2790,7 @@
   "id": "p-cross-club-prag-2026-12-26",
   "club": "cross-club-prag",
   "date": "2026-12-26",
-  "time": "ab 18:00",
+  "time": "ab 19:00",
   "title": "RIDDIM SHOW & AIRCROSS TECHNO & RAGGA STAGE",
   "djs": [],
   "price": "",
@@ -2798,7 +2798,7 @@
   "ticketUrl": "https://ra.co/events/2590858",
   "url": "https://www.technoairlines.com/event/riddim-show-aircross-techno-ragga-stage-cross-club-2026-12-26",
   "addedAt": 1797591089441,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-cross-club-prag-2026-12-26-3",
@@ -39860,13 +39860,19 @@
   "date": "2026-12-31",
   "time": "ab 22:00",
   "title": "TUYA x NYE 12 HOUR RAVE",
-  "djs": [],
+  "djs": [
+   "RENO ZDEVAY",
+   "DR.SOUND",
+   "XENEA LUMRA",
+   "Z.L.O",
+   "KikiDontCry"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2613595",
   "url": "https://www.technoairlines.com/event/tuya-x-nye-12-hour-rave-mecca-2026-12-31",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-cross-club-prag-2027-01-01",
@@ -49436,6 +49442,26 @@
   "priceMin": null,
   "ticketUrl": "https://fatimahajji.com/",
   "url": "https://www.technoairlines.com/event/fatima-hajji-at-supermarket-supermarket-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-fuchs2-prag-2027-01-15-2",
+  "club": "fuchs2-prag",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "RE:WIRED: Aurora D'angelo ☆ Ketacaos ☆ Misha Jaru ☆ S.Tian",
+  "djs": [
+   "The Muffin Man",
+   "Ketacaos",
+   "Misha Jaru",
+   "S.Tian",
+   "Aurora D'angelo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616032",
+  "url": "https://www.technoairlines.com/event/rewired-aurora-dangelo-%e2%98%86-ketacaos-%e2%98%86-misha-jaru-%e2%98%86-s-tian-fuchs2-2027-01-15",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  }
