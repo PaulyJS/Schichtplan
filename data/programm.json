@@ -50173,5 +50173,21 @@
   "url": "https://www.technoairlines.com/event/horizon-2027-hazy-pockets-nalita-son-of-fube-folklor-2027-01-02",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-rockstore-montpellier-2027-02-13",
+  "club": "rockstore-montpellier",
+  "date": "2027-02-13",
+  "time": "",
+  "title": "Worakls at Rockstore",
+  "djs": [
+   "Worakls"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://worakls.fr/",
+  "url": "https://www.technoairlines.com/event/worakls-at-rockstore-rockstore-2027-02-13",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
