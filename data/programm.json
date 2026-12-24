@@ -47998,5 +47998,82 @@
   "url": "https://www.technoairlines.com/event/girls-against-the-system-baalsaal-2026-12-26",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-rote-sonne-munchen-2026-12-24",
+  "club": "rote-sonne-munchen",
+  "date": "2026-12-24",
+  "time": "ab 23:00",
+  "title": "Community Night (pres. by Unknown Future)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615719",
+  "url": "https://www.technoairlines.com/event/community-night-pres-by-unknown-future-rote-sonne-2026-12-24",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-rote-sonne-munchen-2026-12-25",
+  "club": "rote-sonne-munchen",
+  "date": "2026-12-25",
+  "time": "ab 23:00",
+  "title": "Supergarryklein",
+  "djs": [
+   "Meg10",
+   "Dj handbag",
+   "Erhyc",
+   "Callherdog"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615722",
+  "url": "https://www.technoairlines.com/event/supergarryklein-rote-sonne-2026-12-25",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-rote-sonne-munchen-2026-12-26",
+  "club": "rote-sonne-munchen",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Lucid Glow",
+  "djs": [
+   "Spacer Woman",
+   "MASSAGIO",
+   "BONDE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615728",
+  "url": "https://www.technoairlines.com/event/lucid-glow-rote-sonne-2026-12-26",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-rote-sonne-munchen-2027-01-01",
+  "club": "rote-sonne-munchen",
+  "date": "2027-01-01",
+  "time": "ab 00:30",
+  "title": "Rote Sonne NYE/NYD Special",
+  "djs": [
+   "Alicea",
+   "Schott",
+   "GLIA",
+   "Mathys Lenne",
+   "Introversion",
+   "Arcann",
+   "131bpm",
+   "Leon Haller",
+   "DJ Yugo",
+   "Alina Viktoria",
+   "SloMo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/rote-sonne-nye-nyd-special-rote-sonne-2027-01-01",
+  "url": "https://www.technoairlines.com/event/rote-sonne-nye-nyd-special-rote-sonne-2027-01-01",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
