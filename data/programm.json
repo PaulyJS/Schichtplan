@@ -49658,5 +49658,39 @@
   "url": "https://www.technoairlines.com/event/music-reactions-presents-yanamaste-all-night-long-tba-port-of-belgrade-2027-01-15",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-arzenal-budapest-2026-12-28",
+  "club": "arzenal-budapest",
+  "date": "2026-12-28",
+  "time": "ab 22:00",
+  "title": "Spiral & Arzenal pres.: VINI VICI",
+  "djs": [
+   "Vini Vici"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616038",
+  "url": "https://www.technoairlines.com/event/spiral-arzenal-pres-vini-vici-arzenal-2026-12-28",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-rodeo-klub-budapest-2027-01-16",
+  "club": "rodeo-klub-budapest",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Canyon House with Front of You, Yoless, Daniel Moritz - 2027.01.16",
+  "djs": [
+   "Daniel Moritz",
+   "Front of You",
+   "Yoless"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616001",
+  "url": "https://www.technoairlines.com/event/canyon-house-with-front-of-you-yoless-daniel-moritz-2027-01-16-rodeo-klub-2027-01-16",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
