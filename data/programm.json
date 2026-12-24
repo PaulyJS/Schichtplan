@@ -49844,5 +49844,96 @@
   "url": "https://www.technoairlines.com/event/psykoterapi-invites-26-12-26-slakthuset-2026-12-26",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-lx-factory-lissabon-2026-12-25",
+  "club": "lx-factory-lissabon",
+  "date": "2026-12-25",
+  "time": "ab 18:00",
+  "title": "inércia entre amigos",
+  "djs": [
+   "Pitcho",
+   "Nibius"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599552",
+  "url": "https://www.technoairlines.com/event/inercia-entre-amigos-collect-lx-factory-2026-12-25",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-lx-factory-lissabon-2026-12-31",
+  "club": "lx-factory-lissabon",
+  "date": "2026-12-31",
+  "time": "ab 17:00",
+  "title": "The last day of the Year",
+  "djs": [
+   "Solid-Funk",
+   "Ze Salvador",
+   "Cruz",
+   "Johan",
+   "Mary B",
+   "Tiago Marques",
+   "Billi",
+   "Pitcho",
+   "Nibius",
+   "Elless & Benn",
+   "Francisca Urbano"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/bloopcollect-the-last-day-of-the-year-lisbon-collect-lx-factory-2026-12-31-ChFT5TXwZg2F6Xm7nFjSL",
+  "url": "https://www.technoairlines.com/event/the-last-day-of-the-year-collect-lx-factory-2026-12-31",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-lx-factory-lissabon-2027-01-09",
+  "club": "lx-factory-lissabon",
+  "date": "2027-01-09",
+  "time": "ab 19:00",
+  "title": "Ritmo fulcral presents: Daniele Baldelli",
+  "djs": [
+   "Daniele Baldelli"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601645",
+  "url": "https://www.technoairlines.com/event/ritmo-fulcral-presents-daniele-baldelli-collect-lx-factory-2027-01-09",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-lx-factory-lissabon-2027-01-23",
+  "club": "lx-factory-lissabon",
+  "date": "2027-01-23",
+  "time": "ab 19:00",
+  "title": "Collect LX Factory presents... Noizar ( Wicked Bass )",
+  "djs": [
+   "Noizar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605995",
+  "url": "https://www.technoairlines.com/event/collect-lx-factory-presents-noizar-wicked-bass-collect-lx-factory-2027-01-23",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-lx-factory-lissabon-2027-01-30",
+  "club": "lx-factory-lissabon",
+  "date": "2027-01-30",
+  "time": "ab 19:00",
+  "title": "Collect LX Factory presents...Thomas Melchior ( Perlon )",
+  "djs": [
+   "Thomas Melchior"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605996",
+  "url": "https://www.technoairlines.com/event/collect-lx-factory-presents-thomas-melchior-perlon-collect-lx-factory-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
