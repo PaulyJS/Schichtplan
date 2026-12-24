@@ -590,12 +590,12 @@
   "forge-club-bukarest": "2026-12-23",
   "nether-club-bukarest": "2026-12-23",
   "romaero-baneasa-bukarest": "2026-12-23",
-  "barutana-belgrad": "2026-12-23",
-  "drugstore-belgrad": "2026-12-23",
-  "hangar-belgrad": "2026-12-23",
-  "karmakoma-belgrad": "2026-12-23",
-  "klub-20-44-belgrad": "2026-12-23",
-  "kult-belgrad": "2026-12-23",
+  "barutana-belgrad": "2026-12-24",
+  "drugstore-belgrad": "2026-12-24",
+  "hangar-belgrad": "2026-12-24",
+  "karmakoma-belgrad": "2026-12-24",
+  "klub-20-44-belgrad": "2026-12-24",
+  "kult-belgrad": "2026-12-24",
   "bassiani-tiflis": "2026-12-23",
   "khidi-tiflis": "2026-12-23",
   "left-bank-tiflis": "2026-12-23",
@@ -674,7 +674,7 @@
   "nordstern-basel": "2026-12-23",
   "das-viertel-basel": "2026-12-23",
   "schon-frolich-braunschweig": "2026-12-19",
-  "savski-nasip-belgrad": "2026-12-23",
+  "savski-nasip-belgrad": "2026-12-24",
   "hayfilm-cluster-yerevan": "2026-12-19",
   "conrad-sohm-dornbirn": "2026-12-19",
   "postgarage-graz": "2026-12-23",
@@ -787,7 +787,8 @@
   "alte-funke-druckerei-erfurt": "2026-12-24",
   "millenium-event-center-braunschweig": "2026-12-24",
   "mint-xl-leeds": "2026-12-24",
-  "hemkade-zaandam": "2026-12-24"
+  "hemkade-zaandam": "2026-12-24",
+  "port-of-belgrade-belgrad": "2026-12-24"
  },
  "clubRequestsDone": []
 }

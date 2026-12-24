@@ -46023,7 +46023,7 @@
   "club": "kult-belgrad",
   "date": "2027-01-23",
   "time": "ab 23:00",
-  "title": "KULT x Roy Rosenfeld pres ALL THE WAY",
+  "title": "KULT x Roy Rosenfeld presents ALL THE WAY",
   "djs": [
    "Roy Rosenfeld"
   ],
@@ -46032,7 +46032,7 @@
   "ticketUrl": "https://ra.co/events/2544585",
   "url": "https://www.technoairlines.com/event/kult-x-roy-rosenfeld-pres-all-the-way-kult-2027-01-23",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-kult-belgrad-2027-02-12",
@@ -49610,6 +49610,52 @@
   "priceMin": null,
   "ticketUrl": "https://www.technoairlines.com/event/colyn-f2f-echonomist-klein-phonix-klein-phonix-2027-01-23",
   "url": "https://www.technoairlines.com/event/colyn-f2f-echonomist-klein-phonix-klein-phonix-2027-01-23",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-klub-20-44-belgrad-2026-12-24",
+  "club": "klub-20-44-belgrad",
+  "date": "2026-12-24",
+  "time": "ab 22:00",
+  "title": "FRØM & B'N'B: 3 stages every Thursday",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615683",
+  "url": "https://www.technoairlines.com/event/from-bnb-3-stages-every-thursday-klub-20-44-2026-12-24",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-klub-20-44-belgrad-2026-12-26",
+  "club": "klub-20-44-belgrad",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "MELI ALL NIGHT LONG // 20/44",
+  "djs": [
+   "M E L I"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615687",
+  "url": "https://www.technoairlines.com/event/meli-all-night-long-20-44-klub-20-44-2026-12-26",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-port-of-belgrade-belgrad-2027-01-15",
+  "club": "port-of-belgrade-belgrad",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "Music Reactions presents Yanamaste All Night Long",
+  "djs": [
+   "Yanamaste"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593609",
+  "url": "https://www.technoairlines.com/event/music-reactions-presents-yanamaste-all-night-long-tba-port-of-belgrade-2027-01-15",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  }
