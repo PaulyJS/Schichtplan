@@ -28752,9 +28752,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/event/full-moon-white-moon/019bfa10-4f0e-772f-9655-6912f987fb7c",
-  "url": "https://www.technoairlines.com/event/full-moon-white-moon-gietijzer-2027-01-30",
+  "url": "https://www.technoairlines.com/event/full-moon-white-moon-gietijzer-2027-01-30-full-moon-white-moon-utrecht-gietijzer-2027-01-3",
   "addedAt": 1797590895122,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-gotec-karlsruhe-2027-01-30",
@@ -38766,13 +38766,16 @@
   "date": "2026-12-26",
   "time": "ab 23:59",
   "title": "BASIS/ GWELDBATUN All Night Long",
-  "djs": [],
+  "djs": [
+   "Gweld",
+   "REDBATUN"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/event/basis-gweldbatun-all-night-long/01a0f1fb-3665-75cf-97a1-58b195818a5e",
-  "url": "https://www.technoairlines.com/event/basis-gweldbatun-all-night-long-basis-2026-12-26",
+  "url": "https://www.technoairlines.com/event/basis-gweldbatun-all-night-long-basis-2026-12-26-basis-gweldbatun-all-night-long-utrecht-basis-20",
   "addedAt": 1797850303620,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-kabul-a-gogo-utrecht-2027-02-13",
