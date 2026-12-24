@@ -50023,5 +50023,23 @@
   "url": "https://www.technoairlines.com/event/curated-phil-berg-kameliia-kael-le-zoo-2027-01-08",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-b2-riga-riga-2027-01-23",
+  "club": "b2-riga-riga",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Atvasara",
+  "djs": [
+   "Mad Dim",
+   "RAF",
+   "Waxid"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615215",
+  "url": "https://www.technoairlines.com/event/atvasara-b2-riga-2027-01-23",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
