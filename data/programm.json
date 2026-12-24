@@ -20132,7 +20132,7 @@
   "club": "control-club-bukarest",
   "date": "2027-01-16",
   "time": "ab 23:00",
-  "title": "FJAAK [DE]",
+  "title": "FJAAK [DE], DROIDZ, Călin, Baron P. & Jokey",
   "djs": [
    "FJAAK"
   ],
@@ -20141,7 +20141,7 @@
   "ticketUrl": "https://ra.co/events/2588734",
   "url": "https://www.technoairlines.com/event/fjaak-de-control-club-2027-01-16",
   "addedAt": 1797591352831,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-culture-box-kopenhagen-2027-01-16",
@@ -49807,6 +49807,22 @@
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/canvas-klub-traum-present-dj-pierre-antwerp-club-traum-2027-02-13-Ci8pcPuQqzY9YMZwv6pgz",
   "url": "https://www.technoairlines.com/event/canvas-klub-x-traum-dj-pierre-traum-2027-02-13",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-control-club-bukarest-2027-01-22",
+  "club": "control-club-bukarest",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "Rebekah [UK/DE]",
+  "djs": [
+   "Rebekah"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615934",
+  "url": "https://www.technoairlines.com/event/rebekah-uk-de-control-club-2027-01-22",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  }
