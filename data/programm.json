@@ -38677,13 +38677,15 @@
   "date": "2026-12-31",
   "time": "ab 22:00",
   "title": "UNIT.90 NYE 2026: 3 Floor Takeover",
-  "djs": [],
+  "djs": [
+   "LOUCAS GROOVE"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Liverpool/Arts-Club/UNIT90-NYE-2026--Arts-Club-3-Floor-Takeover/43195990/",
-  "url": "https://www.technoairlines.com/event/unit-90-nye-2026-3-floor-takeover-arts-club-2026-12-31",
+  "url": "https://ticket247.co.uk/Event/unit.90-nye-2026-3-floor-takeover-loucas-groove-at-arts-club-liverpool-458466",
   "addedAt": 1797850281449,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-arts-club-liverpool-2027-02-12",
@@ -38712,9 +38714,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/All-Day-Classic-House/42641065/",
-  "url": "https://www.technoairlines.com/event/all-day-classic-house-camp-and-furnace-2027-01-02",
+  "url": "https://www.technoairlines.com/event/all-day-classic-house-camp-and-furnace-2027-01-02-all-day-classic-house-liverpool-camp-and-furnace",
   "addedAt": 1797850281449,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-romantica-stuttgart-2026-12-24",
@@ -48627,6 +48629,24 @@
   "priceMin": null,
   "ticketUrl": "https://www.technoairlines.com/event/mint-xl-presents-soul-mass-transit-system-burnski-archie-hamilton-mint-xl-2027-02-13",
   "url": "https://www.technoairlines.com/event/mint-xl-presents-soul-mass-transit-system-burnski-archie-hamilton-mint-xl-2027-02-13",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-24-kitchen-street-liverpool-2027-01-28",
+  "club": "24-kitchen-street-liverpool",
+  "date": "2027-01-28",
+  "time": "ab 22:00",
+  "title": "24 KS presents: RTK Tarantino, RoomToo & F3rg13",
+  "djs": [
+   "RTK Tarantino",
+   "RoomToo",
+   "F3rg13"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/24-ks-presents-rtk-tarantino-roomtoo-f3rg13-24-kitchen-street-2027-01-28",
+  "url": "https://www.technoairlines.com/event/24-ks-presents-rtk-tarantino-roomtoo-f3rg13-24-kitchen-street-2027-01-28",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  }
