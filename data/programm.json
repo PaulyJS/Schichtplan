@@ -11858,21 +11858,22 @@
   "club": "fabric-london",
   "date": "2027-01-01",
   "time": "ab 22:00",
-  "title": "fabric NYD: Call Super, Quest, PARAMIDA, D. Tiffany, Hamish & Toby, Mariiin",
+  "title": "fabric NYD: Call Super, Quest, PARAMIDA, D. Tiffany, Hamish & Toby, Anna Wall, Mariiin",
   "djs": [
    "Call Super",
    "PARAMIDA",
    "Hamish & Toby",
    "Quest",
    "D. Tiffany",
-   "Mariiin"
+   "Mariiin",
+   "Anna Wall"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2575025",
   "url": "https://www.technoairlines.com/event/fabric-nyd-special-guest-paramida-quest-d-tiffany-hamish-toby-fabric-2027-01-01",
   "addedAt": 1797504554631,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-fi-koln-2027-01-01",
@@ -18968,14 +18969,15 @@
   "title": "KOKO Electronic: Deborah De Luca, Alan Fitzpatrick",
   "djs": [
    "Deborah De Luca",
-   "Alan Fitzpatrick"
+   "Alan Fitzpatrick",
+   "Ketarina"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2597420",
   "url": "https://www.technoairlines.com/event/koko-electronic-deborah-de-luca-koko-2027-01-15",
   "addedAt": 1797504554631,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-kult-belgrad-2027-01-15",
@@ -20104,14 +20106,15 @@
   "title": "Bubbledee: House Music Haven in Hackney Wick at Colour Factory Loft",
   "djs": [
    "Andrea Giudice",
-   "Larry Cadge"
+   "Larry Cadge",
+   "Mono Dust_"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/London/Colour-Factory/Bubbledee-House-Music-Haven-in-Hackney-Wick-at-Colour-Factory-L/42671273/",
   "url": "https://www.technoairlines.com/event/bubbledee-house-music-haven-in-hackney-wick-at-colour-factory-loft-colour-factory-2027-01-16",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-control-club-bukarest-2027-01-16",
@@ -22808,14 +22811,16 @@
   "title": "KOKO Electronic: Oden & Fatzo (live)",
   "djs": [
    "Oden",
-   "Fatzo"
+   "Fatzo",
+   "Mad.Again",
+   "Paisley Jensen"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2579224",
   "url": "https://www.technoairlines.com/event/koko-electronic-oden-fatzo-koko-2027-01-22",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-la-cheetah-club-glasgow-2027-01-22",
@@ -24607,14 +24612,16 @@
   "time": "ab 22:00",
   "title": "KOKO Electronic: Alex Wann",
   "djs": [
-   "Alex Wann"
+   "Alex Wann",
+   "Liva K",
+   "Charmeine"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2599157",
   "url": "https://www.technoairlines.com/event/koko-electronic-alex-wann-koko-2027-01-23",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-la-cheetah-club-glasgow-2027-01-23",
@@ -48424,6 +48431,76 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2615954",
   "url": "https://www.technoairlines.com/event/sound-department-5-jan-w-amygdala-alaricolaure-croft-and-pablo-bozz-sound-department-2027-01-05",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-outernet-live-london-2027-01-30-2",
+  "club": "outernet-live-london",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "MTRNM x PERPLEX present: Bora Uzer - Outernet Live, London",
+  "djs": [
+   "Bora Uzer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613620",
+  "url": "https://www.technoairlines.com/event/mtrnm-x-perplex-present-bora-uzer-outernet-live-london-outernet-live-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-the-cause-london-2027-01-10",
+  "club": "the-cause-london",
+  "date": "2027-01-10",
+  "time": "ab 14:00",
+  "title": "Glove Seazon",
+  "djs": [
+   "hitty",
+   "Meeshy",
+   "Shenin Amara",
+   "Djammin",
+   "FLORA THA EXPLORA",
+   "Friendzy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/London/The-Cause-London/Glove-Seazon-Hitty-Shenin-Amara-Meeshy-DJammin/43390476/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/glove-seazon-the-cause-2026-12-13",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-radial-london-2027-02-12",
+  "club": "radial-london",
+  "date": "2027-02-12",
+  "time": "ab 21:00",
+  "title": "INTO SOLA invites",
+  "djs": [
+   "Ben Watson",
+   "David Scott"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610341",
+  "url": "https://www.technoairlines.com/event/into-sola-invites-tba-2027-02-12",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-xoyo-london-2027-02-18",
+  "club": "xoyo-london",
+  "date": "2027-02-18",
+  "time": "ab 22:30",
+  "title": "Cherry - House & Disco - XOYO",
+  "djs": [
+   "BTAY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/cherry-house-disco-xoyo-xoyo-2027-02-18",
+  "url": "https://www.technoairlines.com/event/cherry-house-disco-xoyo-xoyo-2027-02-18",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  }
