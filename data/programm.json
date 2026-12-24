@@ -10515,13 +10515,15 @@
   "date": "2026-12-31",
   "time": "ab 23:00",
   "title": "New Year's Eve with Techno Stockholm",
-  "djs": [],
+  "djs": [
+   "Anneli"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2583650",
   "url": "https://www.technoairlines.com/event/new-years-eve-with-techno-stockholm-slaktkyrkan-2026-12-31",
   "addedAt": 1797591285911,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-smolna-warschau-2026-12-31",
@@ -49823,6 +49825,23 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2615934",
   "url": "https://www.technoairlines.com/event/rebekah-uk-de-control-club-2027-01-22",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-slakthuset-stockholm-2026-12-26",
+  "club": "slakthuset-stockholm",
+  "date": "2026-12-26",
+  "time": "ab 22:00",
+  "title": "PSYKOTERAPI INVITES 26.12.26",
+  "djs": [
+   "ØSHUN",
+   "Psykoterapi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615413",
+  "url": "https://www.technoairlines.com/event/psykoterapi-invites-26-12-26-slakthuset-2026-12-26",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  }
