@@ -50102,5 +50102,58 @@
   "url": "https://www.technoairlines.com/event/subdeck-invites-fjaak-subdeck-2027-02-06",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-studio-club-malaga-2027-01-15",
+  "club": "studio-club-malaga",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "STRUCTONE X STUDIO",
+  "djs": [
+   "Ignez",
+   "Amotik",
+   "Len Faki"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612636",
+  "url": "https://www.technoairlines.com/event/structone-x-studio-studio-club-2027-01-15",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-studio-club-malaga-2027-01-22",
+  "club": "studio-club-malaga",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Studio Club Invites: Skream",
+  "djs": [
+   "Skream"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.studioclub.es/eventos/#/events",
+  "url": "https://www.technoairlines.com/event/studio-club-invites-skream-studio-club-2027-01-22",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-studio-club-malaga-2027-01-29",
+  "club": "studio-club-malaga",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "Studio Club Invites: Arielle Free, Bella, Jennifer Loveless, Massimiliano Pagliara",
+  "djs": [
+   "Arielle Free",
+   "Bella",
+   "Jennifer Loveless",
+   "Massimiliano Pagliara"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.studioclub.es/eventos/#/events",
+  "url": "https://www.technoairlines.com/event/studio-club-invites-arielle-free-bella-jennifer-loveless-massimili-studio-club-2027-01-29",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
