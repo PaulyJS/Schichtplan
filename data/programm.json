@@ -1,324 +1,5 @@
 [
  {
-  "id": "p-city-hall-barcelona-2026-12-23",
-  "club": "city-hall-barcelona",
-  "date": "2026-12-23",
-  "time": "ab 23:00",
-  "title": "ELALEEIIX - SECRET ROOM - ALL NIGHT LONG",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608398",
-  "url": "https://www.technoairlines.com/event/elaleeiix-secret-room-all-night-long-city-hall-2026-12-23",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-city-hall-barcelona-2026-12-23-2",
-  "club": "city-hall-barcelona",
-  "date": "2026-12-23",
-  "time": "ab 23:00",
-  "title": "FUTURE HEADLINERS - MAIN ROOM",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608401",
-  "url": "https://www.technoairlines.com/event/future-headliners-main-room-city-hall-2026-12-23",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-cross-club-prag-2026-12-23",
-  "club": "cross-club-prag",
-  "date": "2026-12-23",
-  "time": "ab 20:00",
-  "title": "PSYTRANCE",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2598942",
-  "url": "https://www.technoairlines.com/event/psytrance-cross-club-2026-12-23",
-  "addedAt": 1797591089441,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-egg-london-london-2026-12-23",
-  "club": "egg-london-london",
-  "date": "2026-12-23",
-  "time": "ab 23:00",
-  "title": "Wednesday Club: Xmas Special (Crappy Xmas Jumper Theme)",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2559311",
-  "url": "https://www.technoairlines.com/event/wednesday-club-xmas-special-crappy-xmas-jumper-theme-egg-london-2026-12-23",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-frankhan-selectist-istanbul-2026-12-23",
-  "club": "frankhan-selectist-istanbul",
-  "date": "2026-12-23",
-  "time": "ab 21:00",
-  "title": "Ghostface Killah (Wu-Tang Clan) + After Party",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2574783",
-  "url": "https://www.technoairlines.com/event/ghostface-killah-wu-tang-clan-after-party-frankhan-selectist-2026-12-23",
-  "addedAt": 1797591484254,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-golden-pudel-club-hamburg-2026-12-23",
-  "club": "golden-pudel-club-hamburg",
-  "date": "2026-12-23",
-  "time": "ab 21:00",
-  "title": "Afrotonic",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606211",
-  "url": "https://www.technoairlines.com/event/afrotonic-golden-pudel-club-2026-12-23",
-  "addedAt": 1797504705516,
-  "updatedAt": 1797504705516
- },
- {
-  "id": "p-ilses-erika-leipzig-2026-12-23",
-  "club": "ilses-erika-leipzig",
-  "date": "2026-12-23",
-  "time": "ab 21:00",
-  "title": "mitte",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599286",
-  "url": "https://www.technoairlines.com/event/mitte-ilses-erika-2026-12-23",
-  "addedAt": 1797504741518,
-  "updatedAt": 1797504741518
- },
- {
-  "id": "p-kitkatclub-berlin-2026-12-23",
-  "club": "kitkatclub-berlin",
-  "date": "2026-12-23",
-  "time": "ab 22:00",
-  "title": "SYMBIOTIKKA at KitKat Berlin",
-  "djs": [
-   "Charlotte Lion",
-   "GHOST DE",
-   "DJ Jordan",
-   "LadyBird aka C.J. Parker"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591021",
-  "url": "https://www.technoairlines.com/event/symbiotikka-at-kitkat-berlin-kitkatclub-2026-12-23",
-  "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
- },
- {
-  "id": "p-kult-belgrad-2026-12-23",
-  "club": "kult-belgrad",
-  "date": "2026-12-23",
-  "time": "ab 21:00",
-  "title": "KULT TALENTS",
-  "djs": [
-   "Stashha",
-   "cmic.akk",
-   "Umique",
-   "Yellow Minute"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2596356",
-  "url": "https://www.technoairlines.com/event/kult-talents-kult-2026-12-23",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-la-cheetah-club-glasgow-2026-12-23",
-  "club": "la-cheetah-club-glasgow",
-  "date": "2026-12-23",
-  "time": "ab 23:00",
-  "title": "kairoscapes winter party: ice queens w/ kairogen, milkgirl & shedcat",
-  "djs": [
-   "Kairogen",
-   "Shedcat"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600534",
-  "url": "https://www.technoairlines.com/event/kairoscapes-winter-party-ice-queens-w-kairogen-milkgirl-shedcat-la-cheetah-club-2026-12-23",
-  "addedAt": 1797504938084,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-macarena-club-barcelona-2026-12-23",
-  "club": "macarena-club-barcelona",
-  "date": "2026-12-23",
-  "time": "ab 23:59",
-  "title": "Diskotek x B.O.F",
-  "djs": [
-   "Rafael Delgado (ES)",
-   "Fabrega"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591215",
-  "url": "https://www.technoairlines.com/event/diskotek-x-post-panic-macarena-club-2026-12-23",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-moog-barcelona-2026-12-23",
-  "club": "moog-barcelona",
-  "date": "2026-12-23",
-  "time": "ab 23:59",
-  "title": "Javi gOn",
-  "djs": [
-   "Javi gOn"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591547",
-  "url": "https://www.technoairlines.com/event/javi-gon-moog-2026-12-23",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-oddity-club-athen-2026-12-23",
-  "club": "oddity-club-athen",
-  "date": "2026-12-23",
-  "time": "ab 22:00",
-  "title": "UNI - PARTARA || CHRISTMAS || Oddity Club ATHENS",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2601693",
-  "url": "https://www.technoairlines.com/event/uni-partara-christmas-oddity-club-athens-oddity-club-2026-12-23",
-  "addedAt": 1797591319684,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-pimpernel-munchen-2026-12-23",
-  "club": "pimpernel-munchen",
-  "date": "2026-12-23",
-  "time": "ab 22:00",
-  "title": "Pimpernel All Night Long",
-  "djs": [
-   "ROBOTIQ"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2601640",
-  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-23",
-  "addedAt": 1797504719610,
-  "updatedAt": 1797504719610
- },
- {
-  "id": "p-prst-wien-2026-12-23",
-  "club": "prst-wien",
-  "date": "2026-12-23",
-  "time": "ab 21:00",
-  "title": "TÓCAME RELEASE PARTY",
-  "djs": [
-   "JP Bechamel",
-   "Rumi de Baires"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610598",
-  "url": "https://www.technoairlines.com/event/tocame-release-party-prst-2026-12-23",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-rex-club-paris-2026-12-23",
-  "club": "rex-club-paris",
-  "date": "2026-12-23",
-  "time": "ab 23:59",
-  "title": "We Are Rave: Nivk, Mez, Ennemi, Nyx",
-  "djs": [
-   "Mez (US)",
-   "Nyx"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2584872",
-  "url": "https://www.technoairlines.com/event/we-are-rave-nivk-mez-ennemi-nyx-rex-club-2026-12-23",
-  "addedAt": 1797591028811,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-sala-el-sol-madrid-2026-12-23",
-  "club": "sala-el-sol-madrid",
-  "date": "2026-12-23",
-  "time": "ab 23:59",
-  "title": "Elements Cave: Nixy + Pulpix + Capitan Pum Pum - Christmas Edition",
-  "djs": [
-   "Pulpix",
-   "Nixy"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2609967",
-  "url": "https://www.technoairlines.com/event/elements-cave-sala-el-sol-2026-12-23",
-  "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-tresor-berlin-2026-12-23",
-  "club": "tresor-berlin",
-  "date": "2026-12-23",
-  "time": "23:00–05:00",
-  "title": "Tresor New Faces",
-  "djs": [
-   "Short Finger",
-   "Nocturne",
-   "Fabian Kienzler",
-   "3rdv",
-   "eveava"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://tresorberlin.com/club/tickets/",
-  "url": "https://tresorberlin.com/event/20261223-tresor-new-faces/",
-  "addedAt": 1797424976674,
-  "updatedAt": 1797850010407
- },
- {
-  "id": "p-ulster-sports-club-belfast-2026-12-23",
-  "club": "ulster-sports-club-belfast",
-  "date": "2026-12-23",
-  "time": "ab 22:00",
-  "title": "HeadAboveWater // Welcomes SubGroove & Interpreter",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2597832",
-  "url": "https://www.technoairlines.com/event/headabovewater-welcomes-subgroove-interpreter-ulster-sports-club-2026-12-23",
-  "addedAt": 1797505009467,
-  "updatedAt": 1797505009467
- },
- {
-  "id": "p-xoyo-london-2026-12-23",
-  "club": "xoyo-london",
-  "date": "2026-12-23",
-  "time": "ab 23:00",
-  "title": "PARADOX",
-  "djs": [
-   "adamou",
-   "erroneous",
-   "On-Off"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2570062",
-  "url": "https://www.technoairlines.com/event/paradox-xoyo-2026-12-23",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797850019885
- },
- {
   "id": "p-about-blank-berlin-2026-12-24",
   "club": "about-blank-berlin",
   "date": "2026-12-24",
@@ -26920,25 +26601,6 @@
   "updatedAt": 1797504668679
  },
  {
-  "id": "p-e1-london-2027-01-29",
-  "club": "e1-london",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "Temudo, Franzizca & Antonio De Angelis",
-  "djs": [
-   "Temudo",
-   "Franzizca.",
-   "Antonio De Angelis",
-   "Alek Mater"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2592644",
-  "url": "https://www.technoairlines.com/event/temudo-franzizca-antonio-de-angelis-e1-2027-01-29",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
   "id": "p-el-sotano-madrid-2027-01-29",
   "club": "el-sotano-madrid",
   "date": "2027-01-29",
@@ -36865,29 +36527,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-sensorium-berlin-2026-12-23",
-  "club": "sensorium-berlin",
-  "date": "2026-12-23",
-  "time": "ab 23:00",
-  "title": "TECHNO MITTWOCH",
-  "djs": [
-   "el Capitan",
-   "Blck-Swan",
-   "Samo Rane",
-   "MDS",
-   "EVYA",
-   "ANML FIT",
-   "MIYĀN",
-   "SULTXN"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2518140",
-  "url": "https://www.technoairlines.com/event/techno-mittwoch-sensorium-2026-12-23",
-  "addedAt": 1797850010407,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-sensorium-berlin-2026-12-26",
   "club": "sensorium-berlin",
   "date": "2026-12-26",
@@ -37151,20 +36790,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2601926",
   "url": "https://www.technoairlines.com/event/wknd-x-stuck-in-space-berlinale-miguel-b-day-bash-weekend-club-2027-02-12",
-  "addedAt": 1797850010407,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-aeden-berlin-2026-12-23",
-  "club": "aeden-berlin",
-  "date": "2026-12-23",
-  "time": "ab 23:00",
-  "title": "ＬＩＬＩＴＨ ✦ 5€ PRE-SALE ✦",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599372",
-  "url": "https://www.technoairlines.com/event/%ef%bd%8c%ef%bd%89%ef%bd%8c%ef%bd%89%ef%bd%94%ef%bd%88-%e2%9c%a6-5e-pre-sale-%e2%9c%a6-aeden-2026-12-23",
   "addedAt": 1797850010407,
   "updatedAt": 1798023364839
  },
@@ -37996,23 +37621,6 @@
   "ticketUrl": "https://ra.co/events/2613604",
   "url": "https://www.technoairlines.com/event/paradox-xoyo-2027-01-06",
   "addedAt": 1797850019885,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-club-john-doe-amsterdam-2026-12-23",
-  "club": "club-john-doe-amsterdam",
-  "date": "2026-12-23",
-  "time": "ab 23:00",
-  "title": "RAVELAND: Hard Techno & Hard Bounce w/ Jason Hank, Shredder & Jungle Kitty",
-  "djs": [
-   "Jasøn Hank",
-   "Shredder"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2522131",
-  "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2026-12-23",
-  "addedAt": 1797850061151,
   "updatedAt": 1798023364839
  },
  {
@@ -40436,20 +40044,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2611952",
   "url": "https://www.technoairlines.com/event/dave-clarke-%e2%88%9e-roxy-prague-roxy-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-crack-bellmer-berlin-2026-12-23",
-  "club": "crack-bellmer-berlin",
-  "date": "2026-12-23",
-  "time": "ab 19:00",
-  "title": "Open Decks For Flinta* Ping Pong For All",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2609620",
-  "url": "https://www.technoairlines.com/event/open-decks-for-flinta-ping-pong-for-all-crack-bellmer-2026-12-23",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -44737,22 +44331,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-masters-zagreb-2026-12-23",
-  "club": "masters-zagreb",
-  "date": "2026-12-23",
-  "time": "ab 18:00",
-  "title": "Srijeda Masters",
-  "djs": [
-   "Sergej Snooze"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614536",
-  "url": "https://www.technoairlines.com/event/srijeda-masters-masters-2026-12-23",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-peti-kupe-zagreb-2026-12-26",
   "club": "peti-kupe-zagreb",
   "date": "2026-12-26",
@@ -46823,22 +46401,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-sneaky-pete-s-edinburgh-2026-12-23",
-  "club": "sneaky-pete-s-edinburgh",
-  "date": "2026-12-23",
-  "time": "ab 23:00",
-  "title": "Headset's Gay Garage: Skillis [Rinse.FM]",
-  "djs": [
-   "Skillis"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613247",
-  "url": "https://www.technoairlines.com/event/headsets-gay-garage-skillis-rinse-fm-sneaky-petes-2026-12-23",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-sneaky-pete-s-edinburgh-2026-12-28",
   "club": "sneaky-pete-s-edinburgh",
   "date": "2026-12-28",
@@ -47957,20 +47519,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2553035",
   "url": "https://www.technoairlines.com/event/valentines-gay-the-dba-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-world-headquarters-newcastle-2026-12-23",
-  "club": "world-headquarters-newcastle",
-  "date": "2026-12-23",
-  "time": "ab 21:00",
-  "title": "Bloom X Daisy Roots X Rock-It - Xmas Rave",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/World-Headquarters/Bloom-X-Daisy-Roots-X-Rock-It---Xmas-Rave/43370618/",
-  "url": "https://www.technoairlines.com/event/bloom-x-daisy-roots-x-rock-it-xmas-rave-world-headquarters-2026-12-23",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
