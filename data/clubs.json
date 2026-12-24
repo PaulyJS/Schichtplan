@@ -3120,9 +3120,10 @@
   "name": "Schrotty",
   "city": "Köln",
   "country": "DE",
-  "note": "Koordinaten folgen.",
   "addedAt": 1797421580444,
-  "address": "Vogelsanger Straße 406, 50827 Köln"
+  "address": "Vogelsanger Straße 406, 50827 Köln",
+  "lat": 50.95467,
+  "lng": 6.88925
  },
  {
   "id": "subway-koln",
@@ -5412,8 +5413,10 @@
   "name": "Virage",
   "city": "Paris",
   "country": "FR",
-  "note": "Stammdaten folgen über die tägliche Kontrolle",
-  "addedAt": 1797421580444
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797421580444,
+  "address": "26 rue Hélène et François Missoffe, 75017 Paris",
+  "website": "https://virage17.paris/"
  },
  {
   "id": "wanderlust-paris",
@@ -10772,8 +10775,9 @@
   "sources": {
    "technoairlines": "https://www.technoairlines.com/club/nx-newcastle"
   },
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "Westgate Road, Newcastle upon Tyne NE1 1SW",
+  "capacity": 2000
  },
  {
   "id": "depot-mayfield-manchester",
@@ -10844,8 +10848,8 @@
   "sources": {
    "technoairlines": "https://www.technoairlines.com/club/the-loft-vienna"
   },
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "Lerchenfelder Gürtel 37, 1160 Wien"
  },
  {
   "id": "kaufleuten-zurich",
@@ -10857,8 +10861,8 @@
   "sources": {
    "technoairlines": "https://www.technoairlines.com/club/kaufleuten-zurich"
   },
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "Pelikanplatz 18, 8001 Zürich"
  },
  {
   "id": "inter-expo-centre-sofia",
@@ -10967,8 +10971,10 @@
   "city": "Lyon",
   "country": "FR",
   "type": "Kulturzentrum",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "7 rue Legay, 69100 Villeurbanne",
+  "lat": 45.75755,
+  "lng": 4.91836
  },
  {
   "id": "son-fusteret-palma",
@@ -11031,8 +11037,9 @@
   "name": "BORIS CLUB",
   "city": "Barcelona",
   "country": "ES",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "Carrer de Bori i Fontestà 25, 08021 Barcelona"
  },
  {
   "id": "opium-club-vilnius",
@@ -11473,5 +11480,104 @@
   "type": "Open Air",
   "note": "Stammdaten folgen (Adresse).",
   "addedAt": 1798007476340
+ },
+ {
+  "id": "mint-xl-leeds",
+  "name": "Mint XL",
+  "city": "Leeds",
+  "country": "UK",
+  "address": "16-18 Woodhouse Lane, Leeds LS2 8LX",
+  "lat": 53.80112,
+  "lng": -1.54469,
+  "sound": "Techno · House",
+  "capacity": 2500,
+  "opened": 2026,
+  "sources": {
+   "ra": "https://ra.co/clubs/289897",
+   "technoairlines": "https://www.technoairlines.com/club/mint-xl-leeds"
+  },
+  "note": "Vom Team hinter Mint Warehouse.",
+  "addedAt": 1798094001767
+ },
+ {
+  "id": "millenium-event-center-braunschweig",
+  "name": "Millenium Event Center",
+  "city": "Braunschweig",
+  "country": "DE",
+  "address": "Madamenweg 77, 38120 Braunschweig",
+  "website": "https://www.mec-bs.de",
+  "type": "Eventhalle",
+  "aliases": [
+   "MEC",
+   "MEC Millenium Event Center"
+  ],
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798094001767
+ },
+ {
+  "id": "mmc-studios-koln",
+  "name": "MMC Studios Cologne",
+  "city": "Köln",
+  "country": "DE",
+  "address": "Am Coloneum 1, 50829 Köln",
+  "type": "Eventhalle",
+  "aliases": [
+   "MMC Studios"
+  ],
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798094001767
+ },
+ {
+  "id": "lx-factory-lissabon",
+  "name": "LX Factory",
+  "city": "Lissabon",
+  "country": "PT",
+  "address": "Rua Rodrigues de Faria 103, 1300-501 Lisboa",
+  "cityAlt": "Lisbon",
+  "type": "Eventlocation",
+  "aliases": [
+   "Kuss Studio"
+  ],
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798094001767
+ },
+ {
+  "id": "alte-funke-druckerei-erfurt",
+  "name": "Alte Funke Druckerei",
+  "city": "Erfurt",
+  "country": "DE",
+  "address": "Gottstedter Landstraße 6, 99092 Erfurt",
+  "type": "Eventlocation",
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798094001767
+ },
+ {
+  "id": "hemkade-zaandam",
+  "name": "Hemkade",
+  "city": "Zaandam",
+  "country": "NL",
+  "address": "Hemkade 48, 1506 PS Zaandam",
+  "website": "https://hemkade48.nl",
+  "type": "Eventhalle",
+  "aliases": [
+   "Hemkade 48",
+   "North Sea Venue"
+  ],
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798094001767
+ },
+ {
+  "id": "port-of-belgrade-belgrad",
+  "name": "Port of Belgrade",
+  "city": "Belgrad",
+  "country": "RS",
+  "cityAlt": "Belgrade",
+  "type": "Open-Air-/Eventgelände",
+  "aliases": [
+   "Port of Belgrade, Stage 2",
+   "Luka Beograd"
+  ],
+  "note": "Stammdaten folgen (Adresse, Koordinaten).",
+  "addedAt": 1798094001767
  }
 ]

@@ -7713,5 +7713,29 @@
   "note": "",
   "addedAt": 1798093957522,
   "updatedAt": 1798093957522
+ },
+ {
+  "id": "2027-11-06-warschau-sektor-6d-unreal-kuko",
+  "title": "UNREAL presents: KUKO – Catharsis Tour (Warschau)",
+  "date": "2027-11-06",
+  "time": "22:00–07:00",
+  "venue": "SEKTOR 6D",
+  "city": "Warschau",
+  "country": "PL",
+  "djs": [
+   "KUKO"
+  ],
+  "labels": [
+   "Unreal"
+  ],
+  "flagship": true,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.exist.pl/events/unreal-kuko-bilety-2027",
+  "url": "https://www.exist.pl/events/unreal-kuko-bilety-2027",
+  "saleNote": "Im Vorverkauf",
+  "note": "",
+  "addedAt": 1798094009409,
+  "updatedAt": 1798094009409
  }
 ]
