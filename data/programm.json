@@ -50208,5 +50208,59 @@
   "url": "https://www.technoairlines.com/event/tracknight-x-la-nouvelle-pres-icebreaker-warehouse-nantes-2027-01-08-tracknight-x-la-nouvelle-pres-icebreaker-nantes-",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-08",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "RAK$ Club: Dn.Aire + Perko + Katana",
+  "djs": [
+   "Dn.Aire",
+   "Perko",
+   "Katana"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615721",
+  "url": "https://www.technoairlines.com/event/rak-club-dn-aire-perko-katana-dabadaba-2027-01-08",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-16",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "Linapary + LaMia Mari + Euskowboy b2b beroki",
+  "djs": [
+   "Linapary",
+   "LaMia Mari",
+   "Euskowboy",
+   "beroki"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615737",
+  "url": "https://www.technoairlines.com/event/linapary-lamia-mari-euskowboy-b2b-beroki-dabadaba-2027-01-16",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-30",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "Holz Und Blech: The Hacker + Øier",
+  "djs": [
+   "The Hacker",
+   "Øier"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615745",
+  "url": "https://www.technoairlines.com/event/holz-und-blech-the-hacker-oier-dabadaba-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
