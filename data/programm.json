@@ -48337,5 +48337,37 @@
   "url": "https://www.technoairlines.com/event/maceo-plex-alessio-cristiano-volt-2027-01-16",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-audiodrome-alive-club-turin-2027-01-29",
+  "club": "audiodrome-alive-club-turin",
+  "date": "2027-01-29",
+  "time": "",
+  "title": "Vendex",
+  "djs": [
+   "Vendex"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://audiodromealiveclub.it/vendex.html",
+  "url": "https://www.technoairlines.com/event/vendex-audiodrome-alive-club-2027-01-29",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-bunker-turin-2027-01-05",
+  "club": "bunker-turin",
+  "date": "2027-01-05",
+  "time": "ab 16:00",
+  "title": "OUTCAST 14TH BIRTHDAY",
+  "djs": [
+   "Paquita Gordon"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616112",
+  "url": "https://www.technoairlines.com/event/outcast-14th-birthday-bunker-2027-01-05",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
