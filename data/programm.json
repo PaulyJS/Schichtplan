@@ -44386,14 +44386,15 @@
   "time": "ab 19:00",
   "title": "Piknik presents Traumer All Night Long",
   "djs": [
-   "Traumer"
+   "Traumer",
+   "IGZ"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/piknik-presents-traumer-all-night-long-zagreb-peti-kupe-2026-12-26-Ci9m8mhD4hhs9EMRkgy6j",
-  "url": "https://www.technoairlines.com/event/piknik-presents-traumer-all-night-long-peti-kupe-2026-12-26-piknik-presents-traumer-all-night-long-zagreb-pe",
+  "url": "https://www.technoairlines.com/event/piknik-with-traumer-all-night-long-peti-kupe-2026-12-26",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-toldi-klub-budapest-2026-12-29",
@@ -49967,6 +49968,40 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2615732",
   "url": "https://www.technoairlines.com/event/fritz-kalkbrenner-nordstern-2027-02-06",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-boogaloo-zagreb-2027-01-22",
+  "club": "boogaloo-zagreb",
+  "date": "2027-01-22",
+  "time": "",
+  "title": "ATB at Boogaloo",
+  "djs": [
+   "ATB"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://atb-music.com/",
+  "url": "https://www.technoairlines.com/event/atb-at-boogaloo-boogaloo-2027-01-22",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-peti-kupe-zagreb-2027-01-16",
+  "club": "peti-kupe-zagreb",
+  "date": "2027-01-16",
+  "time": "ab 22:00",
+  "title": "Music Reactions Indoor Rave Zagreb",
+  "djs": [
+   "CLTX",
+   "Moraitov",
+   "Stameni"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615716",
+  "url": "https://www.technoairlines.com/event/music-reactions-indoor-rave-zagreb-peti-kupe-2027-01-16",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  }
