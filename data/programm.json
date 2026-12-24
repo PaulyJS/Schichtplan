@@ -50005,5 +50005,23 @@
   "url": "https://www.technoairlines.com/event/music-reactions-indoor-rave-zagreb-peti-kupe-2027-01-16",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-le-zoo-genf-2027-01-08",
+  "club": "le-zoo-genf",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "CURATED: Phil Berg • Kameliia • KAEL",
+  "djs": [
+   "Phil Berg",
+   "Kameliia",
+   "KAEL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615968",
+  "url": "https://www.technoairlines.com/event/curated-phil-berg-kameliia-kael-le-zoo-2027-01-08",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
