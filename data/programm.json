@@ -19790,7 +19790,7 @@
   "club": "amp-munster",
   "date": "2027-01-16",
   "time": "ab 23:59",
-  "title": "PANORAMA",
+  "title": "PANORAMA pres. Paqué, Tukawa, Klara K b2b Vinur",
   "djs": [
    "Paqué",
    "Vinur"
@@ -19800,7 +19800,7 @@
   "ticketUrl": "https://ra.co/events/2604735",
   "url": "https://www.technoairlines.com/event/panorama-amp-2027-01-16",
   "addedAt": 1797505056102,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-baalsaal-hamburg-2027-01-16",
@@ -48192,6 +48192,25 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2616029",
   "url": "https://www.technoairlines.com/event/electric-friday-aaron-celadon-glossy-robert-johnson-2027-02-05",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-amp-munster-2027-01-09",
+  "club": "amp-munster",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "SPEKTRUM",
+  "djs": [
+   "Cufme",
+   "ADRENALINA",
+   "Vinur",
+   "dylliboi_91"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615708",
+  "url": "https://www.technoairlines.com/event/spektrum-amp-2027-01-09",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  }
