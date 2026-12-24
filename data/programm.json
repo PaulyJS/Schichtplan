@@ -50086,5 +50086,21 @@
   "url": "https://www.technoairlines.com/event/kraumur-seqta-sevda-cup-cup-im_so_zzzzz-luckyfledthescene-mtkvarze-2027-01-02",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-subdeck-bratislava-2027-02-06",
+  "club": "subdeck-bratislava",
+  "date": "2027-02-06",
+  "time": "",
+  "title": "SUBDECK invites FJAAK",
+  "djs": [
+   "FJAAK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://subdeck.sk/events",
+  "url": "https://www.technoairlines.com/event/subdeck-invites-fjaak-subdeck-2027-02-06",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
