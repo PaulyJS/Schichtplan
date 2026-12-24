@@ -1518,14 +1518,14 @@
   ],
   "labels": [],
   "flagship": false,
-  "price": null,
-  "priceMin": null,
+  "price": "ca. 121,50 € (2 Tage)",
+  "priceMin": 121.5,
   "ticketUrl": "https://ra.co/events/2538447",
   "url": "https://www.technoairlines.com/event/fym-x-teletech-new-years-afas-live-2026-12-31",
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1798093957522
  },
  {
   "id": "2026-12-31-antwerpen-centraal-station-antwerp",
@@ -1872,10 +1872,10 @@
   "flagship": true,
   "priceMin": null,
   "url": "https://www.unrealgermany.de/",
-  "saleNote": "ausverkauft",
-  "note": "Unreal-Stagehosting beim Elrow Festival; Line-up nicht geprüft",
+  "saleNote": "",
+  "note": "Unreal-Stagehosting beim Elrow Festival; Line-up nicht geprüft Die Unreal-Website zeigt „Sold out“ bei allen Terminen an (vermutlich Platzhalter), tatsächliche Verfügbarkeit offen.",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1798093957522
  },
  {
   "id": "2027-01-01-basel-nordstern-day-one-kobosil",
@@ -1992,9 +1992,10 @@
   "priceMin": 40,
   "ticketUrl": "https://unreal-bootshaus.ticket.io/kyePzxZ6/",
   "url": "https://www.unrealgermany.de/",
-  "saleNote": "laut Unreal-Website ausverkauft",
+  "saleNote": "",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1798093957522,
+  "note": "Im Ticketshop am 23.12. nicht als ausverkauft markiert."
  },
  {
   "id": "2027-01-01-madrid-fabrik-loop-nyd",
@@ -2358,11 +2359,11 @@
  {
   "labels": [],
   "flagship": true,
-  "price": "",
-  "priceMin": null,
+  "price": "69 €",
+  "priceMin": 69,
   "ticketUrl": "https://wijzijntegendraads.nl/indoor/",
   "saleNote": "Final-Tickets zu ca. 85 % verkauft (Stand 19.12.)",
-  "note": "18+; DYEN mit Oorsprong-Set 2.0; Preis auf der Seite nicht angegeben",
+  "note": "18+; DYEN mit Oorsprong-Set 2.0; Preis laut festivalfans.nl",
   "time": "13:00–23:00",
   "id": "2027-01-09-s-hertogenbosch-brabanthallen-tegendraads-indoor",
   "title": "Tegendraads Indoor 2027",
@@ -2380,7 +2381,7 @@
   ],
   "url": "https://wijzijntegendraads.nl/indoor/",
   "addedAt": 1797747892608,
-  "updatedAt": 1797747892608
+  "updatedAt": 1798093957522
  },
  {
   "id": "2027-01-15-berlin-humboldthain-anechoic",
@@ -4317,9 +4318,10 @@
   "flagship": false,
   "priceMin": null,
   "url": "https://www.unrealgermany.de/",
-  "saleNote": "ausverkauft",
+  "saleNote": "",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1798093957522,
+  "note": "Die Unreal-Website zeigt „Sold out“ bei allen Terminen an (vermutlich Platzhalter), tatsächliche Verfügbarkeit offen."
  },
  {
   "id": "2027-02-20-koln-fi",
@@ -5510,10 +5512,10 @@
   "flagship": true,
   "priceMin": null,
   "url": "https://www.unrealgermany.de/",
-  "saleNote": "ausverkauft",
-  "note": "Line-up nicht geprüft",
+  "saleNote": "",
+  "note": "Line-up nicht geprüft Die Unreal-Website zeigt „Sold out“ bei allen Terminen an (vermutlich Platzhalter), tatsächliche Verfügbarkeit offen.",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1798093957522
  },
  {
   "id": "2027-04-09-berlin-rso-polyamor",
@@ -7569,5 +7571,147 @@
   "note": "Tickets über musicreactions.com.",
   "addedAt": 1798093670659,
   "updatedAt": 1798093670659
+ },
+ {
+  "id": "2027-03-27-koeln-mmc-studios-unreal-kuko",
+  "title": "Unreal pres. KUKO – Catharsis Tour (Köln)",
+  "date": "2027-03-27",
+  "time": "ab 23:00",
+  "venue": "MMC Studios Cologne",
+  "city": "Köln",
+  "country": "DE",
+  "djs": [
+   "KUKO"
+  ],
+  "labels": [
+   "Unreal"
+  ],
+  "flagship": true,
+  "price": "60 € (Phase 6)",
+  "priceMin": 60,
+  "ticketUrl": "https://unreal-events.ticket.io/4rlZkdGH/",
+  "url": "https://www.unrealgermany.de/events/unreal-presents-kuko---catharsis-tour-2027",
+  "saleNote": "Phase 1–5 ausverkauft, Phase 6 läuft (Stand 24.12.)",
+  "note": "",
+  "addedAt": 1798093957522,
+  "updatedAt": 1798093957522
+ },
+ {
+  "id": "2027-04-24-lissabon-lx-factory-unreal-kuko",
+  "title": "Unreal x Catharsis World Tour – KUKO 5h Set",
+  "date": "2027-04-24",
+  "time": "21:00–04:00",
+  "venue": "LX Factory",
+  "city": "Lissabon",
+  "country": "PT",
+  "djs": [
+   "KUKO"
+  ],
+  "labels": [
+   "Unreal"
+  ],
+  "flagship": true,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://shotgun.live/events/unreal-x-catharsis-world-tour-lisbon",
+  "url": "https://www.unrealgermany.de/events/unreal-presents-kuko---catharsis-tour-2027-3",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798093957522,
+  "updatedAt": 1798093957522
+ },
+ {
+  "id": "2027-05-05-erfurt-alte-funke-druckerei-unreal-kuko",
+  "title": "Unreal pres. KUKO – Catharsis Tour (Erfurt)",
+  "date": "2027-05-05",
+  "time": "ab 23:00",
+  "venue": "Alte Funke Druckerei",
+  "city": "Erfurt",
+  "country": "DE",
+  "djs": [
+   "KUKO"
+  ],
+  "labels": [
+   "Unreal"
+  ],
+  "flagship": true,
+  "price": "40 € (Phase 2)",
+  "priceMin": 40,
+  "ticketUrl": "https://unreal-events.ticket.io/cz7DbBce/",
+  "url": "https://www.unrealgermany.de/events/unreal-presents-kuko---catharsis-tour-2027-4",
+  "saleNote": "Early Bird und Phase 1 ausverkauft, Phase 2 läuft (Stand 23.12.)",
+  "note": "Nacht vor Christi Himmelfahrt.",
+  "addedAt": 1798093957522,
+  "updatedAt": 1798093957522
+ },
+ {
+  "id": "2027-05-08-zaandam-hemkade-unreal-kuko",
+  "title": "Unreal pres. KUKO – Catharsis Tour (Amsterdam)",
+  "date": "2027-05-08",
+  "time": "ab 23:00",
+  "venue": "Hemkade",
+  "city": "Zaandam",
+  "country": "NL",
+  "djs": [
+   "KUKO"
+  ],
+  "labels": [
+   "Unreal"
+  ],
+  "flagship": true,
+  "price": "40 € (Phase 2)",
+  "priceMin": 40,
+  "ticketUrl": "https://unreal-events.ticket.io/rZB2y88u/",
+  "url": "https://www.unrealgermany.de/events/unreal-presents-kuko---catharsis-tour-2027-5",
+  "saleNote": "Phase 1 ausverkauft, Phase 2 läuft (Stand 24.12.)",
+  "note": "Bei Amsterdam.",
+  "addedAt": 1798093957522,
+  "updatedAt": 1798093957522
+ },
+ {
+  "id": "2027-12-18-stuttgart-ics-unreal-kuko",
+  "title": "Unreal pres. KUKO – Catharsis Tour (Stuttgart, STUTYARD)",
+  "date": "2027-12-18",
+  "time": "ab 21:00",
+  "venue": "ICS Messe Stuttgart",
+  "city": "Stuttgart",
+  "country": "DE",
+  "djs": [
+   "KUKO"
+  ],
+  "labels": [
+   "Unreal"
+  ],
+  "flagship": true,
+  "price": "54,90 € (Phase 2)",
+  "priceMin": 54.9,
+  "ticketUrl": "https://stutyard-festival.ticket.io/7AL5Dhdv/",
+  "url": "https://www.unrealgermany.de/events/unreal-x-catharsis---stuttgart",
+  "saleNote": "Blind-Tickets, Early Bird und Phase 1 ausverkauft; Phase 2 mit Restkontingent (Stand 23.12.)",
+  "note": "",
+  "addedAt": 1798093957522,
+  "updatedAt": 1798093957522
+ },
+ {
+  "id": "2027-02-05-leeds-mint-xl-teletech-twofaced",
+  "title": "Teletech: TWOFACED TOUR [Leeds]",
+  "date": "2027-02-05",
+  "time": "",
+  "venue": "Mint XL",
+  "city": "Leeds",
+  "country": "UK",
+  "djs": [
+   "TWOFACED"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/Mint-Xl/TELETECH-TWOFACED-TOUR-Leeds/43027923/",
+  "url": "https://www.technoairlines.com/event/teletech-twofaced-tour-leeds-mint-xl-2027-02-05",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798093957522,
+  "updatedAt": 1798093957522
  }
 ]
