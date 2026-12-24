@@ -34793,14 +34793,19 @@
   "club": "liquid-club-san-gwann",
   "date": "2027-01-08",
   "time": "ab 22:00",
-  "title": "T6E RESILIENCE - Techno Agency - O.S.M.W.S.T.A",
-  "djs": [],
+  "title": "T6E RESILIENCE - Techno Agency - O.S.M.W.S.T.A - BRUTAL RAVE",
+  "djs": [
+   "Philip Ackowsky",
+   "Patrizio Bonini",
+   "dj dado",
+   "Marixia"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2607638",
   "url": "https://www.technoairlines.com/event/t6e-resilience-techno-agency-o-s-m-w-s-t-a-liquid-club-2027-01-08",
   "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-liquid-club-san-gwann-2027-01-08-2",
