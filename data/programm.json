@@ -49369,5 +49369,74 @@
   "url": "https://www.technoairlines.com/event/wax-motif-opium-barcelona-2027-02-08",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-exil-zurich-2027-01-22",
+  "club": "exil-zurich",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Grüv x EXIL",
+  "djs": [
+   "Matrixxman",
+   "Antigone",
+   "Alex Nantaya"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615983",
+  "url": "https://www.technoairlines.com/event/gruv-x-exil-exil-2027-01-22",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-kaufleuten-zurich-2027-01-22",
+  "club": "kaufleuten-zurich",
+  "date": "2027-01-22",
+  "time": "",
+  "title": "Paul van Dyk at Kaufleuten",
+  "djs": [
+   "Paul van Dyk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/paul-van-dyk-at-kaufleuten-kaufleuten-2027-01-22",
+  "url": "https://www.technoairlines.com/event/paul-van-dyk-at-kaufleuten-kaufleuten-2027-01-22",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-max-zurich-2027-01-09",
+  "club": "max-zurich",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Opening 2027 with Vendex, Luciid, RIKHTER",
+  "djs": [
+   "Vendex",
+   "Luciid",
+   "RIKHTER",
+   "Megix"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615836",
+  "url": "https://www.technoairlines.com/event/opening-2027-with-vendex-luciid-rikhter-max-2027-01-09",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-supermarket-zurich-2027-01-30",
+  "club": "supermarket-zurich",
+  "date": "2027-01-30",
+  "time": "",
+  "title": "Fatima Hajji at Supermarket",
+  "djs": [
+   "Fatima Hajji"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://fatimahajji.com/",
+  "url": "https://www.technoairlines.com/event/fatima-hajji-at-supermarket-supermarket-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
