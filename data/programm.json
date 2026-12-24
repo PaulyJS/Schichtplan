@@ -48094,5 +48094,37 @@
   "url": "https://www.technoairlines.com/event/peace-harmony-concert-clubnight-elipamanoke-2027-01-08",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-climax-institutes-stuttgart-2027-01-02",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "FLUID with MARTINA., Martin Rapp, MCG",
+  "djs": [
+   "MCG",
+   "MARTINA.",
+   "Martin Rapp"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616499",
+  "url": "https://www.technoairlines.com/event/fluid-with-martina-martin-rapp-mcg-climax-institutes-2027-01-02",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-climax-institutes-stuttgart-2027-01-08",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "INTRODUCE X ROTES RAUSCHEN",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615036",
+  "url": "https://www.technoairlines.com/event/introduce-x-rotes-rauschen-climax-institutes-2027-01-08",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
