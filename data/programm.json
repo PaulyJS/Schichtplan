@@ -44370,14 +44370,22 @@
   "time": "ab 23:59",
   "title": "Curated by Resident: Ndrx",
   "djs": [
-   "Amotik"
+   "Amotik",
+   "Cypher",
+   "Blindfold",
+   "Isabel Soto",
+   "Linear System",
+   "Ndrx",
+   "Lea Occhi",
+   "Kraumur",
+   "Samuel Jabba"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2593519",
   "url": "https://www.technoairlines.com/event/curated-by-resident-ndrx-bassiani-2027-01-29",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-peti-kupe-zagreb-2026-12-26",
@@ -50039,6 +50047,43 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2615215",
   "url": "https://www.technoairlines.com/event/atvasara-b2-riga-2027-01-23",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-bassiani-tiflis-2027-01-23",
+  "club": "bassiani-tiflis",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "Faction: EMAN, Is, Lado Barnovi, Uväll",
+  "djs": [
+   "EMAN",
+   "Is",
+   "Uväll",
+   "Lado Barnovi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593526",
+  "url": "https://www.technoairlines.com/event/faction-eman-is-lado-barnovi-uvall-bassiani-2027-01-23",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-mtkvarze-tiflis-2027-01-02",
+  "club": "mtkvarze-tiflis",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Kraumur • Seqta • Sevda • cup cup • im_so_zzzZZ • Luckyfledthescene • jzx000 • Natashaforever",
+  "djs": [
+   "Kraumur",
+   "Seqta",
+   "Sevda"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616519",
+  "url": "https://www.technoairlines.com/event/kraumur-seqta-sevda-cup-cup-im_so_zzzzz-luckyfledthescene-mtkvarze-2027-01-02",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  }
