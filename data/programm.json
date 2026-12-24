@@ -48176,5 +48176,23 @@
   "url": "https://www.regioactive.de/konzert/komacasper-friends-forever-tour-2027-mec-braunschweig-millenium-event-center-2027-02-13-dqWnG5lLDy",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-robert-johnson-offenbach-am-main-2027-02-05",
+  "club": "robert-johnson-offenbach-am-main",
+  "date": "2027-02-05",
+  "time": "ab 23:59",
+  "title": "Electric Friday / aaron / Celadon / glossy",
+  "djs": [
+   "aaron",
+   "Celadon",
+   "glossy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616029",
+  "url": "https://www.technoairlines.com/event/electric-friday-aaron-celadon-glossy-robert-johnson-2027-02-05",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
