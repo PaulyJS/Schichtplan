@@ -48214,5 +48214,23 @@
   "url": "https://www.technoairlines.com/event/spektrum-amp-2027-01-09",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-goethebunker-essen-2026-12-24",
+  "club": "goethebunker-essen",
+  "date": "2026-12-24",
+  "time": "ab 23:59",
+  "title": "X-MAS RAVE",
+  "djs": [
+   "EPHIE",
+   "Kaya Schwarz",
+   "Onquiet"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613127",
+  "url": "https://www.technoairlines.com/event/x-mas-rave-goethebunker-2026-12-24",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
