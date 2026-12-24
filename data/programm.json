@@ -48232,5 +48232,21 @@
   "url": "https://www.technoairlines.com/event/x-mas-rave-goethebunker-2026-12-24",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-parktheater-kempten-2027-01-08",
+  "club": "parktheater-kempten",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "Somewhen",
+  "djs": [
+   "Somewhen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2543008",
+  "url": "https://www.technoairlines.com/event/somewhen-parktheater-kempten-2027-01-08",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
