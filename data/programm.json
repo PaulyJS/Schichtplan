@@ -49692,5 +49692,42 @@
   "url": "https://www.technoairlines.com/event/canyon-house-with-front-of-you-yoless-daniel-moritz-2027-01-16-rodeo-klub-2027-01-16",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2027-01-08",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "MIAW",
+  "djs": [
+   "Alegrando",
+   "RUI n U",
+   "Eva Claudia",
+   "Britney Speed",
+   "Bonni X",
+   "DJ John Key"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615387",
+  "url": "https://www.technoairlines.com/event/miaw-den-anden-side-2027-01-08",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-poolen-kopenhagen-2027-02-05",
+  "club": "poolen-kopenhagen",
+  "date": "2027-02-05",
+  "time": "",
+  "title": "Fantasm",
+  "djs": [
+   "Fantasm"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://poolen.dk/",
+  "url": "https://www.technoairlines.com/event/fantasm-poolen-2027-02-05",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
