@@ -301,12 +301,12 @@
   "basic-club-neapel": "2026-12-24",
   "duel-club-neapel": "2026-12-24",
   "the-wall-club-neapel": "2026-12-24",
-  "beaverworks-leeds": "2026-12-23",
-  "distrikt-leeds": "2026-12-23",
-  "eiger-studios-leeds": "2026-12-23",
-  "mint-warehouse-leeds": "2026-12-23",
-  "the-warehouse-leeds": "2026-12-23",
-  "wharf-chambers-leeds": "2026-12-23",
+  "beaverworks-leeds": "2026-12-24",
+  "distrikt-leeds": "2026-12-24",
+  "eiger-studios-leeds": "2026-12-24",
+  "mint-warehouse-leeds": "2026-12-24",
+  "the-warehouse-leeds": "2026-12-24",
+  "wharf-chambers-leeds": "2026-12-24",
   "24-kitchen-street-liverpool": "2026-12-23",
   "arts-club-liverpool": "2026-12-23",
   "blackstone-street-warehouse-liverpool": "2026-12-23",
@@ -785,7 +785,8 @@
   "titanic-slipways-belfast": "2026-12-23",
   "mmc-studios-koln": "2026-12-24",
   "alte-funke-druckerei-erfurt": "2026-12-24",
-  "millenium-event-center-braunschweig": "2026-12-24"
+  "millenium-event-center-braunschweig": "2026-12-24",
+  "mint-xl-leeds": "2026-12-24"
  },
  "clubRequestsDone": []
 }

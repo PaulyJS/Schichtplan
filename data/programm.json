@@ -48523,5 +48523,111 @@
   "url": "https://www.technoairlines.com/event/ghastly-pres-mees-mattern-brenen-ohagan-stage-radio-2027-01-22",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-mint-xl-leeds-2026-12-27",
+  "club": "mint-xl-leeds",
+  "date": "2026-12-27",
+  "time": "ab 22:00",
+  "title": "Mint XL presents Max Dean + more tba",
+  "djs": [
+   "Max Dean",
+   "Joss Dean"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/mint-xl-presents-max-dean-more-tba-mint-xl-2026-12-27",
+  "url": "https://www.technoairlines.com/event/mint-xl-presents-max-dean-more-tba-mint-xl-2026-12-27",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-mint-xl-leeds-2026-12-31",
+  "club": "mint-xl-leeds",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "NYE: Truly Madly, Captain Wallop b2b RTK Tarantino, Tristan da Cunha",
+  "djs": [
+   "Captain Wallop",
+   "RTK Tarantino",
+   "Truly Madly",
+   "Annie Errez",
+   "Tristan da Cunha",
+   "Foehn & Jerome",
+   "Wax Material",
+   "D'Julz",
+   "Ralph Lawson",
+   "Silverlining",
+   "Tino",
+   "Charlotte Ord"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/nye-truly-madly-captain-wallop-b2b-rtk-tarantino-mint-xl-2026-12-31",
+  "url": "https://www.technoairlines.com/event/nye-truly-madly-captain-wallop-b2b-rtk-tarantino-mint-xl-2026-12-31",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-mint-xl-leeds-2027-01-30",
+  "club": "mint-xl-leeds",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "Dr Banana presents",
+  "djs": [
+   "Annie Errez",
+   "Bobby O'Donnell",
+   "Craig Richards",
+   "Dan Shake",
+   "Papa Nugs",
+   "Dr Banana",
+   "H-Foundation",
+   "Inland Knights",
+   "Kinso",
+   "Make A Dance",
+   "Ogazón",
+   "Dyed Soundorom"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/dr-banana-presents-mint-xl-2027-01-30",
+  "url": "https://www.technoairlines.com/event/dr-banana-presents-mint-xl-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-mint-xl-leeds-2027-02-12",
+  "club": "mint-xl-leeds",
+  "date": "2027-02-12",
+  "time": "ab 22:00",
+  "title": "get-traum (LEEDS): Traumer, Tau Car + more Tickets",
+  "djs": [
+   "Traumer",
+   "Tau Car"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/get-traum-leeds-traumer-tau-car-more-tickets-mint-xl-2027-02-12",
+  "url": "https://www.technoairlines.com/event/get-traum-leeds-traumer-tau-car-more-tickets-mint-xl-2027-02-12",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-mint-xl-leeds-2027-02-13",
+  "club": "mint-xl-leeds",
+  "date": "2027-02-13",
+  "time": "",
+  "title": "Mint XL presents Soul Mass Transit System, Burnski, Archie Hamilton",
+  "djs": [
+   "Soul Mass Transit System",
+   "Burnski",
+   "Archie Hamilton"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/mint-xl-presents-soul-mass-transit-system-burnski-archie-hamilton-mint-xl-2027-02-13",
+  "url": "https://www.technoairlines.com/event/mint-xl-presents-soul-mass-transit-system-burnski-archie-hamilton-mint-xl-2027-02-13",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
