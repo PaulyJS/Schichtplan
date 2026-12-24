@@ -48075,5 +48075,24 @@
   "url": "https://www.technoairlines.com/event/rote-sonne-nye-nyd-special-rote-sonne-2027-01-01",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-elipamanoke-leipzig-2027-01-08",
+  "club": "elipamanoke-leipzig",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "Peace Harmony Concert- & Clubnight",
+  "djs": [
+   "vinyldependents",
+   "F1nster",
+   "DYNASTY",
+   "Dix"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611938",
+  "url": "https://www.technoairlines.com/event/peace-harmony-concert-clubnight-elipamanoke-2027-01-08",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
