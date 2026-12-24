@@ -49579,5 +49579,38 @@
   "url": "https://www.technoairlines.com/event/encore-lab-x-soulstice-orsay-bank-holiday-the-grand-social-2027-01-31",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-flux-istanbul-2027-01-22",
+  "club": "flux-istanbul",
+  "date": "2027-01-22",
+  "time": "",
+  "title": "Phil Berg at Flux",
+  "djs": [
+   "Phil Berg"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://philberg.studio/dates",
+  "url": "https://www.technoairlines.com/event/phil-berg-at-flux-flux-2027-01-22",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-klein-phonix-istanbul-2027-01-23",
+  "club": "klein-phonix-istanbul",
+  "date": "2027-01-23",
+  "time": "ab 21:00",
+  "title": "Colyn F2F Echonomist | Klein Phönix",
+  "djs": [
+   "Colyn",
+   "Echonomist"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/colyn-f2f-echonomist-klein-phonix-klein-phonix-2027-01-23",
+  "url": "https://www.technoairlines.com/event/colyn-f2f-echonomist-klein-phonix-klein-phonix-2027-01-23",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
