@@ -1147,5 +1147,132 @@
   ],
   "note": "Neuer Festival-Tipp: The Wild Gardens Festival mit X CLUB..",
   "url": "https://www.technoairlines.com/festival/the-wild-gardens-festival-saltash-united-kingdom-2027"
+ },
+ {
+  "id": "2026-12-24-nibirii-ticket",
+  "at": 1798093960650,
+  "kind": "ticket",
+  "festival": "Nibirii Festival",
+  "festivalId": "nibirii-festival",
+  "event": "27.–29.08.2027, Düren",
+  "djs": [],
+  "note": "Early Bird im Verkauf: Weekend 169 €, Camping 89 €, New-Gen-Ticket (unter 21) mit Camping 209 €.",
+  "url": "https://nibirii-festival.ticket.io/"
+ },
+ {
+  "id": "2026-12-24-ferra-ticket",
+  "at": 1798093960650,
+  "kind": "ticket",
+  "festival": "FERRA Festival",
+  "festivalId": "ferra-festival",
+  "event": "20.–21.08.2027, Völklingen",
+  "djs": [],
+  "note": "Full Weekend ist in Phase 3 (129,90 €), Tagestickets in Phase 2 (Fr 64,90 €, Sa 74,90 €).",
+  "url": "https://ferra-festival.ticket.io/cglNldka/asy4la/?channel=asy4la"
+ },
+ {
+  "id": "2026-12-24-verknipt-ziggo-dome-ticket",
+  "at": 1798093960650,
+  "kind": "ticket",
+  "festival": "Verknipt Ziggo Dome",
+  "festivalId": "verknipt-ziggo-dome",
+  "event": "05.03.2027, Amsterdam",
+  "djs": [],
+  "note": "Preisstufe gewechselt: nur noch Late-Tickets für 84,38 € (laut festivalfans.nl).",
+  "url": "https://festivalfans.nl/event/verknipt-ziggo-dome/"
+ },
+ {
+  "id": "2026-12-24-modul-air-lineup",
+  "at": 1798093960650,
+  "kind": "lineup",
+  "festival": "MODUL'AIR Festival",
+  "festivalId": "modul-air-festival",
+  "event": "28.03.2027, Gent",
+  "djs": [
+   "Serafina"
+  ],
+  "note": "Erste Namen bestätigt: Serafina, Skin On Skin, AEREA live, davyboi, JAZZY und Natte Visstick.",
+  "url": "https://ra.co/events/2413847"
+ },
+ {
+  "id": "2026-12-24-unreal-catania-lineup",
+  "at": 1798093960650,
+  "kind": "lineup",
+  "festival": "Unreal Catania (Phase 2 × Unreal)",
+  "festivalId": "unreal-catania",
+  "event": "10.07.2027, Catania",
+  "djs": [
+   "KUKO"
+  ],
+  "note": "KUKO kommt mit seiner Catharsis Tour 2027 nach Catania; die Unreal-Website nennt den 10. und den 11.07.",
+  "url": "https://www.unrealgermany.de/events/catania-afrobar"
+ },
+ {
+  "id": "2026-12-24-waves-open-air-closing",
+  "at": 1798093960650,
+  "kind": "festival",
+  "festival": "Waves Open Air Closing",
+  "festivalId": "waves-open-air-closing",
+  "event": "04.09.2027, Spaßbad Wedemark, Hannover",
+  "djs": [
+   "Arman John",
+   "Nikolina",
+   "zwilling."
+  ],
+  "note": "Neuer Festival-Tipp: Waves Open Air Closing mit Arman John, Nikolina und zwilling.",
+  "url": "https://www.technoairlines.com/festival/waves-open-air-closing-hannover-germany-2027"
+ },
+ {
+  "id": "2026-12-24-sputnik-spring-break",
+  "at": 1798093960650,
+  "kind": "festival",
+  "festival": "Sputnik Spring Break",
+  "festivalId": "sputnik-spring-break",
+  "event": "14.–17.05.2027, Halbinsel Pouch, Bitterfeld",
+  "djs": [
+   "Paraçek",
+   "LEVT"
+  ],
+  "note": "Neuer Festival-Tipp: Sputnik Spring Break mit Paraçek und LEVT.",
+  "url": "https://www.technoairlines.com/festival/sputnik-springbreak-bitterfeld-germany-2027"
+ },
+ {
+  "id": "2026-12-24-positiv-electronic-festival",
+  "at": 1798093960650,
+  "kind": "festival",
+  "festival": "POSITIV Electronic Festival",
+  "festivalId": "positiv-electronic-festival",
+  "event": "13.–15.08.2027, Théâtre Antique, Orange",
+  "djs": [
+   "Funk Tribu"
+  ],
+  "note": "Neuer Festival-Tipp: POSITIV Electronic Festival mit Funk Tribu.",
+  "url": "https://www.technoairlines.com/festival/positiv-electronic-festival-orange-france-2027"
+ },
+ {
+  "id": "2026-12-24-waterland-espoo",
+  "at": 1798093960650,
+  "kind": "festival",
+  "festival": "Waterland",
+  "festivalId": "waterland-espoo",
+  "event": "13.03.2027, Serena Waterpark, Espoo (Helsinki)",
+  "djs": [
+   "Matty Ralph"
+  ],
+  "note": "Neuer Festival-Tipp: Waterland mit Matty Ralph.",
+  "url": "https://www.technoairlines.com/festival/waterland-espoo-finland-2027"
+ },
+ {
+  "id": "2026-12-24-glastonbury-festival",
+  "at": 1798093960650,
+  "kind": "festival",
+  "festival": "Glastonbury Festival",
+  "festivalId": "glastonbury-festival",
+  "event": "23.–27.06.2027, Worthy Farm, Pilton (Somerset)",
+  "djs": [
+   "KETTAMA"
+  ],
+  "note": "Neuer Festival-Tipp: Glastonbury Festival mit KETTAMA.",
+  "url": "https://www.technoairlines.com/festival/glastonbury-festival-pilton-united-kingdom-2027"
  }
 ]
