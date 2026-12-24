@@ -261,14 +261,14 @@
   "typ": "Stadt",
   "sound": "Techno, Hard Techno, EDM",
   "fit": 3,
-  "lineup": "2027 bestätigt: Klangkuenstler · Unreal-Stage (Fr 04.06.): Kuko, Kobosil, Paraçek, PRADA2000, DJ Dreckisch · 2026: Mika Heggemann",
+  "lineup": "2027 bestätigt: Klangkuenstler · Unreal-Stage (Fr 04.06.): Kuko, Kobosil, Paraçek, PRADA2000, DJ Dreckisch, Davyboi · 2026: Mika Heggemann",
   "note": "Stadion-Festival mit Camping; KUKO spielt am Fr 04.06. All Day Long auf der Unreal-Stage",
   "price": "ab 69 € (Tagesticket Fr), 3 Tage 159 €",
   "priceMin": 69,
   "saleNote": "3 Tage 159 € (Front of Stage 199 €), Tagestickets Fr 69 € / Sa 89 € / So 79 €; FOS Samstag aktuell nicht verfügbar (Stand 19.12.)",
   "ticketUrl": "https://www.worldclubdome.com/en/tickets",
   "url": "https://www.worldclubdome.com",
-  "changedAt": 1798093960650
+  "changedAt": 1798101164272
  },
  {
   "id": "verknipt-festival",
