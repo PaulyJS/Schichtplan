@@ -21683,14 +21683,15 @@
   "time": "ab 23:59",
   "title": "LEGENDS: Todd Terry, DJ Deep",
   "djs": [
-   "Todd Terry"
+   "Todd Terry",
+   "DJ Deep"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2607991",
   "url": "https://www.technoairlines.com/event/legends-rex-club-2027-01-17",
   "addedAt": 1797591559142,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-sneaky-pete-s-edinburgh-2027-01-17",
@@ -44088,14 +44089,15 @@
   "time": "ab 23:00",
   "title": "Phantom: Feder All Night Long",
   "djs": [
-   "Feder"
+   "Feder",
+   "Petit Biscuit"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2615129",
   "url": "https://www.technoairlines.com/event/phantom-feder-all-night-long-phantom-paris-2027-01-16",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-sacre-paris-2027-01-16",
