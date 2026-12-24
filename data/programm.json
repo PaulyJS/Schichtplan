@@ -49464,5 +49464,38 @@
   "url": "https://www.technoairlines.com/event/rewired-aurora-dangelo-%e2%98%86-ketacaos-%e2%98%86-misha-jaru-%e2%98%86-s-tian-fuchs2-2027-01-15",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-sass-music-club-wien-2027-01-05",
+  "club": "sass-music-club-wien",
+  "date": "2027-01-05",
+  "time": "ab 23:00",
+  "title": "selektion 002",
+  "djs": [
+   "brÅk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615690",
+  "url": "https://www.technoairlines.com/event/selektion-002-sass-music-club-2027-01-05",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-sass-music-club-wien-2027-01-06",
+  "club": "sass-music-club-wien",
+  "date": "2027-01-06",
+  "time": "ab 23:00",
+  "title": "Morgengymnastik Spezial with Klanggerecht",
+  "djs": [
+   "NooK",
+   "TONKS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615695",
+  "url": "https://www.technoairlines.com/event/morgengymnastik-spezial-with-klanggerecht-sass-music-club-2027-01-06",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
