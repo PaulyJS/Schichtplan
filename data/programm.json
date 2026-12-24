@@ -16858,14 +16858,15 @@
    "Abrew",
    "DOMEL",
    "MATRIX3K",
-   "toutestmagnifique"
+   "toutestmagnifique",
+   "dj.zamocno"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2601490",
   "url": "https://www.technoairlines.com/event/j1-mugshot-3rd-bday-x-switch-deetron-pres-soulmate-ch-vinyl-onl-jasna-1-2027-01-09",
   "addedAt": 1797591215725,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-joshua-brooks-manchester-2027-01-09",
@@ -49727,6 +49728,69 @@
   "priceMin": null,
   "ticketUrl": "https://poolen.dk/",
   "url": "https://www.technoairlines.com/event/fantasm-poolen-2027-02-05",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-jasna-1-warschau-2027-01-15",
+  "club": "jasna-1-warschau",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "J1 - WARSAW UNITED 3.0 ✩ Edykt × Narocz13 × Wireframe × Bełkot",
+  "djs": [
+   "997",
+   "Chino",
+   "Dedenia",
+   "Doga",
+   "faron",
+   "Frantz",
+   "hawwwa",
+   "JKO",
+   "KANCIAK",
+   "Lotus Reaction",
+   "moss",
+   "Mohji"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615964",
+  "url": "https://www.technoairlines.com/event/j1-warsaw-united-3-0-%e2%9c%a9-edykt-x-narocz13-x-wireframe-x-belkot-jasna-1-2027-01-15",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-jasna-1-warschau-2027-01-22",
+  "club": "jasna-1-warschau",
+  "date": "2027-01-22",
+  "time": "",
+  "title": "Anthony Rother at Jasna 1",
+  "djs": [
+   "Anthony Rother"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.anthony-rother.com/dates.html",
+  "url": "https://www.technoairlines.com/event/anthony-rother-at-jasna-1-jasna-1-2027-01-22",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-jasna-1-warschau-2027-01-23",
+  "club": "jasna-1-warschau",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "J1 - Kangding Ray, Michał Wolski, Iza Fortuna b2b AllaDerivaLontano, MarekSPolzki [live]",
+  "djs": [
+   "Kangding Ray",
+   "Michal Wolski",
+   "Iza Fortuna",
+   "AllaDerivaLontano",
+   "MarekSPolzki"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616106",
+  "url": "https://www.technoairlines.com/event/j1-kangding-ray-michal-wolski-iza-fortuna-b2b-alladerivalontano-m-jasna-1-2027-01-23",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  }
