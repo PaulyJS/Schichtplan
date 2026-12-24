@@ -48386,5 +48386,45 @@
   "url": "https://www.technoairlines.com/event/onlyfast-only-high-bpm-kindergarten-2027-01-09",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-sound-department-taranto-2026-12-26",
+  "club": "sound-department-taranto",
+  "date": "2026-12-26",
+  "time": "ab 18:00",
+  "title": "Sound Department 26 Dec W/Philippa Pacho and GNMR",
+  "djs": [
+   "Philippa Pacho",
+   "Attimi Adatti",
+   "GNMR"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615972",
+  "url": "https://www.technoairlines.com/event/sound-department-26-dec-w-philippa-pacho-and-gnmr-sound-department-2026-12-26",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-sound-department-taranto-2027-01-05",
+  "club": "sound-department-taranto",
+  "date": "2027-01-05",
+  "time": "ab 23:59",
+  "title": "Sound Department 5 JAN W/ Amygdala, Alarico,Laure Croft AND Pablo Bozzi",
+  "djs": [
+   "Amygdala",
+   "SELICATO",
+   "Xception",
+   "Alarico",
+   "Laure Croft",
+   "Pablo Bozzi",
+   "Attimi Adatti"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615954",
+  "url": "https://www.technoairlines.com/event/sound-department-5-jan-w-amygdala-alaricolaure-croft-and-pablo-bozz-sound-department-2027-01-05",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
