@@ -20661,13 +20661,16 @@
   "date": "2027-01-16",
   "time": "ab 20:00",
   "title": "ACCESS: House & Techno Rave",
-  "djs": [],
+  "djs": [
+   "Brenen",
+   "Tommy Dymock"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Bristol/Lakota/ACCESS-House--Techno-Free-Rave/43180440/",
   "url": "https://www.technoairlines.com/event/access-house-techno-rave-lakota-2027-01-16",
   "addedAt": 1797504800905,
-  "updatedAt": 1797504800905
+  "updatedAt": 1798109577670
  },
  {
   "id": "p-le-sucre-lyon-2027-01-16",
