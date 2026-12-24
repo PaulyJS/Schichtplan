@@ -50155,5 +50155,23 @@
   "url": "https://www.technoairlines.com/event/studio-club-invites-arielle-free-bella-jennifer-loveless-massimili-studio-club-2027-01-29",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-folklor-lausanne-2027-01-02",
+  "club": "folklor-lausanne",
+  "date": "2027-01-02",
+  "time": "ab 23:59",
+  "title": "Horizon 2027 /// Hazy Pockets - Nalita - Son of Fube",
+  "djs": [
+   "Hazy Pockets",
+   "Nalita",
+   "Son of Fube"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616456",
+  "url": "https://www.technoairlines.com/event/horizon-2027-hazy-pockets-nalita-son-of-fube-folklor-2027-01-02",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
  }
 ]
