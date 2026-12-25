@@ -51687,5 +51687,25 @@
   "url": "https://www.technoairlines.com/event/klub-camina-luke-slater-itako-justine-maze-user8806-252-karmen-camina-2027-01-30",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-elastica-vilnius-2027-02-19",
+  "club": "elastica-vilnius",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Elastica: Anthony Rother ❚ INGA ❚ Rolanas ❚ Mantas T. x Ement",
+  "djs": [
+   "Anthony Rother",
+   "INGA",
+   "Rolanas",
+   "Mantas T",
+   "Ement"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613594",
+  "url": "https://www.technoairlines.com/event/elastica-anthony-rother-%e2%9d%9a-inga-%e2%9d%9a-rolanas-%e2%9d%9a-mantas-t-x-ement-elastica-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
