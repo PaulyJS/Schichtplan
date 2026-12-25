@@ -38055,10 +38055,10 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-salon-des-amateurs-dusseldorf-2027-01-01",
+  "id": "p-salon-des-amateurs-dusseldorf-2026-12-31",
   "club": "salon-des-amateurs-dusseldorf",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
+  "date": "2026-12-31",
+  "time": "ab 23:59",
   "title": "NYE",
   "djs": [
    "Moritz Inhoven",
@@ -38069,7 +38069,7 @@
   "ticketUrl": "https://ra.co/events/2613251",
   "url": "https://www.technoairlines.com/event/nye-salon-des-amateurs-2027-01-01",
   "addedAt": 1797850299969,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-basis-utrecht-2026-12-26",
