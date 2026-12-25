@@ -2941,7 +2941,8 @@
   "city": "Kiel",
   "country": "DE",
   "sound": "Techno · Hard Techno",
-  "addedAt": 1797421580444
+  "addedAt": 1797421580444,
+  "address": "Eichhofstraße 1, 24116 Kiel"
  },
  {
   "id": "artheater-koln",
@@ -7134,8 +7135,9 @@
   "city": "Amsterdam",
   "country": "NL",
   "sound": "Techno · Hard Techno",
-  "note": "Stammdaten folgen über die tägliche Kontrolle",
-  "addedAt": 1797421580444
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797421580444,
+  "address": "H.J.E. Wenckebachweg 48, 1096 AN Amsterdam"
  },
  {
   "id": "lofi-amsterdam",
@@ -10664,8 +10666,9 @@
    "ade": "https://www.amsterdam-dance-event.nl/en/venues/parallel/1632125",
    "ra_news": "https://ra.co/news/76980"
   },
-  "note": "Koordinaten folgen.",
-  "addedAt": 1797488604619
+  "addedAt": 1797488604619,
+  "lat": 52.38325,
+  "lng": 4.90323
  },
  {
   "id": "ancienne-belgique-brussel",
@@ -10814,8 +10817,10 @@
   "name": "Gaffe",
   "city": "London",
   "country": "UK",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "Unit H, 1 Anthony Way, London N18 3QT",
+  "lat": 51.60849,
+  "lng": -0.04076
  },
  {
   "id": "the-roundhouse-london",
@@ -10870,8 +10875,9 @@
   "city": "Sofia",
   "country": "BG",
   "type": "Messe",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "147 Tsarigradsko Shose Blvd, 1784 Sofia"
  },
  {
   "id": "hall-padova-padua",
@@ -10899,8 +10905,9 @@
   "city": "Rostock",
   "cityAlt": "Mecklenburg-Vorpommern",
   "country": "DE",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "Am Vögenteich 19, 18057 Rostock"
  },
  {
   "id": "schlachthof-wiesbaden",
@@ -10931,8 +10938,9 @@
   "cityAlt": "Bavaria",
   "country": "DE",
   "type": "Veranstaltungshalle",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "Linggstraße 2, 87435 Kempten (Allgäu)"
  },
  {
   "id": "sonder-munchen",
@@ -11013,16 +11021,18 @@
   "lat": 49.44999,
   "lng": 11.07999,
   "type": "Kulturzentrum",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "note": "Liegt in Erlangen bei Nürnberg.",
+  "addedAt": 1797575091330,
+  "address": "Fuchsenwiese 1, 91054 Erlangen"
  },
  {
   "id": "cvetlicarna-ljubljana",
   "name": "Cvetličarna",
   "city": "Ljubljana",
   "country": "SI",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "Kranjčeva ulica 20, Ljubljana"
  },
  {
   "id": "lokschuppen-bielefeld",
@@ -11054,8 +11064,9 @@
   "name": "Gietijzer",
   "city": "Utrecht",
   "country": "NL",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "Gietijzerstraat 3, 3534 AV Utrecht"
  },
  {
   "id": "petit-cab-marseille",
@@ -11096,8 +11107,8 @@
   "country": "NL",
   "lat": 51.8475,
   "lng": 5.8625,
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "Keizer Karelplein 2d, 6511 NC Nijmegen"
  },
  {
   "id": "alcatraz-milano-mailand",
@@ -11169,8 +11180,9 @@
   "city": "Bern",
   "country": "CH",
   "type": "Messe",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "Mingerstrasse 6, 3014 Bern"
  },
  {
   "id": "bosc-tancat-diverbosc-barcelona",
@@ -11254,8 +11266,10 @@
   "aliases": [
    "Sky Club Leipzig"
   ],
-  "note": "In einer ehemaligen Lampenfabrik. Koordinaten folgen.",
-  "addedAt": 1797921205988
+  "note": "In einer ehemaligen Lampenfabrik.",
+  "addedAt": 1797921205988,
+  "lat": 51.34507,
+  "lng": 12.44997
  },
  {
   "id": "the-art-school-glasgow",
@@ -11563,8 +11577,9 @@
    "Hemkade 48",
    "North Sea Venue"
   ],
-  "note": "Koordinaten folgen.",
-  "addedAt": 1798094001767
+  "addedAt": 1798094001767,
+  "lat": 52.42277,
+  "lng": 4.81658
  },
  {
   "id": "port-of-belgrade-belgrad",
@@ -11579,5 +11594,93 @@
   ],
   "note": "Stammdaten folgen (Adresse, Koordinaten).",
   "addedAt": 1798094001767
+ },
+ {
+  "id": "module-kopenhagen",
+  "name": "MODULE",
+  "city": "Kopenhagen",
+  "cityAlt": "Copenhagen",
+  "country": "DK",
+  "area": "Vesterbro",
+  "address": "Vesterbrogade 2B, 1620 København V",
+  "lat": 55.67562,
+  "lng": 12.56666,
+  "sound": "Techno",
+  "aliases": [
+   "Module"
+  ],
+  "sources": {
+   "ra": "https://ra.co/clubs/206628"
+  },
+  "addedAt": 1798180576884
+ },
+ {
+  "id": "clock-factory-bristol",
+  "name": "Clock Factory",
+  "city": "Bristol",
+  "country": "UK",
+  "area": "Broadmead",
+  "address": "63 Union Gate, Silver Street, Bristol BS1 2AG",
+  "aliases": [
+   "The Clock Factory",
+   "Clock Factory Bristol"
+  ],
+  "sources": {
+   "tagvenue": "https://www.tagvenue.com/venues/bristol/43374/clock-factory"
+  },
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798180576884
+ },
+ {
+  "id": "dojo-de-paris-paris",
+  "name": "Dojo de Paris",
+  "city": "Paris",
+  "country": "FR",
+  "area": "14. Arrondissement",
+  "address": "21 Avenue de la Porte de Châtillon, 75014 Paris",
+  "aliases": [
+   "Paris Dojo",
+   "Le Dojo de Paris"
+  ],
+  "sources": {
+   "ra": "https://ra.co/events/2616339"
+  },
+  "type": "Halle",
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798180576884
+ },
+ {
+  "id": "suma-han-istanbul",
+  "name": "Suma Han",
+  "city": "Istanbul",
+  "country": "TR",
+  "area": "Karaköy",
+  "address": "Bankalar Cd., Yanıkkapı Sk. No: 3, 34420 Karaköy, Istanbul",
+  "lat": 41.02503,
+  "lng": 28.9716,
+  "website": "https://www.suma.com.tr/",
+  "opened": "2014",
+  "aliases": [
+   "Sumahan"
+  ],
+  "sources": {
+   "songkick": "https://www.songkick.com/venues/3833339-suma-han"
+  },
+  "addedAt": 1798180576884
+ },
+ {
+  "id": "srndpt-club-foligno",
+  "name": "Srndpt Club",
+  "city": "Foligno",
+  "country": "IT",
+  "address": "Via delle Industrie 25, 06034 Foligno",
+  "aliases": [
+   "SRNDPT"
+  ],
+  "sources": {
+   "ra": "https://ra.co/events/2615017"
+  },
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798180576884
  }
 ]
