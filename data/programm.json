@@ -50259,5 +50259,23 @@
   "url": "https://www.technoairlines.com/event/alisha-supersonic-presents-das-zimmer-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-amp-munster-2027-02-19",
+  "club": "amp-munster",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "Taktwerk Invites",
+  "djs": [
+   "Toobris",
+   "Vilchezz",
+   "BENZA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585657",
+  "url": "https://www.technoairlines.com/event/taktwerk-invites-amp-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
