@@ -49776,5 +49776,24 @@
   "url": "https://www.technoairlines.com/event/fly-joss-dean-cabaret-voltaire-2027-02-19-fly-joss-dean-edinburgh-cabaret-voltaire-2027-02",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-srndpt-club-foligno-2026-12-26",
+  "club": "srndpt-club-foligno",
+  "date": "2026-12-26",
+  "time": "ab 23:30",
+  "title": "MRC BOCHKA BOXING DAY",
+  "djs": [
+   "ALDES",
+   "cassandrah",
+   "SØRENGA",
+   "FØGG"
+  ],
+  "price": "ab 28 €",
+  "priceMin": 28,
+  "ticketUrl": "https://xceed.me/it/foligno/event/mrc-bochka-boxing-day/249066",
+  "url": "https://xceed.me/it/foligno/event/mrc-bochka-boxing-day/249066",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
