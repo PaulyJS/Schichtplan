@@ -50622,5 +50622,45 @@
   "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-09",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-elysia-basel-2027-01-29",
+  "club": "elysia-basel",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Elysia Freitag 29. Januar",
+  "djs": [
+   "DJ Sun",
+   "Chlär",
+   "GCOD"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616788",
+  "url": "https://www.technoairlines.com/event/elysia-freitag-29-januar-elysia-2027-01-29",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-elysia-basel-2027-01-30",
+  "club": "elysia-basel",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "Elysia 3 floors Samstag 30. Januar",
+  "djs": [
+   "KYLIE",
+   "Inox Traxx",
+   "Lobster",
+   "Freddy K",
+   "Aram",
+   "ophélie",
+   "Dr. Rubinstein"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616805",
+  "url": "https://www.technoairlines.com/event/elysia-3-floors-samstag-30-januar-elysia-2027-01-30",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
