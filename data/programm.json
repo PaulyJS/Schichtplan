@@ -47616,10 +47616,10 @@
   ],
   "price": "",
   "priceMin": null,
-  "ticketUrl": "https://audiodromealiveclub.it/vendex.html",
-  "url": "https://www.technoairlines.com/event/vendex-audiodrome-alive-club-2027-01-29",
+  "ticketUrl": "https://ra.co/events/2616623",
+  "url": "https://www.technoairlines.com/event/vendex-for-over-party-audiodrome-alive-club-2027-01-29",
   "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-bunker-turin-2027-01-05",
@@ -47628,14 +47628,25 @@
   "time": "ab 16:00",
   "title": "OUTCAST 14TH BIRTHDAY",
   "djs": [
-   "Paquita Gordon"
+   "Donato Dozzy",
+   "Paquita Gordon",
+   "Junki Inoue",
+   "Alexia Glensy",
+   "Luca Piermattei",
+   "San Pedro",
+   "Enrico Vivaldi",
+   "Alex Dima",
+   "Bakked",
+   "Cristian Sarde",
+   "Danae",
+   "Denaila"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2616112",
   "url": "https://www.technoairlines.com/event/outcast-14th-birthday-bunker-2027-01-05",
   "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-kindergarten-bologna-2027-01-09",
@@ -50386,6 +50397,22 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2615420",
   "url": "https://www.technoairlines.com/event/dizzy-dancers-plot-22-2027-01-30",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-audiodrome-alive-club-turin-2027-01-09",
+  "club": "audiodrome-alive-club-turin",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "HUMAN ERROR for OVER PARTY",
+  "djs": [
+   "HUMAN ERROR"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616615",
+  "url": "https://www.technoairlines.com/event/human-error-for-over-party-audiodrome-alive-club-2027-01-09",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  }
