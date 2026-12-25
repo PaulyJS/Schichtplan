@@ -44481,10 +44481,10 @@
   ],
   "price": "",
   "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/kara-okay-all-night-amsterdam-shelter-amsterdam-adam-toren-2027-02-05-ChKqcS73qpnub1ZfsG7eG",
-  "url": "https://www.technoairlines.com/event/kara-okay-all-night-shelter-2027-02-05",
+  "ticketUrl": "https://ra.co/events/2616753",
+  "url": "https://www.technoairlines.com/event/kara-okay-all-night-shelter-2027-02-05-2616753",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-club-john-doe-amsterdam-2027-02-06",
@@ -47988,14 +47988,14 @@
   "club": "westweelde-amsterdam",
   "date": "2027-01-30",
   "time": "ab 22:00",
-  "title": "FunHouse - The January Edition",
+  "title": "FunHouse - Casino Royale",
   "djs": [],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2615671",
   "url": "https://www.technoairlines.com/event/funhouse-the-january-edition-westweelde-2027-01-30",
   "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-hemkade-zaandam-2027-01-23",
@@ -49403,5 +49403,123 @@
   "url": "https://www.technoairlines.com/event/nach-vorne-rave-x-max-max-nachttheater-2026-12-25",
   "addedAt": 1798109623391,
   "updatedAt": 1798109623391
+ },
+ {
+  "id": "p-garage-noord-amsterdam-2026-12-26",
+  "club": "garage-noord-amsterdam",
+  "date": "2026-12-26",
+  "time": "ab 23:30",
+  "title": "Wedergeboorte & Kerstdiner door Pacific Ondergronds en KRUISPUNT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596411",
+  "url": "https://www.technoairlines.com/event/wedergeboorte-kerstdiner-door-pacific-ondergronds-en-kruispunt-garage-noord-2026-12-26",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-het-sieraad-amsterdam-2027-02-19",
+  "club": "het-sieraad-amsterdam",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Gerd Janson b2b Roman Flügel",
+  "djs": [
+   "Gerd Janson",
+   "Roman Flügel",
+   "Fiona Zanetti"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594882",
+  "url": "https://www.technoairlines.com/event/gerd-janson-b2b-roman-flugel-het-sieraad-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-parallel-amsterdam-2027-02-19",
+  "club": "parallel-amsterdam",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "The Gardens of Babylon: Be Svendsen All Night Long",
+  "djs": [
+   "Be Svendsen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603082",
+  "url": "https://www.technoairlines.com/event/the-gardens-of-babylon-be-svendsen-all-night-long-parallel-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-shelter-amsterdam-2027-02-06",
+  "club": "shelter-amsterdam",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Curated by Boss Priester & Reeshy",
+  "djs": [
+   "Boss Priester",
+   "Reeshy",
+   "Jhobei",
+   "Shanne"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616755",
+  "url": "https://www.technoairlines.com/event/curated-by-boss-priester-reeshy-shelter-2027-02-06",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-shelter-amsterdam-2027-02-13",
+  "club": "shelter-amsterdam",
+  "date": "2027-02-13",
+  "time": "ab 23:00",
+  "title": "Joss Dean B2B Tommy Phillips (all night)",
+  "djs": [
+   "Joss Dean",
+   "Tommy Phillips",
+   "Olav"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616758",
+  "url": "https://www.technoairlines.com/event/joss-dean-b2b-tommy-phillips-all-night-shelter-2027-02-13",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-shelter-amsterdam-2027-02-19",
+  "club": "shelter-amsterdam",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Shelter presents: MPH Forever",
+  "djs": [
+   "MPH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2551680",
+  "url": "https://www.technoairlines.com/event/shelter-presents-mph-forever-shelter-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-sissis-amsterdam-2027-02-19",
+  "club": "sissis-amsterdam",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Sissi's Friday w/ Dennis Quin & DJ Bradyn",
+  "djs": [
+   "Dennis Quin",
+   "DJ Bradyn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609462",
+  "url": "https://www.technoairlines.com/event/sissis-friday-w-dennis-quin-dj-bradyn-sissis-amsterdam-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
