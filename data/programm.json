@@ -51183,5 +51183,24 @@
   "url": "https://www.technoairlines.com/event/disco-fantasy-texxwill-georges-lucas-hollos-folklor-2027-01-01",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-lx-factory-lissabon-2026-12-31-2",
+  "club": "lx-factory-lissabon",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "1/4 Escuro NYE 2027",
+  "djs": [
+   "Rene Wise",
+   "Phara",
+   "Marcal",
+   "Laura Hasagun"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2566955",
+  "url": "https://www.technoairlines.com/event/1-4-escuro-nye-2027-tba-2026-12-31",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
