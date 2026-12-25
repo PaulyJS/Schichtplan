@@ -51304,5 +51304,38 @@
   "url": "https://www.technoairlines.com/event/raveout500-carlitos-y-kasty-todo-el-rato-sala-independance-club-2026-12-25",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-macadam-nantes-2027-02-19",
+  "club": "macadam-nantes",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Macadam • Konduku B2B livwutang - all night long",
+  "djs": [
+   "Konduku",
+   "livwutang"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597784",
+  "url": "https://www.technoairlines.com/event/macadam-konduku-b2b-livwutang-all-night-long-macadam-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-warehouse-nantes-2027-02-19",
+  "club": "warehouse-nantes",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "Amor, Piazza, Sowa by SOLEA",
+  "djs": [
+   "AMOR MUSIC"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2568484",
+  "url": "https://www.technoairlines.com/event/amor-piazza-sowa-by-solea-warehouse-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
