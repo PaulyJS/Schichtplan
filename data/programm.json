@@ -33965,7 +33965,7 @@
   "club": "karmen-camina-strasbourg",
   "date": "2027-01-09",
   "time": "ab 23:00",
-  "title": "KLUB CAMINA [Rebecca Delle Piane • Kandelissa • Ødass • Don't Tell Mum • Barnabé • TBA]",
+  "title": "KLUB CAMINA [Rebecca Delle Piane • Kandelissa • MarcelDune • Ødass • Don't Tell Mum • Barnabé]",
   "djs": [
    "Rebecca Delle Piane",
    "Kandelissa",
@@ -33977,7 +33977,7 @@
   "ticketUrl": "https://ra.co/events/2605297",
   "url": "https://www.technoairlines.com/event/klub-camina-hearthug-tba-karmen-camina-2027-01-09",
   "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-karmen-camina-strasbourg-2027-01-16",
@@ -51608,6 +51608,83 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2615723",
   "url": "https://www.technoairlines.com/event/nol1mits-dabadaba-2027-01-22",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-08",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-08",
+  "time": "ab 22:30",
+  "title": "AVANT-MOSH [Alpha Sect • CARDINAL & NUN (live) • Madbès • PASTRAM]",
+  "djs": [
+   "Alpha Sect",
+   "CARDINAL & NUN",
+   "Madbès",
+   "PASTRAM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616777",
+  "url": "https://www.technoairlines.com/event/avant-mosh-alpha-sect-cardinal-nun-live-madbes-pastram-karmen-camina-2027-01-08",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-15",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-15",
+  "time": "ab 22:30",
+  "title": "KOLLECTIV • La Cour du Bitume [Ly (live) • Molly • Passion • Staary • Tathan (live) &+]",
+  "djs": [
+   "Ly",
+   "Molly",
+   "Passion",
+   "Staary",
+   "Tathan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616598",
+  "url": "https://www.technoairlines.com/event/kollectiv-la-cour-du-bitume-ly-live-molly-passion-staary-karmen-camina-2027-01-15",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-23",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "KLUB CAMINA [Zadig • Lolsnake • LAMALICE]",
+  "djs": [
+   "Zadig",
+   "Lolsnake",
+   "LAMALICE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616769",
+  "url": "https://www.technoairlines.com/event/klub-camina-zadig-lolsnake-lamalice-karmen-camina-2027-01-23",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-30",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "KLUB CAMINA [Luke Slater • itako • Justine Maze • user8806 • 252]",
+  "djs": [
+   "Luke Slater",
+   "itako",
+   "Justine Maze",
+   "user8806",
+   "252"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616637",
+  "url": "https://www.technoairlines.com/event/klub-camina-luke-slater-itako-justine-maze-user8806-252-karmen-camina-2027-01-30",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  }
