@@ -49521,5 +49521,21 @@
   "url": "https://www.technoairlines.com/event/sissis-friday-w-dennis-quin-dj-bradyn-sissis-amsterdam-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2027-02-19",
+  "club": "ulster-sports-club-belfast",
+  "date": "2027-02-19",
+  "time": "ab 22:30",
+  "title": "SHINE -- DJ BORING",
+  "djs": [
+   "DJ BORING"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2574823",
+  "url": "https://www.technoairlines.com/event/shine-dj-boring-ulster-sports-club-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
