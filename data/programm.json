@@ -50312,5 +50312,45 @@
   "url": "https://www.technoairlines.com/event/sunday-service-kuyateh-olga-korol-praslea-robert-johnson-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-ahoy-rotterdam-2027-02-19",
+  "club": "ahoy-rotterdam",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Rotterdam Rave 'Kick Off 2027 By Night' x PROTOCOL",
+  "djs": [
+   "Cynthia Spiering",
+   "Fantasm",
+   "IOSIO",
+   "KARAH",
+   "KLOFAMA",
+   "THISO",
+   "TiTi",
+   "Vieze Asbak",
+   "Winson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609647",
+  "url": "https://www.technoairlines.com/event/rotterdam-rave-kick-off-2027-by-night-x-protocol-ahoy-rotterdam-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-toffler-rotterdam-2027-02-19",
+  "club": "toffler-rotterdam",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "TOFFLER presents Chico Rose all night long",
+  "djs": [
+   "Chico Rose"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610716",
+  "url": "https://www.technoairlines.com/event/toffler-presents-chico-rose-all-night-long-toffler-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
