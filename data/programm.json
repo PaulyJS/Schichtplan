@@ -24225,14 +24225,15 @@
   "djs": [
    "Kolsch",
    "Argia",
-   "Mira Ló"
+   "Mira Ló",
+   "Kölsch"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2602254",
   "url": "https://www.technoairlines.com/event/paradox-kolsch-argia-mira-lo-mia-mao-2027-01-23",
   "addedAt": 1797591028811,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-ministry-of-sound-london-2027-01-23",
@@ -26505,9 +26506,11 @@
   "time": "ab 23:59",
   "title": "La Machine présente Bait x Keep Hush",
   "djs": [
-   "Argo (FR)",
+   "Argo",
    "Beatrice M.",
    "Fatale Furylax",
+   "Marguerite",
+   "Marguerite",
    "Tom Manzarek",
    "Kaba"
   ],
@@ -26516,7 +26519,7 @@
   "ticketUrl": "https://ra.co/events/2608759",
   "url": "https://www.technoairlines.com/event/la-machine-presente-bait-x-keep-hush-la-machine-du-moulin-rouge-2027-01-29",
   "addedAt": 1797591028811,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-la-machine-du-moulin-rouge-paris-2027-01-29-2",
@@ -51389,6 +51392,174 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2616104",
   "url": "https://www.technoairlines.com/event/marius-bo-5-hours-the-villa-2027-01-15",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-badaboum-paris-2027-02-19",
+  "club": "badaboum-paris",
+  "date": "2027-02-19",
+  "time": "ab 23:30",
+  "title": "YOUR LOCAL HOUSE CLUB",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604859",
+  "url": "https://www.technoairlines.com/event/your-local-house-club-badaboum-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-cabaret-sauvage-paris-2027-02-19",
+  "club": "cabaret-sauvage-paris",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "Deborah Aime La Bagarre & Herr Krank • All Night Long",
+  "djs": [
+   "Deborah Aime La Bagarre",
+   "Herr Krank"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603798",
+  "url": "https://www.technoairlines.com/event/deborah-aime-la-bagarre-herr-krank-all-night-long-cabaret-sauvage-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-dojo-de-paris-paris-2026-12-31",
+  "club": "dojo-de-paris-paris",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "GRÜV NYE • Elli Acula, RUIZ OSC1, Antigone, KALTBLUME, Alex Nantaya",
+  "djs": [
+   "RUIZ OSC1",
+   "Elli Acula",
+   "Antigone",
+   "KALTBLUME",
+   "Alex Nantaya"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2494631",
+  "url": "https://www.technoairlines.com/event/gruv-nye-2026-tba-secret-warehouse-2026-12-31",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-dojo-de-paris-paris-2027-01-09",
+  "club": "dojo-de-paris-paris",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Pisitrance Xxl: 3 Ans Avec Astrix, Pixel, Noface & More",
+  "djs": [
+   "Astrix",
+   "Pixel",
+   "Noface"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616346",
+  "url": "https://www.technoairlines.com/event/pisitrance-xxl-3-ans-avec-astrix-pixel-noface-more-dojo-de-paris-2027-01-09-2616346",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-essaim-paris-2027-02-19",
+  "club": "essaim-paris",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "tribalism - Ian Maur, Mari Sakurai, UFO95 Live",
+  "djs": [
+   "Ian Maur",
+   "Mari Sakurai",
+   "UFO95"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586088",
+  "url": "https://www.technoairlines.com/event/tribalism-ian-maur-mari-sakurai-ufo95-live-essaim-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-mia-mao-paris-2027-01-21",
+  "club": "mia-mao-paris",
+  "date": "2027-01-21",
+  "time": "ab 23:59",
+  "title": "JEUDI PROTOCOL: CRUSHERZ, Vinka Wydro, UZI NAS & MORE",
+  "djs": [
+   "CRUSHERZ",
+   "Vinka Wydro",
+   "UZI NAS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614949",
+  "url": "https://www.technoairlines.com/event/jeudi-protocol-crusherz-vinka-wydro-uzi-nas-more-mia-mao-2027-01-21",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-mia-mao-paris-2027-02-19",
+  "club": "mia-mao-paris",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "ACTIVATE: Adam Beyer & guests",
+  "djs": [
+   "Adam Beyer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614939",
+  "url": "https://www.technoairlines.com/event/activate-adam-beyer-guests-mia-mao-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-nouveau-casino-paris-2027-01-08",
+  "club": "nouveau-casino-paris",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "SWEAT #5 with Pagano",
+  "djs": [
+   "Pagano",
+   "Mr Cozzo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616638",
+  "url": "https://www.technoairlines.com/event/sweat-5-with-pagano-nouveau-casino-2027-01-08",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-petit-bain-paris-2027-01-29",
+  "club": "petit-bain-paris",
+  "date": "2027-01-29",
+  "time": "ab 20:00",
+  "title": "Room 22 XXL: Club edition",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616774",
+  "url": "https://www.technoairlines.com/event/room-22-xxl-club-edition-petit-bain-2027-01-29",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-rex-club-paris-2027-02-19",
+  "club": "rex-club-paris",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "Better Together : Julian Fijma: Rex Club",
+  "djs": [
+   "Julian Fijma"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2569743",
+  "url": "https://www.technoairlines.com/event/better-together-julian-fijma-rex-club-rex-club-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  }
