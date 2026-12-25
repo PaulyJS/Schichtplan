@@ -50662,5 +50662,22 @@
   "url": "https://www.technoairlines.com/event/elysia-3-floors-samstag-30-januar-elysia-2027-01-30",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-kult-belgrad-2027-02-19",
+  "club": "kult-belgrad",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "KULT pres. Pablo Bozzi",
+  "djs": [
+   "Pablo Bozzi",
+   "KACANSKY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598868",
+  "url": "https://www.technoairlines.com/event/kult-pres-pablo-bozzi-kult-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
