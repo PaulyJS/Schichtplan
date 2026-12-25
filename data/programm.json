@@ -50759,5 +50759,39 @@
   "url": "https://www.technoairlines.com/event/alphakore-2-forge-club-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-block-dublin-2027-02-19",
+  "club": "block-dublin",
+  "date": "2027-02-19",
+  "time": "",
+  "title": "block x artificial: Grace Dahl b2b Phil Berg",
+  "djs": [
+   "Grace Dahl",
+   "Phil Berg"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/block-x-artificial-grace-dahl-b2b-phil-berg-block-2027-02-19",
+  "url": "https://www.technoairlines.com/event/block-x-artificial-grace-dahl-b2b-phil-berg-block-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-yamamori-tengu-dublin-2027-02-19",
+  "club": "yamamori-tengu-dublin",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Omni.Dub presents: tINI",
+  "djs": [
+   "tINI",
+   "Aaron Nolan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590775",
+  "url": "https://www.technoairlines.com/event/omni-dub-presents-tini-yamamori-tengu-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
