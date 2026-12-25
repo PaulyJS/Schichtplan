@@ -16781,15 +16781,23 @@
   "id": "p-studionotte-mailand-2027-01-09",
   "club": "studionotte-mailand",
   "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "CHAPTER #3 - RAUS - TBA",
-  "djs": [],
+  "time": "ab 22:00",
+  "title": "CHAPTER #3 - RAUS - DJ Pete b2b Pariah",
+  "djs": [
+   "DJ Pete",
+   "Pariah",
+   "Not Mass",
+   "Burden",
+   "Train To Eltanin",
+   "Gabsphere",
+   "SEIYA"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2599344",
   "url": "https://www.technoairlines.com/event/chapter-3-raus-tba-studionotte-2027-01-09",
   "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-sub-club-glasgow-2027-01-09",
@@ -50073,6 +50081,61 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2565272",
   "url": "https://www.technoairlines.com/event/xtd-014-tba-venue-mot-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-02-19",
+  "club": "gate-milano-mailand",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Colin Benders & Freddy K",
+  "djs": [
+   "Colin Benders",
+   "Freddy K",
+   "Antonio De Angelis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4282250$22380841&utm_source=IZX&utm_medium=dp&utm_campaign=awin",
+  "url": "https://www.technoairlines.com/event/colin-benders-freddy-k-gate-milano-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-masada-mailand-2027-01-30",
+  "club": "masada-mailand",
+  "date": "2027-01-30",
+  "time": "ab 15:00",
+  "title": "Neon_Masada // Miki - Alex Picone - Clover - Uabos",
+  "djs": [
+   "Miki",
+   "Alex Picone",
+   "Clover",
+   "Uabos"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615872",
+  "url": "https://www.technoairlines.com/event/neon_masada-miki-alex-picone-clover-uabos-masada-2027-01-30",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-volt-mailand-2027-01-23",
+  "club": "volt-mailand",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "BLESSINGS - YET MORE B3B AUGGIË B3B IVORY",
+  "djs": [
+   "Yet More",
+   "Auggië",
+   "Ivory"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581781",
+  "url": "https://www.technoairlines.com/event/blessings-yet-more-b3b-auggie-b3b-ivory-volt-2027-01-23",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  }
