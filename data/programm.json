@@ -29057,13 +29057,18 @@
   "date": "2027-01-30",
   "time": "ab 22:00",
   "title": "Metaghost (Vol. 8)",
-  "djs": [],
+  "djs": [
+   "Lilyn",
+   "Jumbled",
+   "LUMIINA",
+   "DJ HEADTORCH"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2484943",
   "url": "https://www.technoairlines.com/event/vol-8-cyberpunk-the-dba-2027-01-30",
   "addedAt": 1797504786683,
-  "updatedAt": 1797504786683
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-the-loft-manchester-2027-01-30",
@@ -50136,6 +50141,106 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2581781",
   "url": "https://www.technoairlines.com/event/blessings-yet-more-b3b-auggie-b3b-ivory-volt-2027-01-23",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-amber-s-manchester-2027-02-19",
+  "club": "amber-s-manchester",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Locky - Amber's",
+  "djs": [
+   "Locky"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Amber%27s/Locky---Ambers/43246442/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/locky-ambers-ambers-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-hidden-manchester-2027-02-19",
+  "club": "hidden-manchester",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "5 Years of LIGHTSPEED: Luca Lozano, Kim Lana & residents (Hidden BASEMENT)",
+  "djs": [
+   "Luca Lozano",
+   "Kim Lana",
+   "Kalani"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2561241",
+  "url": "https://www.technoairlines.com/event/5-years-of-lightspeed-luca-lozano-residents-more-tba-hidden-basem-hidden-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-stage-radio-manchester-2027-01-08-2",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Reverbia Takeover - Raising Money For EatWell MCR",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613252",
+  "url": "https://www.technoairlines.com/event/reverbia-takeover-raising-money-for-eatwell-mcr-stage-radio-2027-01-08",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-stage-radio-manchester-2027-02-04",
+  "club": "stage-radio-manchester",
+  "date": "2027-02-04",
+  "time": "ab 23:00",
+  "title": "Drawn Out presents: NOIDMATE + Support",
+  "djs": [
+   "NOIDMATE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Stage-And-Radio/Drawn-Out-Presents-NOIDMATE--Support/43382994/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/drawn-out-presents-noidmate-support-stage-radio-2027-02-04",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-the-dba-manchester-2027-02-19",
+  "club": "the-dba-manchester",
+  "date": "2027-02-19",
+  "time": "ab 20:00",
+  "title": "Sound Within // Juri Heidemann // Dog on Acid",
+  "djs": [
+   "Juri Heidemann",
+   "Dog on Acid",
+   "Lilyn",
+   "KeepKeep",
+   "SHUNTA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2461811",
+  "url": "https://www.technoairlines.com/event/sound-within-dba-tba-the-dba-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-the-loft-manchester-2027-02-19",
+  "club": "the-loft-manchester",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Kitty Hall (extended set)",
+  "djs": [
+   "Kitty Hall"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Kitty-Hall-extended-set/43237119/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/kitty-hall-extended-set-the-loft-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  }
