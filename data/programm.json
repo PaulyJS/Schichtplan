@@ -50980,5 +50980,180 @@
   "url": "https://www.technoairlines.com/event/hor-on-tour-istanbul-suma-han-2027-02-06",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-02-19",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-02-19",
+  "time": "ab 22:00",
+  "title": "VIVI909 / Milo Makua / LELE / Dream Mode: Martinez / DJ Camov",
+  "djs": [
+   "VIVI909",
+   "Milo Makua",
+   "LELE",
+   "Martinez",
+   "DJ Camov"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610715",
+  "url": "https://www.technoairlines.com/event/vivi909-milo-makua-lele-dream-mode-martinez-dj-camov-culture-box-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2027-01-22",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Fleur de Minuit @ Den Anden Ende",
+  "djs": [
+   "DJ 2LATE",
+   "Peachlyfe"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616608",
+  "url": "https://www.technoairlines.com/event/fleur-de-minuit-den-anden-ende-den-anden-side-2027-01-22",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2027-01-22-2",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Whipped #8",
+  "djs": [
+   "MarcelDune",
+   "Mohajer",
+   "Johannes Astrup",
+   "Shaan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616599",
+  "url": "https://www.technoairlines.com/event/whipped-8-den-anden-side-2027-01-22",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-module-kopenhagen-2026-12-25",
+  "club": "module-kopenhagen",
+  "date": "2026-12-25",
+  "time": "ab 23:59",
+  "title": "WORK IT HARDER: Evvolita (Live) / Ctrls / Arvy / Disk jockey samson / FA999 / Daniel Goldburn",
+  "djs": [
+   "Evvolita",
+   "Ctrls",
+   "Arvy",
+   "Disk jockey samson",
+   "FA999",
+   "Daniel Goldburn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606066",
+  "url": "https://www.technoairlines.com/event/work-it-harder-evvolita-live-ctrls-arvy-disk-jockey-samson-module-2026-12-25",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-module-kopenhagen-2026-12-26",
+  "club": "module-kopenhagen",
+  "date": "2026-12-26",
+  "time": "ab 23:59",
+  "title": "PUNCTUM X MODULE",
+  "djs": [
+   "Baime",
+   "AYELEN",
+   "AELVA K",
+   "VALON",
+   "Selderv"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610765",
+  "url": "https://www.technoairlines.com/event/punctum-x-module-module-2026-12-26",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-module-kopenhagen-2027-01-01",
+  "club": "module-kopenhagen",
+  "date": "2027-01-01",
+  "time": "ab 01:00",
+  "title": "MODULE NYE 2027",
+  "djs": [
+   "D3TRMNT",
+   "Captain Bubblegum",
+   "DJ Spice",
+   "Mëtro",
+   "Holysss",
+   "Kardinal Bertram",
+   "UBER KNAST",
+   "KAMIKAZEM",
+   "Bestrawa",
+   "CERJ",
+   "Anders HP"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572568",
+  "url": "https://www.technoairlines.com/event/module-nye-2027-module-2027-01-01",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-module-kopenhagen-2027-01-08",
+  "club": "module-kopenhagen",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "MODULE X HUMAN ERROR",
+  "djs": [
+   "Selderv",
+   "ADAPT",
+   "Godski",
+   "Diesel Jens"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614648",
+  "url": "https://www.technoairlines.com/event/module-x-human-error-module-2027-01-08",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-module-kopenhagen-2027-01-09",
+  "club": "module-kopenhagen",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "DIRTY TRANCING X MODULE",
+  "djs": [
+   "Ingvil",
+   "DJ Macid",
+   "CF682",
+   "SONYDIAM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614902",
+  "url": "https://www.technoairlines.com/event/dirty-trancing-x-module-module-2027-01-09",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-module-kopenhagen-2027-01-30",
+  "club": "module-kopenhagen",
+  "date": "2027-01-30",
+  "time": "ab 17:00",
+  "title": "MODULE X DAY PEOPLE (FREE ENTRY 17.00-19.00)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610757",
+  "url": "https://www.technoairlines.com/event/module-x-day-people-free-entry-17-00-19-00-module-2027-01-30",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
