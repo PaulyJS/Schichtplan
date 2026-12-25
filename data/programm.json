@@ -42767,14 +42767,19 @@
   "title": "Fatima Hajji All Night Long 2027 en Fabrik",
   "djs": [
    "Fatima Hajji",
-   "Héctor Oaks"
+   "Héctor Oaks",
+   "slin",
+   "ANXHELA",
+   "CESAR ALMENA",
+   "Nuke",
+   "Valerie Santos"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://fever.pxf.io/c/8062654/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F704923",
   "url": "https://www.technoairlines.com/event/fatima-hajji-all-night-long-2027-en-fabrik-fabrik-2027-01-16",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-mondo-disko-madrid-2027-01-16",
@@ -42994,14 +42999,25 @@
   "time": "ab 20:00",
   "title": "CODE 182",
   "djs": [
-   "Fantasm"
+   "Fantasm",
+   "SNTS",
+   "Winson",
+   "Reeko",
+   "Regis",
+   "Gianni Di Bernardo",
+   "Mattia Trani",
+   "Bas Mooy",
+   "Christian Wunsch",
+   "Cleric",
+   "SANEM",
+   "RIKHTER"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://fever.pxf.io/c/8062654/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F866667",
   "url": "https://www.technoairlines.com/event/code-182-fabrik-2027-02-13",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-fabrik-madrid-2027-02-13-2",
@@ -51219,6 +51235,73 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2604835",
   "url": "https://www.technoairlines.com/event/2359-boery-doruksen-kalace-kitts-cco-la-rayonne-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-cadavra-madrid-2027-01-07",
+  "club": "cadavra-madrid",
+  "date": "2027-01-07",
+  "time": "ab 23:59",
+  "title": "ANFANG BOOTH",
+  "djs": [
+   "Nitra-M",
+   "NNAU"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616295",
+  "url": "https://www.technoairlines.com/event/anfang-booth-cadavra-2027-01-07",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-cadavra-madrid-2027-01-21",
+  "club": "cadavra-madrid",
+  "date": "2027-01-21",
+  "time": "ab 23:59",
+  "title": "ANFANG FAM DAY",
+  "djs": [
+   "Jakka",
+   "EKKA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616298",
+  "url": "https://www.technoairlines.com/event/anfang-fam-day-cadavra-2027-01-21",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-cadavra-madrid-2027-02-05",
+  "club": "cadavra-madrid",
+  "date": "2027-02-05",
+  "time": "ab 23:59",
+  "title": "bloom pres. Xiaolin",
+  "djs": [
+   "Xiaolin"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616754",
+  "url": "https://www.technoairlines.com/event/bloom-pres-xiaolin-cadavra-2027-02-05",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-sala-independance-club-madrid-2026-12-25",
+  "club": "sala-independance-club-madrid",
+  "date": "2026-12-25",
+  "time": "ab 23:59",
+  "title": "RaveOut500: Carlitos Y Kasty Todo El Rato",
+  "djs": [
+   "K-Style",
+   "Carlos Pérez"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616601",
+  "url": "https://www.technoairlines.com/event/raveout500-carlitos-y-kasty-todo-el-rato-sala-independance-club-2026-12-25",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  }
