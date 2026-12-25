@@ -51726,5 +51726,23 @@
   "url": "https://www.technoairlines.com/event/klang909-with-morgan-seatree-vagabund-grelle-forelle-2027-01-09",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-cialo-wroclaw-2027-02-19",
+  "club": "cialo-wroclaw",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "HARD NIGHT - NO MERCY",
+  "djs": [
+   "NONSENSE",
+   "Casper Weiss",
+   "SYS.END"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588256",
+  "url": "https://www.technoairlines.com/event/hard-night-no-mercy-cialo-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
