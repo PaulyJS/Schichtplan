@@ -31948,7 +31948,7 @@
   "club": "stk47-warehouse-krakau",
   "date": "2027-02-06",
   "time": "ab 23:00",
-  "title": "Citadel invtes:AXEL KARAKASİS (GR)",
+  "title": "Citadel invtes:AXEL KARAKASİS (GR,Remain Records)",
   "djs": [
    "Axel Karakasis",
    "Forest (PL)"
@@ -31958,7 +31958,7 @@
   "ticketUrl": "https://ra.co/events/2577539",
   "url": "https://www.technoairlines.com/event/citadel-invitesaxel-karakasis-gr-stk47-warehouse-2027-02-06",
   "addedAt": 1797591448289,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-sub-club-glasgow-2027-02-06",
@@ -51153,6 +51153,20 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2610757",
   "url": "https://www.technoairlines.com/event/module-x-day-people-free-entry-17-00-19-00-module-2027-01-30",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2027-01-09",
+  "club": "stk47-warehouse-krakau",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "TekME: TO THE ACID",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616780",
+  "url": "https://www.technoairlines.com/event/tekme-to-the-acid-stk47-warehouse-2027-01-09",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  }
