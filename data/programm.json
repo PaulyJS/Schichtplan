@@ -50435,5 +50435,23 @@
   "url": "https://www.technoairlines.com/event/8-years-hard-im-air-airport-wurzburg-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-traum-antwerpen-2027-02-19",
+  "club": "traum-antwerpen",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Djrum, Carrier, Erykah",
+  "djs": [
+   "Djrum",
+   "Carrier",
+   "Erykah"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/djrum-carrier-erykah-antwerp-club-traum-2027-02-19-Ci8pcVDtnM7V97HE62f1n",
+  "url": "https://www.ticketswap.com/club-tickets/djrum-carrier-erykah-antwerp-club-traum-2027-02-19-Ci8pcVDtnM7V97HE62f1n",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
