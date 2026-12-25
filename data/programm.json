@@ -51202,5 +51202,24 @@
   "url": "https://www.technoairlines.com/event/1-4-escuro-nye-2027-tba-2026-12-31",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-cco-la-rayonne-lyon-2027-02-19",
+  "club": "cco-la-rayonne-lyon",
+  "date": "2027-02-19",
+  "time": "ab 23:30",
+  "title": "23:59 - BØĘRY, Doruksen, KALACË, KITTS",
+  "djs": [
+   "BØĘRY",
+   "Doruksen",
+   "KALACË",
+   "KITTS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604835",
+  "url": "https://www.technoairlines.com/event/2359-boery-doruksen-kalace-kitts-cco-la-rayonne-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
