@@ -50809,5 +50809,176 @@
   "url": "https://www.technoairlines.com/event/sterling-presents-silva-bumpa-friends-kaiku-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-suma-han-istanbul-2026-12-25",
+  "club": "suma-han-istanbul",
+  "date": "2026-12-25",
+  "time": "ab 22:30",
+  "title": "PETROIT PRESENTS: Cristi Cons AT SUMA HAN",
+  "djs": [
+   "Cristi Cons",
+   "Kluch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/xGZJOBAG",
+  "url": "https://www.technoairlines.com/event/petroit-presents-cristi-cons-at-suma-han-suma-han-2026-12-25",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-suma-han-istanbul-2026-12-25-2",
+  "club": "suma-han-istanbul",
+  "date": "2026-12-25",
+  "time": "ab 22:30",
+  "title": "Ghost in Town: Suma Han Milo Stage",
+  "djs": [
+   "KELT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/878mMd7h",
+  "url": "https://www.technoairlines.com/event/ghost-in-town-suma-han-milo-stage-suma-han-2026-12-25",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-suma-han-istanbul-2026-12-26",
+  "club": "suma-han-istanbul",
+  "date": "2026-12-26",
+  "time": "ab 22:30",
+  "title": "SUMA HAN X HALF BLOOM PRESENTS: Nu Zau & Sam Farsio",
+  "djs": [
+   "Nu Zau",
+   "Sam Farsio"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/TgBgM5e7",
+  "url": "https://www.technoairlines.com/event/suma-x-half-bloom-presents-nu-zau-sam-farsio-suma-han-2026-12-26",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-suma-han-istanbul-2026-12-31",
+  "club": "suma-han-istanbul",
+  "date": "2026-12-31",
+  "time": "ab 21:00",
+  "title": "NEW YEAR'S WEEKENDER AT SUMA HAN - DAY 1: NEW YEAR NIGHT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/BeqkANzb",
+  "url": "https://www.technoairlines.com/event/new-years-weekender-at-suma-han-day-1-new-year-night-suma-han-2026-12-31",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-suma-han-istanbul-2027-01-01",
+  "club": "suma-han-istanbul",
+  "date": "2027-01-01",
+  "time": "ab 22:30",
+  "title": "NEW YEAR'S WEEKENDER AT SUMA HAN - DAY 2",
+  "djs": [
+   "Murat Uncuoglu"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/YWCvg0hf",
+  "url": "https://www.technoairlines.com/event/new-years-weekender-at-suma-han-day-2-suma-han-2027-01-01",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-suma-han-istanbul-2027-01-02",
+  "club": "suma-han-istanbul",
+  "date": "2027-01-02",
+  "time": "ab 22:30",
+  "title": "NEW YEAR'S WEEKENDER AT SUMA HAN - DAY 3",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/0TRmoLwj",
+  "url": "https://www.technoairlines.com/event/new-years-weekender-at-suma-han-day-3-suma-han-2027-01-02",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-suma-han-istanbul-2027-01-08",
+  "club": "suma-han-istanbul",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "VOYID ORDER: ISTANBUL SUMAHAN",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598855",
+  "url": "https://www.technoairlines.com/event/voyid-order-istanbul-sumahan-suma-han-2027-01-08",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-suma-han-istanbul-2027-01-16",
+  "club": "suma-han-istanbul",
+  "date": "2027-01-16",
+  "time": "ab 22:30",
+  "title": "Stan Kolev AT SUMA HAN",
+  "djs": [
+   "Stan Kolev"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615978",
+  "url": "https://www.technoairlines.com/event/stan-kolev-at-suma-han-suma-han-2027-01-16-2615978",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-suma-han-istanbul-2027-01-23",
+  "club": "suma-han-istanbul",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "BEATOVER PROJECT PRESENTS: TWENTY SOMETHING VOL I - Maksim Dark AT SUMA HAN",
+  "djs": [
+   "Maksim Dark",
+   "Ege Saglam"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616280",
+  "url": "https://www.technoairlines.com/event/beatover-project-presents-twenty-something-vol-i-maksim-dark-at-sum-suma-han-2027-01-23",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-suma-han-istanbul-2027-01-29",
+  "club": "suma-han-istanbul",
+  "date": "2027-01-29",
+  "time": "ab 22:30",
+  "title": "SARRA at Suma Han",
+  "djs": [
+   "SARRA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/Ds86QAo4",
+  "url": "https://www.technoairlines.com/event/sarra-at-suma-han-suma-han-2027-01-29",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-suma-han-istanbul-2027-02-06",
+  "club": "suma-han-istanbul",
+  "date": "2027-02-06",
+  "time": "ab 22:30",
+  "title": "HÖR ON TOUR - ISTANBUL",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/kK4zAzBp",
+  "url": "https://www.technoairlines.com/event/hor-on-tour-istanbul-suma-han-2027-02-06",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
