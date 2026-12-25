@@ -39192,6 +39192,7 @@
   "time": "ab 22:00",
   "title": "TUYA x NYE 12 HOUR RAVE",
   "djs": [
+   "MØRFELIE",
    "RENO ZDEVAY",
    "DR.SOUND",
    "XENEA LUMRA",
@@ -39203,7 +39204,7 @@
   "ticketUrl": "https://ra.co/events/2613595",
   "url": "https://www.technoairlines.com/event/tuya-x-nye-12-hour-rave-mecca-2026-12-31",
   "addedAt": 1798023084487,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-cross-club-prag-2027-01-01",
@@ -51561,6 +51562,38 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2569743",
   "url": "https://www.technoairlines.com/event/better-together-julian-fijma-rex-club-rex-club-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-epic-prague-prag-2027-02-19",
+  "club": "epic-prague-prag",
+  "date": "2027-02-19",
+  "time": "",
+  "title": "Natte Visstick",
+  "djs": [
+   "Natte Visstick"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.epicprague.com/program",
+  "url": "https://www.technoairlines.com/event/natte-visstick-epic-prague-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-roxy-prag-2027-02-19",
+  "club": "roxy-prag",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "nimino ∞ ROXY Prague",
+  "djs": [
+   "nimino"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2559812",
+  "url": "https://www.technoairlines.com/event/nimino-%e2%88%9e-roxy-prague-roxy-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  }
