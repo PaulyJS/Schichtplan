@@ -50353,5 +50353,40 @@
   "url": "https://www.technoairlines.com/event/toffler-presents-chico-rose-all-night-long-toffler-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-gut-level-sheffield-2027-01-23",
+  "club": "gut-level-sheffield",
+  "date": "2027-01-23",
+  "time": "ab 21:00",
+  "title": "Calabash! Many Hands Closing Party",
+  "djs": [
+   "Eze",
+   "JustElliot"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616927",
+  "url": "https://www.technoairlines.com/event/calabash-many-hands-closing-party-gut-level-2027-01-23",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-plot-22-sheffield-2027-01-30",
+  "club": "plot-22-sheffield",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "Dizzy Dancers",
+  "djs": [
+   "Gullyteen",
+   "Lol",
+   "ik0nixx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615420",
+  "url": "https://www.technoairlines.com/event/dizzy-dancers-plot-22-2027-01-30",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
