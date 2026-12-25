@@ -1274,5 +1274,46 @@
   ],
   "note": "Neuer Festival-Tipp: Glastonbury Festival mit KETTAMA.",
   "url": "https://www.technoairlines.com/festival/glastonbury-festival-pilton-united-kingdom-2027"
+ },
+ {
+  "id": "2026-12-25-ferra-lineup",
+  "at": 1798180579525,
+  "kind": "lineup",
+  "festival": "FERRA Festival",
+  "festivalId": "ferra-festival",
+  "event": "Fr 20.08.",
+  "djs": [
+   "davyboi"
+  ],
+  "note": "davyboi spielt am Freitag beim FERRA Festival in der Völklinger Hütte.",
+  "url": "https://www.ferra-festival.de/"
+ },
+ {
+  "id": "2026-12-25-nature-one-lineup",
+  "at": 1798180579525,
+  "kind": "lineup",
+  "festival": "Nature One",
+  "festivalId": "nature-one",
+  "event": "29.07.–01.08.2027",
+  "djs": [
+   "Boris Brejcha",
+   "Fisher",
+   "Holy Priest",
+   "Novah",
+   "Schrotthagen"
+  ],
+  "note": "Nature One nennt die ersten fünf Acts für 2027.",
+  "url": "https://www.fazemag.de/nature-one-2027-die-ersten-namen-stehen-fest/"
+ },
+ {
+  "id": "2026-12-25-hasardeur-ticket",
+  "at": 1798180579525,
+  "kind": "ticket",
+  "festival": "Hasardeur Festival",
+  "festivalId": "hasardeur-festival",
+  "event": "Sa 29.05.2027",
+  "djs": [],
+  "note": "Phase 2 ist ausverkauft, jetzt gilt Phase 3 für 69,90 €; danach kommt nur noch die letzte Stufe für 74,90 €.",
+  "url": "https://hasardeurfestival.ticket.io/NiH3KJPw/"
  }
 ]

@@ -365,7 +365,7 @@
   "fit": 3,
   "lineup": "2027 bestätigt: Paraçek, Kobosil, Klangkuenstler, KUKO, Ueberrest (b2b Azzel 447), Nikolina, Somewhen, PRADA2000, Mika Heggemann, Cara Elizabeth, Cleopard2000 (+ Timmy Trumpet, Boris Brejcha, Schrotthagen, Novah, Holy Priest, A.N.I., Charlie Sparks, Fantasm, Vieze Asbak, Angerfist …) · Vorjahr (2026): Paraçek, PRADA2000, Somewhen, Ueberrest, DJ Dreckisch, Trancemaster Krause, Cleopard2000",
   "note": "8 Bühnen, Camping",
-  "saleNote": "Phase-1-Early-Bird im Verkauf",
+  "saleNote": "Early Bird (Phase 1) im Verkauf (Stand 25.12.)",
   "ticketUrl": "https://www.ikarus-festival.de",
   "url": "https://www.ikarus-festival.de",
   "changedAt": 1798007430265,
@@ -605,12 +605,12 @@
   "typ": "Camping",
   "sound": "Techno, House, Trance, Hard Techno",
   "fit": 3,
-  "lineup": "2027 bestätigt: Paraçek, PRADA2000, DJ Dreckisch, Mika Heggemann, Nikolina, LEVT (+ I Hate Models, Boris Brejcha, Felix Kröcher, Schrotthagen, Trancestrudel, Davyboi, Lola Cerise …)",
+  "lineup": "2027 bestätigt: Paraçek, PRADA2000, DJ Dreckisch, Mika Heggemann, Nikolina, LEVT, davyboi (+ I Hate Models, Boris Brejcha, Felix Kröcher, Schrotthagen, Trancestrudel, Lola Cerise …)",
   "note": "6 Stages, Camping am See",
-  "saleNote": "Festivalticket 179,99 € (Preisstufe 1), mit Camping A 234,99 €; Samstag VIP ausverkauft (Stand 23.12.)",
+  "saleNote": "Festivalticket 179,99 € (Preisstufe 1), mit Camping A 234,99 €; Samstag VIP ausverkauft (Stand 25.12.)",
   "ticketUrl": "https://shop.seayou-festival.de/festivaltickets",
   "url": "https://www.seayou-festival.de",
-  "changedAt": 1798007430265,
+  "changedAt": 1798180576884,
   "price": "3 Tage 179,99 € · Tag ab 94,99 €",
   "priceMin": 94.99
  },
@@ -625,8 +625,11 @@
   "typ": "Camping",
   "sound": "House, Techno",
   "fit": 1,
-  "lineup": "Nicht geprüft",
-  "url": "https://raveintograve.de/"
+  "lineup": "2027 noch nicht geprüft",
+  "url": "https://www.tagammeer-festival.de/",
+  "ticketUrl": "https://www.tagammeer-festival.de/tickets27/",
+  "saleNote": "Vorverkauf seit 11.11.2026",
+  "changedAt": 1798180576884
  },
  {
   "id": "tomorrowland",
@@ -687,9 +690,14 @@
   "typ": "Camping",
   "sound": "Techno, Trance, Hard Techno, Bounce",
   "fit": 2,
-  "lineup": "2025 dabei: Klangkuenstler · 2026 keiner aus deiner Liste gefunden",
+  "lineup": "2027 bestätigt (erste Namen): Boris Brejcha, Fisher, Holy Priest, Novah, Schrotthagen · 2025 dabei: Klangkuenstler",
   "note": "20 Floors; seit 2026 Ramba-Zamba-Floor mit Trance, Hard Techno & Bounce",
-  "url": "https://www.nature-one.de"
+  "url": "https://www.nature-one.de",
+  "price": "159 € zzgl. Gebühren (Phase 1)",
+  "priceMin": 159,
+  "ticketUrl": "https://www.nature-one.de/en/tickets",
+  "saleNote": "VVK-Phase 1 im Verkauf (Stand 22.12.); neu: Pakete aus Festivalticket und Camping",
+  "changedAt": 1798180576884
  },
  {
   "id": "habitat-festival",
@@ -702,8 +710,13 @@
   "typ": "Stadt",
   "sound": "Techno, House",
   "fit": 1,
-  "lineup": "Nicht geprüft",
-  "url": "https://raveintograve.de/"
+  "lineup": "2027 bestätigt: Jeff Mills, Helena Hauff, Überkikz, Baugruppe90, GiGi FM, Ignez, M¥SS KETA, Polygonia, The Tunegirl (live)",
+  "url": "https://habitat-festival.de/",
+  "ticketUrl": "https://habitat-festival.de/tickets/",
+  "price": "105 € (Stufe 2)",
+  "priceMin": 105,
+  "saleNote": "Gruppentickets Stufe 2: 95 € pro Person",
+  "changedAt": 1798180576884
  },
  {
   "id": "neopop",
@@ -716,7 +729,7 @@
   "typ": "Stadt",
   "sound": "Techno",
   "fit": 1,
-  "lineup": "Keiner aus deiner Liste gefunden",
+  "lineup": "2027: erste 12 Namen angekündigt, u. a. Richie Hawtin; keine Crew-DJs gefunden",
   "note": "Eher klassischer Techno",
   "url": "https://www.technoairlines.com/festival/neopop-festival-viana-do-castelo-portugal-2027"
  },
@@ -732,7 +745,7 @@
   "sound": "Trance, Groove, Hard Techno",
   "fit": 3,
   "lineup": "2026 dabei: Paraçek (+ 6euroneunzig, DICE)",
-  "note": "Morgens Trance, tagsüber Groove, nachts Hard Techno",
+  "note": "Morgens Trance, tagsüber Groove, nachts Hard Techno. davyboi steht in Tourdaten für 2027, vom Festival noch nicht bestätigt.",
   "ticketUrl": "https://www.shifted-festival.com",
   "url": "https://www.technoairlines.com/festival/shifted-festival-berlin-secret-forest-germany-2027",
   "price": "ab 130 €",
@@ -750,9 +763,14 @@
   "typ": "Camping",
   "sound": "EDM, Techno, Hard Techno",
   "fit": 2,
-  "lineup": "2026 dabei: Ben Techy",
+  "lineup": "2027 bestätigt: Da Tweekaz, Kotorri, LokimitderMaske x DJ Törke, Luke Madness, Nachtigaller, Alle Farben, 2 Engel & Charlie, Zeuz (+ …) · Vorjahr (2026): Ben Techy",
   "note": "Tapuya-Stage mit Hard Techno",
-  "url": "https://electrisize.de"
+  "url": "https://electrisize.de",
+  "price": "ab 105 €",
+  "priceMin": 105,
+  "ticketUrl": "https://electrisize.de/tickets/",
+  "saleNote": "Tagestickets ab Mitte Januar",
+  "changedAt": 1798180576884
  },
  {
   "id": "havelbeats",
@@ -766,7 +784,8 @@
   "sound": "Techno, Trance",
   "fit": 1,
   "lineup": "Nicht geprüft",
-  "url": "https://raveintograve.de/"
+  "url": "https://raveintograve.de/",
+  "ticketUrl": "https://tickets.havelbeats-festival.de/df851d46f86842988618aaf141cc05db/"
  },
  {
   "id": "sonne-mond-sterne",
@@ -779,13 +798,14 @@
   "typ": "Camping",
   "sound": "Techno, Hard Techno, Trance",
   "fit": 3,
-  "lineup": "2027 bestätigt: Kobosil, Kuko, Klangkuenstler, Paraçek, Somewhen, Ueberrest, Mika Heggemann, LEVT (+ Martin Garrix, I Hate Models, A.N.I., AZZEL 447, Brutalismus 3000, Holy Priest, Novah, Vieze Asbak, Davyboi, FiNCH …) · Vorjahr (2026): Cloudy, Kuko, Cara Elizabeth, Paraçek, Kobosil, Somewhen, Klangkuenstler, Pegassi, PRADA2000, Mika Heggemann, Trancemaster Krause, Funk Tribu",
+  "lineup": "2027 bestätigt: Kobosil, Kuko, Klangkuenstler, Paraçek, Somewhen b2b Ueberrest, Mika Heggemann b2b davyboi, LEVT (+ Martin Garrix, I Hate Models, A.N.I., AZZEL 447, Brutalismus 3000, Holy Priest, Novah, Vieze Asbak, FiNCH …) · Vorjahr (2026): Cloudy, Kuko, Cara Elizabeth, Paraçek, Kobosil, Somewhen, Klangkuenstler, Pegassi, PRADA2000, Mika Heggemann, Trancemaster Krause, Funk Tribu",
   "note": "SMS.XXIX; Kombiticket = 2 Festivaltage + 5 Tage Camping.",
   "url": "https://www.sonnemondsterne.de",
-  "changedAt": 1797417427360,
+  "changedAt": 1798180576884,
   "price": "Kombiticket 214 €",
   "priceMin": 214,
-  "saleNote": "im Vorverkauf"
+  "saleNote": "im Vorverkauf",
+  "ticketUrl": "https://www.sonnemondsterne-shop.de"
  },
  {
   "id": "glitch-festival",
@@ -887,11 +907,11 @@
   "typ": "Stadt",
   "sound": "Hard Techno, Trance, Bounce",
   "fit": 3,
-  "lineup": "2027 bestätigt: Kobosil, Somewhen, Ben Techy, Callush, Nikolina, Paraçek, PRADA2000, Cleopard2000, DJ Dreckisch, Trancemaster Krause b2b Alycia Bezgo, zwilling. b2b GIØ, Mika Heggemann b2b Frederic. (+ Ben Klock b2b Alarico, Dax J b2b SHDW, Nico Moreno, Restricted, Vendex, Hannah Laing …)",
+  "lineup": "2027 bestätigt: Kobosil, Somewhen, Ben Techy, Callush, Nikolina, Paraçek, PRADA2000, davyboi, Cleopard2000, DJ Dreckisch, Trancemaster Krause b2b Alycia Bezgo, zwilling. b2b GIØ, Mika Heggemann b2b Frederic. (+ Ben Klock b2b Alarico, Dax J b2b SHDW, Nico Moreno, Restricted, Vendex, Hannah Laing …)",
   "note": "Vom HIVE-Team, 15–5 Uhr",
   "ticketUrl": "https://ferra-festival.ticket.io/cglNldka/asy4la/?channel=asy4la",
   "url": "https://ferra-festival.de",
-  "changedAt": 1798093960650,
+  "changedAt": 1798180576884,
   "price": "ab 64,90 € (Fr) · Wochenende 129,90 €",
   "priceMin": 64.9,
   "saleNote": "Full Weekend Phase 3 (129,90 €), Fr 64,90 € und Sa 74,90 € in Phase 2; Camping 42,90 €"
@@ -922,14 +942,14 @@
   "typ": "Camping",
   "sound": "Techno, Hard Techno, Trance",
   "fit": 2,
-  "lineup": "Laut Line-up-Seite: PRADA2000, MCR-T, Klangkuenstler (Jahrgang nicht eindeutig)",
+  "lineup": "2027 noch nicht angekündigt · Line-up-Seite ohne Jahresangabe (vermutlich 2026): Adrián Mills, Callush, Cara Elizabeth, Cleopard2000, Cloudy, davyboi, DJ Gigola, George Radsport, GIØ, HiTMiLØW, Idemi, Klangkuenstler, KUKO, LEVT, Malugi, Mika Heggemann, Paraçek, Pegassi, PRADA2000, Serafina, snoritz, Somewhen, t e s t p r e s s, Trancemaster Krause, WILDERÍCH, zwilling. (+ I Hate Models, Alignment, Schrotthagen …)",
   "note": "Camping nicht geprüft Unreal Monumental Tour am Fr 27.08.2027; offizielles Line-up 2027 steht noch aus.",
   "url": "https://nibirii.com",
   "ticketUrl": "https://nibirii-festival.ticket.io/",
   "price": "ab 169 € (Weekend, Early Bird)",
   "priceMin": 169,
   "saleNote": "Early Bird 169 € (ohne Camping), Camping 89 €, New-Gen-Ticket (unter 21) mit Camping 209 €",
-  "changedAt": 1798093960650
+  "changedAt": 1798180576884
  },
  {
   "id": "240-back-home",
@@ -1097,11 +1117,11 @@
  {
   "tba": false,
   "expected": "",
-  "price": null,
-  "priceMin": null,
+  "price": "40 € (Phase 1)",
+  "priceMin": 40,
   "ticketUrl": "https://watxheat069.ticket.io/ZIYkt6di/",
-  "saleNote": "Vorverkauf laut Ticketshop noch nicht gestartet",
-  "changedAt": 1797921128228,
+  "saleNote": "Phase 1 40 €, Backstage 70 € laut Ticketshop; Verkaufsstart dort nicht genannt",
+  "changedAt": 1798180576884,
   "id": "heat-fstvl",
   "name": "HEAT FSTVL",
   "start": "2027-05-01",
@@ -1119,11 +1139,11 @@
  {
   "tba": false,
   "expected": "",
-  "price": "ab 59,90 € (Phase 2)",
-  "priceMin": 59.9,
+  "price": "ab 69,90 € (Phase 3)",
+  "priceMin": 69.9,
   "ticketUrl": "https://hasardeurfestival.ticket.io/NiH3KJPw/",
-  "saleNote": "Early Bird und Phase 1 ausverkauft; danach 69,90 € und 74,90 €",
-  "changedAt": 1797921128228,
+  "saleNote": "Early Bird, Phase 1 und Phase 2 ausverkauft; Phase 3 69,90 €, danach 74,90 €",
+  "changedAt": 1798180576884,
   "id": "hasardeur-festival",
   "name": "Hasardeur Festival",
   "start": "2027-05-29",
