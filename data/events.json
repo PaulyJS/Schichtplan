@@ -2259,28 +2259,39 @@
   "updatedAt": 1797834796408
  },
  {
-  "time": "",
+  "time": "ab 22:00",
   "labels": [
    "Teletech"
   ],
   "flagship": false,
   "price": null,
   "priceMin": null,
-  "ticketUrl": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Hidden-%40-Downtex-Mill/Teletech-NYD-MANCHESTER/43119574/",
   "saleNote": "",
-  "note": "Weiteres Line-up nicht geprüft. Preis nicht angegeben.",
+  "note": "",
   "title": "Teletech: NYD Manchester",
   "date": "2027-01-01",
   "venue": "Hidden",
   "city": "Manchester",
   "country": "UK",
   "djs": [
-   "GEORGE RADSPORT"
+   "GEORGE RADSPORT",
+   "Hortense de Beauharnais",
+   "Kalte Liebe",
+   "Shanixx",
+   "Antonym",
+   "2FEL",
+   "ASLO",
+   "BOBAZ",
+   "KIM AHLF",
+   "KIRSTY",
+   "Leaha",
+   "SIKOTI"
   ],
-  "url": "https://de.ra.co/dj/georgeradsport",
+  "url": "https://www.technoairlines.com/event/teletech-nyd-manchester-hidden-2027-01-01",
   "id": "2027-01-01-manchester-hidden",
   "addedAt": 1797417295152,
-  "updatedAt": 1797417295152
+  "updatedAt": 1798180412374
  },
  {
   "id": "2027-01-01-palma-son-fusteret",
@@ -2778,6 +2789,33 @@
   "note": "",
   "addedAt": 1797574989878,
   "updatedAt": 1797574989878
+ },
+ {
+  "id": "2027-01-15-kopenhagen-module-absolute-bounce",
+  "title": "ABSOLUTE BOUNCE 2000: DJ Achim Feuervogel",
+  "date": "2027-01-15",
+  "time": "23:59–08:00",
+  "venue": "MODULE",
+  "city": "Kopenhagen",
+  "country": "DK",
+  "djs": [
+   "Achim Feuervogel",
+   "DRABER666",
+   "Dr. Dextro",
+   "ASTA MARI",
+   "Matriark",
+   "Indebraendt"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "170 DKK (vor 1 Uhr 120 DKK)",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615815",
+  "url": "https://ra.co/events/2615815",
+  "saleNote": "",
+  "note": "Preise laut RA an der Abendkasse; Einlass ab 20.",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
  },
  {
   "id": "2027-01-15-sofia-clwd",
@@ -3971,11 +4009,11 @@
   "price": null,
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/event/fly-malugi/01a1c532-f95e-7a57-9b58-8036a1115168?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
-  "url": "https://www.technoairlines.com/event/fly-malugi-sub-club-2027-02-04",
+  "url": "https://www.technoairlines.com/event/fly-malugi-sub-club-2027-02-04-fly-malugi-glasgow-sub-club-2027-02-04-CguAN7fmZ",
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1798180412374
  },
  {
   "id": "2027-02-04-koln-schrotty",
@@ -4277,11 +4315,11 @@
   "price": null,
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/The-Art-School/TELETECH-TWOFACED-TOUR-Glasgow/43027925/",
-  "url": "https://www.technoairlines.com/event/teletech-twofaced-tour-glasgow-the-art-school-2027-02-06",
+  "url": "https://www.technoairlines.com/event/teletech-twofaced-tour-glasgow-the-art-school-2027-02-06-2615146",
   "saleNote": "",
   "note": "",
   "addedAt": 1797921004860,
-  "updatedAt": 1797921004860
+  "updatedAt": 1798180412374
  },
  {
   "id": "2027-02-06-hamburg-edelfettwerk-ver-ueberrest-somewhen",
@@ -5007,6 +5045,30 @@
   "updatedAt": 1798180011761
  },
  {
+  "id": "2027-02-19-bristol-clock-factory-teletech-twofaced",
+  "title": "TELETECH: TWOFACED TOUR [Bristol]",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "venue": "Clock Factory",
+  "city": "Bristol",
+  "country": "UK",
+  "djs": [
+   "TWOFACED"
+  ],
+  "labels": [
+   "Teletech"
+  ],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "url": "https://www.technoairlines.com/event/teletech-twofaced-tour-bristol-the-clock-factory-2027-02-19",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
+ },
+ {
   "id": "2027-02-19-frankfurt-zoom-heat-paracek-dreckisch",
   "title": "Heat Half Night Long – Paraçek b2b DJ Dreckisch",
   "date": "2027-02-19",
@@ -5090,11 +5152,11 @@
   "price": null,
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2592790",
-  "url": "https://www.technoairlines.com/event/alive-trancy-paralich-e1-2027-02-19",
+  "url": "https://ra.co/events/2592790",
   "saleNote": "",
   "note": "Trancemaster Krause tritt hier unter dem neuen Namen „Trancy“ auf.",
   "addedAt": 1797921004860,
-  "updatedAt": 1797921004860
+  "updatedAt": 1798180412374
  },
  {
   "id": "2027-02-19-maastricht-complex-maastricht",
