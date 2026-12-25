@@ -51337,5 +51337,59 @@
   "url": "https://www.technoairlines.com/event/amor-piazza-sowa-by-solea-warehouse-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-the-villa-oslo-2027-01-08",
+  "club": "the-villa-oslo",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "iVloud, Kacper, Pen Gutt, Steelo, Ubachiiii, spr1te & Eden",
+  "djs": [
+   "iVloud",
+   "Kacper",
+   "Pen Gutt",
+   "Steelo",
+   "Ubachiiii",
+   "spr1te",
+   "Eden"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616098",
+  "url": "https://www.technoairlines.com/event/ivloud-kacper-pen-gutt-steelo-ubachiiii-spr1te-eden-the-villa-2027-01-08",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-the-villa-oslo-2027-01-09",
+  "club": "the-villa-oslo",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Niilas (DJ Set)",
+  "djs": [
+   "Niilas"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616102",
+  "url": "https://www.technoairlines.com/event/niilas-dj-set-the-villa-2027-01-09",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-the-villa-oslo-2027-01-15",
+  "club": "the-villa-oslo",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Marius Bø - 5 hours",
+  "djs": [
+   "Marius Bø"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616104",
+  "url": "https://www.technoairlines.com/event/marius-bo-5-hours-the-villa-2027-01-15",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
