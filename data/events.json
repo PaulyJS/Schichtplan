@@ -1079,7 +1079,7 @@
   "price": null,
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/event/faster-w-somewhen/01a1ad8d-4fd7-77bd-9dc9-13f8becf7de7?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
-  "url": "https://www.technoairlines.com/event/faster-w-somewhen-junkyard-2026-12-26",
+  "url": "https://www.technoairlines.com/event/faster-w-somewhen-junkyard-2026-12-26-faster-w-somewhen-dortmund-junkyard-2026-12-26-C",
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
@@ -2569,6 +2569,28 @@
   "updatedAt": 1798007327197
  },
  {
+  "id": "2027-01-08-kempten-parktheater-somewhen",
+  "title": "Somewhen",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "venue": "Parktheater Kempten",
+  "city": "Kempten",
+  "country": "DE",
+  "djs": [
+   "Somewhen"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2543008",
+  "url": "https://ra.co/events/2543008",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
+ },
+ {
   "id": "2027-01-08-lyon-le-petit-salon",
   "title": "23:59 - PARACEK, The Jakob Sister, ISALYS, JEFF BISOUS - R2: RAVE RECORDS",
   "date": "2027-01-08",
@@ -2615,6 +2637,34 @@
   "id": "2027-01-08-paris-virage",
   "addedAt": 1797417110395,
   "updatedAt": 1797417110395
+ },
+ {
+  "id": "2027-01-08-paris-dojo-pisica-trancy",
+  "title": "Pisica: Trancy Institute w/ Trancemaster Krause & More",
+  "date": "2027-01-08",
+  "time": "23:00–08:00",
+  "venue": "Dojo de Paris",
+  "city": "Paris",
+  "country": "FR",
+  "djs": [
+   "Trancemaster Krause",
+   "NYCO",
+   "HURTS",
+   "NYRA (DE)",
+   "3LEEZA",
+   "SATYS FYRE",
+   "Saar (FR)"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "19 €",
+  "priceMin": 19,
+  "ticketUrl": "https://ra.co/events/2616339",
+  "url": "https://ra.co/events/2616339",
+  "saleNote": "",
+  "note": "Nyco b2b Hurts; Trancemaster Krause spielt als „Trancy“.",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
  },
  {
   "time": "ab 23:00",
@@ -2756,14 +2806,17 @@
    "bbymeister",
    "jeanska",
    "Deltapeak",
-   "PLUSPUNKT"
+   "PLUSPUNKT",
+   "Haslauer",
+   "Blayde",
+   "4NOUK"
   ],
   "labels": [],
   "flagship": false,
   "priceMin": null,
   "url": "https://www.technoairlines.com/event/anechoic-humboldthain-club-2027-01-15",
   "addedAt": 1797257265091,
-  "updatedAt": 1798007325184
+  "updatedAt": 1798180412374
  },
  {
   "id": "2027-01-15-dublin-block",
@@ -3077,6 +3130,28 @@
   "updatedAt": 1797574989878
  },
  {
+  "id": "2027-01-22-kassel-graf-karl-exceed-davyboi",
+  "title": "EXCEED with Davyboi",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "venue": "Graf Karl",
+  "city": "Kassel",
+  "country": "DE",
+  "djs": [
+   "davyboi"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://grafkarl.de/events/2027-01-22-exceed-w-davyboi-u-v-m",
+  "url": "https://www.technoairlines.com/event/exceed-with-davyboi-graf-karl-2027-01-22",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
+ },
+ {
   "id": "2027-01-22-maastricht-complex-maastricht",
   "title": "HOTLINE presents Azzurro / Luca vd Hombergh / KELLAR / Keykey",
   "date": "2027-01-22",
@@ -3116,7 +3191,7 @@
   "price": null,
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/event/somewhen-thiso/01a25f91-a32a-75eb-83fa-881cb30018ce?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
-  "url": "https://www.technoairlines.com/event/somewhen-thiso-tama-2027-01-22",
+  "url": "https://www.technoairlines.com/event/somewhen-thiso-tama-2027-01-22-somewhen-thiso-poznan-tama-2027-01-22-ChsuxReuur",
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
@@ -3250,6 +3325,31 @@
   "updatedAt": 1798180011761
  },
  {
+  "id": "2027-01-23-foligno-srndpt-mrc-coldest-winter",
+  "title": "MRC Coldest Winter / Hard Edition",
+  "date": "2027-01-23",
+  "time": "23:00–08:00",
+  "venue": "Srndpt Club",
+  "city": "Foligno",
+  "country": "IT",
+  "djs": [
+   "Ben Techy",
+   "GWELD",
+   "Luciid",
+   "Optimuss"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "22 €",
+  "priceMin": 22,
+  "ticketUrl": "https://ra.co/events/2615017",
+  "url": "https://ra.co/events/2615017",
+  "saleNote": "",
+  "note": "Ben Techy mit „DT43 Hybrid Live Dark Set“.",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
+ },
+ {
   "labels": [],
   "flagship": false,
   "price": "",
@@ -3271,7 +3371,7 @@
    "Shilo",
    "Vatoz Locoz"
   ],
-  "url": "https://www.technoairlines.com/event/hoom-invites-notmytype-saltysis-shilo-vatoz-locoz-wilderich-dec-4-edelfettwerk-2027-01-23",
+  "url": "https://www.technoairlines.com/event/hoom-invites-notmytype-saltysis-shilo-vatoz-locoz-wilderich-edelfettwerk-2027-01-23",
   "addedAt": 1797747697485,
   "updatedAt": 1797747697485
  },
@@ -3660,6 +3760,28 @@
   "updatedAt": 1797574989878
  },
  {
+  "id": "2027-01-29-warschau-oczki-twofaced",
+  "title": "TWOFACED – Official Event",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "venue": "OCZKI",
+  "city": "Warschau",
+  "country": "PL",
+  "djs": [
+   "TWOFACED"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": null,
+  "url": "https://allevents.in/warsaw/twofaced-official-event-29012027-klub-oczki-warszawa/200030808678131",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
+ },
+ {
   "id": "2027-01-30-berlin-aeden-nox-cultura",
   "title": "NOX CULTURA",
   "date": "2027-01-30",
@@ -3722,6 +3844,37 @@
   "price": null
  },
  {
+  "id": "2027-01-30-berlin-lokschuppen-touche",
+  "title": "TOUCHÉ w/ DJ Hyperdrive, Stef de Haan, FANK",
+  "date": "2027-01-30",
+  "time": "23:00–09:00",
+  "venue": "Lokschuppen Berlin",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "Stef de Haan",
+   "Lukas Meunier",
+   "DJ Hyperdrive",
+   "Obscure Shape",
+   "Cybersex",
+   "FANK",
+   "Gerhardt",
+   "ZAR.I",
+   "L-AUX",
+   "Filialleiter"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2555162",
+  "url": "https://ra.co/events/2555162",
+  "saleNote": "",
+  "note": "Stef de Haan b2b FANK; ein weiterer Act wird am 30.12. angekündigt.",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
+ },
+ {
   "id": "2027-01-30-bielefeld-lokschuppen-bielefeld",
   "title": "HEXON FESTIVAL w SCHROTTHAGEN , SOMEWHEN",
   "date": "2027-01-30",
@@ -3738,7 +3891,7 @@
   "price": null,
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/event/hexon-festival-w-schrotthagen-somewhen/019d9621-216b-728e-9e82-8b8f2edbb5a5?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
-  "url": "https://www.technoairlines.com/event/hexon-festival-w-schrotthagen-somewhen-lokschuppen-bielefeld-2027-01-30",
+  "url": "https://www.technoairlines.com/event/hexon-festival-w-schrotthagen-somewhen-lokschuppen-bielefeld-2027-01-30-hexon-festival-w-schrotthagen-somewhen-bielefeld",
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
@@ -3761,7 +3914,7 @@
   "price": null,
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/event/faster-w-ueberrest-b2b-azzel-447/01a1ad8d-4df1-7e2c-8464-f3a46f3ebe78?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
-  "url": "https://www.technoairlines.com/event/faster-w-ueberrest-b2b-azzel-447-junkyard-2027-01-30",
+  "url": "https://www.technoairlines.com/event/faster-w-ueberrest-b2b-azzel-447-junkyard-2027-01-30-faster-w-ueberrest-b2b-azzel-447-dortmund-junkya",
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
@@ -3825,6 +3978,31 @@
   "note": "",
   "addedAt": 1798093670659,
   "updatedAt": 1798093670659
+ },
+ {
+  "id": "2027-01-30-istanbul-suma-han-gio",
+  "title": "GIØ by Boulevard x No More Silence",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "venue": "Suma Han",
+  "city": "Istanbul",
+  "country": "TR",
+  "djs": [
+   "GIØ",
+   "DJ HOTMAIL",
+   "2TAL",
+   "Epifanix"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/Nqf1RCox",
+  "url": "https://www.technoairlines.com/event/gio-boulevard-x-no-more-silence-suma-han-2027-01-30",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
  },
  {
   "id": "2027-01-30-kopenhagen-hangaren",
@@ -4436,6 +4614,34 @@
   "updatedAt": 1797747739553
  },
  {
+  "id": "2027-02-06-lille-kodz-boiler-room",
+  "title": "Boiler Room: Lille | Saturday",
+  "date": "2027-02-06",
+  "time": "22:00–06:00",
+  "venue": "KODZ",
+  "city": "Lille",
+  "country": "FR",
+  "djs": [
+   "two girls one mom",
+   "EARGASM GOD",
+   "MEGOELS",
+   "Noise Mafia",
+   "Panteros666",
+   "Pawlowski",
+   "SHANIXX"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://shotgun.live/fr/events/boilerroom-lille",
+  "url": "https://shotgun.live/fr/events/boilerroom-lille",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
+ },
+ {
   "id": "2027-02-06-lissabon-lisbon",
   "title": "Hungry4 with DJ Heartstring & More",
   "date": "2027-02-06",
@@ -4966,7 +5172,7 @@
   "price": null,
   "priceMin": null,
   "ticketUrl": "",
-  "url": "https://www.technoairlines.com/event/exist-pres-klangkuenstler-sektor-6d-2027-02-13",
+  "url": "https://www.technoairlines.com/event/exist-pres-klangkuenstler-sektor-6d-2027-02-13-exist-pres-klangkuenstler-warsaw-sektor-6d-2027-",
   "saleNote": "",
   "note": "",
   "addedAt": 1797488711183,
@@ -5107,7 +5313,7 @@
   "price": "20 €",
   "priceMin": 20,
   "ticketUrl": "https://www.ticketswap.com/event/mcr-t-irl-promo-tour/01a23a4a-8563-7c2a-a13b-f37ab030cd79?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
-  "url": "https://www.technoairlines.com/event/mcr-t-irl-promo-tour-glimmer-2027-02-19",
+  "url": "https://www.technoairlines.com/event/mcr-t-irl-promo-tour-glimmer-2027-02-19-mcr-t-irl-promo-tour-hamburg-glimmer-2027-02-19-",
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
@@ -5248,6 +5454,31 @@
   "note": "Unsicher: Titel „Twofaced“ ohne Line-up – ob der DJ TWOFACED spielt, ist nicht bestätigt.",
   "addedAt": 1797488577117,
   "updatedAt": 1797488577117
+ },
+ {
+  "id": "2027-02-20-amsterdam-radion-raw",
+  "title": "RAW presents Antigone, Lacchesi, Tigerhead, Linds",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "venue": "RADION",
+  "city": "Amsterdam",
+  "country": "NL",
+  "djs": [
+   "Linds",
+   "Antigone",
+   "Lacchesi",
+   "Tigerhead"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "18–26 €",
+  "priceMin": 18,
+  "ticketUrl": "https://ra.co/events/2616033",
+  "url": "https://ra.co/events/2616033",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
  },
  {
   "id": "2027-02-20-berlin-about-blank-dualism",
@@ -6427,7 +6658,7 @@
   "price": null,
   "priceMin": null,
   "ticketUrl": "",
-  "url": "https://www.technoairlines.com/event/pip-x-benwal-next-door-inter-city-2027-03-19",
+  "url": "https://www.technoairlines.com/event/pip-x-benwal-next-door-inter-city-2027-03-19-pip-x-benwal-next-door-the-hague-inter-city-2027",
   "saleNote": "",
   "note": "",
   "addedAt": 1797920862640,
@@ -7557,7 +7788,14 @@
    "Karstiq",
    "KSU",
    "Racing Nokia",
-   "Supacheez"
+   "Supacheez",
+   "Ighou",
+   "Maggie",
+   "Mawi",
+   "Noge",
+   "Pol",
+   "Van Ky",
+   "Wawrzy"
   ],
   "labels": [],
   "flagship": false,
@@ -7568,7 +7806,7 @@
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1798007327197
+  "updatedAt": 1798180412374
  },
  {
   "id": "2027-05-15-munchen-galopprennbahn",
@@ -7665,7 +7903,8 @@
    "DICE",
    "Bruno Brero",
    "Danilo Filipe",
-   "Paul Meier"
+   "Paul Meier",
+   "ANNIE"
   ],
   "labels": [],
   "flagship": false,
@@ -7676,7 +7915,7 @@
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1798180412374
  },
  {
   "id": "2027-05-29-rostock-arena-rave-summer-festival",
