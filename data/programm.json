@@ -41330,14 +41330,15 @@
   "time": "ab 23:59",
   "title": "Lifesaver Saturday / Omar S",
   "djs": [
-   "Omar-S"
+   "Omar-S",
+   "Omar S"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2615060",
   "url": "https://www.technoairlines.com/event/lifesaver-saturday-omar-s-robert-johnson-2027-01-23",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-robert-johnson-offenbach-am-main-2027-02-06",
@@ -50291,6 +50292,24 @@
   "priceMin": 34.59,
   "ticketUrl": "https://www.eventim.de/noapp/event/21274405/",
   "url": "https://www.mvp.de/oberhausen/veranstaltungen/gestoert-aber-geil-turbinenhalle-2-oberhausen/",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-robert-johnson-offenbach-am-main-2027-02-19",
+  "club": "robert-johnson-offenbach-am-main",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "sunday service.: Kuyateh / Olga Korol / Prâslea",
+  "djs": [
+   "Kuyateh",
+   "Olga Korol",
+   "Praslea"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603278",
+  "url": "https://www.technoairlines.com/event/sunday-service-kuyateh-olga-korol-praslea-robert-johnson-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  }
