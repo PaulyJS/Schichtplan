@@ -50793,5 +50793,21 @@
   "url": "https://www.technoairlines.com/event/omni-dub-presents-tini-yamamori-tengu-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-kaiku-helsinki-2027-02-19",
+  "club": "kaiku-helsinki",
+  "date": "2027-02-19",
+  "time": "ab 22:00",
+  "title": "STERLING presents: Silva Bumpa + friends",
+  "djs": [
+   "Silva Bumpa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606786",
+  "url": "https://www.technoairlines.com/event/sterling-presents-silva-bumpa-friends-kaiku-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
