@@ -49760,5 +49760,21 @@
   "url": "https://www.technoairlines.com/event/cirrina-sessions-with-altinbas-basic-chanel-yulion-the-island-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-cabaret-voltaire-edinburgh-2027-02-19",
+  "club": "cabaret-voltaire-edinburgh",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "FLY | Joss Dean",
+  "djs": [
+   "Joss Dean"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/fly-joss-dean-edinburgh-cabaret-voltaire-2027-02-19-CdZzP234VSkPAovVCAepd",
+  "url": "https://www.technoairlines.com/event/fly-joss-dean-cabaret-voltaire-2027-02-19-fly-joss-dean-edinburgh-cabaret-voltaire-2027-02",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
