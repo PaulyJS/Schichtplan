@@ -49854,5 +49854,19 @@
   "url": "https://www.technoairlines.com/event/liam-wilson-extended-set-swg3-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-baalsaal-hamburg-2027-02-19",
+  "club": "baalsaal-hamburg",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "Nonchalant",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556811",
+  "url": "https://www.technoairlines.com/event/nonchalant-baalsaal-2027-02-12",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
