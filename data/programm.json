@@ -49890,5 +49890,21 @@
   "url": "https://www.technoairlines.com/event/art-club-mint-warehouse-friday-19th-february-mint-warehouse-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-hangar-34-liverpool-2027-02-19",
+  "club": "hangar-34-liverpool",
+  "date": "2027-02-19",
+  "time": "ab 22:00",
+  "title": "DVOID: Kirsty [ALL NIGHT LONG] Liverpool",
+  "djs": [
+   "KIRSTY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Liverpool/Hangar-34/DVOID-Kirsty-ALL-NIGHT-LONG-Liverpool/43257980/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/dvoid-kirsty-all-night-long-liverpool-hangar-34-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
