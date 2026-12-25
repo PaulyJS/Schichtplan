@@ -18530,16 +18530,19 @@
   "club": "nether-club-bukarest",
   "date": "2027-01-15",
   "time": "ab 23:00",
-  "title": "M.I.L.K",
+  "title": "M.I.L.K - No ressolution",
   "djs": [
-   "Stefan Hernandez"
+   "Sandraz",
+   "Amnesico",
+   "KATHERYNE",
+   "AMEDEUS"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2579789",
   "url": "https://www.technoairlines.com/event/m-i-l-k-nether-club-2027-01-15",
   "addedAt": 1797591352831,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-nitsa-barcelona-2027-01-15",
@@ -50717,6 +50720,43 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2616016",
   "url": "https://www.technoairlines.com/event/bloc-w-de-indirect-movement-mode-valens-turbina-2026-12-26",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-forge-club-bukarest-2027-01-15",
+  "club": "forge-club-bukarest",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "EU - Fri, 15 Jan - Extend the call",
+  "djs": [
+   "Michael Ius",
+   "FAUST",
+   "Kanghu"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2387570",
+  "url": "https://www.technoairlines.com/event/eu-fri-15-jan-extend-the-call-tba-2027-01-15",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-forge-club-bukarest-2027-02-19",
+  "club": "forge-club-bukarest",
+  "date": "2027-02-19",
+  "time": "ab 22:00",
+  "title": "A NIGHT WITH NIGHTCRAFT - IN BUCHAREST",
+  "djs": [
+   "Dalek",
+   "Meiremax",
+   "Neotroxian",
+   "Project Morpheus"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610193",
+  "url": "https://www.technoairlines.com/event/alphakore-2-forge-club-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  }
