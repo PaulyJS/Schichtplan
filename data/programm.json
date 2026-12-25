@@ -50277,5 +50277,21 @@
   "url": "https://www.technoairlines.com/event/taktwerk-invites-amp-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-turbinenhalle-oberhausen-2027-01-16",
+  "club": "turbinenhalle-oberhausen",
+  "date": "2027-01-16",
+  "time": "ab 19:00",
+  "title": "Gestört aber GeiL (Turbinenhalle 2)",
+  "djs": [
+   "Gestört aber GeiL"
+  ],
+  "price": "ab 34,59 €",
+  "priceMin": 34.59,
+  "ticketUrl": "https://www.eventim.de/noapp/event/21274405/",
+  "url": "https://www.mvp.de/oberhausen/veranstaltungen/gestoert-aber-geil-turbinenhalle-2-oberhausen/",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
