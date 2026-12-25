@@ -4082,12 +4082,13 @@
    "Polyamor"
   ],
   "flagship": false,
-  "priceMin": null,
+  "priceMin": 17,
   "ticketUrl": "https://ra.co/events/2559338",
   "url": "https://www.technoairlines.com/event/polyamor-ost-2027-02-05",
   "note": "Line-up TBA; Datum unsicher (eine RA-Liste nennt Sa 06.02.)",
   "addedAt": 1797257265091,
-  "updatedAt": 1797575033177
+  "updatedAt": 1798180412374,
+  "price": "ab 17 €"
  },
  {
   "id": "2027-02-05-budapest-arzenal-elysium-44",
@@ -7812,6 +7813,30 @@
   "updatedAt": 1798007330631
  },
  {
+  "id": "2027-07-23-sonnenstrand-cacao-beach-unreal-kuko",
+  "title": "Unreal pres. KUKO – Catharsis Tour (Sonnenstrand)",
+  "date": "2027-07-23",
+  "time": "23:00–06:00",
+  "venue": "Cacao Beach",
+  "city": "Sonnenstrand",
+  "country": "BG",
+  "djs": [
+   "KUKO"
+  ],
+  "labels": [
+   "Unreal"
+  ],
+  "flagship": true,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615890",
+  "url": "https://ra.co/events/2615890",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
+ },
+ {
   "id": "2027-07-24-berlin-dstrkt-onyx-after-pride",
   "title": "ONYX 'AFTER PRIDE'",
   "date": "2027-07-24",
@@ -7957,6 +7982,28 @@
   "updatedAt": 1798007330631
  },
  {
+  "id": "2027-09-18-berlin-ost-polyamor",
+  "title": "polyamor",
+  "date": "2027-09-18",
+  "time": "ab 23:00",
+  "venue": "OST",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [],
+  "labels": [
+   "Polyamor"
+  ],
+  "flagship": true,
+  "price": "ab 17 €",
+  "priceMin": 17,
+  "ticketUrl": null,
+  "url": "https://technobeatscloud.com/en/scene/promoters/polyamor",
+  "saleNote": "",
+  "note": "Line-up noch nicht angekündigt",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
+ },
+ {
   "id": "2027-11-06-warschau-sektor-6d-unreal-kuko",
   "title": "UNREAL presents: KUKO – Catharsis Tour (Warschau)",
   "date": "2027-11-06",
@@ -7979,6 +8026,28 @@
   "note": "",
   "addedAt": 1798094009409,
   "updatedAt": 1798094009409
+ },
+ {
+  "id": "2027-11-12-berlin-rso-polyamor",
+  "title": "polyamor",
+  "date": "2027-11-12",
+  "time": "ab 23:00",
+  "venue": "RSO.Berlin",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [],
+  "labels": [
+   "Polyamor"
+  ],
+  "flagship": true,
+  "price": "ab 17 €",
+  "priceMin": 17,
+  "ticketUrl": null,
+  "url": "https://technobeatscloud.com/en/scene/promoters/polyamor",
+  "saleNote": "",
+  "note": "Line-up noch nicht angekündigt",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
  },
  {
   "id": "2027-11-20-berlin-festsaal-kreuzberg-trancecore",
