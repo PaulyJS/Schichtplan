@@ -50243,5 +50243,21 @@
   "url": "https://www.technoairlines.com/event/kitty-hall-extended-set-the-loft-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-das-zimmer-mannheim-2027-02-19",
+  "club": "das-zimmer-mannheim",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "ALISHA Supersonic presents",
+  "djs": [
+   "ALISHA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581672",
+  "url": "https://www.technoairlines.com/event/alisha-supersonic-presents-das-zimmer-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
