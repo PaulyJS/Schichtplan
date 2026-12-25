@@ -50679,5 +50679,45 @@
   "url": "https://www.technoairlines.com/event/kult-pres-pablo-bozzi-kult-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-durer-kert-budapest-2027-01-29",
+  "club": "durer-kert-budapest",
+  "date": "2027-01-29",
+  "time": "ab 18:30",
+  "title": "OIEE'S TRANSITION 2027│One-day audiovisual festival",
+  "djs": [
+   "Palo Canto",
+   "OIEE",
+   "Maron",
+   "Meo Culpa",
+   "Eliézer",
+   "Jáky Chan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615232",
+  "url": "https://www.technoairlines.com/event/oiees-transition-2027%e2%94%82one-day-audiovisual-festival-durer-kert-2027-01-29",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-turbina-budapest-2026-12-26-2",
+  "club": "turbina-budapest",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Bloc w/ Dé, Indirect Movement, Mode, Valens",
+  "djs": [
+   "Dé",
+   "Indirect Movement",
+   "Mode",
+   "Valens"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616016",
+  "url": "https://www.technoairlines.com/event/bloc-w-de-indirect-movement-mode-valens-turbina-2026-12-26",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
