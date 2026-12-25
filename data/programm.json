@@ -11241,19 +11241,19 @@
   "title": "fabric NYD: Call Super, Quest, PARAMIDA, D. Tiffany, Hamish & Toby, Anna Wall, Mariiin",
   "djs": [
    "Call Super",
+   "Quest",
    "PARAMIDA",
    "Hamish & Toby",
-   "Quest",
    "D. Tiffany",
-   "Mariiin",
-   "Anna Wall"
+   "Anna Wall",
+   "Mariin"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2575025",
   "url": "https://www.technoairlines.com/event/fabric-nyd-special-guest-paramida-quest-d-tiffany-hamish-toby-fabric-2027-01-01",
   "addedAt": 1797504554631,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-fi-koln-2027-01-01",
@@ -15017,14 +15017,15 @@
   "title": "Palais: Spray Residency with Young Marco - 4 Fridays in Jan",
   "djs": [
    "Spray",
-   "Young Marco"
+   "Young Marco",
+   "FAFF"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://fever.pxf.io/c/8062654/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F843676",
   "url": "https://www.technoairlines.com/event/palais-very-special-residency-palais-2027-01-08",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-paloma-berlin-2027-01-08",
@@ -18625,14 +18626,16 @@
   "title": "Palais: Spray Residency with Evian Christ - 4 Fridays in Jan",
   "djs": [
    "Spray",
-   "Evian Christ"
+   "Evian Christ",
+   "Marie Malarie",
+   "Madelic"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2577532",
   "url": "https://www.technoairlines.com/event/palais-very-special-residency-palais-2027-01-15",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-paloma-berlin-2027-01-15",
@@ -20263,14 +20266,16 @@
   "djs": [
    "Logic1000",
    "FAUZIA",
-   "Asphodèle"
+   "Asphodèle",
+   "VNEE",
+   "Lily London"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://fever.pxf.io/c/8062654/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F843673",
   "url": "https://www.technoairlines.com/event/origins-special-guest-tba-palais-2027-01-16",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-paloma-berlin-2027-01-16",
@@ -22449,14 +22454,16 @@
   "title": "Palais: Spray Residency with Courtesy - 4 Fridays in Jan",
   "djs": [
    "Spray",
-   "Courtesy"
+   "Courtesy",
+   "S Ruston",
+   "Kitsta"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2577533",
   "url": "https://www.technoairlines.com/event/palais-very-special-residency-palais-2027-01-22",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-paloma-berlin-2027-01-22",
@@ -26055,13 +26062,18 @@
   "date": "2027-01-29",
   "time": "ab 21:00",
   "title": "N4 x Singularity x Percy Mingle x Sports Banger: 30+ Bass Bins",
-  "djs": [],
+  "djs": [
+   "Pete Cannon",
+   "Krunx",
+   "The Bass Injector",
+   "Dyson"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2597796",
   "url": "https://www.technoairlines.com/event/n4-x-singularity-x-percy-mingle-x-sports-banger-30-bass-bins-electric-brixton-2027-01-29",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-essaim-paris-2027-01-29",
@@ -26711,14 +26723,17 @@
   "title": "Palais 1st Birthday: Spray Residency b2b Spriitzz (All Night Long) - 4 Fridays in Jan",
   "djs": [
    "Spray",
-   "Spriitzz"
+   "Spriitzz",
+   "Sazzle",
+   "ODJ",
+   "Millian"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2577538",
   "url": "https://www.technoairlines.com/event/palais-very-special-residency-palais-2027-01-29",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-paloma-berlin-2027-01-29",
@@ -27268,7 +27283,7 @@
   "club": "village-underground-london",
   "date": "2027-01-29",
   "time": "ab 23:00",
-  "title": "Club Tales: Bridge & Friends [SOLD OUT]",
+  "title": "Club Tales: Bridge & Friends",
   "djs": [
    "BRIDGE (NY)"
   ],
@@ -27277,7 +27292,7 @@
   "ticketUrl": "https://ra.co/events/2580437",
   "url": "https://www.technoairlines.com/event/club-tales-bridge-friends-village-underground-2027-01-29",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-volt-mailand-2027-01-29",
@@ -28671,14 +28686,14 @@
    "Yazzus",
    "Lora Mipsum",
    "Stevie Cox",
-   "Mariin"
+   "Mariiin"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2584084",
   "url": "https://www.technoairlines.com/event/palais-1st-birthday-special-guests-tba-palais-2027-01-30",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-paloma-berlin-2027-01-30",
@@ -29007,9 +29022,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2570625",
-  "url": "https://www.technoairlines.com/event/modern-funktion-birthday-daytime-the-cause-2027-01-30",
+  "url": "https://ra.co/events/2570625",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-the-dba-manchester-2027-01-30",
@@ -46396,14 +46411,16 @@
   "time": "ab 22:00",
   "title": "KOKO Electronic: Jayda G",
   "djs": [
-   "Jayda G"
+   "Jayda G",
+   "CC:DISCO!",
+   "Natalie Robinson"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2587174",
   "url": "https://www.technoairlines.com/event/koko-electronic-jayda-g-koko-2027-02-12",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798195769578
  },
  {
   "id": "p-colour-factory-london-2027-02-12",
@@ -49904,6 +49921,158 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Liverpool/Hangar-34/DVOID-Kirsty-ALL-NIGHT-LONG-Liverpool/43257980/?sktag=15926",
   "url": "https://www.technoairlines.com/event/dvoid-kirsty-all-night-long-liverpool-hangar-34-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-club-cheek-london-2027-02-19",
+  "club": "club-cheek-london",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "clay. presents: Peverelist, DJ JM, Sazzle, Harri Pepper, Ammonite + Box5ive (Live)",
+  "djs": [
+   "Peverelist",
+   "DJ JM",
+   "Sazzle",
+   "Harri Pepper",
+   "Ammonite",
+   "Box5ive"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603436",
+  "url": "https://www.technoairlines.com/event/clay-presents-peverelist-dj-jm-sazzle-harri-pepper-ammonite-bo-club-cheek-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-colours-hoxton-london-2027-02-06",
+  "club": "colours-hoxton-london",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Eunice Beckmann UK Headline Show",
+  "djs": [
+   "Eunice Beckmann"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/London/Colours/Eunice-Beckmann-UK-Headline-Show/43393647/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/eunice-beckmann-uk-headline-show-colours-hoxton-2027-02-06",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-fire-lightbox-london-2027-01-01",
+  "club": "fire-lightbox-london",
+  "date": "2027-01-01",
+  "time": "ab 04:00",
+  "title": "AFTERPARTY - VANITY NYE afterhours: 4am - Midday",
+  "djs": [
+   "Francesco Poggi",
+   "Enrico Chirchiello",
+   "LOVERDOSE",
+   "erroneous"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614070",
+  "url": "https://www.technoairlines.com/event/vanity-afterhours-nye-afterparty-4am-midday-fire-lightbox-2027-01-01",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-fold-london-2027-02-19",
+  "club": "fold-london",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Sedef Adasï - All Night Long",
+  "djs": [
+   "Sedef Adasi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600619",
+  "url": "https://www.technoairlines.com/event/sedef-adasi-all-night-long-fold-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-palais-london-2027-02-19",
+  "club": "palais-london",
+  "date": "2027-02-19",
+  "time": "ab 19:00",
+  "title": "Palais: Dresden Residency - 4 Fridays in Feb",
+  "djs": [
+   "Dresden",
+   "Ivan Smagghe",
+   "Manfredas"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583842",
+  "url": "https://www.technoairlines.com/event/palais-dresden-residency-4-fridays-in-feb-palais-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-phonox-london-2027-02-19",
+  "club": "phonox-london",
+  "date": "2027-02-19",
+  "time": "ab 22:00",
+  "title": "SlapFunk x Phonox Double Header (19th)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608519",
+  "url": "https://www.technoairlines.com/event/slapfunk-x-phonox-double-header-19th-phonox-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-radial-london-2027-02-05",
+  "club": "radial-london",
+  "date": "2027-02-05",
+  "time": "ab 20:00",
+  "title": "Electrobar: DJ MELL G + Abduction",
+  "djs": [
+   "DJ MELL G",
+   "Alien Communications",
+   "Ste Roberts"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616685",
+  "url": "https://www.technoairlines.com/event/electrobar-dj-mell-g-abduction-radial-2027-02-05",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-the-glove-that-fits-london-2027-02-14",
+  "club": "the-glove-that-fits-london",
+  "date": "2027-02-14",
+  "time": "ab 15:00",
+  "title": "SP#003",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615193",
+  "url": "https://www.technoairlines.com/event/sp003-the-glove-that-fits-2027-02-14",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-venue-mot-london-2027-02-19",
+  "club": "venue-mot-london",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "XTD - 014 - Onur Özer",
+  "djs": [
+   "Onur Özer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2565272",
+  "url": "https://www.technoairlines.com/event/xtd-014-tba-venue-mot-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  }
