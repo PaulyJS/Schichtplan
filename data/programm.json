@@ -49795,5 +49795,48 @@
   "url": "https://xceed.me/it/foligno/event/mrc-bochka-boxing-day/249066",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-tanzhaus-west-frankfurt-am-main-2027-02-19",
+  "club": "tanzhaus-west-frankfurt-am-main",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "069 - ZERO SIX NINE Vol. VII",
+  "djs": [
+   "EDNA",
+   "Julchen",
+   "Ness"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613381",
+  "url": "https://www.technoairlines.com/event/069-zero-six-nine-vol-vii-tanzhaus-west-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-tokonoma-club-frankfurt-am-main-2027-02-19",
+  "club": "tokonoma-club-frankfurt-am-main",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "AOS X TOKONOMA W/ Egyptian Lover, Rene Wise, DJ Fuckoff, DJ MELL G & MORE",
+  "djs": [
+   "Egyptian Lover",
+   "Rene Wise",
+   "DJ Fuckoff",
+   "DJ MELL G",
+   "Inox Traxx",
+   "JSPRV35",
+   "LOVEFOXY",
+   "Maruwa",
+   "Bliss Inc.",
+   "Perra Inmunda"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571402",
+  "url": "https://www.technoairlines.com/event/aos-x-tokonoma-w-egyptian-lover-dj-fuckoff-dj-mell-g-more-tokonoma-club-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
  }
 ]
