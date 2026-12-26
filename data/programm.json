@@ -49970,5 +49970,19 @@
   "url": "https://www.technoairlines.com/event/mesalliance-maraxe-stk47-warehouse-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-bootshaus-koln-2027-02-08",
+  "club": "bootshaus-koln",
+  "date": "2027-02-08",
+  "time": "ab 16:00",
+  "title": "Early Access",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616203",
+  "url": "https://www.technoairlines.com/event/early-access-bootshaus-2027-02-08",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
