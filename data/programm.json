@@ -51201,5 +51201,21 @@
   "url": "https://www.technoairlines.com/event/lenta-2-0-depo-klub-2026-12-26",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-halle-622-zurich-2027-02-20",
+  "club": "halle-622-zurich",
+  "date": "2027-02-20",
+  "time": "",
+  "title": "John Summit at Halle 622",
+  "djs": [
+   "John Summit"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.johnsummitmusic.com/ctrl-escape-tour-uk-eu",
+  "url": "https://www.technoairlines.com/event/john-summit-at-halle-622-halle-622-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
