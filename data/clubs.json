@@ -5349,11 +5349,15 @@
   "city": "Paris",
   "country": "FR",
   "sound": "Techno · Hard Techno",
-  "note": "Koordinaten folgen.",
   "addedAt": 1797421580444,
   "address": "8 Boulevard de Bercy, 75012 Paris",
   "website": "https://phantom.paris/",
-  "instagram": "https://www.instagram.com/phantom.paris"
+  "instagram": "https://www.instagram.com/phantom.paris",
+  "lat": 48.83867,
+  "lng": 2.37848,
+  "sources": {
+   "technoairlines": "https://www.technoairlines.com/club/phantom-paris"
+  }
  },
  {
   "id": "rex-club-paris",
@@ -10788,8 +10792,9 @@
   "city": "Manchester",
   "country": "UK",
   "type": "Halle",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "11 Baring Street, Manchester M1 2PY"
  },
  {
   "id": "soundbox-blackpool",
@@ -11039,8 +11044,9 @@
   "name": "Lokschuppen Bielefeld",
   "city": "Bielefeld",
   "country": "DE",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "Stadtheider Straße 11, 33609 Bielefeld"
  },
  {
   "id": "boris-club-barcelona",
@@ -11141,8 +11147,12 @@
   "cityAlt": "Prague",
   "country": "CZ",
   "type": "Konzerthalle",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "area": "Holešovice",
+  "address": "Výstaviště Praha, Prag 7",
+  "lat": 50.1081,
+  "lng": 14.4317,
+  "capacity": 864
  },
  {
   "id": "romaero-baneasa-bukarest",
@@ -11682,5 +11692,37 @@
   },
   "note": "Koordinaten folgen.",
   "addedAt": 1798180576884
+ },
+ {
+  "id": "club-exil-vosendorf",
+  "name": "Club Exil",
+  "city": "Vösendorf",
+  "cityAlt": "Wien",
+  "country": "AT",
+  "address": "Marktstraße 13A, 2331 Vösendorf",
+  "sound": "Techno",
+  "aliases": [
+   "Exil",
+   "EXIL Wien"
+  ],
+  "sources": {
+   "ra": "https://ra.co/events/2616015"
+  },
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798267188259
+ },
+ {
+  "id": "stadion-legii-warszawa-warschau",
+  "name": "Stadion Legii Warszawa",
+  "city": "Warschau",
+  "cityAlt": "Warsaw",
+  "country": "PL",
+  "address": "Łazienkowska 3, Warszawa",
+  "type": "Stadion",
+  "aliases": [
+   "Stadion Miejski Legii Warszawa"
+  ],
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798267188259
  }
 ]
