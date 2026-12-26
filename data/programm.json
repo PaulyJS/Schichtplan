@@ -6802,13 +6802,17 @@
   "date": "2026-12-31",
   "time": "ab 21:00",
   "title": "New Year's Eve 2027 - Kastel",
-  "djs": [],
+  "djs": [
+   "Volkan Gunduz",
+   "Ymir",
+   "Manendria"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://bgc.li/liB/XlOPaP88",
   "url": "https://www.technoairlines.com/event/new-years-eve-2027-kastel-kastel-2026-12-31",
   "addedAt": 1797591484254,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-kater-blau-berlin-2026-12-31",
