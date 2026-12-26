@@ -29968,13 +29968,15 @@
   "date": "2027-02-06",
   "time": "ab 23:00",
   "title": "WE ARE ONE x MTW - TITAN [XXII]",
-  "djs": [],
+  "djs": [
+   "Ave (DE)"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2592372",
   "url": "https://www.technoairlines.com/event/we-are-one-x-mtw-titan-xxii-mtw-2027-02-06",
   "addedAt": 1797505064087,
-  "updatedAt": 1797505064087
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-now-wow-rotterdam-2027-02-06",
