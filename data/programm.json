@@ -47479,14 +47479,15 @@
   "djs": [
    "EDNA",
    "Julchen",
-   "Ness"
+   "Ness",
+   "Belgii"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2613381",
   "url": "https://www.technoairlines.com/event/069-zero-six-nine-vol-vii-tanzhaus-west-2027-02-19",
   "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-tokonoma-club-frankfurt-am-main-2027-02-19",
@@ -49846,6 +49847,36 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2601493",
   "url": "https://www.technoairlines.com/event/winson-all-night-long-warehouse-tba-alte-funke-druckerei-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-tanzhaus-west-frankfurt-am-main-2027-02-20",
+  "club": "tanzhaus-west-frankfurt-am-main",
+  "date": "2027-02-20",
+  "time": "ab 20:00",
+  "title": "Patrik Berg: Mensch & Maschine @Frankfurt am Main",
+  "djs": [
+   "Patrik Berg"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611061",
+  "url": "https://www.technoairlines.com/event/patrik-berg-mensch-maschine-frankfurt-am-main-tanzhaus-west-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-tokonoma-club-frankfurt-am-main-2027-02-20",
+  "club": "tokonoma-club-frankfurt-am-main",
+  "date": "2027-02-20",
+  "time": "ab 22:00",
+  "title": "Club Bizarre",
+  "djs": [],
+  "price": "20 €",
+  "priceMin": 20,
+  "ticketUrl": "https://ra.co/events/2604247",
+  "url": "https://www.technoairlines.com/event/club-bizarre-tokonoma-club-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
