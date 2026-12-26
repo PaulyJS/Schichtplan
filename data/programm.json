@@ -50325,5 +50325,21 @@
   "url": "https://www.technoairlines.com/event/into-reality-dennis-quin-all-night-long-xoyo-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-complex-maastricht-maastricht-2027-02-20",
+  "club": "complex-maastricht-maastricht",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Restricted Moments Tour",
+  "djs": [
+   "Restricted"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588441",
+  "url": "https://www.technoairlines.com/event/restricted-moments-tour-complex-maastricht-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
