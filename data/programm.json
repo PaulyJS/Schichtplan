@@ -13655,14 +13655,15 @@
    "SDJ",
    "Babs",
    "Marcos (HH/FQR)",
-   "mamba.exe"
+   "mamba.exe",
+   "Becky FM"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2579099",
   "url": "https://www.technoairlines.com/event/dba-x-hotline-the-dba-2027-01-08",
   "addedAt": 1797504786683,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-the-loco-klub-bristol-2027-01-08",
@@ -50475,6 +50476,56 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2617062",
   "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-ken-ming-zenyee-dawn-tempio-del-futuro-perduto-2027-01-29",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-amber-s-manchester-2027-02-20",
+  "club": "amber-s-manchester",
+  "date": "2027-02-20",
+  "time": "ab 22:00",
+  "title": "Saturdays at Amber's: House - Minimal - Electro",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/saturdays-at-ambers-house-minimal-electro-manchester-ambers-2027-02-20-CiB8fDsbJwzk8znQZea7v?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/saturdays-at-ambers-house-minimal-electro-ambers-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-stage-radio-manchester-2027-02-20",
+  "club": "stage-radio-manchester",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Just Dance We'll Talk Tomorrow",
+  "djs": [
+   "Maslow Unknown",
+   "Nico",
+   "Sam Davies",
+   "Cor",
+   "JR"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589648",
+  "url": "https://www.technoairlines.com/event/just-dance-well-talk-tomorrow-stage-radio-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-the-loft-manchester-2027-02-20",
+  "club": "the-loft-manchester",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "The Loft: Dan Shake (All Night Long)",
+  "djs": [
+   "Dan Shake"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Dan-Shake-All-Night-Long/43205208/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/the-loft-dan-shake-all-night-long-the-loft-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
