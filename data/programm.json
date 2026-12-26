@@ -51046,5 +51046,22 @@
   "url": "https://www.technoairlines.com/event/klub-camina-curses-zaatar-tba-karmen-camina-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-02-20",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-02-20",
+  "time": "ab 22:00",
+  "title": "Space 92",
+  "djs": [
+   "Space 92",
+   "Bjørnson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613871",
+  "url": "https://www.technoairlines.com/event/space-92-fridas-pier-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
