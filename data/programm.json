@@ -39791,7 +39791,7 @@
   "club": "nitsa-barcelona",
   "date": "2027-01-08",
   "time": "ab 23:59",
-  "title": "Nitsa | A+A: John Talabot All Night Long",
+  "title": "Nitsa → A+A: John Talabot All Night Long",
   "djs": [
    "John Talabot"
   ],
@@ -39800,7 +39800,7 @@
   "ticketUrl": "https://ra.co/events/2614383",
   "url": "https://www.technoairlines.com/event/nitsa-aa-john-talabot-all-night-long-nitsa-2027-01-08",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-m7-club-barcelona-2027-01-08",
@@ -49402,6 +49402,55 @@
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/notion-mph-at-garage-antwerp-garage-klub-2027-02-20-ChuZwJYgcdykYa5Nq8F3N?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
   "url": "https://www.technoairlines.com/event/notion-mph-at-garage-garage-klub-2027-02-20-2612001",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-02-20",
+  "club": "macarena-club-barcelona",
+  "date": "2027-02-20",
+  "time": "ab 17:00",
+  "title": "House of Ley (Daytime)",
+  "djs": [
+   "Ley DJ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613880",
+  "url": "https://www.technoairlines.com/event/house-of-ley-daytime-macarena-club-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-nitsa-barcelona-2027-02-20",
+  "club": "nitsa-barcelona",
+  "date": "2027-02-20",
+  "time": "ab 23:59",
+  "title": "Nitsa: Pastis & Buenri All Night Long",
+  "djs": [
+   "Pastis & Buenri"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612848",
+  "url": "https://www.technoairlines.com/event/nitsa-pastis-buenri-all-night-long-nitsa-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-02-20",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-02-20",
+  "time": "ab 23:59",
+  "title": "BAHN· [/\\·] TBA",
+  "djs": [
+   "Cyklos",
+   "stndrd"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613450",
+  "url": "https://www.technoairlines.com/event/bahn%c2%b7-%c2%b7-tba-razzmatazz-3-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
