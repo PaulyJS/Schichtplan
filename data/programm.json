@@ -24605,14 +24605,16 @@
   "time": "ab 20:00",
   "title": "Pack Swap: Decks & Live",
   "djs": [
-   "TWOFACEDKIMMY"
+   "TWOFACEDKIMMY",
+   "elva",
+   "eXpressivo"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2600844",
   "url": "https://www.technoairlines.com/event/pack-swap-decks-live-hafenklang-2027-01-29",
   "addedAt": 1797504705516,
-  "updatedAt": 1797504705516
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-hidden-manchester-2027-01-29",
@@ -49925,6 +49927,22 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3/Colours-31-presents-Jon-Mancini/43260838/?sktag=15926",
   "url": "https://www.technoairlines.com/event/colours-31-presents-jon-mancini-swg3-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-uebel-gefahrlich-hamburg-2027-02-20",
+  "club": "uebel-gefahrlich-hamburg",
+  "date": "2027-02-20",
+  "time": "ab 23:59",
+  "title": "STELLA BOSSI",
+  "djs": [
+   "STELLA BOSSI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/stella-bossi-hamburg-uebel-und-gefahrlich-2027-02-20-Ci2vgeW2qtGYsJ7Ghhozu?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/stella-bossi-uebel-gefahrlich-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
