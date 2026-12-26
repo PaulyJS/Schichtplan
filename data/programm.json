@@ -35551,14 +35551,14 @@
   "club": "elipamanoke-leipzig",
   "date": "2027-01-15",
   "time": "ab 23:59",
-  "title": "Eli Invites Sektor Evolution",
+  "title": "eli invites Sektor Evolution",
   "djs": [],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2611875",
   "url": "https://www.technoairlines.com/event/eli-invites-sektor-evolution-elipamanoke-2027-01-15",
   "addedAt": 1797850148540,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-elipamanoke-leipzig-2027-02-06",
@@ -50016,6 +50016,41 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/Mint-Warehouse/LOCKY-presents-Never-mind-the-blocks-Tour-LEEDS-Tickets/43275194/?sktag=15926",
   "url": "https://www.technoairlines.com/event/locky-presents-never-mind-the-blocks-tour-leeds-tickets-mint-warehouse-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-sky-club-leipzig-2027-02-20",
+  "club": "sky-club-leipzig",
+  "date": "2027-02-20",
+  "time": "ab 22:00",
+  "title": "Rave Generation 1995",
+  "djs": [
+   "Mad Max",
+   "Mijk van Dijk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2559982",
+  "url": "https://www.technoairlines.com/event/rave-generation-1995-sky-club-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-westhafen-leipzig-2027-02-20",
+  "club": "westhafen-leipzig",
+  "date": "2027-02-20",
+  "time": "ab 20:30",
+  "title": "KINKY ON Tour Leipzig",
+  "djs": [
+   "MILLA LOU",
+   "Illy Noize",
+   "LVDVIK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2521038",
+  "url": "https://www.technoairlines.com/event/kinky-on-tour-leipzig-westhafen-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
