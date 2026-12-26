@@ -50341,5 +50341,55 @@
   "url": "https://www.technoairlines.com/event/restricted-moments-tour-complex-maastricht-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-cadavra-madrid-2027-02-20",
+  "club": "cadavra-madrid",
+  "date": "2027-02-20",
+  "time": "ab 23:59",
+  "title": "CDVR with Pariah",
+  "djs": [
+   "Pariah"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608854",
+  "url": "https://www.technoairlines.com/event/cdvr-with-pariah-cadavra-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-fabrik-madrid-2027-02-20",
+  "club": "fabrik-madrid",
+  "date": "2027-02-20",
+  "time": "ab 18:00",
+  "title": "10º Aniversario de 150 by Fabrik",
+  "djs": [
+   "Headhunterz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611970",
+  "url": "https://www.technoairlines.com/event/10o-aniversario-de-150-by-fabrik-fabrik-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-specka-madrid-2027-02-06",
+  "club": "specka-madrid",
+  "date": "2027-02-06",
+  "time": "ab 23:59",
+  "title": "The Hacker I Halley Club",
+  "djs": [
+   "The Hacker",
+   "David Ponziano",
+   "Dani Surco"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612909",
+  "url": "https://www.technoairlines.com/event/the-hacker-i-halley-club-specka-2027-02-06",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
