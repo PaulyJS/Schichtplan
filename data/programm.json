@@ -4424,14 +4424,15 @@
    "PHÏA",
    "Ru6y",
    "Lyle Godfrey",
-   "Cadet-dj"
+   "Cadet-dj",
+   "Thomas + James"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2588744",
   "url": "https://www.technoairlines.com/event/vanish-x-volveste-x-accelerate-end-of-year-bash-la-cheetah-club-2026-12-29",
   "addedAt": 1797504938084,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-luzztro-warschau-2026-12-29",
@@ -49877,6 +49878,53 @@
   "priceMin": 20,
   "ticketUrl": "https://ra.co/events/2604247",
   "url": "https://www.technoairlines.com/event/club-bizarre-tokonoma-club-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-room-2-glasgow-2027-02-20",
+  "club": "room-2-glasgow",
+  "date": "2027-02-20",
+  "time": "ab 22:00",
+  "title": "MXGN [ALL NIGHT LONG] GLASGOW",
+  "djs": [
+   "MXGN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/Room2/Teletech-MXGN-ALL-NIGHT-LONG-Glasgow/43231849/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/mxgn-all-night-long-glasgow-room-2-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-sub-club-glasgow-2027-02-20",
+  "club": "sub-club-glasgow",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Subculture with Telford + Binh",
+  "djs": [
+   "Telford",
+   "Binh"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/subculture-with-telford-binh-glasgow-sub-club-2027-02-20-ChRb7tkmi3XtXqrca2Ca2?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/subculture-with-telford-binh-sub-club-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-swg3-glasgow-2027-02-20",
+  "club": "swg3-glasgow",
+  "date": "2027-02-20",
+  "time": "ab 17:00",
+  "title": "Colours 31 presents Jon Mancini",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3/Colours-31-presents-Jon-Mancini/43260838/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/colours-31-presents-jon-mancini-swg3-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
