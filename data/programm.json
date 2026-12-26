@@ -50810,5 +50810,21 @@
   "url": "https://shotgun.live/en/events/g-nesis-collectif-g-ometrik-room-2-du-warehouse",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-die-rakete-nurnberg-2027-02-20",
+  "club": "die-rakete-nurnberg",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Why So Serious: Gerd Janson",
+  "djs": [
+   "Gerd Janson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://dierakete.com/",
+  "url": "https://www.technoairlines.com/event/why-so-serious-gerd-janson-die-rakete-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
