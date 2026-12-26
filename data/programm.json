@@ -1,1585 +1,5 @@
 [
  {
-  "id": "p-74hall-istanbul-2026-12-25",
-  "club": "74hall-istanbul",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "Paolo Ferrara I İstanbul",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://bgc.li/liB/fWx2Q4M1",
-  "url": "https://www.technoairlines.com/event/paolo-ferrara-i-istanbul-74hall-2026-12-25",
-  "addedAt": 1797591484254,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-afrobar-catania-2026-12-25",
-  "club": "afrobar-catania",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "HOUSEX with DJ Tennis",
-  "djs": [
-   "DJ Tennis"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606016",
-  "url": "https://www.technoairlines.com/event/housex-with-dj-tennis-afrobar-2026-12-25",
-  "addedAt": 1797505221819,
-  "updatedAt": 1797505221819
- },
- {
-  "id": "p-amnesia-milano-mailand-2026-12-25",
-  "club": "amnesia-milano-mailand",
-  "date": "2026-12-25",
-  "time": "ab 23:30",
-  "title": "ILARIO ALICANTE - all night long",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2589095",
-  "url": "https://www.technoairlines.com/event/ilario-alicante-all-night-long-amnesia-milano-2026-12-25",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
- },
- {
-  "id": "p-apollo-club-mailand-2026-12-25",
-  "club": "apollo-club-mailand",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Apollo Xmas Party W/ Ape & Sala Radio",
-  "djs": [
-   "BOPINTROUBLE",
-   "Sanz7",
-   "Soundre"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608364",
-  "url": "https://www.technoairlines.com/event/apollo-xmas-party-w-ape-sala-radio-apollo-club-2026-12-25",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
- },
- {
-  "id": "p-arca-mailand-2026-12-25",
-  "club": "arca-mailand",
-  "date": "2026-12-25",
-  "time": "ab 18:00",
-  "title": "Take It Easy Xmas Party",
-  "djs": [
-   "Eternal Love",
-   "Tayga"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608417",
-  "url": "https://www.technoairlines.com/event/take-it-easy-xmas-party-arca-2026-12-25",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
- },
- {
-  "id": "p-astron-club-athen-2026-12-25",
-  "club": "astron-club-athen",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "ACN with Bekha Mujiri // Mavridis // Reaktiv (live) // Mint",
-  "djs": [
-   "Bekha Mujiri",
-   "Mavridis",
-   "Reaktiv"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602053",
-  "url": "https://www.technoairlines.com/event/acn-with-bekha-mujiri-mavridis-reaktiv-mint-astron-club-2026-12-25",
-  "addedAt": 1797591319684,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-audiodrome-alive-club-turin-2026-12-25",
-  "club": "audiodrome-alive-club-turin",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "OVER pres. NATALE with Luca Agnelli",
-  "djs": [
-   "Luca Agnelli"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2593516",
-  "url": "https://www.technoairlines.com/event/over-pres-natale-with-luca-agnelli-audiodrome-alive-club-2026-12-25",
-  "addedAt": 1797504816791,
-  "updatedAt": 1797504816791
- },
- {
-  "id": "p-bahnwarter-thiel-munchen-2026-12-25",
-  "club": "bahnwarter-thiel-munchen",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "Freitag mit Dominik Eulberg",
-  "djs": [
-   "Dominik Eulberg",
-   "Francesca",
-   "MRTI",
-   "Wanda Wild"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2596866",
-  "url": "https://www.technoairlines.com/event/freitag-mit-dominik-eulberg-bahnwarter-thiel-2026-12-25",
-  "addedAt": 1797504719610,
-  "updatedAt": 1797504719610
- },
- {
-  "id": "p-basic-club-neapel-2026-12-25",
-  "club": "basic-club-neapel",
-  "date": "2026-12-25",
-  "time": "ab 23:30",
-  "title": "BASIC Xmas • Napoli Segreta + Davide D'Amico",
-  "djs": [
-   "Napoli Segreta",
-   "Davide D'Amico"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2559993",
-  "url": "https://www.technoairlines.com/event/basic-xmas-napoli-segreta-basic-club-2026-12-25",
-  "addedAt": 1797504835547,
-  "updatedAt": 1797504835547
- },
- {
-  "id": "p-bassiani-tiflis-2026-12-25",
-  "club": "bassiani-tiflis",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "Zurkin [all night long]",
-  "djs": [
-   "Zurkin"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2580527",
-  "url": "https://www.technoairlines.com/event/zurkin-all-night-long-bassiani-2026-12-25",
-  "addedAt": 1797591385353,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-berghain-berlin-2026-12-25",
-  "club": "berghain-berlin",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "Finest XMAS",
-  "djs": [
-   "Margaret Dygas",
-   "nd_baumecker",
-   "Shonky"
-  ],
-  "price": "Abendkasse",
-  "priceMin": null,
-  "ticketUrl": "https://berghain.berlin/en/event/80807/",
-  "url": "https://berghain.berlin/en/event/80807/",
-  "addedAt": 1797424925451,
-  "updatedAt": 1797424925451
- },
- {
-  "id": "p-bootshaus-koln-2026-12-25",
-  "club": "bootshaus-koln",
-  "date": "2026-12-25",
-  "time": "ab 20:00",
-  "title": "EARLY ACCESS pres. Beswerda - FREE ENTRY",
-  "djs": [
-   "Beswerda",
-   "AVANT",
-   "Solique"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2586105",
-  "url": "https://www.technoairlines.com/event/early-access-pres-beswerda-bootshaus-2026-12-25",
-  "addedAt": 1797504688159,
-  "updatedAt": 1797504688159
- },
- {
-  "id": "p-bunker-turin-2026-12-25",
-  "club": "bunker-turin",
-  "date": "2026-12-25",
-  "time": "ab 18:00",
-  "title": "OUTCAST + SHINE ON YOU || XMAS GATHERING",
-  "djs": [
-   "Sugar Free",
-   "Cristian Sarde",
-   "Munir Nadir",
-   "Alex Dima",
-   "Alexia Glensy",
-   "Andrea Vietti",
-   "Jonny N Travis",
-   "Francesco Lupica",
-   "Denaila",
-   "Bakked",
-   "Lorenzo Aribone",
-   "Voodoos and Taboos"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607529",
-  "url": "https://www.technoairlines.com/event/outcast-shine-on-you-xmas-gathering-bunker-2026-12-25",
-  "addedAt": 1797504816791,
-  "updatedAt": 1797504816791
- },
- {
-  "id": "p-cadavra-madrid-2026-12-25",
-  "club": "cadavra-madrid",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "CDVR BOOTH",
-  "djs": [
-   "Andrea Zarco",
-   "EKEL",
-   "Rony Finkel"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591378",
-  "url": "https://www.technoairlines.com/event/booth-open-decks-cadavra-2026-12-25",
-  "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-cieloterra-rom-2026-12-25",
-  "club": "cieloterra-rom",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "25|12|26 A techno Christmas with Philippa Pacho",
-  "djs": [
-   "Philippa Pacho",
-   "Giorgio Gigli",
-   "Zerø",
-   "Gattonero",
-   "LPLPLP"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2593601",
-  "url": "https://www.technoairlines.com/event/a-techno-christmas-with-philippa-pacho-cieloterra-2026-12-25",
-  "addedAt": 1797504748699,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-climax-institutes-stuttgart-2026-12-25",
-  "club": "climax-institutes-stuttgart",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "LOMAX",
-  "djs": [
-   "Michael Clash Gottschalk"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2595906",
-  "url": "https://www.technoairlines.com/event/lomax-climax-institutes-2026-12-25",
-  "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
- },
- {
-  "id": "p-club04-zurich-2026-12-25",
-  "club": "club04-zurich",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "HÄRTI WIEHNACHTE x HYPNOTICA",
-  "djs": [
-   "LEØN"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2597814",
-  "url": "https://www.technoairlines.com/event/harti-wiehnachte-x-hypnotica-club04-2026-12-25",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-crack-bellmer-berlin-2026-12-25",
-  "club": "crack-bellmer-berlin",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "Zapped Records Holiday Special",
-  "djs": [
-   "Ana Karla",
-   "Annina",
-   "Daya Pruna",
-   "Jack Clark",
-   "Papa K"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2594605",
-  "url": "https://www.technoairlines.com/event/zapped-records-holiday-special-crack-bellmer-2026-12-25",
-  "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
- },
- {
-  "id": "p-cross-club-prag-2026-12-25",
-  "club": "cross-club-prag",
-  "date": "2026-12-25",
-  "time": "ab 20:00",
-  "title": "HARD RAVE & TECH HOUSE, TECHNO",
-  "djs": [
-   "Claire Noir",
-   "valeria noir"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2598945",
-  "url": "https://www.technoairlines.com/event/hard-rave-tech-house-techno-cross-club-2026-12-25",
-  "addedAt": 1797591089441,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-das-werk-wien-2026-12-25",
-  "club": "das-werk-wien",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Rave am Mittwoch X-Mas Edition",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2596673",
-  "url": "https://www.technoairlines.com/event/rave-am-mittwoch-x-mas-edition-das-werk-2026-12-25",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-das-zimmer-mannheim-2026-12-25",
-  "club": "das-zimmer-mannheim",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Karotte ANL",
-  "djs": [
-   "Karotte"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2574609",
-  "url": "https://www.technoairlines.com/event/karotte-anl-das-zimmer-2026-12-25",
-  "addedAt": 1797504968777,
-  "updatedAt": 1797504968777
- },
- {
-  "id": "p-den-anden-side-kopenhagen-2026-12-25",
-  "club": "den-anden-side-kopenhagen",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "XXMASMAXXING",
-  "djs": [
-   "Dj Algorythm",
-   "CF682",
-   "Dennis DAFG",
-   "dj Joe",
-   "SORT SIND"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602933",
-  "url": "https://www.technoairlines.com/event/xxmasmaxxing-den-anden-side-2026-12-25",
-  "addedAt": 1797591106742,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-der-weisse-hase-berlin-2026-12-25",
-  "club": "der-weisse-hase-berlin",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Techno Ihr Hasen",
-  "djs": [
-   "SUDO",
-   "Patrick Scuro",
-   "NIKO INCRAVALLE",
-   "Fabian Fischbach",
-   "Epicx",
-   "Bisk"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2598381",
-  "url": "https://www.technoairlines.com/event/techno-ihr-hasen-der-weise-hase-2026-12-25",
-  "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
- },
- {
-  "id": "p-drugstore-belgrad-2026-12-25",
-  "club": "drugstore-belgrad",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "HAD x WWA with Nastia Reigel",
-  "djs": [
-   "Nastia Reigel",
-   "Mamavitae",
-   ".rigid"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611779",
-  "url": "https://www.technoairlines.com/event/had-x-wwa-with-nastia-reigel-drugstore-2026-12-25",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-el-sotano-madrid-2026-12-25",
-  "club": "el-sotano-madrid",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "Pulser: Pelacha, Carlos Gila, EMZOO",
-  "djs": [
-   "Pelacha"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2578105",
-  "url": "https://www.technoairlines.com/event/pulser-pelacha-carlos-gila-emzoo-el-sotano-2026-12-25",
-  "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-frankhan-selectist-istanbul-2026-12-25",
-  "club": "frankhan-selectist-istanbul",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "Friday: Es Cubells & Rendezvous",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://bgc.li/liB/AkKJLh8b",
-  "url": "https://www.technoairlines.com/event/friday-es-cubells-rendezvous-frankhan-selectist-2026-12-25",
-  "addedAt": 1797591484254,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-fridas-pier-stuttgart-2026-12-25",
-  "club": "fridas-pier-stuttgart",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Mindshift pres. SHDW [ALL NIGHT LONG]",
-  "djs": [
-   "SHDW"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2575641",
-  "url": "https://www.technoairlines.com/event/mindshift-pres-shdw-all-night-long-fridas-pier-2026-12-25",
-  "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
- },
- {
-  "id": "p-galerie-kurzweil-darmstadt-2026-12-25",
-  "club": "galerie-kurzweil-darmstadt",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "Hometown Love with KIM SWIM",
-  "djs": [
-   "KIM SWIM"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2603129",
-  "url": "https://www.technoairlines.com/event/hometown-love-with-kim-swim-galerie-kurzweil-2026-12-25",
-  "addedAt": 1797505120205,
-  "updatedAt": 1797505120205
- },
- {
-  "id": "p-garage-noord-amsterdam-2026-12-25",
-  "club": "garage-noord-amsterdam",
-  "date": "2026-12-25",
-  "time": "ab 23:30",
-  "title": "Yalda with Jooon",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2596410",
-  "url": "https://www.technoairlines.com/event/yalda-with-jooon-garage-noord-2026-12-25",
-  "addedAt": 1797504644928,
-  "updatedAt": 1797504644928
- },
- {
-  "id": "p-gare-porto-porto-2026-12-25",
-  "club": "gare-porto-porto",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "DVS1 ALL NIGHT SET // LIGHTS BY STROBERT - Limited to 500 tickets",
-  "djs": [
-   "DVS1",
-   "Amulador"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2594172",
-  "url": "https://www.technoairlines.com/event/dvs1-all-night-set-lights-by-strobert-limited-to-500-tickets-gare-porto-2026-12-25",
-  "addedAt": 1797591511558,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-gate-milano-mailand-2026-12-25",
-  "club": "gate-milano-mailand",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Afro Rave",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606225",
-  "url": "https://www.technoairlines.com/event/afro-rave-gate-milano-2026-12-25",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
- },
- {
-  "id": "p-gewolbe-koln-2026-12-25",
-  "club": "gewolbe-koln",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "PhonoVision with Bergen & Various Identities, Carluschka & Mathilda, DJ Fucks Himself & HiHat",
-  "djs": [
-   "Carluschka",
-   "MATHILDA",
-   "DJ Fucks Himself",
-   "HiHat"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591749",
-  "url": "https://www.technoairlines.com/event/phonovision-with-bergen-various-identities-carluschka-mathilda-d-gewolbe-2026-12-25",
-  "addedAt": 1797504688159,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-halle02-heidelberg-2026-12-25",
-  "club": "halle02-heidelberg",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Cube",
-  "djs": [
-   "Move D",
-   "Twist (UK)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605180",
-  "url": "https://www.technoairlines.com/event/cubemas-halle02-2026-12-25",
-  "addedAt": 1797505141354,
-  "updatedAt": 1797505141354
- },
- {
-  "id": "p-humboldthain-club-berlin-2026-12-25",
-  "club": "humboldthain-club-berlin",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Christmas Charity Event // Delululand x CHB",
-  "djs": [
-   "Patchy",
-   "Paul Bauhaus",
-   "TANZBAER",
-   "DJ Hotcue",
-   "Lezza",
-   "DJ Spaßgetränk",
-   "EZA (DE)",
-   "HannaHandarbeit"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2589769",
-  "url": "https://www.technoairlines.com/event/christmas-afterparty-delululand-x-chb-humboldthain-club-2026-12-25",
-  "addedAt": 1797504483287,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-ilmuretto-jesolo-2026-12-25",
-  "club": "ilmuretto-jesolo",
-  "date": "2026-12-25",
-  "time": "ab 18:00",
-  "title": "Xmas Party - Franky Rizardo",
-  "djs": [
-   "Franky Rizardo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/event/xmas-party-franky-rizardo/01a1b3a1-ab7e-7614-8002-1fbca2c09b75",
-  "url": "https://www.technoairlines.com/event/xmas-party-franky-rizardo-ilmuretto-2026-12-25",
-  "addedAt": 1797505244209,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2026-12-25",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "PRISM pres Yanamaste",
-  "djs": [
-   "Yanamaste",
-   "Ronze"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2572382",
-  "url": "https://www.technoairlines.com/event/prism-pres-yanamaste-input-high-fidelity-dance-club-2026-12-25",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-jaeger-oslo-2026-12-25",
-  "club": "jaeger-oslo",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "Romjulsfestivalen 1e juledag: Øyvind Morken + Olefonken",
-  "djs": [
-   "Øyvind Morken",
-   "Olefonken"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591604",
-  "url": "https://www.technoairlines.com/event/romjulsfestivalen-1e-juledag-oyvind-morken-olefonken-jaeger-2026-12-25",
-  "addedAt": 1797591296387,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-jaki-koln-2026-12-25",
-  "club": "jaki-koln",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "Christmas Groove by Cologne Sessions & Alaaf and Kickin'",
-  "djs": [
-   "Hugo Hoppmann"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2594637",
-  "url": "https://www.technoairlines.com/event/christmas-groove-by-cologne-sessions-alaaf-and-kickin-jaki-2026-12-25",
-  "addedAt": 1797504688159,
-  "updatedAt": 1797504688159
- },
- {
-  "id": "p-karmakoma-belgrad-2026-12-25",
-  "club": "karmakoma-belgrad",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Lift Birthday with Gigi Testa, Nikola Vemić, Ali Guney",
-  "djs": [
-   "Gigi Testa",
-   "Nikola Vemic",
-   "Ali Guney"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2590195",
-  "url": "https://www.technoairlines.com/event/lift-birthday-with-gigi-testa-nikola-vemic-ali-guney-karmakoma-2026-12-25",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-kastel-istanbul-2026-12-25",
-  "club": "kastel-istanbul",
-  "date": "2026-12-25",
-  "time": "ab 21:00",
-  "title": "BATU (TR) + Eren Yildiz + DENIZ TEKIN + Manendria - Kastel",
-  "djs": [
-   "BATU (TR)",
-   "Eren Yildiz",
-   "Manendria"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://bgc.li/liB/pOCetgxN",
-  "url": "https://www.technoairlines.com/event/batu-tr-eren-yildiz-deniz-tekin-manendria-kastel-kastel-2026-12-25",
-  "addedAt": 1797591484254,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-kastel-istanbul-2026-12-25-2",
-  "club": "kastel-istanbul",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "YANKI",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://bgc.li/liB/Fq800FtW",
-  "url": "https://www.technoairlines.com/event/yanki-kastel-flow-2026-12-25",
-  "addedAt": 1797591484254,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-kauz-zurich-2026-12-25",
-  "club": "kauz-zurich",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "lush.xmas",
-  "djs": [
-   "Dualism",
-   "Mia Kaltes",
-   "Najesh & Artišoko"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599501",
-  "url": "https://www.technoairlines.com/event/lush-xmas-kauz-2026-12-25",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-kitkatclub-berlin-2026-12-25",
-  "club": "kitkatclub-berlin",
-  "date": "2026-12-25",
-  "time": "ab 20:00",
-  "title": "LIMINAL",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2595959",
-  "url": "https://www.technoairlines.com/event/liminal-kitkatclub-2026-12-25",
-  "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
- },
- {
-  "id": "p-kitkatclub-berlin-2026-12-25-2",
-  "club": "kitkatclub-berlin",
-  "date": "2026-12-25",
-  "time": "ab 20:00",
-  "title": "PSYCHO XxXMas",
-  "djs": [
-   "Ari Denaro"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2498224",
-  "url": "https://www.technoairlines.com/event/psycho-x-mas-kitkatclub-2026-12-25",
-  "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
- },
- {
-  "id": "p-klein-phonix-istanbul-2026-12-25",
-  "club": "klein-phonix-istanbul",
-  "date": "2026-12-25",
-  "time": "ab 21:00",
-  "title": "HER FREQUENCY",
-  "djs": [
-   "Ledi Cannit"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://bgc.li/liB/Du0aQoJU",
-  "url": "https://www.technoairlines.com/event/her-frequency-klein-phonix-2026-12-25",
-  "addedAt": 1797591484254,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-la-cova-hamburg-2026-12-25",
-  "club": "la-cova-hamburg",
-  "date": "2026-12-25",
-  "time": "ab 21:00",
-  "title": "Garten der Lüste - X-MAS-Special - Wild Sin -",
-  "djs": [
-   "Frank Leder"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599887",
-  "url": "https://www.technoairlines.com/event/garten-der-luste-x-mas-special-wild-sin-la-cova-2026-12-25",
-  "addedAt": 1797504705516,
-  "updatedAt": 1797504705516
- },
- {
-  "id": "p-lab-theclub-madrid-2026-12-25",
-  "club": "lab-theclub-madrid",
-  "date": "2026-12-25",
-  "time": "ab 20:00",
-  "title": "Space of Sound CHRISTMAS with De La Swing, Technasia",
-  "djs": [
-   "De La Swing",
-   "Technasia",
-   "AAfrAA",
-   "Abdon",
-   "jose fajardo",
-   "Nic Vesperi"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2577040",
-  "url": "https://www.technoairlines.com/event/space-of-sound-christmas-with-de-la-swing-technasia-lab-theclub-2026-12-25",
-  "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-laut-barcelona-2026-12-25",
-  "club": "laut-barcelona",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "TILECT: 21b + Alex Lauks & Røpe",
-  "djs": [
-   "21b",
-   "Alex Lauks",
-   "Røpe"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2588571",
-  "url": "https://www.technoairlines.com/event/tilect-21b-alex-lauks-rope-laut-2026-12-25",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-le-sucre-lyon-2026-12-25",
-  "club": "le-sucre-lyon",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Christmas club: Arm Aber Sexy x La Teuf de la Meuf",
-  "djs": [
-   "Cornelius Doctor",
-   "Reine Mayr",
-   "Maggy Smiss"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2592921",
-  "url": "https://www.technoairlines.com/event/christmas-club-arm-aber-sexy-x-la-teuf-de-la-meuf-le-sucre-2026-12-25",
-  "addedAt": 1797591455583,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-le-zoo-genf-2026-12-25",
-  "club": "le-zoo-genf",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "LOCAL HEADZ: AIEAIEAIE b2b Rebelo • Camille VMZ b2b Ecar [VJ Babyblazer]",
-  "djs": [
-   "AIEAIEAIE",
-   "Rebelo",
-   "Ecar"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591779",
-  "url": "https://www.technoairlines.com/event/local-headz-aieaieaie-b2b-rebelo-camille-vmz-b2b-ecar-le-zoo-2026-12-25",
-  "addedAt": 1797591529374,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-left-bank-tiflis-2026-12-25",
-  "club": "left-bank-tiflis",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "Left Bank Clubnight: Autumn Tree • Alexandra • DJ Tektonik",
-  "djs": [
-   "REZZ",
-   "Autumn Tree",
-   "Alexandra (GE)",
-   "Rezz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610797",
-  "url": "https://www.technoairlines.com/event/left-bank-clubnight-autumn-tree-alexandra-dj-tektonik-left-bank-2026-12-25",
-  "addedAt": 1797591385353,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2026-12-25",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2026-12-25",
-  "time": "ab 23:30",
-  "title": "Carrencà pres. Ferdinand Monk b2b Pau Roses All Night Long",
-  "djs": [
-   "Ferdinand Monk",
-   "Pau Rosés"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2582846",
-  "url": "https://www.technoairlines.com/event/carrenca-pres-ferdinand-monk-b2b-pau-roses-all-night-long-les-enfants-brillants-2026-12-25",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-lieberscholli-munchen-2026-12-25",
-  "club": "lieberscholli-munchen",
-  "date": "2026-12-25",
-  "time": "ab 15:00",
-  "title": "Ritual II / Rhythm is Ritual",
-  "djs": [
-   "Ignez",
-   "IZZYA",
-   "Melchiorr",
-   "Montague",
-   "Punktmidi",
-   "Nepōmuk",
-   "Seva Rosendorfer",
-   "tanjuesch"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2594770",
-  "url": "https://www.technoairlines.com/event/ritual-ii-rhythm-is-ritual-lieberscholli-2026-12-25",
-  "addedAt": 1797504719610,
-  "updatedAt": 1797504719610
- },
- {
-  "id": "p-lokschuppen-berlin-berlin-2026-12-25",
-  "club": "lokschuppen-berlin-berlin",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "PHASE:ONE XMAS B2B SPECIAL - FREE ENTRY TICKETS",
-  "djs": [
-   "Dshanna",
-   "dööskopp",
-   "Hendrik Nitsche",
-   "k4mi",
-   "LISIKO",
-   "Megaira",
-   "NYCTO",
-   "phlipzee",
-   "RichBeat",
-   "Segun",
-   "sterni (DE)",
-   "Varia Aves"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2572647",
-  "url": "https://www.technoairlines.com/event/phaseone-xmas-special-free-entry-tickets-lokschuppen-berlin-2026-12-25",
-  "addedAt": 1797504483287,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-lux-fragil-lissabon-2026-12-25",
-  "club": "lux-fragil-lissabon",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Luxxxmas: Sama' Abdulhadi, HNRQ, Kaitlyn b2b Shcuro, Inês Duarte",
-  "djs": [
-   "HNRQ",
-   "Sama' Abdulhadi",
-   "Inês Duarte",
-   "Shcuro"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2594746",
-  "url": "https://www.technoairlines.com/event/luxxxmas-sama-abdulhadi-hnrq-kaitlyn-b2b-shcuro-ines-duarte-lux-fragil-2026-12-25",
-  "addedAt": 1797591205861,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-m-bia-berlin-2026-12-25",
-  "club": "m-bia-berlin",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "SHØCC X-MAS special",
-  "djs": [
-   "Sopik",
-   "Popsen",
-   "NØ TiME",
-   "MØABEAT",
-   "ALICA RØUGH",
-   "mølly (on molly)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2566028",
-  "url": "https://www.technoairlines.com/event/shocc-x-mas-special-m-bia-2026-12-25",
-  "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
- },
- {
-  "id": "p-m7-club-barcelona-2026-12-25",
-  "club": "m7-club-barcelona",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "M7 presents /2 salas [Hard Techno] Farfacid, SuttleK, Vikky [Hard Bounce] SZG, Adviro, Spicy",
-  "djs": [
-   "SZG",
-   "SuttleK",
-   "Adviro"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2598695",
-  "url": "https://www.technoairlines.com/event/m7-presenta-szg-suttlek-vikky-farfacid-adviro-spicy-m7-club-2026-12-25",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-macarena-club-barcelona-2026-12-25",
-  "club": "macarena-club-barcelona",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "Salty Records",
-  "djs": [
-   "Almuedo",
-   "ildec",
-   "Pol K"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591233",
-  "url": "https://www.technoairlines.com/event/salty-records-macarena-club-2026-12-25",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-mastak-warschau-2026-12-25",
-  "club": "mastak-warschau",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Christmas Records",
-  "djs": [
-   "beccs",
-   "zenwerk",
-   "Samogulov",
-   "zeroday"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2580884",
-  "url": "https://www.technoairlines.com/event/christmas-records-mastak-2026-12-25",
-  "addedAt": 1797591215725,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-mondo-disko-madrid-2026-12-25",
-  "club": "mondo-disko-madrid",
-  "date": "2026-12-25",
-  "time": "ab 01:00",
-  "title": "EXTENDED: Daria Kolosova / ØTTA / Gerardo Niva",
-  "djs": [
-   "Daria Kolosova",
-   "ØTTA",
-   "Gerardo Niva",
-   "Øtta"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2583677",
-  "url": "https://www.technoairlines.com/event/extended-daria-kolosova-otta-gerardo-niva-mondo-2026-12-24",
-  "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-moog-barcelona-2026-12-25",
-  "club": "moog-barcelona",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "Serkin",
-  "djs": [
-   "Serkin"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591559",
-  "url": "https://www.technoairlines.com/event/serkin-moog-2026-12-25",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-mtkvarze-tiflis-2026-12-25",
-  "club": "mtkvarze-tiflis",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Rene • Innassi • Hatsvali • Joyc • slyerpaprika B2B Stormmentor",
-  "djs": [
-   "Innassi",
-   "Hatsvali",
-   "Joyc",
-   "slyerpaprika",
-   "Storm Mentor"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610752",
-  "url": "https://www.technoairlines.com/event/rene-innassi-hatsvali-joyc-slyerpaprika-b2b-stormmentor-mtkvarze-2026-12-25",
-  "addedAt": 1797591385353,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-muna-bad-klosterlausnitz-2026-12-25",
-  "club": "muna-bad-klosterlausnitz",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "WeihnachtsMuna",
-  "djs": [
-   "Flashbaxx",
-   "Sierra",
-   "Franz!",
-   "karete bu"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591823",
-  "url": "https://www.technoairlines.com/event/weihnachtsmuna-muna-2026-12-25",
-  "addedAt": 1797505103775,
-  "updatedAt": 1797505103775
- },
- {
-  "id": "p-nitsa-barcelona-2026-12-25",
-  "club": "nitsa-barcelona",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "Hedonika pres: relajadita [Open To Close] at Nitsa",
-  "djs": [
-   "relajadita"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2557864",
-  "url": "https://www.technoairlines.com/event/hedonika-pres-relajadita-open-to-close-at-nitsa-sala-apolo-2026-12-25",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-odonien-koln-2026-12-25",
-  "club": "odonien-koln",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Odonien Winter Rave - 25.12. - 1. Weihnachtstag",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605416",
-  "url": "https://www.technoairlines.com/event/odonien-winter-rave-25-12-1-weihnachtstag-odonien-2026-12-25",
-  "addedAt": 1797504688159,
-  "updatedAt": 1797504688159
- },
- {
-  "id": "p-palais-club-bar-munchen-2026-12-25",
-  "club": "palais-club-bar-munchen",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "CALIFORNIA DREAMING X PERMANENT TON",
-  "djs": [
-   "Karim"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600943",
-  "url": "https://www.technoairlines.com/event/california-dreaming-x-permanent-ton-palais-club-bar-2026-12-25",
-  "addedAt": 1797504719610,
-  "updatedAt": 1797504719610
- },
- {
-  "id": "p-pimpernel-munchen-2026-12-25",
-  "club": "pimpernel-munchen",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "Pimpernel All Night Long",
-  "djs": [
-   "JAN RIEG"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2601651",
-  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-25",
-  "addedAt": 1797504719610,
-  "updatedAt": 1797504719610
- },
- {
-  "id": "p-prozak-2-0-krakau-2026-12-25",
-  "club": "prozak-2-0-krakau",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "𝓱𝓪𝓹𝓹𝔂 𝗥𝗔𝗩𝗘 - Prozak 2.0",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2603842",
-  "url": "https://www.technoairlines.com/event/%f0%9d%93%b1%f0%9d%93%aa%f0%9d%93%b9%f0%9d%93%b9%f0%9d%94%82-%f0%9d%97%a5%f0%9d%97%94%f0%9d%97%a9%f0%9d%97%98-prozak-2-0-prozak-2-0-2026-12-25",
-  "addedAt": 1797591448289,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-razzmatazz-barcelona-2026-12-25",
-  "club": "razzmatazz-barcelona",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "RAZZCLUB: Mushka presenta Capital Cultural",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2588364",
-  "url": "https://www.technoairlines.com/event/razzclub-mushka-presenta-capital-cultural-razzmatazz-2026-12-25",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-robert-johnson-offenbach-am-main-2026-12-25",
-  "club": "robert-johnson-offenbach-am-main",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "Holy Friday / André Galluzzi / Ata / Cinthie",
-  "djs": [
-   "André Galluzzi",
-   "Ata",
-   "Cinthie"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2578807",
-  "url": "https://www.technoairlines.com/event/holy-friday-andre-galluzzi-ata-cinthie-robert-johnson-2026-12-25",
-  "addedAt": 1797505064087,
-  "updatedAt": 1797505064087
- },
- {
-  "id": "p-romantica-stuttgart-2026-12-25",
-  "club": "romantica-stuttgart",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "WEVIEW ⁄⁄⁄ Special X-Mas-All-Nighter ⁄⁄⁄ HÄNSN b2b Dominik Krammer",
-  "djs": [
-   "Dominik Krammer",
-   "Hansn"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607316",
-  "url": "https://www.technoairlines.com/event/weview-%e2%81%84%e2%81%84%e2%81%84-special-x-mas-all-nighter-%e2%81%84%e2%81%84%e2%81%84-hansn-b2b-dominik-krammer-romantica-2026-12-25",
-  "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
- },
- {
-  "id": "p-sala-siroco-madrid-2026-12-25",
-  "club": "sala-siroco-madrid",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "CIRCUITO ELÉCTRICO/ Christmas Edition",
-  "djs": [
-   "Sarcophago",
-   "Belkan"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://fever.pxf.io/c/8062654/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F876407",
-  "url": "https://www.technoairlines.com/event/circuito-electrico-christmas-edition-sala-siroco-2026-12-25",
-  "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-shelter-amsterdam-2026-12-25",
-  "club": "shelter-amsterdam",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Kyra Khaldi, Sam Girling B2B Julian Anthony",
-  "djs": [
-   "Kyra Khaldi",
-   "Sam Girling",
-   "Julian Anthony (US)",
-   "lizz.e",
-   "Tykov"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2572548",
-  "url": "https://www.technoairlines.com/event/kyra-khaldi-sam-girling-b2b-julian-anthony-shelter-2026-12-25",
-  "addedAt": 1797504644928,
-  "updatedAt": 1797504644928
- },
- {
-  "id": "p-slaktkyrkan-stockholm-2026-12-25",
-  "club": "slaktkyrkan-stockholm",
-  "date": "2026-12-25",
-  "time": "ab 21:00",
-  "title": "Hjafri + Friends I Christmas Day Pop-Up",
-  "djs": [
-   "Hjafri",
-   "JONOS"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606451",
-  "url": "https://www.technoairlines.com/event/hjafri-friends-i-christmas-day-pop-up-slaktkyrkan-2026-12-25",
-  "addedAt": 1797591285911,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-smolna-warschau-2026-12-25",
-  "club": "smolna-warschau",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Christmas Day 1: Razjeb",
-  "djs": [
-   "Anela",
-   "iLAN",
-   "KASSANDRA",
-   "BBN (PL)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2560030",
-  "url": "https://www.technoairlines.com/event/i-dzien-swiat-smolna-2026-12-25",
-  "addedAt": 1797591215725,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-sound-department-taranto-2026-12-25",
-  "club": "sound-department-taranto",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "SOUND DEPT 25 DEC W/ Rebekah and Freddy K",
-  "djs": [
-   "Rebekah",
-   "Freddy K",
-   "Cosimo Colella",
-   "YORG"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2593502",
-  "url": "https://www.technoairlines.com/event/sound-dept-25-dec-w-rebekah-and-freddy-k-sound-department-2026-12-25",
-  "addedAt": 1797505269236,
-  "updatedAt": 1797505269236
- },
- {
-  "id": "p-specka-madrid-2026-12-25",
-  "club": "specka-madrid",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "Casa Pangea Especial Navidad I Specka Club",
-  "djs": [
-   "Luci B",
-   "Cilla (AU)",
-   "pHer Enough"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2594966",
-  "url": "https://www.technoairlines.com/event/casa-pangea-especial-navidad-i-specka-club-specka-2026-12-25",
-  "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-supermarket-zurich-2026-12-25",
-  "club": "supermarket-zurich",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Planet Voltage",
-  "djs": [
-   "Jichael Mackson",
-   "Andrea Ferlin",
-   "Bohnenblust"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2597945",
-  "url": "https://www.technoairlines.com/event/planet-voltage-supermarket-2026-12-25",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-tanzhaus-west-frankfurt-am-main-2026-12-25",
-  "club": "tanzhaus-west-frankfurt-am-main",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "MOVE X-MAS RAVE 2026",
-  "djs": [
-   "MRCL",
-   "Vero",
-   "Justin Hahn",
-   "Jayzo",
-   "Steven Shade",
-   "Chris Hartwig",
-   "MARIO CORTES (GER)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2593488",
-  "url": "https://www.technoairlines.com/event/move-x-mas-rave-2026-tanzhaus-west-2026-12-25",
-  "addedAt": 1797504731451,
-  "updatedAt": 1797504731451
- },
- {
-  "id": "p-tempio-del-futuro-perduto-mailand-2026-12-25",
-  "club": "tempio-del-futuro-perduto-mailand",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Oriental Techno Club - 東極玄音寺: An Chen, Morva, Shū (FREE ENTRY)",
-  "djs": [
-   "An Chen",
-   "Morva",
-   "SHŪ"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2590978",
-  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-an-chen-morva-shu-tempio-del-futuro-perduto-2026-12-25",
-  "addedAt": 1797504668679,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-tenax-florenz-2026-12-25",
-  "club": "tenax-florenz",
-  "date": "2026-12-25",
-  "time": "ab 23:30",
-  "title": "Tenax w/Silvie Loto,Easttown,Leo Dessi",
-  "djs": [
-   "Silvie Loto",
-   "Easttown"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608805",
-  "url": "https://www.technoairlines.com/event/tenax-w-silvie-lotoeasttownleo-dessi-tenax-2026-12-25",
-  "addedAt": 1797505230025,
-  "updatedAt": 1797505230025
- },
- {
-  "id": "p-the-bassement-madrid-2026-12-25",
-  "club": "the-bassement-madrid",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "REBELS pres. Dj Pepo All Night Long",
-  "djs": [
-   "Dj Pepo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600295",
-  "url": "https://www.technoairlines.com/event/rebels-pres-dj-pepo-all-night-long-the-bassement-2026-12-25",
-  "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-the-mash-house-edinburgh-2026-12-25",
-  "club": "the-mash-house-edinburgh",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Headset Christmas Day [4 Rooms]",
-  "djs": [
-   "Eclair Fifi",
-   "LWS",
-   "Smiff",
-   "Yonic",
-   "Lowree",
-   "Darrell Pulse",
-   "Civic Grief",
-   "monicat",
-   "Fierro Grande",
-   "Skillis",
-   "DV60",
-   "Lara Sinclair"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2575367",
-  "url": "https://www.technoairlines.com/event/headset-christmas-day-4-rooms-the-mash-house-2026-12-25",
-  "addedAt": 1797504920836,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-the-wall-club-neapel-2026-12-25",
-  "club": "the-wall-club-neapel",
-  "date": "2026-12-25",
-  "time": "ab 21:00",
-  "title": "Tendenza x BCCO: Christmas Edition",
-  "djs": [
-   "Luigi Madonna",
-   "Simone Zino",
-   "Jesooria",
-   "Emmef"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2570721",
-  "url": "https://www.technoairlines.com/event/tendenza-x-bcco-christmas-edition-the-wall-club-2026-12-25",
-  "addedAt": 1797504835547,
-  "updatedAt": 1797504835547
- },
- {
-  "id": "p-tokonoma-club-frankfurt-am-main-2026-12-25",
-  "club": "tokonoma-club-frankfurt-am-main",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "Circle (Winter Bloom)",
-  "djs": [
-   "Yamour",
-   "Johannes Albert",
-   "Dawit Asfaha",
-   "DJoy"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599537",
-  "url": "https://www.technoairlines.com/event/circle-winter-bloom-tokonoma-club-2026-12-25",
-  "addedAt": 1797504731451,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-under-bron-stockholm-2026-12-25",
-  "club": "under-bron-stockholm",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "XMAS SPECIAL: Markus Sommer, PD, Joli",
-  "djs": [
-   "Markus Sommer"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2588112",
-  "url": "https://www.technoairlines.com/event/xmas-special-markus-sommer-pd-joli-under-bron-2026-12-25",
-  "addedAt": 1797591285911,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-void-club-hall-berlin-2026-12-25",
-  "club": "void-club-hall-berlin",
-  "date": "2026-12-25",
-  "time": "23:00–05:00",
-  "title": "ENTER THE VOID #83 – X-MAS EDITION",
-  "djs": [
-   "Lady Tracy",
-   "Antiquis Anima",
-   "Kumatai",
-   "Interkonekt",
-   "Flow TNTS",
-   "IRAD"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://de.ra.co/events/2599747",
-  "url": "https://www.void-club.de",
-  "addedAt": 1797425109745,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-zentralwascherei-zurich-2026-12-25",
-  "club": "zentralwascherei-zurich",
-  "date": "2026-12-25",
-  "time": "ab 19:00",
-  "title": "ZW-QUEERMESS",
-  "djs": [
-   "Mani (CH)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2603001",
-  "url": "https://www.technoairlines.com/event/zw-queermess-zentralwascherei-2026-12-25",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-74hall-istanbul-2026-12-26",
-  "club": "74hall-istanbul",
-  "date": "2026-12-26",
-  "time": "ab 21:30",
-  "title": "NIKOLINA  & HADES - ISTANBUL 26 DEC 2026",
-  "djs": [
-   "NIKOLINA_",
-   "Hádes",
-   "Arda Yazkan",
-   "Taha Sezgin",
-   "SlREN"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://bgc.li/liB/KDcnz6as",
-  "url": "https://www.technoairlines.com/event/nikolina-istanbul-74hall-2026-12-26",
-  "addedAt": 1797591484254,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-about-blank-berlin-2026-12-26",
   "club": "about-blank-berlin",
   "date": "2026-12-26",
@@ -1731,25 +151,6 @@
   "url": "https://www.technoairlines.com/event/neuhm-tony-humphries-aldo-rosati-basic-club-2026-12-26",
   "addedAt": 1797504835547,
   "updatedAt": 1797504835547
- },
- {
-  "id": "p-basing-house-london-2026-12-26",
-  "club": "basing-house-london",
-  "date": "2026-12-26",
-  "time": "ab 18:00",
-  "title": "MAJS HOUSE PARTY - BOXING DAY SPECIAL + AFTER PARTY - TECH HOUSE// DEEP HOUSE// TRIBAL// AMA",
-  "djs": [
-   "Shenin Amara",
-   "B3",
-   "EMLEE",
-   "KEMADA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2560655",
-  "url": "https://www.technoairlines.com/event/majs-house-party-boxing-day-special-after-party-tech-house-dee-basing-house-2026-12-26",
-  "addedAt": 1797504582792,
-  "updatedAt": 1797504582792
  },
  {
   "id": "p-bassiani-tiflis-2026-12-26",
@@ -5410,23 +3811,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-wigwam-dublin-2026-12-27",
-  "club": "wigwam-dublin",
-  "date": "2026-12-27",
-  "time": "ab 22:00",
-  "title": "SOAP PRESENTS: davyboi",
-  "djs": [
-   "davyboi",
-   "Davyboi"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2508785",
-  "url": "https://www.technoairlines.com/event/soap-presents-xxxxxxx-wigwam-2026-12-27",
-  "addedAt": 1797591324291,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-xoyo-london-2026-12-27",
   "club": "xoyo-london",
   "date": "2026-12-27",
@@ -7179,22 +5563,6 @@
   "ticketUrl": "https://ra.co/events/2559183",
   "url": "https://www.technoairlines.com/event/encore-present-new-year-eve-special-guest-thaylo-button-factory-2026-12-31",
   "addedAt": 1797591324291,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-cabaret-aleatoire-marseille-2026-12-31",
-  "club": "cabaret-aleatoire-marseille",
-  "date": "2026-12-31",
-  "time": "ab 22:00",
-  "title": "Omerta & Cabaret Aléatoire Présentent: NEW YEAR XXL ACT II",
-  "djs": [
-   "ALT8"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2550740",
-  "url": "https://www.technoairlines.com/event/omerta-cabaret-aleatoire-presentent-new-year-xxl-act-ii-cabaret-aleatoire-2026-12-31",
-  "addedAt": 1797591473777,
   "updatedAt": 1798023364839
  },
  {
@@ -14955,24 +13323,6 @@
   "ticketUrl": "https://ra.co/events/2564993",
   "url": "https://www.technoairlines.com/event/syztemiq-v-0-tba-2027-01-08",
   "addedAt": 1797591352831,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-nordstern-basel-2027-01-08",
-  "club": "nordstern-basel",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "davyboi",
-  "djs": [
-   "davyboi",
-   "Valorin",
-   "Davyboi"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599182",
-  "url": "https://www.technoairlines.com/event/davyboi-nordstern-2027-01-08",
-  "addedAt": 1797591535504,
   "updatedAt": 1798023364839
  },
  {
@@ -27452,20 +25802,6 @@
   "updatedAt": 1797504731451
  },
  {
-  "id": "p-74hall-istanbul-2027-01-30",
-  "club": "74hall-istanbul",
-  "date": "2027-01-30",
-  "time": "ab 22:00",
-  "title": "MaveraLAB Presents: Kø:lab | Donchoppa & Anuuk DARK SOCIETY SERIES",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://bgc.li/liB/Klae8wmD",
-  "url": "https://www.technoairlines.com/event/maveralab-presents-kolab-donchoppa-anuuk-dark-society-series-74hall-2027-01-30",
-  "addedAt": 1797591484254,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-aaniwalli-helsinki-2027-01-30",
   "club": "aaniwalli-helsinki",
   "date": "2027-01-30",
@@ -28508,29 +26844,6 @@
   "updatedAt": 1797504644928
  },
  {
-  "id": "p-lokschuppen-berlin-berlin-2027-01-30",
-  "club": "lokschuppen-berlin-berlin",
-  "date": "2027-01-30",
-  "time": "ab 23:00",
-  "title": "TOUCHÉ w/ DJ Hyperdrive, Stef de Haan, FANK",
-  "djs": [
-   "DJ Hyperdrive",
-   "Obscure Shape",
-   "Cybersex",
-   "Stef de Haan",
-   "FANK",
-   "Lukas Meunier",
-   "L-AUX",
-   "Filialleiter"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2555162",
-  "url": "https://www.technoairlines.com/event/touche-lokschuppen-berlin-2027-01-30",
-  "addedAt": 1797504483287,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-magazine-london-london-2027-01-30",
   "club": "magazine-london-london",
   "date": "2027-01-30",
@@ -29532,30 +27845,6 @@
   "url": "https://www.technoairlines.com/event/the-loft-obskur-friends-the-loft-2027-01-31",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
- },
- {
-  "id": "p-thuishaven-amsterdam-2027-01-31",
-  "club": "thuishaven-amsterdam",
-  "date": "2027-01-31",
-  "time": "ab 13:00",
-  "title": "31 JAN - Thuishaven with Morgan Seatree 5HRS",
-  "djs": [
-   "Morgan Seatree",
-   "Helena Lauwaert",
-   "Jolani Jhones",
-   "Megra",
-   "Arman John",
-   "Azzurro",
-   "DJ IP",
-   "Hurts",
-   "The Rocketman"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2587345",
-  "url": "https://www.technoairlines.com/event/thuishaven-with-morgan-seatree-5hrs-thuishaven-2027-01-31",
-  "addedAt": 1797504644928,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-wigwam-dublin-2027-01-31",
@@ -31903,27 +30192,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-schrotty-koln-2027-02-05",
-  "club": "schrotty-koln",
-  "date": "2027-02-05",
-  "time": "ab 20:00",
-  "title": "303 presents Carnival at Schrotty",
-  "djs": [
-   "SANTØS",
-   "DJ DRECKISCH",
-   "SHVDZ",
-   "SUSKA",
-   "NAKAMA",
-   "Miss Rapid"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599099",
-  "url": "https://www.technoairlines.com/event/303-presents-carnival-schrotty-2027-02-06",
-  "addedAt": 1797504688159,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-sissis-amsterdam-2027-02-06",
   "club": "sissis-amsterdam",
   "date": "2027-02-06",
@@ -32659,24 +30927,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-postgarage-graz-2026-12-25",
-  "club": "postgarage-graz",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Xmess Extreme Vol. 5",
-  "djs": [
-   "DJ Vibekiller",
-   "Felix Roth",
-   "Mischkonsum"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611052",
-  "url": "https://www.technoairlines.com/event/xmess-extreme-vol-5-postgarage-2026-12-25",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-postgarage-graz-2026-12-30",
   "club": "postgarage-graz",
   "date": "2026-12-30",
@@ -32689,26 +30939,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2608555",
   "url": "https://www.technoairlines.com/event/lowkey-wednesday-pre-nye-edition-postgarage-2026-12-30",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-fomo-baku-2026-12-25",
-  "club": "fomo-baku",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "FOMO x MARD Boston 168 [ BPITCH - IT] OTHR live / UNSEEN b2b B9RK / PORTALBONNER",
-  "djs": [
-   "Boston 168",
-   "OTHR",
-   "B9RK",
-   "UNSEEN",
-   "PORTALBONER"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2587176",
-  "url": "https://www.technoairlines.com/event/fomo-x-mard-fomo-2026-12-25",
   "addedAt": 1797677312703,
   "updatedAt": 1798023364839
  },
@@ -33017,22 +31247,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2606969",
   "url": "https://www.technoairlines.com/event/perceval-techno-cavalerie-d-club-2027-01-29",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-folklor-lausanne-2026-12-25",
-  "club": "folklor-lausanne",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "Liquid Dimensions /// Z3nkai - Alice - Amazon - Akayun - Xta'J - Absolem",
-  "djs": [
-   "Xta'J"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608545",
-  "url": "https://www.technoairlines.com/event/liquid-dimensions-z3nkai-alice-amazon-akayun-xtaj-absol-folklor-2026-12-25",
   "addedAt": 1797677312703,
   "updatedAt": 1798023364839
  },
@@ -33361,25 +31575,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-oven-club-valencia-2026-12-25",
-  "club": "oven-club-valencia",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "FinoFino + Pizzicatto b2b Brieela + Marc Strap /Bar: Cross + Muller + Flaco Track + Pigmento S",
-  "djs": [
-   "Fino Fino",
-   "Pizzicatto",
-   "Brieela",
-   "Cross"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606857",
-  "url": "https://www.technoairlines.com/event/finofino-pizzicatto-b2b-brieela-marc-strap-bar-cross-muller-oven-club-2026-12-25",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-oven-club-valencia-2026-12-26",
   "club": "oven-club-valencia",
   "date": "2026-12-26",
@@ -33429,40 +31624,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2596779",
   "url": "https://www.technoairlines.com/event/felipe-valenzuela-pau-perez-ladrillovitz-bar-cameron-strange-oven-club-2026-12-31",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-spook-club-valencia-2026-12-25",
-  "club": "spook-club-valencia",
-  "date": "2026-12-25",
-  "time": "ab 18:00",
-  "title": "Wateke x Spook club",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2587195",
-  "url": "https://www.technoairlines.com/event/wateke-x-spook-club-spook-club-2026-12-25",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-spook-club-valencia-2026-12-25-2",
-  "club": "spook-club-valencia",
-  "date": "2026-12-25",
-  "time": "ab 19:00",
-  "title": "BUGANVILLA · 5º ANIVERSARIO: Christmas Special - Sunbox/Spook Club",
-  "djs": [
-   "Charly S",
-   "Clemente (ES)",
-   "Fes Bondat",
-   "alvar.",
-   "Gurrex"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2579551",
-  "url": "https://www.technoairlines.com/event/buganvilla-%c2%b7-5o-aniversario-christmas-special-sunbox-spook-club-spook-club-2026-12-25",
   "addedAt": 1797677312703,
   "updatedAt": 1798023364839
  },
@@ -33898,25 +32059,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-karmen-camina-strasbourg-2026-12-25",
-  "club": "karmen-camina-strasbourg",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "SUPPORT YOUR LOCAL SCENE [Bjr Alex & Vod Kasat • teinture-mère & user8806 • 1client & itako]",
-  "djs": [
-   "Bjr Alex",
-   "Vod Kasat",
-   "1client",
-   "itako"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2604213",
-  "url": "https://www.technoairlines.com/event/support-your-local-scene-bjr-alex-vod-kasat-teinture_mere-user8-karmen-camina-2026-12-25",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-karmen-camina-strasbourg-2026-12-26",
   "club": "karmen-camina-strasbourg",
   "date": "2026-12-26",
@@ -34046,20 +32188,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-raze-palanga-2026-12-25",
-  "club": "raze-palanga",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "RąžėS KALĖDOS || Birds ~ Nocturno ~ Snatch",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607696",
-  "url": "https://www.technoairlines.com/event/razes-kaledos-birds-nocturno-snatch-raze-2026-12-25",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-raze-palanga-2026-12-31",
   "club": "raze-palanga",
   "date": "2026-12-31",
@@ -34091,25 +32219,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2607704",
   "url": "https://www.technoairlines.com/event/razes-naujieji-oyster-less-feeling-cport-cistema-live-hades-raze-2026-12-31",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-nod-chisinau-2026-12-25",
-  "club": "nod-chisinau",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "HORDE christmas",
-  "djs": [
-   "Lina K",
-   "Spaaax",
-   "KIKA (MD)",
-   "Michmillet"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612144",
-  "url": "https://www.technoairlines.com/event/horde-christmas-nod-2026-12-25",
   "addedAt": 1797677312703,
   "updatedAt": 1798023364839
  },
@@ -34592,25 +32701,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-inkonst-malmo-2026-12-25",
-  "club": "inkonst-malmo",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "Juldagen: ICN x Skyddsrum 4 Years",
-  "djs": [
-   "Kappen",
-   "Pentti Igor",
-   "TINDRA",
-   "Athena"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610238",
-  "url": "https://www.technoairlines.com/event/juldagen-icn-x-skyddsrum-4-years-inkonst-2026-12-25",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-inkonst-malmo-2026-12-31",
   "club": "inkonst-malmo",
   "date": "2026-12-31",
@@ -34876,27 +32966,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2587442",
   "url": "https://www.technoairlines.com/event/freitumxxx-fitzroy-2027-02-06",
-  "addedAt": 1797850010407,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-golden-gate-berlin-2026-12-25",
-  "club": "golden-gate-berlin",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "Goldene Nacht",
-  "djs": [
-   "Red Pig Flower",
-   "Handmade",
-   "Neco",
-   "Linda shiro",
-   "Sqim",
-   "Moogli"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602012",
-  "url": "https://www.technoairlines.com/event/goldene-nacht-golden-gate-2026-12-25",
   "addedAt": 1797850010407,
   "updatedAt": 1798023364839
  },
@@ -35494,33 +33563,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-ritter-butzke-berlin-2026-12-25",
-  "club": "ritter-butzke-berlin",
-  "date": "2026-12-25",
-  "time": "ab 21:00",
-  "title": "FREE ENTRY House of GIVING #2 - Charity & Donation Dance Night Event",
-  "djs": [
-   "Alle Farben",
-   "Harris",
-   "MPathy",
-   "Vlad Yaki",
-   "RIØ (DE)",
-   "DJ Jordan",
-   "Rob Robsen",
-   "Caramel Mafia",
-   "Barbur",
-   "Simon Yellow",
-   "Holly Snow",
-   "Sika Akis"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2568362",
-  "url": "https://www.technoairlines.com/event/house-of-giving-2-charity-donation-dance-night-event-ritter-butzke-2026-12-25",
-  "addedAt": 1797850010407,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-ritter-butzke-berlin-2026-12-31",
   "club": "ritter-butzke-berlin",
   "date": "2026-12-31",
@@ -35687,26 +33729,6 @@
   "url": "https://www.technoairlines.com/event/township-rebellion-invites-ritter-butzke-2027-01-30",
   "addedAt": 1797850010407,
   "updatedAt": 1798195769578
- },
- {
-  "id": "p-rso-berlin-berlin-2026-12-25",
-  "club": "rso-berlin-berlin",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "RSO.XMAS with Frederic., Echoes Of October, Tizian b2b Lukr Range",
-  "djs": [
-   "Cryptofauna",
-   "Echoes Of October",
-   "Frederic.",
-   "Lukr Range",
-   "Tizian [GER]"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2573000",
-  "url": "https://www.technoairlines.com/event/rso-xmas-with-frederic-echoes-of-october-tizian-b2b-lukr-range-rso-berlin-2026-12-25",
-  "addedAt": 1797850010407,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-rso-berlin-berlin-2026-12-26",
@@ -36176,23 +34198,6 @@
   "url": "https://www.technoairlines.com/event/wknd-x-stuck-in-space-berlinale-miguel-b-day-bash-weekend-club-2027-02-12",
   "addedAt": 1797850010407,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-aeden-berlin-2026-12-25",
-  "club": "aeden-berlin",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "ＬＩＬＩＴＨ ✦ 5€ PRE-SALE ✦",
-  "djs": [
-   "rodzerA",
-   "The Camel"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599375",
-  "url": "https://www.technoairlines.com/event/%ef%bd%8c%ef%bd%89%ef%bd%8c%ef%bd%89%ef%bd%94%ef%bd%88-%e2%9c%a6-5e-pre-sale-%e2%9c%a6-aeden-2026-12-25",
-  "addedAt": 1797850010407,
-  "updatedAt": 1798195769578
  },
  {
   "id": "p-aeden-berlin-2026-12-30",
@@ -37265,22 +35270,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-q-club-mailand-2026-12-25",
-  "club": "q-club-mailand",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "NATALE with NO-oh-oh-VZE all night long",
-  "djs": [
-   "NOVZE"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611543",
-  "url": "https://www.technoairlines.com/event/natale-with-no-oh-oh-vze-all-night-long-q-club-2026-12-25",
-  "addedAt": 1797850089985,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-studionotte-mailand-2027-01-01",
   "club": "studionotte-mailand",
   "date": "2027-01-01",
@@ -37420,24 +35409,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-golden-pudel-club-hamburg-2026-12-25",
-  "club": "golden-pudel-club-hamburg",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "AROMA 11 w/ BL & Bombe, John Joses, Cynthia Matisse",
-  "djs": [
-   "Bombe",
-   "John Joses",
-   "Cynthia Matisse"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613001",
-  "url": "https://www.technoairlines.com/event/aroma-11-w-bl-bombe-john-joses-cynthia-matisse-golden-pudel-club-2026-12-25",
-  "addedAt": 1797850118606,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-golden-pudel-club-hamburg-2026-12-31",
   "club": "golden-pudel-club-hamburg",
   "date": "2026-12-31",
@@ -37493,25 +35464,6 @@
   "ticketUrl": "https://ra.co/events/2611756",
   "url": "https://www.technoairlines.com/event/soko-goes-onboard-hafenklang-2027-01-29",
   "addedAt": 1797850118606,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-charlie-munchen-2026-12-25",
-  "club": "charlie-munchen",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Monaco Dreams Christmas Gathering",
-  "djs": [
-   "Inu G",
-   "Elpawel",
-   "Lou Velvet",
-   "EMI.SNC"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613192",
-  "url": "https://www.technoairlines.com/event/monaco-dreams-christmas-gathering-charlie-2026-12-26",
-  "addedAt": 1797850131131,
   "updatedAt": 1798023364839
  },
  {
@@ -37995,20 +35947,6 @@
   "ticketUrl": "https://ra.co/events/2584475",
   "url": "https://www.technoairlines.com/event/untold-presents-ok-williams-ajogawa-tjaro-wharf-chambers-2027-01-23",
   "addedAt": 1797850269809,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-24-kitchen-street-liverpool-2026-12-25",
-  "club": "24-kitchen-street-liverpool",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "Power to the people Pres. 10 years of Xmas night",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Liverpool/24-Kitchen-Street/Power-to-the-people-Pres-10-years-of-Xmas-night/43181192/",
-  "url": "https://www.skiddle.com/whats-on/Liverpool/24-Kitchen-Street/Power-to-the-people-Pres-10-years-of-Xmas-night/43181192/",
-  "addedAt": 1797850281449,
   "updatedAt": 1798023364839
  },
  {
@@ -38523,45 +36461,6 @@
   "priceMin": 24.99,
   "ticketUrl": "https://shotgun.live/fr/events/boilerroom-lille-2",
   "url": "https://shotgun.live/fr/events/boilerroom-lille-2",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-kodz-lille-2027-02-06",
-  "club": "kodz-lille",
-  "date": "2027-02-06",
-  "time": "22:00–06:00",
-  "title": "Boiler Room: Lille | Saturday",
-  "djs": [
-   "EARGASM GOD",
-   "MEGOELS",
-   "Noise Mafia",
-   "Panteros666",
-   "Pawlowski",
-   "SHANIXX",
-   "two girls one mom"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://shotgun.live/fr/events/boilerroom-lille",
-  "url": "https://shotgun.live/fr/events/boilerroom-lille",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-sass-music-club-wien-2026-12-25",
-  "club": "sass-music-club-wien",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Lampenfieber",
-  "djs": [
-   "NUNØ",
-   "PAUNA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612273",
-  "url": "https://www.technoairlines.com/event/lampenfieber-sass-music-club-2026-12-25",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -39415,30 +37314,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-renate-berlin-2026-12-25",
-  "club": "renate-berlin",
-  "date": "2026-12-25",
-  "time": "ab 18:00",
-  "title": "Renate Klubnacht & Daytime w/ Hitster Quiz Antina, Apricots Jam & Italian Dance Wave",
-  "djs": [
-   "Testbild",
-   "The Nightbus",
-   "Alexandra",
-   "DJ Slim Fit",
-   "Enchanted Rhythms",
-   "metaverde",
-   "Hara Katsiki",
-   "Shimanski",
-   "DayVentura"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2552151",
-  "url": "https://www.technoairlines.com/event/renate-klubnacht-w-apricots-jam-renate-2026-12-25",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-crack-bellmer-berlin-2026-12-28",
   "club": "crack-bellmer-berlin",
   "date": "2026-12-28",
@@ -39990,26 +37865,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2606461",
   "url": "https://www.technoairlines.com/event/senso-sensorium-2027-01-23",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-ost-berlin-2027-01-23",
-  "club": "ost-berlin",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "Bisque pres. 2HOT2PLAY",
-  "djs": [
-   "2HOT2PLAY",
-   "DJ Sweedee",
-   "EZA (DE)",
-   "Johannes Wohlgeschaffen",
-   "Nyco (FR)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614966",
-  "url": "https://www.technoairlines.com/event/bisque-pres-2hot2play-ost-2027-01-23",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -40617,20 +38472,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-silbergold-frankfurt-am-main-2026-12-25",
-  "club": "silbergold-frankfurt-am-main",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "HERTZ × STANDBY069",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614743",
-  "url": "https://www.technoairlines.com/event/hertz-x-standby069-silbergold-2026-12-25",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-silbergold-frankfurt-am-main-2026-12-26",
   "club": "silbergold-frankfurt-am-main",
   "date": "2026-12-26",
@@ -40694,20 +38535,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/free-rave-freiburg-hans-bunte-areal-2027-01-30-Ci6uQrhxLdDGJnuWPt73e",
   "url": "https://www.technoairlines.com/event/free-rave-hans-bunte-areal-2027-01-30-free-rave-freiburg-hans-bunte-areal-2027-01-30-C",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-baalsaal-hamburg-2026-12-25",
-  "club": "baalsaal-hamburg",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "RITMO",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614508",
-  "url": "https://www.technoairlines.com/event/ritmo-baalsaal-2026-12-25",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -40836,22 +38663,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2591671",
   "url": "https://www.technoairlines.com/event/cosmic-escape-kassablanca-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-graf-karl-kassel-2027-01-22",
-  "club": "graf-karl-kassel",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "EXCEED with Davyboi",
-  "djs": [
-   "Davyboi"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://grafkarl.de/events/2027-01-22-exceed-w-davyboi-u-v-m",
-  "url": "https://www.technoairlines.com/event/exceed-with-davyboi-graf-karl-2027-01-22",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -41292,28 +39103,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/tekkno-raw-nuremberg-z-bau-2027-02-13-CftXzoMByzeT9Eg1rohgD",
   "url": "https://www.technoairlines.com/event/tekkno-raw-z-bau-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-mtw-offenbach-am-main-2026-12-25",
-  "club": "mtw-offenbach-am-main",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "BRAVE x RAMBAZAMBA -Weihnachts Special",
-  "djs": [
-   "A.T.E.K",
-   "Bibi",
-   "Error 404",
-   "Polytoxic",
-   "Maxic",
-   "PAU",
-   "Fabse"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613227",
-  "url": "https://www.technoairlines.com/event/brave-x-rambazamba-weihnachts-special-mtw-2026-12-25",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -42134,24 +39923,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2615433",
   "url": "https://www.technoairlines.com/event/astin-acidnena-%c2%b7-doppelganger-%c2%b7-engalanan-%c2%b7-kaidara-nitsa-2027-01-02",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-nitsa-barcelona-2027-01-09",
-  "club": "nitsa-barcelona",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "Astin: Cleopard2000 · Mija · Marcelo Pantani",
-  "djs": [
-   "Cleopard2000",
-   "Mija",
-   "Marcelo Pantani"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615441",
-  "url": "https://www.technoairlines.com/event/astin-cleopard2000-%c2%b7-mija-%c2%b7-marcelo-pantani-nitsa-2027-01-09",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -43650,23 +41421,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-khidi-tiflis-2026-12-25",
-  "club": "khidi-tiflis",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "G2: Kali, Pierce, The Forest",
-  "djs": [
-   "Pierce (GE)",
-   "The Forest"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613762",
-  "url": "https://www.technoairlines.com/event/g2-kali-pierce-the-forest-khidi-2026-12-25",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-bassiani-tiflis-2027-01-22",
   "club": "bassiani-tiflis",
   "date": "2027-01-22",
@@ -44031,20 +41785,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-bolgia-bergamo-2026-12-25",
-  "club": "bolgia-bergamo",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Leon x Christmas Event",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613189",
-  "url": "https://www.technoairlines.com/event/leon-x-christmas-event-bolgia-2026-12-25",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-bolgia-bergamo-2026-12-31",
   "club": "bolgia-bergamo",
   "date": "2026-12-31",
@@ -44219,22 +41959,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2573449",
   "url": "https://www.technoairlines.com/event/basstek-part-12-malta-carnival-liquid-club-2027-02-05",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-club-john-doe-amsterdam-2026-12-25",
-  "club": "club-john-doe-amsterdam",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "UNDERCORE Episode 05 - Christmas Edition - Hard Techno",
-  "djs": [
-   "inKKiss"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613417",
-  "url": "https://www.technoairlines.com/event/undercore-episode-05-christmas-edition-hard-techno-club-john-doe-2026-12-25",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -45201,20 +42925,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-control-club-bukarest-2026-12-25",
-  "club": "control-club-bukarest",
-  "date": "2026-12-25",
-  "time": "ab 22:00",
-  "title": "ctrl x THE PLAN: Alex Babescu, Silishteanu & Gabriel Radu, Dar Adal & .C.C",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612772",
-  "url": "https://www.technoairlines.com/event/ctrl-x-the-plan-alex-babescu-silishteanu-gabriel-radu-dar-adal-control-club-2026-12-25",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-control-club-bukarest-2026-12-26",
   "club": "control-club-bukarest",
   "date": "2026-12-26",
@@ -45275,20 +42985,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2579790",
   "url": "https://www.technoairlines.com/event/m-i-l-k-nether-club-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-kult-belgrad-2026-12-25",
-  "club": "kult-belgrad",
-  "date": "2026-12-25",
-  "time": "ab 21:00",
-  "title": "KULT FOR BARIČ",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612173",
-  "url": "https://www.technoairlines.com/event/kult-for-baric-kult-2026-12-25",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -46743,20 +44439,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-hidden-manchester-2027-01-23",
-  "club": "hidden-manchester",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "Teletech: TWOFACED TOUR [Manchester]",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615123",
-  "url": "https://www.technoairlines.com/event/teletech-twofaced-tour-manchester-hidden-2027-01-23",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-the-dba-manchester-2027-01-29",
   "club": "the-dba-manchester",
   "date": "2027-01-29",
@@ -47075,22 +44757,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-bcm-magaluf-2026-12-25",
-  "club": "bcm-magaluf",
-  "date": "2026-12-25",
-  "time": "ab 18:00",
-  "title": "AFRODISE - AFTERNOON PARTY",
-  "djs": [
-   "AARON SEVILLA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2541799",
-  "url": "https://www.technoairlines.com/event/afrodise-afternoon-party-bcm-2026-12-25",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-bcm-magaluf-2026-12-31",
   "club": "bcm-magaluf",
   "date": "2026-12-31",
@@ -47325,25 +44991,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-rote-sonne-munchen-2026-12-25",
-  "club": "rote-sonne-munchen",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Supergarryklein",
-  "djs": [
-   "Meg10",
-   "Dj handbag",
-   "Erhyc",
-   "Callherdog"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615722",
-  "url": "https://www.technoairlines.com/event/supergarryklein-rote-sonne-2026-12-25",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-rote-sonne-munchen-2026-12-26",
   "club": "rote-sonne-munchen",
   "date": "2026-12-26",
@@ -47522,22 +45169,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2615708",
   "url": "https://www.technoairlines.com/event/spektrum-amp-2027-01-09",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-parktheater-kempten-2027-01-08",
-  "club": "parktheater-kempten",
-  "date": "2027-01-08",
-  "time": "ab 22:00",
-  "title": "Somewhen",
-  "djs": [
-   "Somewhen"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2543008",
-  "url": "https://www.technoairlines.com/event/somewhen-parktheater-kempten-2027-01-08",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  },
@@ -49088,23 +46719,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-lx-factory-lissabon-2026-12-25",
-  "club": "lx-factory-lissabon",
-  "date": "2026-12-25",
-  "time": "ab 18:00",
-  "title": "inércia entre amigos",
-  "djs": [
-   "Pitcho",
-   "Nibius"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599552",
-  "url": "https://www.technoairlines.com/event/inercia-entre-amigos-collect-lx-factory-2026-12-25",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-lx-factory-lissabon-2026-12-31",
   "club": "lx-factory-lissabon",
   "date": "2026-12-31",
@@ -49494,22 +47108,6 @@
   "url": "https://www.technoairlines.com/event/holz-und-blech-the-hacker-oier-dabadaba-2027-01-30",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
- },
- {
-  "id": "p-max-nachttheater-kiel-2026-12-25",
-  "club": "max-nachttheater-kiel",
-  "date": "2026-12-25",
-  "time": "ab 23:00",
-  "title": "Nach Vorne Rave X Max",
-  "djs": [
-   "Noah Werth"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611162",
-  "url": "https://www.technoairlines.com/event/nach-vorne-rave-x-max-max-nachttheater-2026-12-25",
-  "addedAt": 1798109623391,
-  "updatedAt": 1798109623391
  },
  {
   "id": "p-garage-noord-amsterdam-2026-12-26",
@@ -50832,39 +48430,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-suma-han-istanbul-2026-12-25",
-  "club": "suma-han-istanbul",
-  "date": "2026-12-25",
-  "time": "ab 22:30",
-  "title": "PETROIT PRESENTS: Cristi Cons AT SUMA HAN",
-  "djs": [
-   "Cristi Cons",
-   "Kluch"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://bgc.li/liB/xGZJOBAG",
-  "url": "https://www.technoairlines.com/event/petroit-presents-cristi-cons-at-suma-han-suma-han-2026-12-25",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-suma-han-istanbul-2026-12-25-2",
-  "club": "suma-han-istanbul",
-  "date": "2026-12-25",
-  "time": "ab 22:30",
-  "title": "Ghost in Town: Suma Han Milo Stage",
-  "djs": [
-   "KELT"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://bgc.li/liB/878mMd7h",
-  "url": "https://www.technoairlines.com/event/ghost-in-town-suma-han-milo-stage-suma-han-2026-12-25",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
   "id": "p-suma-han-istanbul-2026-12-26",
   "club": "suma-han-istanbul",
   "date": "2026-12-26",
@@ -51055,27 +48620,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2616599",
   "url": "https://www.technoairlines.com/event/whipped-8-den-anden-side-2027-01-22",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-module-kopenhagen-2026-12-25",
-  "club": "module-kopenhagen",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "WORK IT HARDER: Evvolita (Live) / Ctrls / Arvy / Disk jockey samson / FA999 / Daniel Goldburn",
-  "djs": [
-   "Evvolita",
-   "Ctrls",
-   "Arvy",
-   "Disk jockey samson",
-   "FA999",
-   "Daniel Goldburn"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606066",
-  "url": "https://www.technoairlines.com/event/work-it-harder-evvolita-live-ctrls-arvy-disk-jockey-samson-module-2026-12-25",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  },
@@ -51290,23 +48834,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2616754",
   "url": "https://www.technoairlines.com/event/bloom-pres-xiaolin-cadavra-2027-02-05",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-sala-independance-club-madrid-2026-12-25",
-  "club": "sala-independance-club-madrid",
-  "date": "2026-12-25",
-  "time": "ab 23:59",
-  "title": "RaveOut500: Carlitos Y Kasty Todo El Rato",
-  "djs": [
-   "K-Style",
-   "Carlos Pérez"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616601",
-  "url": "https://www.technoairlines.com/event/raveout500-carlitos-y-kasty-todo-el-rato-sala-independance-club-2026-12-25",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  },
