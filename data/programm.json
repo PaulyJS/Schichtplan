@@ -49469,5 +49469,22 @@
   "url": "https://www.technoairlines.com/event/poltergst-nordstern-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-the-telegraph-building-belfast-2027-02-20",
+  "club": "the-telegraph-building-belfast",
+  "date": "2027-02-20",
+  "time": "ab 22:00",
+  "title": "TELETECH X SHINE -- Vieze Asbak",
+  "djs": [
+   "Vieze Asbak",
+   "Mark Blair"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607078",
+  "url": "https://www.technoairlines.com/event/teletech-x-shine-vieze-asbak-the-telegraph-building-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
