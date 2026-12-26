@@ -38934,14 +38934,15 @@
   "djs": [
    "Krawalle und Liebe",
    "Louisianaha",
-   "Moritz Butschek"
+   "Moritz Butschek",
+   "Streunerin"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2614830",
   "url": "https://www.technoairlines.com/event/samstag-mit-krawalle-liebe-bahnwarter-thiel-2027-01-16",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-bahnwarter-thiel-munchen-2027-01-21",
@@ -50526,6 +50527,202 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Dan-Shake-All-Night-Long/43205208/?sktag=15926",
   "url": "https://www.technoairlines.com/event/the-loft-dan-shake-all-night-long-the-loft-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-lieberscholli-munchen-2027-02-06",
+  "club": "lieberscholli-munchen",
+  "date": "2027-02-06",
+  "time": "ab 16:00",
+  "title": "Rad.Lez Invites (Day & Night)",
+  "djs": [
+   "Rad.Lez",
+   "Moto Moto",
+   "Shabiki",
+   "Tala Berg",
+   "MARIE CLAIRE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617049",
+  "url": "https://www.technoairlines.com/event/rad-lez-invites-day-night-lieberscholli-2027-02-06",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-pacha-munchen-munchen-2027-02-20",
+  "club": "pacha-munchen-munchen",
+  "date": "2027-02-20",
+  "time": "ab 22:00",
+  "title": "Saturday w/ Gaskin, Ellia Jaya",
+  "djs": [
+   "Gaskin",
+   "Ellia Jaya"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/saturday-w-gaskin-ellia-jaya-munich-pacha-munchen-2027-02-20-ChKU5beyRQMrvmrspVGiS?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/saturday-w-gaskin-ellia-jaya-pacha-munchen-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-rote-sonne-munchen-2027-01-05",
+  "club": "rote-sonne-munchen",
+  "date": "2027-01-05",
+  "time": "ab 23:00",
+  "title": "Rote Sonne x Gabber Industries Berlin",
+  "djs": [
+   "Dj Cvntface",
+   "Viscerale",
+   "Ema Leo",
+   "IceLipzz",
+   "LØUS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617319",
+  "url": "https://www.technoairlines.com/event/rote-sonne-x-gabber-industries-berlin-rote-sonne-2027-01-05",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-rote-sonne-munchen-2027-01-08",
+  "club": "rote-sonne-munchen",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Rote Sonne pres",
+  "djs": [
+   "Daniel S.",
+   "HUJUS",
+   "SYNTA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617320",
+  "url": "https://www.technoairlines.com/event/rote-sonne-pres-rote-sonne-2027-01-08",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-rote-sonne-munchen-2027-01-09",
+  "club": "rote-sonne-munchen",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "HOLEY",
+  "djs": [
+   "Leon Haller",
+   "LOLSNAKE",
+   "Ruslan Mays"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617321",
+  "url": "https://www.technoairlines.com/event/holey-rote-sonne-2027-01-09",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-rote-sonne-munchen-2027-01-15",
+  "club": "rote-sonne-munchen",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "RS:CommunityNight",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617322",
+  "url": "https://www.technoairlines.com/event/rscommunitynight-rote-sonne-2027-01-15",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-rote-sonne-munchen-2027-01-16",
+  "club": "rote-sonne-munchen",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "slippy series",
+  "djs": [
+   "cravings320",
+   "ENERGY TAPE",
+   "Panteros666"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617323",
+  "url": "https://www.technoairlines.com/event/slippy-series-rote-sonne-2027-01-16",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-rote-sonne-munchen-2027-01-22",
+  "club": "rote-sonne-munchen",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Rote Sonne x KHIDI",
+  "djs": [
+   "Dual Pistols",
+   "NEUX",
+   "Vulkanski"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617324",
+  "url": "https://www.technoairlines.com/event/rote-sonne-x-khidi-rote-sonne-2027-01-22",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-rote-sonne-munchen-2027-01-23",
+  "club": "rote-sonne-munchen",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Klubromantik",
+  "djs": [
+   "3LEEZA",
+   "DJ Yugo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617325",
+  "url": "https://www.technoairlines.com/event/klubromantik-rote-sonne-2027-01-23",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-rote-sonne-munchen-2027-01-29",
+  "club": "rote-sonne-munchen",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Lucid Glow",
+  "djs": [
+   "Alicea",
+   "Cottí Larje",
+   "Frederic."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617327",
+  "url": "https://www.technoairlines.com/event/lucid-glow-rote-sonne-2027-01-29",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-rote-sonne-munchen-2027-01-30",
+  "club": "rote-sonne-munchen",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "UNTREATED",
+  "djs": [
+   "Mute.",
+   "STARKILLER.DE",
+   "Umwelt"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617328",
+  "url": "https://www.technoairlines.com/event/untreated-rote-sonne-2027-01-30",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
