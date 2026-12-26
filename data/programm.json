@@ -49725,5 +49725,37 @@
   "url": "https://www.technoairlines.com/event/subdeck-invites-fjaak-subdeck-2027-02-05",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-concorde-2-brighton-2027-02-20",
+  "club": "concorde-2-brighton",
+  "date": "2027-02-20",
+  "time": "ab 19:00",
+  "title": "Todd Terry",
+  "djs": [
+   "Todd Terry"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/The-Concorde-2/Todd-Terry/43137760/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/todd-terry-concorde-2-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-quarters-brighton-2027-02-20",
+  "club": "quarters-brighton",
+  "date": "2027-02-20",
+  "time": "ab 15:00",
+  "title": "Eats Everything presents History Of Rave",
+  "djs": [
+   "Eats Everything"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/Quarters-Brighton/Eats-Everything-Presents-History-Of-Rave/43349852/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/eats-everything-presents-history-of-rave-quarters-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
