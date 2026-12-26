@@ -7541,7 +7541,7 @@
   "id": "p-nada-lissabon-2026-12-31",
   "club": "nada-lissabon",
   "date": "2026-12-31",
-  "time": "ab 18:00",
+  "time": "ab 20:00",
   "title": "NYE at Tiga Village",
   "djs": [],
   "price": "",
@@ -7549,7 +7549,7 @@
   "ticketUrl": "https://ra.co/events/2590275",
   "url": "https://www.technoairlines.com/event/nye-at-tiga-village-nada-2026-12-31",
   "addedAt": 1797591205861,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-nether-club-bukarest-2026-12-31",
@@ -50051,6 +50051,23 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2521038",
   "url": "https://www.technoairlines.com/event/kinky-on-tour-leipzig-westhafen-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-lx-factory-lissabon-2027-02-20",
+  "club": "lx-factory-lissabon",
+  "date": "2027-02-20",
+  "time": "ab 19:00",
+  "title": "Collect LX Factory presents...Swayzak (live)",
+  "djs": [
+   "Swayzak",
+   "Nick Craddock"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609034",
+  "url": "https://www.technoairlines.com/event/collect-lx-factory-presents-swayzak-live-collect-lx-factory-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
