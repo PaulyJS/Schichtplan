@@ -49984,5 +49984,39 @@
   "url": "https://www.technoairlines.com/event/early-access-bootshaus-2027-02-08",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-eiger-studios-leeds-2027-02-20",
+  "club": "eiger-studios-leeds",
+  "date": "2027-02-20",
+  "time": "ab 22:00",
+  "title": "Euphonic 25th Birthday",
+  "djs": [
+   "Chris Liberator",
+   "Darc Marc",
+   "Tony Montana"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2540595",
+  "url": "https://www.technoairlines.com/event/euphonic-25th-birthday-eiger-studios-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-mint-warehouse-leeds-2027-02-20",
+  "club": "mint-warehouse-leeds",
+  "date": "2027-02-20",
+  "time": "ab 22:00",
+  "title": "Locky presents Never mind the b**locks Tour LEEDS Tickets",
+  "djs": [
+   "Locky"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/Mint-Warehouse/LOCKY-presents-Never-mind-the-blocks-Tour-LEEDS-Tickets/43275194/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/locky-presents-never-mind-the-blocks-tour-leeds-tickets-mint-warehouse-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
