@@ -51183,5 +51183,23 @@
   "url": "https://www.technoairlines.com/event/joy-presents-julian-fijma-europa-tour-hemkade-48-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-depo-klub-zagreb-2026-12-26",
+  "club": "depo-klub-zagreb",
+  "date": "2026-12-26",
+  "time": "ab 23:00",
+  "title": "Lenta 2.0",
+  "djs": [
+   "Sergej Snooze",
+   "ben A",
+   "Orens K"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617031",
+  "url": "https://www.technoairlines.com/event/lenta-2-0-depo-klub-2026-12-26",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
