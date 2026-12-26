@@ -17322,14 +17322,14 @@
   "club": "stk47-warehouse-krakau",
   "date": "2027-01-15",
   "time": "ab 23:00",
-  "title": "HARD NIGHT PRESENTS V Ø R T A K",
+  "title": "HARD NIGHT x INFRRNO x SYNTHIA",
   "djs": [],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2567923",
   "url": "https://www.technoairlines.com/event/hard-night-presents-v-o-r-t-a-k-stk47-warehouse-2027-01-15",
   "addedAt": 1797591448289,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-studionotte-mailand-2027-01-15",
@@ -42664,7 +42664,7 @@
   "id": "p-sekta-selekta-krakau-2026-12-31",
   "club": "sekta-selekta-krakau",
   "date": "2026-12-31",
-  "time": "ab 23:00",
+  "time": "ab 21:00",
   "title": "Sekta Selekta: New Year Eve with Plant",
   "djs": [
    "Sinmo",
@@ -42677,7 +42677,7 @@
   "ticketUrl": "https://ra.co/events/2612890",
   "url": "https://www.technoairlines.com/event/sekta-selekta-new-year-eve-with-plant-sekta-selekta-2026-12-31",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-noce-krk-krakau-2027-01-09",
@@ -49951,6 +49951,23 @@
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/stella-bossi-hamburg-uebel-und-gefahrlich-2027-02-20-Ci2vgeW2qtGYsJ7Ghhozu?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
   "url": "https://www.technoairlines.com/event/stella-bossi-uebel-gefahrlich-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2027-02-20",
+  "club": "stk47-warehouse-krakau",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "mésalliance: MarAxe",
+  "djs": [
+   "MarAxe",
+   "Saint Peter"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614084",
+  "url": "https://www.technoairlines.com/event/mesalliance-maraxe-stk47-warehouse-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
