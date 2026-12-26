@@ -32140,7 +32140,7 @@
   "club": "karmen-camina-strasbourg",
   "date": "2027-01-16",
   "time": "ab 23:00",
-  "title": "KC [Erna • Paralich • EUROMAX DJ • Almarcito • D4nC/R • Trash McQueen • U.Natacha]",
+  "title": "KC [Erna • Paralich • EUROMAX DJ • almarcito • D4nC/R • Trash McQueen • U.Natacha]",
   "djs": [
    "Erna (FR)",
    "Paralich",
@@ -32151,7 +32151,7 @@
   "ticketUrl": "https://ra.co/events/2611840",
   "url": "https://www.technoairlines.com/event/klub-camina-erna-paralich-euromax-dj-tba-karmen-camina-2027-01-16",
   "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-interference-toulouse-2026-12-26",
@@ -49206,18 +49206,19 @@
   "club": "karmen-camina-strasbourg",
   "date": "2027-01-23",
   "time": "ab 23:00",
-  "title": "KLUB CAMINA [Zadig • Lolsnake • LAMALICE]",
+  "title": "KLUB CAMINA [Bouki • Zadig • Lolsnake • LAMALICE]",
   "djs": [
    "Zadig",
    "Lolsnake",
-   "LAMALICE"
+   "LAMALICE",
+   "BOUKI"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2616769",
   "url": "https://www.technoairlines.com/event/klub-camina-zadig-lolsnake-lamalice-karmen-camina-2027-01-23",
   "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-karmen-camina-strasbourg-2027-01-30",
@@ -50953,6 +50954,96 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2591368",
   "url": "https://www.technoairlines.com/event/nina-yamada-divorce-from-new-york-coel-suziri-dabadaba-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-07",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-07",
+  "time": "ab 17:00",
+  "title": "COMBO CLUB [Lamia & Zuko]",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616570",
+  "url": "https://www.technoairlines.com/event/combo-club-lamia-zuko-karmen-camina-2027-01-07",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-14",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-14",
+  "time": "ab 17:00",
+  "title": "COMBO CLUB [Najem Sworb & trzhska]",
+  "djs": [
+   "Najem Sworb",
+   "trzhska"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616575",
+  "url": "https://www.technoairlines.com/event/combo-club-najem-sworb-trzhska-karmen-camina-2027-01-14",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-21",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-21",
+  "time": "ab 17:00",
+  "title": "COMBO CLUB [Fullpeuf & Pawel]",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616734",
+  "url": "https://www.technoairlines.com/event/combo-club-fullpeuf-pawel-karmen-camina-2027-01-21",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-28",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-28",
+  "time": "ab 17:00",
+  "title": "COMBO CLUB [Nuschk & Orele]",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616582",
+  "url": "https://www.technoairlines.com/event/combo-club-nuschk-orele-karmen-camina-2027-01-28",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-29",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-29",
+  "time": "ab 22:30",
+  "title": "SOUND OF KARMEN [TBA]",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617002",
+  "url": "https://www.technoairlines.com/event/sound-of-karmen-tba-karmen-camina-2027-01-29",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-02-20",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "KLUB CAMINA [Curses DJ • Zaatar +TBA]",
+  "djs": [
+   "Curses",
+   "Zaatar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605323",
+  "url": "https://www.technoairlines.com/event/klub-camina-curses-zaatar-tba-karmen-camina-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
