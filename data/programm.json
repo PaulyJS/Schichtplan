@@ -51098,5 +51098,39 @@
   "url": "https://www.technoairlines.com/event/basis-x-tonno-disko-friends-ajuma-drabes-tonno-disko-basis-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-club-exil-vosendorf-2026-12-31",
+  "club": "club-exil-vosendorf",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "title": "Addicted to Pressure 30h NYE RAVE",
+  "djs": [
+   "Adam Vandal",
+   "Sevenum Six",
+   "Enko",
+   "Ling Ling",
+   "TMH aka Tim Haze"
+  ],
+  "price": "ab 23 €",
+  "priceMin": 23,
+  "ticketUrl": "https://exil.ticket.io/1tB7ssY1/",
+  "url": "https://www.club-exil.at/en",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-club-exil-vosendorf-2027-01-23",
+  "club": "club-exil-vosendorf",
+  "date": "2027-01-23",
+  "time": "22:00–06:00",
+  "title": "Kranke Welt",
+  "djs": [],
+  "price": "ab 10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://exil.ticket.io/DtfUHlrq/",
+  "url": "https://exil.ticket.io/DtfUHlrq/",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
