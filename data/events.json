@@ -5343,8 +5343,8 @@
   "ticketUrl": "https://watxheat069.ticket.io/BZ9qeZii/",
   "url": "https://www.darkxnash.de/en/pages/techno-calendar",
   "addedAt": 1797257265091,
-  "updatedAt": 1798093670659,
-  "note": "Termin laut Ticketshop 19.02.; Resident Advisor nennt den 12.02. – vor dem Kauf prüfen."
+  "updatedAt": 1798267336199,
+  "note": "Termin 19.02. laut Ticketshop und Programm des ZOOM; Resident Advisor nennt fälschlich den 12.02."
  },
  {
   "id": "2027-02-19-hamburg-glimmer",
@@ -6531,14 +6531,14 @@
   ],
   "labels": [],
   "flagship": false,
-  "price": null,
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605905",
+  "price": "21 €",
+  "priceMin": 21,
+  "ticketUrl": "https://watxheat069.ticket.io/B4g32s5g/",
   "url": "https://www.technoairlines.com/event/faster-x-hitmilow-im-adam-riese-adam-riese-2027-03-13",
   "saleNote": "",
   "note": "",
   "addedAt": 1797921004860,
-  "updatedAt": 1797921004860
+  "updatedAt": 1798267336199
  },
  {
   "id": "2027-03-13-koeln-schrotty-aos",
