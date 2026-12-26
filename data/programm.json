@@ -9612,7 +9612,7 @@
   "club": "fabric-london",
   "date": "2027-01-01",
   "time": "ab 22:00",
-  "title": "fabric NYD: Call Super, Quest, PARAMIDA, D. Tiffany, Hamish & Toby, Anna Wall, Mariiin",
+  "title": "fabric NYD: Call Super, Quest, PARAMIDA, D. Tiffany, Hamish & Toby, Anna Wall,Mariiin",
   "djs": [
    "Call Super",
    "Quest",
@@ -9627,7 +9627,7 @@
   "ticketUrl": "https://ra.co/events/2575025",
   "url": "https://www.technoairlines.com/event/fabric-nyd-special-guest-paramida-quest-d-tiffany-hamish-toby-fabric-2027-01-01",
   "addedAt": 1797504554631,
-  "updatedAt": 1798195769578
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-fi-koln-2027-01-01",
@@ -9887,7 +9887,7 @@
   "club": "koko-london",
   "date": "2027-01-01",
   "time": "ab 22:00",
-  "title": "KOKO Electronic: East End Dubs",
+  "title": "KOKO Electronic: East End Dubs [SOLD OUT]",
   "djs": [
    "East End Dubs",
    "Ryan Nicholls"
@@ -9897,7 +9897,7 @@
   "ticketUrl": "https://ra.co/events/2536747",
   "url": "https://www.technoairlines.com/event/koko-electronic-east-end-dubs-koko-2027-01-01",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-kult-belgrad-2027-01-01",
@@ -25660,7 +25660,7 @@
   "club": "village-underground-london",
   "date": "2027-01-29",
   "time": "ab 23:00",
-  "title": "Club Tales: Bridge & Friends",
+  "title": "Club Tales: Bridge & Friends [SOLD OUT]",
   "djs": [
    "BRIDGE (NY)"
   ],
@@ -25669,7 +25669,7 @@
   "ticketUrl": "https://ra.co/events/2580437",
   "url": "https://www.technoairlines.com/event/club-tales-bridge-friends-village-underground-2027-01-29",
   "addedAt": 1797504554631,
-  "updatedAt": 1798195769578
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-volt-mailand-2027-01-29",
@@ -43774,7 +43774,7 @@
   "club": "gaffe-london",
   "date": "2026-12-31",
   "time": "ab 19:00",
-  "title": "Wiggle x Zuku: NYE",
+  "title": "Wiggle x Zuku: NYE [SOLD OUT]",
   "djs": [
    "Terry Francis",
    "Eddie Richards",
@@ -43788,7 +43788,7 @@
   "ticketUrl": "https://ra.co/events/2548448",
   "url": "https://www.technoairlines.com/event/wiggle-x-zuku-nye-gaffe-2026-12-31",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-fire-lightbox-london-2026-12-31",
@@ -43809,18 +43809,19 @@
   "club": "fire-lightbox-london",
   "date": "2026-12-31",
   "time": "ab 23:59",
-  "title": "VANITY afterhours NYE/NYD from 4am till Midday",
+  "title": "AFTERHOURS - VANITY NYE/NYD SPECIAL from 4am till Midday",
   "djs": [
    "Francesco Poggi",
    "Enrico Chirchiello",
-   "erroneous"
+   "erroneous",
+   "LOVERDOSE"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2614077",
   "url": "https://www.technoairlines.com/event/vanity-afterhours-nye-nyd-from-4am-till-midday-fire-lightbox-2026-12-31",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-egg-london-london-2027-01-02",
@@ -45420,17 +45421,18 @@
   "club": "radial-london",
   "date": "2027-02-12",
   "time": "ab 21:00",
-  "title": "INTO SOLA invites",
+  "title": "INTO SOLA invites AMORAL + Guests (TBA)",
   "djs": [
    "Ben Watson",
-   "David Scott"
+   "David Scott",
+   "AMORAL"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2610341",
   "url": "https://www.technoairlines.com/event/into-sola-invites-tba-2027-02-12",
   "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-xoyo-london-2027-02-18",
@@ -50082,6 +50084,245 @@
   "priceMin": null,
   "ticketUrl": "https://fever.pxf.io/c/8062654/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F843442",
   "url": "https://www.technoairlines.com/event/circus-presents-mk-liverpool-blackstone-street-warehouse-2027-02-20-2581406",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-club-cheek-london-2027-02-20",
+  "club": "club-cheek-london",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Sound Affects w/ DJ Nature, blissy e, Marvin Jupiter",
+  "djs": [
+   "blissy e",
+   "DJ Nature",
+   "Marvin Jupiter",
+   "Nic Fr",
+   "Sam from Checkout"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583988",
+  "url": "https://www.technoairlines.com/event/sound-affects-2027-club-cheek-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-e1-london-2027-02-20",
+  "club": "e1-london",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Noise Orchestra presents: THE TUNEGIRL (live)",
+  "djs": [
+   "The Tunegirl",
+   "Antonio De Angelis",
+   "Pre Silent"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/noise-orchestra-presents-the-tunegirl-live-london-e1-2027-02-20-Ci5TKUdk8uciCBCY2PKvM?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/noise-orchestra-presents-the-tunegirl-live-e1-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-egg-london-london-2027-02-20",
+  "club": "egg-london-london",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Egg LDN Pres: A City, A Culture, 24 Years W/ Astrix, Pixel & Will Lewis",
+  "djs": [
+   "Astrix",
+   "Will Lewis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/London/Egg-London/Egg-LDN-Pres-A-City-A-Culture-24-Years-W-Astrix-Pixel/43246731/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/egg-ldn-pres-a-city-a-culture-24-years-w-astrix-pixel-will-lewi-egg-london-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-fabric-london-2027-02-20",
+  "club": "fabric-london",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "fabric: Francesco Del Garda, Marco Shuttle, S.O.N.S, Benedikt Frey (Live) + more",
+  "djs": [
+   "Francesco Del Garda",
+   "Marco Shuttle",
+   "Anna Wall",
+   "Enrica Falqui",
+   "S.O.N.S",
+   "Benedikt Frey",
+   "Franziska Berns",
+   "Harry McCanna"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572585",
+  "url": "https://www.technoairlines.com/event/fabric-francesco-del-garda-marco-shuttle-more-tba-fabric-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-fold-london-2027-02-20",
+  "club": "fold-london",
+  "date": "2027-02-20",
+  "time": "ab 14:00",
+  "title": "Origins: Enzo Siragusa (All Day Long)",
+  "djs": [
+   "Enzo Siragusa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/origins-enzo-siragusa-all-day-long-london-fold-2027-02-20-Ci5TgQzZFhSar7eWyoS22?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/origins-enzo-siragusa-all-day-long-fold-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-koko-london-2027-02-20",
+  "club": "koko-london",
+  "date": "2027-02-20",
+  "time": "ab 22:00",
+  "title": "KOKO Electronic: Loco Dice",
+  "djs": [
+   "Loco Dice"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612741",
+  "url": "https://www.technoairlines.com/event/koko-electronic-loco-dice-koko-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-outernet-live-london-2027-02-20",
+  "club": "outernet-live-london",
+  "date": "2027-02-20",
+  "time": "ab 15:00",
+  "title": "The Frankie Knuckles Foundation & Broadwick Live present: For Frankie",
+  "djs": [
+   "David Morales"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600364",
+  "url": "https://www.technoairlines.com/event/the-frankie-knuckles-foundation-broadwick-live-present-for-frankie-outernet-live-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-palais-london-2027-02-20",
+  "club": "palais-london",
+  "date": "2027-02-20",
+  "time": "ab 19:00",
+  "title": "Palais: Moonlighting (All Night Long)",
+  "djs": [
+   "Leanne Wright",
+   "MarshmeLLo",
+   "Zakia"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583645",
+  "url": "https://www.technoairlines.com/event/palais-moonlighting-all-night-long-palais-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-phonox-london-2027-02-20",
+  "club": "phonox-london",
+  "date": "2027-02-20",
+  "time": "ab 16:00",
+  "title": "The Trip & Sam Alfred",
+  "djs": [
+   "The Trip",
+   "Sam Alfred"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2574618",
+  "url": "https://www.technoairlines.com/event/the-trip-residency-penultimate-party-phonox-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-phonox-london-2027-02-20-2",
+  "club": "phonox-london",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Phonox: Captain Wallop & Special Guest",
+  "djs": [
+   "Captain Wallop"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/phonox-captain-wallop-special-guest-london-phonox-2027-02-20-CiB8gBFsPudrHiRtbNhG5?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/phonox-captain-wallop-special-guest-phonox-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-the-glove-that-fits-london-2027-02-20",
+  "club": "the-glove-that-fits-london",
+  "date": "2027-02-20",
+  "time": "ab 21:00",
+  "title": "ill Fitted",
+  "djs": [],
+  "price": "£10–15",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2604123",
+  "url": "https://www.technoairlines.com/event/ill-fitted-the-glove-that-fits-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-the-steel-yard-london-2027-02-20",
+  "club": "the-steel-yard-london",
+  "date": "2027-02-20",
+  "time": "ab 15:00",
+  "title": "Iconic Trance",
+  "djs": [
+   "Ian Van Dahl"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/London/The-Steel-Yard/Iconic-Trance/43233929/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/iconic-trance-the-steel-yard-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-village-underground-london-2027-02-20",
+  "club": "village-underground-london",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Origins: Luuk van Dijk [All Night Long Tour]",
+  "djs": [
+   "Luuk van Dijk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594687",
+  "url": "https://www.technoairlines.com/event/origins-luuk-van-dijk-all-night-long-tour-village-underground-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-xoyo-london-2027-02-20",
+  "club": "xoyo-london",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Into Reality: Dennis Quin | All Night Long [SOLD OUT]",
+  "djs": [
+   "Dennis Quin"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/into-reality-dennis-quin-all-night-long-london-xoyo-2027-02-20-ChVNnJte2Qtur7Mdf7qL3?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/into-reality-dennis-quin-all-night-long-xoyo-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
