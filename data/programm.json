@@ -49453,5 +49453,21 @@
   "url": "https://www.technoairlines.com/event/bahn%c2%b7-%c2%b7-tba-razzmatazz-3-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-nordstern-basel-2027-02-20",
+  "club": "nordstern-basel",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "POLTERGST",
+  "djs": [
+   "POLTERGST"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611882",
+  "url": "https://www.technoairlines.com/event/poltergst-nordstern-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
