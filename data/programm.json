@@ -47069,12 +47069,12 @@
    "Pinotello",
    "TOZA"
   ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/tracknight-x-la-nouvelle-pres-icebreaker-nantes-warehouse-nantes-2027-01-08-Cgk93EU7ePqx4umD1pBaW",
-  "url": "https://www.technoairlines.com/event/tracknight-x-la-nouvelle-pres-icebreaker-warehouse-nantes-2027-01-08-tracknight-x-la-nouvelle-pres-icebreaker-nantes-",
+  "price": "ab 26,25 €",
+  "priceMin": 26.25,
+  "ticketUrl": "https://shotgun.live/en/events/tracknight-x-la-nouvelle-pres-icebreaker",
+  "url": "https://shotgun.live/en/events/tracknight-x-la-nouvelle-pres-icebreaker",
   "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-dabadaba-san-sebastian-2027-01-08",
@@ -50740,6 +50740,74 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2584958",
   "url": "https://www.technoairlines.com/event/panorama-amp-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-warehouse-nantes-2026-12-26",
+  "club": "warehouse-nantes",
+  "date": "2026-12-26",
+  "time": "23:59–05:45",
+  "title": "Ware Is House? by Small & Tall (Room 2)",
+  "djs": [],
+  "price": "ab 17,99 €",
+  "priceMin": 17.99,
+  "ticketUrl": "https://shotgun.live/en/events/ware-is-house-by-small-tall-room-2-du-warehouse",
+  "url": "https://shotgun.live/en/events/ware-is-house-by-small-tall-room-2-du-warehouse",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-warehouse-nantes-2027-01-02",
+  "club": "warehouse-nantes",
+  "date": "2027-01-02",
+  "time": "23:59–05:45",
+  "title": "Darknight – Collectif 4ctrl (Room 2)",
+  "djs": [
+   "Harshan",
+   "ILR",
+   "R3zok"
+  ],
+  "price": "ab 12,99 €",
+  "priceMin": 12.99,
+  "ticketUrl": "https://shotgun.live/en/events/darknight-collectif-4-ctrl-room-2-du-warehouse",
+  "url": "https://shotgun.live/en/events/darknight-collectif-4-ctrl-room-2-du-warehouse",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-warehouse-nantes-2027-01-07",
+  "club": "warehouse-nantes",
+  "date": "2027-01-07",
+  "time": "23:59–05:30",
+  "title": "Fragment (Room 2)",
+  "djs": [
+   "AXLR"
+  ],
+  "price": "ab 12,99 €",
+  "priceMin": 12.99,
+  "ticketUrl": "https://shotgun.live/en/events/fragment-room-2-du-warehouse",
+  "url": "https://shotgun.live/en/events/fragment-room-2-du-warehouse",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-warehouse-nantes-2027-01-09",
+  "club": "warehouse-nantes",
+  "date": "2027-01-09",
+  "time": "23:59–05:45",
+  "title": "G-Nesis – Collectif G-Ometrik (Room 2)",
+  "djs": [
+   "etK etK",
+   "Messy_Me",
+   "5keleton",
+   "HeavyJuice",
+   "NUANCE"
+  ],
+  "price": "ab 17,99 €",
+  "priceMin": 17.99,
+  "ticketUrl": "https://shotgun.live/en/events/g-nesis-collectif-g-ometrik-room-2-du-warehouse",
+  "url": "https://shotgun.live/en/events/g-nesis-collectif-g-ometrik-room-2-du-warehouse",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
