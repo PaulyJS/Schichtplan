@@ -49486,5 +49486,21 @@
   "url": "https://www.technoairlines.com/event/teletech-x-shine-vieze-asbak-the-telegraph-building-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-16",
+  "club": "kult-belgrad",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "KULT pres. FRANCOIS X",
+  "djs": [
+   "François X"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617125",
+  "url": "https://www.technoairlines.com/event/kult-pres-francois-x-kult-2027-01-16",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
