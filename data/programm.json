@@ -42793,14 +42793,15 @@
   "djs": [
    "Pean",
    "sporra",
-   "koktelbel"
+   "koktelbel",
+   "Jakub Kulesza"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2614829",
   "url": "https://www.technoairlines.com/event/nokturn-jakub-kulesza-live-act-mateusz-puzanowski-pean-sporra-mastak-2027-01-29",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-jasna-1-warschau-2027-02-05",
@@ -42868,14 +42869,14 @@
   "club": "smolna-warschau",
   "date": "2027-02-14",
   "time": "ab 08:00",
-  "title": "Niedziela na Smolnej: Valentine's Day by Eternia",
+  "title": "Niedziela na Smolnej: Valentine's Day",
   "djs": [],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2610278",
   "url": "https://www.technoairlines.com/event/niedziela-na-smolnej-valentines-day-by-eternia-smolna-2027-02-14",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-cialo-wroclaw-2027-01-01",
@@ -51130,6 +51131,39 @@
   "priceMin": 10,
   "ticketUrl": "https://exil.ticket.io/DtfUHlrq/",
   "url": "https://exil.ticket.io/DtfUHlrq/",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-smolna-warschau-2027-01-09",
+  "club": "smolna-warschau",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Smolna: Genderfluid",
+  "djs": [
+   "kaj garage",
+   "Mordeaux"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617168",
+  "url": "https://www.technoairlines.com/event/smolna-genderfluid-smolna-2027-01-09",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-smolna-warschau-2027-02-20",
+  "club": "smolna-warschau",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "NTO live",
+  "djs": [
+   "Kasia DVD"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603049",
+  "url": "https://www.technoairlines.com/event/smolna-nto-smolna-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
