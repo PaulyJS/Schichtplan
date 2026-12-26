@@ -10763,7 +10763,7 @@
   "club": "thuishaven-amsterdam",
   "date": "2027-01-01",
   "time": "ab 14:00",
-  "title": "01 JAN - De Thuishaven Nieuwjaarsdans with Tjade & Friends",
+  "title": "01 JAN - De Thuishaven Nieuwjaarsdans with Tjade & Friends SOLD OUT",
   "djs": [
    "Tjade"
   ],
@@ -10772,7 +10772,7 @@
   "ticketUrl": "https://ra.co/events/2556918",
   "url": "https://www.technoairlines.com/event/de-thuishaven-nieuwjaarsdans-with-tjade-friends-thuishaven-2027-01-01",
   "addedAt": 1797504644928,
-  "updatedAt": 1797504644928
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-toffler-rotterdam-2027-01-01",
@@ -49271,5 +49271,116 @@
   "url": "https://www.technoairlines.com/event/hard-night-no-mercy-cialo-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-het-sieraad-amsterdam-2027-02-20",
+  "club": "het-sieraad-amsterdam",
+  "date": "2027-02-20",
+  "time": "ab 15:00",
+  "title": "Knallen in Het Sieraad - Early rave & Oldskool 94/00",
+  "djs": [
+   "Rob (NL)",
+   "Luna",
+   "Pavo",
+   "Ruffian",
+   "Gizmo",
+   "Alexander Koning",
+   "Sunny D",
+   "Buzz Fuzz",
+   "BABA (SA)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2523094",
+  "url": "https://www.technoairlines.com/event/knallen-in-het-sieraad-early-rave-oldskool-94-00-het-sieraad-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-lofi-amsterdam-2027-02-20",
+  "club": "lofi-amsterdam",
+  "date": "2027-02-20",
+  "time": "ab 13:00",
+  "title": "Brighter Days",
+  "djs": [
+   "Chez Damier",
+   "Dee Diggs",
+   "Doppelgang",
+   "Eileen (NL)",
+   "Kamma",
+   "Masalo",
+   "Roi Perez"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582661",
+  "url": "https://www.technoairlines.com/event/brighter-days-lofi-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-lofi-amsterdam-2027-02-20-2",
+  "club": "lofi-amsterdam",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "East End Dubs - extENDed",
+  "djs": [
+   "East End Dubs"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591301",
+  "url": "https://www.technoairlines.com/event/east-end-dubs-extended-lofi-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-shelter-amsterdam-2027-02-20",
+  "club": "shelter-amsterdam",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Benny Rodrigues (all night)",
+  "djs": [
+   "Benny Rodrigues"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/benny-rodrigues-all-night-amsterdam-shelter-amsterdam-adam-toren-2027-02-20-ChauXkunRsaFR1e5UZfks?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/benny-rodrigues-all-night-shelter-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-sissis-amsterdam-2027-02-20",
+  "club": "sissis-amsterdam",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Sissi's Saturday w/ Toy Tonics",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/sissis-saturday-w-toy-tonics-amsterdam-sissis-amsterdam-2027-02-20-Ci3ZSZSbXfZDiHshXmys9?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/sissis-saturday-w-toy-tonics-sissis-amsterdam-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-thuishaven-amsterdam-2027-02-20",
+  "club": "thuishaven-amsterdam",
+  "date": "2027-02-20",
+  "time": "ab 13:00",
+  "title": "20 FEB - Thuishaven with Mees Salomé 5HRS",
+  "djs": [
+   "Mees Salomé",
+   "Estiva",
+   "Falden",
+   "Natascha Polké"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583987",
+  "url": "https://www.technoairlines.com/event/thuishaven-with-mees-salome-5hrs-thuishaven-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
