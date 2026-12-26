@@ -50828,5 +50828,35 @@
   "url": "https://www.technoairlines.com/event/why-so-serious-gerd-janson-die-rakete-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-bla-oslo-2027-01-02",
+  "club": "bla-oslo",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "zemzk & Frie Arealer",
+  "djs": [],
+  "price": "150 NOK",
+  "priceMin": 150,
+  "ticketUrl": "https://ra.co/events/2617224",
+  "url": "https://www.technoairlines.com/event/zemzk-frie-arealer-bla-2027-01-02",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-the-villa-oslo-2027-01-29",
+  "club": "the-villa-oslo",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Heretics with Connor Wall (AU)",
+  "djs": [
+   "Connor Wall"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617032",
+  "url": "https://www.technoairlines.com/event/heretics-with-connor-wall-au-the-villa-2027-01-29",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
