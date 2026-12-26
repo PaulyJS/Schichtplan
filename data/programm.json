@@ -49757,5 +49757,61 @@
   "url": "https://www.technoairlines.com/event/eats-everything-presents-history-of-rave-quarters-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-blindspot-bukarest-2027-02-20",
+  "club": "blindspot-bukarest",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Motion Unit x Techno Diatom invites: AgainstMe",
+  "djs": [
+   "AgainstMe",
+   "Nedelcut",
+   "Michael Ius"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584223",
+  "url": "https://www.technoairlines.com/event/motion-unit-x-techno-diatom-invites-againstme-blindspot-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-forge-club-bukarest-2027-02-20",
+  "club": "forge-club-bukarest",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Rave Culture",
+  "djs": [
+   "ThisIsRey3Rocco",
+   "2H34RTB34TS",
+   "LVUR",
+   "MMELL",
+   "Deborah Forti",
+   "T27D"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602440",
+  "url": "https://www.technoairlines.com/event/rave-culture-forge-club-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-nether-club-bukarest-2027-02-12",
+  "club": "nether-club-bukarest",
+  "date": "2027-02-12",
+  "time": "ab 23:00",
+  "title": "Rage Rave: Ultraviole(n)t",
+  "djs": [
+   "SUKA",
+   "ZĖK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616963",
+  "url": "https://www.technoairlines.com/event/rage-rave-ultraviolent-nether-club-2027-02-12",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
