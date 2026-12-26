@@ -50725,5 +50725,22 @@
   "url": "https://www.technoairlines.com/event/untreated-rote-sonne-2027-01-30",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-amp-munster-2027-02-20",
+  "club": "amp-munster",
+  "date": "2027-02-20",
+  "time": "ab 23:59",
+  "title": "PANORAMA pres. DARTSKY aka DART b2b Kyle Starkey",
+  "djs": [
+   "DART",
+   "Kyle Starkey"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584958",
+  "url": "https://www.technoairlines.com/event/panorama-amp-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
