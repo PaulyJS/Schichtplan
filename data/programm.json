@@ -49709,5 +49709,21 @@
   "url": "https://www.technoairlines.com/event/rewi-ritter-butzke-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-subdeck-bratislava-2027-02-05",
+  "club": "subdeck-bratislava",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "Subdeck invites FJAAK",
+  "djs": [
+   "FJAAK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617044",
+  "url": "https://www.technoairlines.com/event/subdeck-invites-fjaak-subdeck-2027-02-05",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
