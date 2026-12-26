@@ -51080,5 +51080,23 @@
   "url": "https://www.technoairlines.com/event/bobby-hosted-by-earwax-at-azimut-azimut-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-basis-utrecht-2027-02-20",
+  "club": "basis-utrecht",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "BASIS x Tonno Disko & Friends/ Ajuma/ Drabes/ Tonno Disko",
+  "djs": [
+   "Ajuma",
+   "Drabes",
+   "Tonno Disko"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/basis-x-tonno-disko-friends-utrecht-basis-2027-02-20-ChRu4ShsYWRhkFTz9MSHL?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/basis-x-tonno-disko-friends-ajuma-drabes-tonno-disko-basis-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
