@@ -49832,5 +49832,21 @@
   "url": "https://www.technoairlines.com/event/epika-laura-mrls-the-bongo-club-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-alte-funke-druckerei-erfurt-2027-02-20",
+  "club": "alte-funke-druckerei-erfurt",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Winson ALL NIGHT LONG @Warehouse",
+  "djs": [
+   "Winson Ngoh"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601493",
+  "url": "https://www.technoairlines.com/event/winson-all-night-long-warehouse-tba-alte-funke-druckerei-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
