@@ -1207,12 +1207,15 @@
   "country": "DE",
   "djs": [
    "GEORGE RADSPORT",
-   "Charleen Herzig"
+   "Charleen Herzig",
+   "kichererbsenstampf",
+   "Hecki",
+   "NRCO"
   ],
   "url": "https://de.ra.co/dj/georgeradsport",
   "id": "2026-12-26-leipzig-westhafen",
   "addedAt": 1797417295152,
-  "updatedAt": 1797417295152
+  "updatedAt": 1798267161008
  },
  {
   "id": "2026-12-26-maastricht-complex-maastricht",
@@ -1892,28 +1895,6 @@
   "updatedAt": 1797574989878
  },
  {
-  "id": "2026-12-31-marseille-cabaret-aleatoire-omerta",
-  "title": "Omerta & Cabaret Aléatoire: NEW YEAR XXL ACT II",
-  "date": "2026-12-31",
-  "time": "ab 22:00",
-  "venue": "Cabaret Aléatoire",
-  "city": "Marseille",
-  "country": "FR",
-  "djs": [
-   "ALT8"
-  ],
-  "labels": [],
-  "flagship": false,
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2550740",
-  "url": "https://www.technoairlines.com/event/omerta-cabaret-aleatoire-presentent-new-year-xxl-act-ii-cabaret-aleatoire-2026-12-31",
-  "saleNote": "",
-  "note": "",
-  "addedAt": 1798093670659,
-  "updatedAt": 1798093670659
- },
- {
   "id": "2026-12-31-malaga-studio-club",
   "title": "Studio Club - Fin de Año 2026",
   "date": "2026-12-31",
@@ -1940,6 +1921,28 @@
   "note": "",
   "addedAt": 1797574989878,
   "updatedAt": 1797574989878
+ },
+ {
+  "id": "2026-12-31-marseille-cabaret-aleatoire-omerta",
+  "title": "Omerta & Cabaret Aléatoire: NEW YEAR XXL ACT II",
+  "date": "2026-12-31",
+  "time": "ab 22:00",
+  "venue": "Cabaret Aléatoire",
+  "city": "Marseille",
+  "country": "FR",
+  "djs": [
+   "ALT8"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2550740",
+  "url": "https://www.technoairlines.com/event/omerta-cabaret-aleatoire-presentent-new-year-xxl-act-ii-cabaret-aleatoire-2026-12-31",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798093670659,
+  "updatedAt": 1798093670659
  },
  {
   "id": "2026-12-31-paris-mia-mao",
@@ -2614,31 +2617,6 @@
   "updatedAt": 1797574989878
  },
  {
-  "time": "ab 23:00",
-  "labels": [],
-  "flagship": false,
-  "price": null,
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2603142",
-  "saleNote": "",
-  "note": "Preis nicht angegeben.",
-  "title": "Virage Winter Rave x Galop Galop",
-  "date": "2027-01-08",
-  "venue": "Virage",
-  "city": "Paris",
-  "country": "FR",
-  "djs": [
-   "Annie",
-   "Niotech",
-   "two girls one mom",
-   "Westfall"
-  ],
-  "url": "https://www.technoairlines.com/event/virage-winter-rave-x-galop-galop-virage-2027-01-08",
-  "id": "2027-01-08-paris-virage",
-  "addedAt": 1797417110395,
-  "updatedAt": 1797417110395
- },
- {
   "id": "2027-01-08-paris-dojo-pisica-trancy",
   "title": "Pisica: Trancy Institute w/ Trancemaster Krause & More",
   "date": "2027-01-08",
@@ -2672,6 +2650,31 @@
   "flagship": false,
   "price": null,
   "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603142",
+  "saleNote": "",
+  "note": "Preis nicht angegeben.",
+  "title": "Virage Winter Rave x Galop Galop",
+  "date": "2027-01-08",
+  "venue": "Virage",
+  "city": "Paris",
+  "country": "FR",
+  "djs": [
+   "Annie",
+   "Niotech",
+   "two girls one mom",
+   "Westfall"
+  ],
+  "url": "https://www.technoairlines.com/event/virage-winter-rave-x-galop-galop-virage-2027-01-08",
+  "id": "2027-01-08-paris-virage",
+  "addedAt": 1797417110395,
+  "updatedAt": 1797417110395
+ },
+ {
+  "time": "ab 23:00",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
   "ticketUrl": null,
   "saleNote": "",
   "note": "Preis nicht angegeben.",
@@ -2689,33 +2692,6 @@
   "id": "2027-01-08-wien-grelle-forelle",
   "addedAt": 1797417110395,
   "updatedAt": 1797417110395
- },
- {
-  "labels": [],
-  "flagship": true,
-  "price": "69 €",
-  "priceMin": 69,
-  "ticketUrl": "https://wijzijntegendraads.nl/indoor/",
-  "saleNote": "Final-Tickets zu ca. 85 % verkauft (Stand 19.12.)",
-  "note": "18+; DYEN mit Oorsprong-Set 2.0; Preis laut festivalfans.nl",
-  "time": "13:00–23:00",
-  "id": "2027-01-09-s-hertogenbosch-brabanthallen-tegendraads-indoor",
-  "title": "Tegendraads Indoor 2027",
-  "date": "2027-01-09",
-  "venue": "Brabanthallen",
-  "city": "'s-Hertogenbosch",
-  "country": "NL",
-  "djs": [
-   "Kobosil",
-   "Ueberrest",
-   "Alignment",
-   "DYEN",
-   "SLVL",
-   "Vieze Asbak"
-  ],
-  "url": "https://wijzijntegendraads.nl/indoor/",
-  "addedAt": 1797747892608,
-  "updatedAt": 1798093957522
  },
  {
   "id": "2027-01-09-antwerpen-club-vaag",
@@ -2767,6 +2743,33 @@
   "note": "",
   "addedAt": 1798093670659,
   "updatedAt": 1798093670659
+ },
+ {
+  "labels": [],
+  "flagship": true,
+  "price": "69 €",
+  "priceMin": 69,
+  "ticketUrl": "https://wijzijntegendraads.nl/indoor/",
+  "saleNote": "Final-Tickets zu ca. 85 % verkauft (Stand 19.12.)",
+  "note": "18+; DYEN mit Oorsprong-Set 2.0; Preis laut festivalfans.nl",
+  "time": "13:00–23:00",
+  "id": "2027-01-09-s-hertogenbosch-brabanthallen-tegendraads-indoor",
+  "title": "Tegendraads Indoor 2027",
+  "date": "2027-01-09",
+  "venue": "Brabanthallen",
+  "city": "'s-Hertogenbosch",
+  "country": "NL",
+  "djs": [
+   "Kobosil",
+   "Ueberrest",
+   "Alignment",
+   "DYEN",
+   "SLVL",
+   "Vieze Asbak"
+  ],
+  "url": "https://wijzijntegendraads.nl/indoor/",
+  "addedAt": 1797747892608,
+  "updatedAt": 1798093957522
  },
  {
   "id": "2027-01-09-utrecht-basis",
@@ -3782,6 +3785,29 @@
   "updatedAt": 1798180412374
  },
  {
+  "id": "2027-01-29-warschau-smolna-linds",
+  "title": "Linds Invites: Alycia Bezgo",
+  "date": "2027-01-29",
+  "time": "23:00–08:00",
+  "venue": "Smolna",
+  "city": "Warschau",
+  "country": "PL",
+  "djs": [
+   "Linds",
+   "Alycia Bezgo"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617187",
+  "url": "https://ra.co/events/2617187",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798267161008,
+  "updatedAt": 1798267161008
+ },
+ {
   "id": "2027-01-30-berlin-aeden-nox-cultura",
   "title": "NOX CULTURA",
   "date": "2027-01-30",
@@ -3810,6 +3836,37 @@
   "url": "https://ra.co/events/2595612",
   "addedAt": 1797257265091,
   "updatedAt": 1797257265091
+ },
+ {
+  "id": "2027-01-30-berlin-lokschuppen-touche",
+  "title": "TOUCHÉ w/ DJ Hyperdrive, Stef de Haan, FANK",
+  "date": "2027-01-30",
+  "time": "23:00–09:00",
+  "venue": "Lokschuppen Berlin",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "Stef de Haan",
+   "Lukas Meunier",
+   "DJ Hyperdrive",
+   "Obscure Shape",
+   "Cybersex",
+   "FANK",
+   "Gerhardt",
+   "ZAR.I",
+   "L-AUX",
+   "Filialleiter"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2555162",
+  "url": "https://ra.co/events/2555162",
+  "saleNote": "",
+  "note": "Stef de Haan b2b FANK; ein weiterer Act wird am 30.12. angekündigt.",
+  "addedAt": 1798180412374,
+  "updatedAt": 1798180412374
  },
  {
   "id": "2027-01-30-berlin-ost-euphorik",
@@ -3842,37 +3899,6 @@
   "ticketUrl": "https://ra.co/events/2593925",
   "saleNote": "",
   "price": null
- },
- {
-  "id": "2027-01-30-berlin-lokschuppen-touche",
-  "title": "TOUCHÉ w/ DJ Hyperdrive, Stef de Haan, FANK",
-  "date": "2027-01-30",
-  "time": "23:00–09:00",
-  "venue": "Lokschuppen Berlin",
-  "city": "Berlin",
-  "country": "DE",
-  "djs": [
-   "Stef de Haan",
-   "Lukas Meunier",
-   "DJ Hyperdrive",
-   "Obscure Shape",
-   "Cybersex",
-   "FANK",
-   "Gerhardt",
-   "ZAR.I",
-   "L-AUX",
-   "Filialleiter"
-  ],
-  "labels": [],
-  "flagship": false,
-  "price": null,
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2555162",
-  "url": "https://ra.co/events/2555162",
-  "saleNote": "",
-  "note": "Stef de Haan b2b FANK; ein weiterer Act wird am 30.12. angekündigt.",
-  "addedAt": 1798180412374,
-  "updatedAt": 1798180412374
  },
  {
   "id": "2027-01-30-bielefeld-lokschuppen-bielefeld",
@@ -4413,6 +4439,29 @@
   "updatedAt": 1797920862640
  },
  {
+  "id": "2027-02-05-voesendorf-club-exil-verknallt",
+  "title": "VERKNALLT w/ Clara Cuvé & Kander",
+  "date": "2027-02-05",
+  "time": "23:00–06:00",
+  "venue": "Club Exil",
+  "city": "Vösendorf",
+  "country": "AT",
+  "djs": [
+   "Kander",
+   "Clara Cuvé"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "27,90 €",
+  "priceMin": 27.9,
+  "ticketUrl": "https://ra.co/events/2616015",
+  "url": "https://ra.co/events/2616015",
+  "saleNote": "",
+  "note": "Bei Wien; weitere Acts folgen.",
+  "addedAt": 1798267161008,
+  "updatedAt": 1798267161008
+ },
+ {
   "id": "2027-02-05-warschau-smolna",
   "title": "Smolna: Ueberrest",
   "date": "2027-02-05",
@@ -4860,33 +4909,6 @@
   "updatedAt": 1797257560144
  },
  {
-  "id": "2027-02-12-niedersachsen-schoen-froelich-laut-bleiben",
-  "title": "LAUT BLEIBEN! Charity Rave",
-  "date": "2027-02-12",
-  "time": "ab 20:00",
-  "venue": "Schön & Frölich",
-  "city": "Braunschweig",
-  "country": "DE",
-  "djs": [
-   "George Radsport",
-   "JOKESONYOU",
-   "Antonym",
-   "Elon Bass",
-   "Elotrance",
-   "Justin Tinderdate",
-   "Jacky Ickx",
-   "Sabu!"
-  ],
-  "labels": [],
-  "flagship": false,
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602441",
-  "url": "https://ra.co/events/2602441",
-  "note": "Preis siehe RA.",
-  "addedAt": 1797323868220,
-  "updatedAt": 1797661381868
- },
- {
   "id": "2027-02-12-budapest-arzenal",
   "title": "KlangKuenstler az Arzenál",
   "date": "2027-02-12",
@@ -5062,6 +5084,33 @@
   "updatedAt": 1797921004860
  },
  {
+  "id": "2027-02-12-niedersachsen-schoen-froelich-laut-bleiben",
+  "title": "LAUT BLEIBEN! Charity Rave",
+  "date": "2027-02-12",
+  "time": "ab 20:00",
+  "venue": "Schön & Frölich",
+  "city": "Braunschweig",
+  "country": "DE",
+  "djs": [
+   "George Radsport",
+   "JOKESONYOU",
+   "Antonym",
+   "Elon Bass",
+   "Elotrance",
+   "Justin Tinderdate",
+   "Jacky Ickx",
+   "Sabu!"
+  ],
+  "labels": [],
+  "flagship": false,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602441",
+  "url": "https://ra.co/events/2602441",
+  "note": "Preis siehe RA.",
+  "addedAt": 1797323868220,
+  "updatedAt": 1797661381868
+ },
+ {
   "id": "2027-02-13-antwerpen-antwerp-expo",
   "title": "Malugi x Open Circle",
   "date": "2027-02-13",
@@ -5205,6 +5254,29 @@
   "updatedAt": 1798093670659
  },
  {
+  "id": "2027-02-19-berlin-coco-boule-sportschuh-bnzn",
+  "title": "DJ SPORTSCHUH b2b BNZN [All Night Long]",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "venue": "Coco Boule",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "BNZN",
+   "DJ SPORTSCHUH"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616132",
+  "url": "https://www.technoairlines.com/event/dj-sportschuh-b2b-bnzn-anl-coco-boule-2027-02-19",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798180011761,
+  "updatedAt": 1798180011761
+ },
+ {
   "id": "2027-02-19-berlin-lokschuppen-obsidia",
   "title": "OBSIDIA w/ HANÀ & CARGO b2b KARISH",
   "date": "2027-02-19",
@@ -5227,29 +5299,6 @@
   "url": "https://ra.co/events/2546130",
   "addedAt": 1797257560144,
   "updatedAt": 1797257560144
- },
- {
-  "id": "2027-02-19-berlin-coco-boule-sportschuh-bnzn",
-  "title": "DJ SPORTSCHUH b2b BNZN [All Night Long]",
-  "date": "2027-02-19",
-  "time": "ab 23:00",
-  "venue": "Coco Boule",
-  "city": "Berlin",
-  "country": "DE",
-  "djs": [
-   "BNZN",
-   "DJ SPORTSCHUH"
-  ],
-  "labels": [],
-  "flagship": false,
-  "price": null,
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616132",
-  "url": "https://www.technoairlines.com/event/dj-sportschuh-b2b-bnzn-anl-coco-boule-2027-02-19",
-  "saleNote": "",
-  "note": "",
-  "addedAt": 1798180011761,
-  "updatedAt": 1798180011761
  },
  {
   "id": "2027-02-19-bristol-clock-factory-teletech-twofaced",
@@ -5532,30 +5581,6 @@
   "note": "Die Unreal-Website zeigt „Sold out“ bei allen Terminen an (vermutlich Platzhalter), tatsächliche Verfügbarkeit offen."
  },
  {
-  "id": "2027-02-20-kopenhagen-hangaren",
-  "title": "Trancy, Alba Franch",
-  "date": "2027-02-20",
-  "time": "ab 23:00",
-  "venue": "Hangaren",
-  "city": "Kopenhagen",
-  "country": "DK",
-  "djs": [
-   "Trancemaster Krause",
-   "Alba Franch",
-   "Holysss"
-  ],
-  "labels": [],
-  "flagship": false,
-  "price": null,
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602313",
-  "url": "https://www.technoairlines.com/event/trancy-alba-franch-hangaren-2027-02-20",
-  "saleNote": "",
-  "note": "Trancemaster Krause tritt hier unter dem neuen Namen „Trancy“ auf.",
-  "addedAt": 1797921128228,
-  "updatedAt": 1798007330631
- },
- {
   "id": "2027-02-20-koln-fi",
   "title": "fi x X CLUB. & WETDREAMS",
   "date": "2027-02-20",
@@ -5578,6 +5603,30 @@
   "note": "",
   "addedAt": 1797574989878,
   "updatedAt": 1797574989878
+ },
+ {
+  "id": "2027-02-20-kopenhagen-hangaren",
+  "title": "Trancy, Alba Franch",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "venue": "Hangaren",
+  "city": "Kopenhagen",
+  "country": "DK",
+  "djs": [
+   "Trancemaster Krause",
+   "Alba Franch",
+   "Holysss"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602313",
+  "url": "https://www.technoairlines.com/event/trancy-alba-franch-hangaren-2027-02-20",
+  "saleNote": "",
+  "note": "Trancemaster Krause tritt hier unter dem neuen Namen „Trancy“ auf.",
+  "addedAt": 1797921128228,
+  "updatedAt": 1798007330631
  },
  {
   "id": "2027-02-20-nijmegen-de-vereeniging",
@@ -5609,6 +5658,32 @@
   "note": "",
   "addedAt": 1797574989878,
   "updatedAt": 1797574989878
+ },
+ {
+  "id": "2027-02-20-prag-roxy-nikolina-jazzy",
+  "title": "NIKOLINA + JAZZY – ROXY Prague",
+  "date": "2027-02-20",
+  "time": "22:00–05:00",
+  "venue": "Roxy",
+  "city": "Prag",
+  "country": "CZ",
+  "djs": [
+   "Nikolina",
+   "Jazzy",
+   "2ndra",
+   "KOBØV",
+   "Claire Nøir"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614861",
+  "url": "https://ra.co/events/2614861",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798267161008,
+  "updatedAt": 1798267161008
  },
  {
   "id": "2027-02-20-rotterdam-ahoy-rotterdam",
@@ -7918,6 +7993,30 @@
   "updatedAt": 1798180412374
  },
  {
+  "id": "2027-05-29-madrid-ifema-44-kobosil",
+  "title": "44 x Madrid: Kobosil All Night Long",
+  "date": "2027-05-29",
+  "time": "",
+  "venue": "IFEMA",
+  "city": "Madrid",
+  "country": "ES",
+  "djs": [
+   "Kobosil"
+  ],
+  "labels": [
+   "44 Label"
+  ],
+  "flagship": true,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://xceed.me/en/madrid/event/44-x-madrid/254631/channel/44-kobosil",
+  "url": "https://44-frontrow.com/",
+  "saleNote": "",
+  "note": "Uhrzeit und Preise noch nicht veröffentlicht.",
+  "addedAt": 1798267161008,
+  "updatedAt": 1798267161008
+ },
+ {
   "id": "2027-05-29-rostock-arena-rave-summer-festival",
   "title": "Arena Rave Summer Festival",
   "date": "2027-05-29",
@@ -7975,6 +8074,37 @@
   "note": "",
   "addedAt": 1798007330631,
   "updatedAt": 1798007330631
+ },
+ {
+  "id": "2027-06-11-warschau-stadion-legii-boris-brejcha",
+  "title": "Warsaw Music Festival Day 1: Boris Brejcha",
+  "date": "2027-06-11",
+  "time": "ab 15:30",
+  "venue": "Stadion Legii Warszawa",
+  "city": "Warschau",
+  "country": "PL",
+  "djs": [
+   "PRADA2000",
+   "DJ Sonnenbrand",
+   "Boris Brejcha",
+   "Agents Of Time",
+   "Fideles",
+   "Joris Voorn",
+   "KREAM",
+   "Schrotthagen",
+   "Kalamo",
+   "Mike Konstanty"
+  ],
+  "labels": [],
+  "flagship": true,
+  "price": "ab 479 zł",
+  "priceMin": null,
+  "ticketUrl": "https://biletomat.pl/wydarzenia/warsaw-music-festival-day-1-34505",
+  "url": "https://warsawmusicfestival.com/dzien-1",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798267161008,
+  "updatedAt": 1798267161008
  },
  {
   "id": "2027-06-12-bern-bernexpo-halle",
@@ -8309,6 +8439,30 @@
   "note": "",
   "addedAt": 1798007325184,
   "updatedAt": 1798007325184
+ },
+ {
+  "id": "2027-12-11-stuttgart-ics-44-kobosil",
+  "title": "44 x STUTYARD: Kobosil All Night Long",
+  "date": "2027-12-11",
+  "time": "ab 21:00",
+  "venue": "ICS Messe Stuttgart",
+  "city": "Stuttgart",
+  "country": "DE",
+  "djs": [
+   "Kobosil"
+  ],
+  "labels": [
+   "44 Label"
+  ],
+  "flagship": true,
+  "price": "59 € (Phase 2)",
+  "priceMin": 59,
+  "ticketUrl": "https://stutyard-festival.ticket.io/acBshjNX/",
+  "url": "https://44-frontrow.com/",
+  "saleNote": "Early Bird und Phase 1 ausverkauft; Phase 2 59 €, danach Final 69,90 € (Stand 26.12.)",
+  "note": "",
+  "addedAt": 1798267161008,
+  "updatedAt": 1798267161008
  },
  {
   "id": "2027-12-18-stuttgart-ics-unreal-kuko",
