@@ -51167,5 +51167,21 @@
   "url": "https://www.technoairlines.com/event/smolna-nto-smolna-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-hemkade-zaandam-2027-02-20",
+  "club": "hemkade-zaandam",
+  "date": "2027-02-20",
+  "time": "ab 14:00",
+  "title": "JOY presents Julian Fijma Europa Tour",
+  "djs": [
+   "Julian Fijma"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581058",
+  "url": "https://www.technoairlines.com/event/joy-presents-julian-fijma-europa-tour-hemkade-48-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
