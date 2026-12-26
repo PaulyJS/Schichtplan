@@ -43484,14 +43484,14 @@
   "club": "the-bongo-club-edinburgh",
   "date": "2027-01-13",
   "time": "ab 23:00",
-  "title": "Van Rouge: Back to Bongos",
+  "title": "Van Rouge: Back to The Bongo Club",
   "djs": [],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2612673",
   "url": "https://www.technoairlines.com/event/van-rouge-back-to-bongos-the-bongo-club-2027-01-13",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-the-bongo-club-edinburgh-2027-01-14",
@@ -49811,6 +49811,25 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2616963",
   "url": "https://www.technoairlines.com/event/rage-rave-ultraviolent-nether-club-2027-02-12",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-the-bongo-club-edinburgh-2027-02-20",
+  "club": "the-bongo-club-edinburgh",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "EPiKA: Laura MRLS",
+  "djs": [
+   "Laura MRLS",
+   "ona:v",
+   "Iona.Violet",
+   "Mairi 'b' Pots"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584798",
+  "url": "https://www.technoairlines.com/event/epika-laura-mrls-the-bongo-club-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  }
