@@ -23304,13 +23304,17 @@
   "date": "2027-01-23",
   "time": "ab 23:00",
   "title": "Parallelwelten",
-  "djs": [],
+  "djs": [
+   "5euroGoldi",
+   "Dj Kuschelschal",
+   "ISHAPE"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2601158",
   "url": "https://www.technoairlines.com/event/parallelwelten-wdm-2027-01-23",
   "addedAt": 1797505039855,
-  "updatedAt": 1797505039855
+  "updatedAt": 1798282276846
  },
  {
   "id": "p-wigwam-dublin-2027-01-23",
