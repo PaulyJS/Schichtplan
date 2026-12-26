@@ -50858,5 +50858,72 @@
   "url": "https://www.technoairlines.com/event/heretics-with-connor-wall-au-the-villa-2027-01-29",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-badaboum-paris-2027-02-20",
+  "club": "badaboum-paris",
+  "date": "2027-02-20",
+  "time": "ab 23:30",
+  "title": "YOUR LOCAL HOUSE CLUB",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604864",
+  "url": "https://www.technoairlines.com/event/your-local-house-club-badaboum-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-essaim-paris-2027-02-20",
+  "club": "essaim-paris",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "polar vortex - Polygonia b2b Priori - all night long",
+  "djs": [
+   "Polygonia",
+   "Priori"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586073",
+  "url": "https://www.technoairlines.com/event/polar-vortex-polygonia-b2b-priori-all-night-long-essaim-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-phantom-paris-2027-02-20",
+  "club": "phantom-paris",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Phantom X Galop Galop : Bassjackers, Part Time Killer",
+  "djs": [
+   "Part Time Killer",
+   "L.zwo",
+   "2HOT2PLAY",
+   "Bassjackers"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2571063",
+  "url": "https://www.technoairlines.com/event/phantom-x-galop-galop-bassjackers-part-time-killer-phantom-paris-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-t7-paris-2027-02-20",
+  "club": "t7-paris",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Kevin de Vries, VANROOSE, Pauline D7",
+  "djs": [
+   "Kevin de Vries",
+   "VANROOSE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600388",
+  "url": "https://www.technoairlines.com/event/kevin-de-vries-vanroose-pauline-d7-t7-paris-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
