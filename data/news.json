@@ -1315,5 +1315,30 @@
   "djs": [],
   "note": "Phase 2 ist ausverkauft, jetzt gilt Phase 3 für 69,90 €; danach kommt nur noch die letzte Stufe für 74,90 €.",
   "url": "https://hasardeurfestival.ticket.io/NiH3KJPw/"
+ },
+ {
+  "id": "2026-12-26-airbeat-one-lineup",
+  "at": 1798267313484,
+  "kind": "lineup",
+  "festival": "Airbeat One",
+  "festivalId": "airbeat-one",
+  "event": "07.–11.07.2027, Neustadt-Glewe",
+  "djs": [
+   "LEVT",
+   "KYANU"
+  ],
+  "note": "LEVT (b2b Charleen Herzig) und KYANU stehen laut Housem.nl im Line-up von Airbeat One 2027.",
+  "url": "https://www.housem.nl/2026/12/23/new-names-airbeat-one-festival-2027/"
+ },
+ {
+  "id": "2026-12-26-rotterdam-rave-ticket",
+  "at": 1798267313484,
+  "kind": "ticket",
+  "festival": "Rotterdam Rave Festival",
+  "festivalId": "rotterdam-rave-festival",
+  "event": "28.–29.08.2027, Ahoy",
+  "djs": [],
+  "note": "Early-Raver-Tickets sind ausverkauft, jetzt gilt Normal Raver: Samstag 73 €, Sonntag 48 € (zzgl. Gebühr).",
+  "url": "https://www.hardcultr.com/festivals/rotterdam-rave-festival-2027-ahoy/"
  }
 ]

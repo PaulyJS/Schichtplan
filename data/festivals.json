@@ -456,11 +456,11 @@
   "typ": "Camping",
   "sound": "Techno, Power Trance, Hardstyle, EDM",
   "fit": 3,
-  "lineup": "2027 bestätigt: Kobosil, KUKO, Nikolina, Ben Techy (alle Arena Stage), Cloudy (Mainstage), Paraçek, PRADA2000, DJ Dreckisch, Somewhen, Ueberrest (alle Groove Castle) (+ David Guetta, Boris Brejcha, Timmy Trumpet, Indira Paganotto, KI/KI, I Hate Models, Schrotthagen, AZZEL 447, Natte Visstick, Onlynumbers …) · Vorjahr (2026): Cara Elizabeth, Kobosil, PRADA2000, Paraçek, Cleopard2000, Trancemaster Krause",
-  "note": "Arena Stage für Techno",
+  "lineup": "2027 bestätigt: Kobosil, KUKO, Nikolina, Ben Techy, LEVT b2b Charleen Herzig (alle Arena Stage), Cloudy, KYANU (Mainstage), Paraçek, PRADA2000, DJ Dreckisch, Somewhen, Ueberrest (alle Groove Castle) (+ David Guetta, Boris Brejcha, Timmy Trumpet, Indira Paganotto, KI/KI, I Hate Models, Schrotthagen, AZZEL 447, Natte Visstick, Onlynumbers …) · Vorjahr (2026): Cara Elizabeth, Kobosil, PRADA2000, Paraçek, Cleopard2000, Trancemaster Krause",
+  "note": "Arena Stage für Techno. LEVT und KYANU laut Housem.nl (23.12.), auf der offiziellen Line-up-Seite noch nicht gefunden.",
   "ticketUrl": "https://tickets.airbeat-one.de",
   "url": "https://airbeat-one.de",
-  "changedAt": 1798007430265,
+  "changedAt": 1798267313484,
   "price": "4 Tage ab 208,99 € (VVK II)",
   "priceMin": 208.99,
   "saleNote": "VVK I (186,99 €) ausverkauft; VVK II 208,99 €, danach VVK III 230,99 € (Stand 23.12., Verfügbarkeit im Shop nicht eindeutig)"
@@ -854,7 +854,7 @@
   "sound": "Techno, Hard Techno",
   "fit": 3,
   "lineup": "2027 bestätigt: Kobosil, Klangkuenstler, Mischluft, Nikolina, Paraçek, Somewhen (+ Charlotte de Witte, Boris Brejcha, I Hate Models, Paul van Dyk, Deborah de Luca, Angerfist, Lilly Palmer, Luciid, In Verruf, Schrotthagen …) · Vorjahr (2026): Kuko, Cloudy",
-  "note": "Camping gelistet Nikolina, Paraçek und Somewhen laut technoairlines, auf der offiziellen Seite noch nicht geprüft. Unreal-Stage am Fr 13.08.",
+  "note": "Camping gelistet. Cloudy steht bei technoairlines für 2027, offiziell nicht bestätigt. Nikolina, Paraçek und Somewhen laut technoairlines, auf der offiziellen Seite noch nicht geprüft. Unreal-Stage am Fr 13.08.",
   "ticketUrl": "https://www.echelon-festival.de",
   "url": "https://www.echelon-openair.de",
   "changedAt": 1798007430265,
@@ -1161,11 +1161,11 @@
  {
   "tba": false,
   "expected": "",
-  "price": null,
-  "priceMin": null,
+  "price": "Sa ab 73 € · So ab 48 € (zzgl. 2,50 € Gebühr)",
+  "priceMin": 48,
   "ticketUrl": "https://rotterdamravefestival.com/",
-  "saleNote": "Verkauf in Tranchen",
-  "changedAt": 1797921128228,
+  "saleNote": "Early Raver an beiden Tagen ausverkauft, Normal Raver im Verkauf (Stand 26.12.)",
+  "changedAt": 1798267313484,
   "id": "rotterdam-rave-festival",
   "name": "Rotterdam Rave Festival",
   "start": "2027-08-28",
@@ -1178,7 +1178,7 @@
   "fit": 3,
   "note": "13–23 Uhr an beiden Tagen",
   "url": "https://rotterdamravefestival.com/",
-  "lineup": "2027 bestätigt: Kobosil, KUKO, Nikolina, Cloudy, Somewhen b2b Ueberrest (+ BØĘRY, Cynthia Spiering, Davyboi, DYEN, Fantasm, IOSIO, KARISH, Klofama, Onlynumbers, Vieze Asbak, Winson …)"
+  "lineup": "2027 bestätigt: Kobosil, KUKO, Nikolina, Cloudy, davyboi, Somewhen b2b Ueberrest (alle Sa) (+ BØĘRY, Cynthia Spiering, DYEN, Fantasm, IOSIO, KARISH, Klofama, Onlynumbers, Vieze Asbak, Winson …)"
  },
  {
   "tba": false,
