@@ -50391,5 +50391,91 @@
   "url": "https://www.technoairlines.com/event/the-hacker-i-halley-club-specka-2027-02-06",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-magazzini-generali-mailand-2027-02-20",
+  "club": "magazzini-generali-mailand",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Steve Angello",
+  "djs": [
+   "Steve Angello"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4289406$22407824&utm_source=IZX&utm_medium=dp&utm_campaign=awin",
+  "url": "https://www.technoairlines.com/event/steve-angello-magazzini-generali-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-08",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Oriental Techno Club - 東極玄音寺: To Van Kao, Morva, Shū",
+  "djs": [
+   "To Van Kao",
+   "Morva",
+   "SHŪ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617057",
+  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-to-van-kao-morva-shu-tempio-del-futuro-perduto-2027-01-08",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-15",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Oriental Techno Club - 東極玄音寺: YONG YING, Zenyee, Morva",
+  "djs": [
+   "YONG YING",
+   "Zenyee",
+   "Morva"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617059",
+  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-yong-ying-zenyee-morva-tempio-del-futuro-perduto-2027-01-15",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-22",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Oriental Techno Club - 東極玄音寺: YCHAN, DÅwN, Zha Zha Wang",
+  "djs": [
+   "DÅwN",
+   "ZHAZHA WANG"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617060",
+  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-ychan-dawn-zha-zha-wang-tempio-del-futuro-perduto-2027-01-22",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-29",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Oriental Techno Club - 東極玄音寺: Ken Ming, Zenyee, DÅwN",
+  "djs": [
+   "DÅwN",
+   "Zenyee"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617062",
+  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-ken-ming-zenyee-dawn-tempio-del-futuro-perduto-2027-01-29",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
