@@ -13987,7 +13987,7 @@
   "club": "nether-club-bukarest",
   "date": "2027-01-15",
   "time": "ab 23:00",
-  "title": "M.I.L.K - No ressolution",
+  "title": "M.I.L.K - No resolution",
   "djs": [
    "Sandraz",
    "Amnesico",
@@ -13999,7 +13999,7 @@
   "ticketUrl": "https://ra.co/events/2579789",
   "url": "https://www.technoairlines.com/event/m-i-l-k-nether-club-2027-01-15",
   "addedAt": 1797591352831,
-  "updatedAt": 1798195769578
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-nitsa-barcelona-2027-01-15",
@@ -47747,6 +47747,23 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2617719",
   "url": "https://www.technoairlines.com/event/9-1-hardcore-italia-bergamo-bolgia-2027-01-09",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-nether-club-bukarest-2027-01-23",
+  "club": "nether-club-bukarest",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "TOTAL COLLAPSE",
+  "djs": [
+   "ABAT",
+   "ZĖK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617728",
+  "url": "https://www.technoairlines.com/event/total-collapse-nether-club-2027-01-23",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
  }
