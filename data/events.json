@@ -2873,6 +2873,35 @@
   "updatedAt": 1797574989878
  },
  {
+  "id": "2027-01-15-koeln-essigfabrik-affenkaefig-f2f",
+  "title": "Affenkäfig F2F Edition",
+  "date": "2027-01-15",
+  "time": "",
+  "venue": "Essigfabrik",
+  "city": "Köln",
+  "country": "DE",
+  "djs": [
+   "HOTBOI2300",
+   "Tommy Libera",
+   "TiefundTon",
+   "Sick Sonic",
+   "Black Zushi",
+   "Dr.Sheppat",
+   "High of",
+   "Ostrausch"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.darkxnash.de/en/pages/techno-calendar",
+  "saleNote": "",
+  "note": "Findet in Essigfabrik und Elektroküche statt; Uhrzeit und Preis noch nicht gefunden.",
+  "addedAt": 1798352923857,
+  "updatedAt": 1798352923857
+ },
+ {
   "id": "2027-01-15-kopenhagen-module-absolute-bounce",
   "title": "ABSOLUTE BOUNCE 2000: DJ Achim Feuervogel",
   "date": "2027-01-15",
@@ -3037,7 +3066,9 @@
    "davyboi",
    "In Furcht",
    "Nachtigaller",
-   "POLTERGST"
+   "POLTERGST",
+   "NYCO",
+   "Kotorri"
   ],
   "labels": [],
   "flagship": false,
@@ -3046,9 +3077,9 @@
   "ticketUrl": "https://ra.co/events/2595822",
   "url": "https://www.technoairlines.com/event/destroyed-hans-bunte-areal-2027-01-16",
   "saleNote": "",
-  "note": "",
+  "note": "NYCO und Kotorri laut darkxnash.de, Ueberrest und POLTERGST laut technoairlines – beide Quellen nennen leicht unterschiedliche Line-ups.",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1798352923857
  },
  {
   "id": "2027-01-16-koeln-essigfabrik-mattermind",
