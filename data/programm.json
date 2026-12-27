@@ -47780,5 +47780,21 @@
   "url": "https://www.technoairlines.com/event/we-are-one-x-hangover-galerie-kurzweil-2027-01-23",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-conrad-sohm-dornbirn-2027-02-13",
+  "club": "conrad-sohm-dornbirn",
+  "date": "2027-02-13",
+  "time": "ab 21:00",
+  "title": "in the Dark - Plastikstrom Live + DJs",
+  "djs": [
+   "Juju Christian"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616342",
+  "url": "https://www.technoairlines.com/event/in-the-dark-plastikstrom-live-djs-conrad-sohm-2027-02-13",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
