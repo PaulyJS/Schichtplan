@@ -42187,7 +42187,7 @@
   "title": "INPUT pres Denis Sulta",
   "djs": [
    "Denis Sulta",
-   "Camelia",
+   "Isa Rojas",
    "Jones May"
   ],
   "price": "",
@@ -42195,7 +42195,7 @@
   "ticketUrl": "https://ra.co/events/2615604",
   "url": "https://www.technoairlines.com/event/input-pres-denis-sulta-input-high-fidelity-dance-club-2027-02-05",
   "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-m7-club-barcelona-2027-01-16",
@@ -47717,6 +47717,22 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3/Joel-Corry/43355756/?sktag=15926",
   "url": "https://www.technoairlines.com/event/joel-corry-swg3-2027-02-19",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-02-19",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-02-19",
+  "time": "ab 20:00",
+  "title": "NTO",
+  "djs": [
+   "NTO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2474084",
+  "url": "https://www.technoairlines.com/event/nto-razzmatazz-2027-02-19",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
  }
