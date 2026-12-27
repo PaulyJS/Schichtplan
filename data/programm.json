@@ -47796,5 +47796,57 @@
   "url": "https://www.technoairlines.com/event/in-the-dark-plastikstrom-live-djs-conrad-sohm-2027-02-13",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-wdm-hannover-2027-01-22",
+  "club": "wdm-hannover",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Klubnacht with KOWOSLKI ANL",
+  "djs": [
+   "KOWOLSKI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617824",
+  "url": "https://www.technoairlines.com/event/klubnacht-with-kowoslki-anl-wdm-2027-01-22",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-wdm-hannover-2027-01-15",
+  "club": "wdm-hannover",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Euphoria Flintanight",
+  "djs": [
+   "filapa",
+   "Cat-J"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617779",
+  "url": "https://www.technoairlines.com/event/euphoria-flintanight-wdm-2027-01-15",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-wdm-hannover-2027-02-20",
+  "club": "wdm-hannover",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Obsession with Colin Benders & Freddy K",
+  "djs": [
+   "Colin Benders",
+   "Freddy K",
+   "J-DEK",
+   "bauhof"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617742",
+  "url": "https://www.technoairlines.com/event/obsession-with-colin-benders-freddy-k-wdm-2027-02-20",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
