@@ -48054,5 +48054,27 @@
   "url": "https://www.technoairlines.com/event/amorex-carnival-edition-ankali-2027-02-06",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-k-30-sankt-petersburg-2027-01-04",
+  "club": "k-30-sankt-petersburg",
+  "date": "2027-01-04",
+  "time": "ab 23:00",
+  "title": "ALPHA: Исходный код / Source Code of Gamma Festival",
+  "djs": [
+   "bionoid",
+   "ROKS",
+   "Daniel De Boa",
+   "Noform",
+   "Morgotika",
+   "Napirelly",
+   "Novikov"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617435",
+  "url": "https://www.technoairlines.com/event/alpha-%d0%b8%d1%81%d1%85%d0%be%d0%b4%d0%bd%d1%8b%d0%b9-%d0%ba%d0%be%d0%b4-source-code-of-gamma-festival-k-30-2027-01-04",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
