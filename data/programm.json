@@ -47882,5 +47882,51 @@
   "url": "https://www.technoairlines.com/event/new-years-eve-tribute-to-studio-54-folklor-2026-12-31",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-lx-factory-lissabon-2026-12-28",
+  "club": "lx-factory-lissabon",
+  "date": "2026-12-28",
+  "time": "ab 12:00",
+  "title": "COLLECT w/ ASTOE",
+  "djs": [
+   "Astoe"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602829",
+  "url": "https://www.technoairlines.com/event/collect-w-astoe-collect-lx-factory-2026-12-28",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-lx-factory-lissabon-2026-12-29",
+  "club": "lx-factory-lissabon",
+  "date": "2026-12-29",
+  "time": "ab 12:00",
+  "title": "COLLECT w/ PAIXÃO",
+  "djs": [
+   "Paixão"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602830",
+  "url": "https://www.technoairlines.com/event/collect-w-paixao-collect-lx-factory-2026-12-29",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-lx-factory-lissabon-2026-12-30",
+  "club": "lx-factory-lissabon",
+  "date": "2026-12-30",
+  "time": "ab 12:00",
+  "title": "COLLECT w/ ALGO",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602833",
+  "url": "https://www.technoairlines.com/event/collect-w-algo-collect-lx-factory-2026-12-30",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
