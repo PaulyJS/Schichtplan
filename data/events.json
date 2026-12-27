@@ -1382,6 +1382,29 @@
   "updatedAt": 1797323868220
  },
  {
+  "id": "2026-12-27-glasgow-room-2-hydro-afterparty",
+  "title": "PHG Presents: Hydro Afterparty (Adrián Mills + Cloudy)",
+  "date": "2026-12-27",
+  "time": "ab 23:00",
+  "venue": "Room 2",
+  "city": "Glasgow",
+  "country": "UK",
+  "djs": [
+   "Adrián Mills",
+   "Cloudy"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/Room2/PHG-Hydro-Afterparty-Adrian-Mills--Cloudy-After-Party/42697199/",
+  "url": "https://www.technoairlines.com/event/phg-presents-hydro-afterparty-adrian-mills-cloudy-room-2-2026-12-27",
+  "saleNote": "",
+  "note": "Afterparty nach der Show im OVO Hydro.",
+  "addedAt": 1798352682065,
+  "updatedAt": 1798352682065
+ },
+ {
   "id": "2026-12-27-paisley-club-69",
   "title": "RVRZ presents Schak",
   "date": "2026-12-27",
@@ -1986,7 +2009,10 @@
    "Ariezzz",
    "Olga Korol",
    "The Ghost",
-   "KATIA (ES)"
+   "KATIA (ES)",
+   "Varis",
+   "Pizzicatto",
+   "Paola"
   ],
   "labels": [],
   "flagship": false,
@@ -1995,7 +2021,7 @@
   "url": "https://ra.co/events/2606199",
   "note": "Lineup gekürzt. Preis siehe RA (aus RA-Tourdaten übernommen).",
   "addedAt": 1797323868220,
-  "updatedAt": 1797323868220
+  "updatedAt": 1798352682065
  },
  {
   "id": "2026-12-31-wurzburg-airport-wurzburg",
@@ -8162,6 +8188,32 @@
   "updatedAt": 1797574989878
  },
  {
+  "id": "2027-07-03-berlin-lokschuppen-obsidia",
+  "title": "OBSIDIA w/ AMYGDALA, NYCO, DJ Achim Feuervogel, Eva Charley",
+  "date": "2027-07-03",
+  "time": "23:00–09:00",
+  "venue": "Lokschuppen Berlin",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "Achim Feuervogel",
+   "Sodabass",
+   "AMYGDALA",
+   "NYCO",
+   "Eva Charley"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2546140",
+  "url": "https://www.technoairlines.com/event/obsidia-w-amygdala-nyco-dj-achim-feuervogel-eva-charley-lokschuppen-berlin-2027-07-03",
+  "saleNote": "",
+  "note": "Weitere Namen folgen. Angekündigt ist „NYCO (NL)“ – unsicher, ob es der NYCO aus der Crew-Liste ist.",
+  "addedAt": 1798352682065,
+  "updatedAt": 1798352682065
+ },
+ {
   "id": "2027-07-13-magaluf-bcm-kettama",
   "title": "KETTAMA",
   "date": "2027-07-13",
@@ -8351,6 +8403,28 @@
   "note": "",
   "addedAt": 1798007330631,
   "updatedAt": 1798007330631
+ },
+ {
+  "id": "2027-08-28-berlin-ost-devoted",
+  "title": "DEVOTED (Open Air & Indoor)",
+  "date": "2027-08-28",
+  "time": "15:00–08:00",
+  "venue": "OST",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "Kø:lab"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2551835",
+  "url": "https://www.technoairlines.com/event/devoted-open-air-indoor-ost-2027-08-28",
+  "saleNote": "",
+  "note": "Bisher nur Kø:lab angekündigt.",
+  "addedAt": 1798352682065,
+  "updatedAt": 1798352682065
  },
  {
   "id": "2027-09-18-berlin-ost-polyamor",
