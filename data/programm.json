@@ -48093,5 +48093,19 @@
   "url": "https://www.technoairlines.com/event/niedziela-na-smolnej-x-redefined-smolna-2027-01-17",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-kauz-zurich-2027-02-06",
+  "club": "kauz-zurich",
+  "date": "2027-02-06",
+  "time": "ab 14:00",
+  "title": "Nachti × Kauz",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615963",
+  "url": "https://www.technoairlines.com/event/nachti-x-kauz-kauz-2027-02-06",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
