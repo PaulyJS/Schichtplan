@@ -47602,5 +47602,19 @@
   "url": "https://www.technoairlines.com/event/new-years-eve-tunnel-club-tunnel-2026-12-31",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-golden-pudel-club-hamburg-2027-02-20",
+  "club": "golden-pudel-club-hamburg",
+  "date": "2027-02-20",
+  "time": "22:00–06:00",
+  "title": "EGYM",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604099",
+  "url": "https://www.technoairlines.com/event/egym-golden-pudel-club-2027-02-20",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
