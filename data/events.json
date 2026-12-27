@@ -6350,6 +6350,31 @@
   "updatedAt": 1797257265091
  },
  {
+  "id": "2027-03-06-lissabon-pavilhao-carlos-lopes-sound-waves",
+  "title": "Sound Waves Winter Edition",
+  "date": "2027-03-06",
+  "time": "20:00–06:00",
+  "venue": "Pavilhão Carlos Lopes",
+  "city": "Lissabon",
+  "country": "PT",
+  "djs": [
+   "Ueberrest",
+   "I Hate Models",
+   "In Verruf",
+   "Vendex"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://shotgun.live/pt-pt/festivals/sound-waves-winter-edition-27",
+  "url": "https://shotgun.live/pt-pt/festivals/sound-waves-winter-edition-27",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798352923857,
+  "updatedAt": 1798352923857
+ },
+ {
   "time": "ab 19:00",
   "labels": [],
   "flagship": false,
