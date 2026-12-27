@@ -47735,5 +47735,19 @@
   "url": "https://www.technoairlines.com/event/nto-razzmatazz-2027-02-19",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-bolgia-bergamo-2027-01-09",
+  "club": "bolgia-bergamo",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "9/1 Hardcore Italia: Bergamo",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617719",
+  "url": "https://www.technoairlines.com/event/9-1-hardcore-italia-bergamo-bolgia-2027-01-09",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
