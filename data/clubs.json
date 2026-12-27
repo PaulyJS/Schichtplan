@@ -10844,8 +10844,9 @@
   "name": "Sala Independance Club",
   "city": "Madrid",
   "country": "ES",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "Calle de Atocha 127, 28012 Madrid"
  },
  {
   "id": "the-loft-wien",
@@ -10891,8 +10892,10 @@
   "cityAlt": "Venice",
   "country": "IT",
   "type": "Halle",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "Via Nona Strada 11/b, Padova",
+  "website": "https://www.hallpadova.it"
  },
  {
   "id": "pavilhao-carlos-lopes-lissabon",
@@ -10901,8 +10904,9 @@
   "cityAlt": "Lisbon",
   "country": "PT",
   "type": "Halle",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "Avenida Sidónio Pais 16, 1070-051 Lisboa"
  },
  {
   "id": "helgas-stadtpalast-rostock",
@@ -11062,8 +11066,10 @@
   "name": "Opium Club",
   "city": "Vilnius",
   "country": "LT",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "Islandijos g. 4, Vilnius",
+  "lat": 54.68421,
+  "lng": 25.27778
  },
  {
   "id": "gietijzer-utrecht",
@@ -11091,8 +11097,9 @@
   "cityAlt": "Antwerp",
   "country": "BE",
   "type": "Messe",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "Jan Van Rijswijcklaan 191, 2020 Antwerpen"
  },
  {
   "id": "ahoy-rotterdam",
@@ -11491,8 +11498,11 @@
   "aliases": [
    "BCM Mallorca"
   ],
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1798007476340
+  "addedAt": 1798007476340,
+  "address": "Avinguda de l'Olivera s/n, 07181 Magaluf",
+  "website": "https://bcmmallorca.com/",
+  "instagram": "https://www.instagram.com/bcmmallorca",
+  "opened": "1988"
  },
  {
   "id": "titanic-slipways-belfast",
