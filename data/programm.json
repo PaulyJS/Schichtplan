@@ -48076,5 +48076,22 @@
   "url": "https://www.technoairlines.com/event/alpha-%d0%b8%d1%81%d1%85%d0%be%d0%b4%d0%bd%d1%8b%d0%b9-%d0%ba%d0%be%d0%b4-source-code-of-gamma-festival-k-30-2027-01-04",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-smolna-warschau-2027-01-17",
+  "club": "smolna-warschau",
+  "date": "2027-01-17",
+  "time": "ab 12:00",
+  "title": "Niedziela na Smolnej x re[de]fined",
+  "djs": [
+   "Fibon",
+   "Lukas What?!"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617515",
+  "url": "https://www.technoairlines.com/event/niedziela-na-smolnej-x-redefined-smolna-2027-01-17",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
