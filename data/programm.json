@@ -31021,14 +31021,18 @@
    "Mya",
    "Sam Bangura",
    "Sinéad",
-   "Wax Material"
+   "Wax Material",
+   "Buddy Love",
+   "James Andrew",
+   "Josh Tweek",
+   "Just Jam"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2584604",
   "url": "https://www.technoairlines.com/event/beeyou-xmas-gathering-afterparty-93-feet-east-2026-12-29",
   "addedAt": 1797850019885,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-93-feet-east-london-2026-12-31",
@@ -47469,6 +47473,45 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2600896",
   "url": "https://www.technoairlines.com/event/wieder-boiler-room-setup-marketplace-lokschuppen-berlin-2027-02-21",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-colour-factory-london-2027-01-15",
+  "club": "colour-factory-london",
+  "date": "2027-01-15",
+  "time": "22:00–04:00",
+  "title": "Ghouls Club",
+  "djs": [
+   "Vascha",
+   "Engineer (Live)",
+   "sky suzuya",
+   "Biosbuni",
+   "cikatris",
+   "Powster6000",
+   "changeofheart",
+   "Danny Calavera"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616212",
+  "url": "https://www.technoairlines.com/event/ghouls-club-colour-factory-2027-01-15",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-venue-mot-london-2027-01-21",
+  "club": "venue-mot-london",
+  "date": "2027-01-21",
+  "time": "ab 19:00",
+  "title": "TECHNO WOMXN - OPEN DECKS & SOCIAL",
+  "djs": [
+   "Sophia Nicole"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615138",
+  "url": "https://www.technoairlines.com/event/techno-womxn-open-decks-social-venue-mot-2027-01-21",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
  }
