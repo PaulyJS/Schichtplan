@@ -47984,5 +47984,21 @@
   "url": "https://www.technoairlines.com/event/studio-club-invites-calvin-clarke-classmatic-felipe-bravo-samuel-d-studio-club-2027-01-30",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-the-villa-oslo-2027-02-19",
+  "club": "the-villa-oslo",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Gundelach - DJ Set",
+  "djs": [
+   "Gundelach"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617033",
+  "url": "https://www.technoairlines.com/event/gundelach-dj-set-the-villa-2027-02-19",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
