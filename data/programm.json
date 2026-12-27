@@ -47685,5 +47685,36 @@
   "url": "https://www.technoairlines.com/event/arcadia-vi-the-mash-house-2027-01-15",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-sub-club-glasgow-2027-01-02",
+  "club": "sub-club-glasgow",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Subculture & Friends: First Footing (Charity Fundraiser)",
+  "djs": [
+   "DJ Harri",
+   "McCart"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615961",
+  "url": "https://www.technoairlines.com/event/subculture-friends-first-footing-charity-fundraiser-sub-club-2027-01-02",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-swg3-glasgow-2027-02-19-2",
+  "club": "swg3-glasgow",
+  "date": "2027-02-19",
+  "time": "ab 19:00",
+  "title": "Joel Corry",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3/Joel-Corry/43355756/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/joel-corry-swg3-2027-02-19",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
