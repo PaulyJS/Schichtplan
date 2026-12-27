@@ -4431,7 +4431,6 @@
    "Daora",
    "Lewii",
    "Texo",
-   "LALØCA",
    "XLYV",
    "Støffwechsel",
    "Kotti D'Azur",
@@ -4442,7 +4441,7 @@
   "ticketUrl": "https://ra.co/events/2510316",
   "url": "https://www.technoairlines.com/event/31-12-nye-silvester-mit-intoxication-m-bia-2026-12-31",
   "addedAt": 1797504483287,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-m7-club-barcelona-2026-12-31",
@@ -4828,14 +4827,15 @@
    "Emanuele Barilli",
    "Eva Crystaltips",
    "Luca Olivotto",
-   "Fafi Abdel Nour"
+   "Fafi Abdel Nour",
+   "Akollor"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2522767",
   "url": "https://www.technoairlines.com/event/oxi-nye-60-hours-oxi-2026-12-31",
   "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-pacha-munchen-munchen-2026-12-31",
@@ -11243,7 +11243,7 @@
   "id": "p-crack-bellmer-berlin-2027-01-09",
   "club": "crack-bellmer-berlin",
   "date": "2027-01-09",
-  "time": "ab 22:00",
+  "time": "22:00–06:00",
   "title": "Pulso: Ana Molina, Nacho Carbajal x No Silver Bullet, Club Suave, Chuki Juri x Mati Amoretti",
   "djs": [
    "Ana Molina",
@@ -11256,9 +11256,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2610672",
-  "url": "https://www.technoairlines.com/event/pulso-ana-molina-nacho-carbajal-x-no-silver-bullet-club-suave-chuk-crack-bellmer-2027-01-09",
+  "url": "https://ra.co/events/2610672",
   "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-culture-box-kopenhagen-2027-01-09",
@@ -11856,9 +11856,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2610592",
-  "url": "https://www.technoairlines.com/event/mixmag-x-lokschuppen-with-stinny-stone-more-lokschuppen-berlin-2027-01-09",
+  "url": "https://www.technoairlines.com/event/mixmag-x-lokschuppen-with-cltx-stinny-stone-slim-soledad-charleen-h-lokschuppen-berlin-2027-01-09",
   "addedAt": 1797504483287,
-  "updatedAt": 1798195769578
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-luzztro-warschau-2027-01-09",
@@ -13938,14 +13938,15 @@
    "MAURER",
    "Pōnky",
    "Steven Shade",
-   "Vysion"
+   "Vysion",
+   "VOICEX"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2552620",
   "url": "https://www.technoairlines.com/event/drips-lokschuppen-berlin-2027-01-15",
   "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-max-zurich-2027-01-15",
@@ -30472,14 +30473,15 @@
    "Lisa Mona",
    "Lars Abraham",
    "peak2soon",
-   "D1rty Duck"
+   "D1rty Duck",
+   "LŸRA"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2571682",
   "url": "https://www.technoairlines.com/event/community-rave-ritter-butzke-2027-01-15",
   "addedAt": 1797850010407,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-ritter-butzke-berlin-2027-01-22",
@@ -30896,14 +30898,15 @@
    "TEZMA",
    "ELZIRA",
    "dööskopp",
-   "Babyboy"
+   "Babyboy",
+   "LŸRA"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2556021",
   "url": "https://www.technoairlines.com/event/dionys-hardtechno-x-trance-bounce-rave2-floors-void-club-hall-2027-01-02",
   "addedAt": 1797850010407,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-void-club-hall-berlin-2027-01-29",
@@ -34510,14 +34513,15 @@
    "Koabo",
    "Koncenttratt",
    "nuarrrrr",
-   "Vova Atmos"
+   "Vova Atmos",
+   "Alena S"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2606999",
   "url": "https://www.technoairlines.com/event/sententia-x-holyberg-about-blank-2027-01-22",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-komplex-berlin-berlin-2027-01-23",
@@ -45766,13 +45770,22 @@
   "date": "2027-02-20",
   "time": "ab 23:00",
   "title": "♢ GROOVE STREET ♢",
-  "djs": [],
+  "djs": [
+   "Anna Kasyan",
+   "DJ Banba",
+   "GLADJEE",
+   "KINTEL",
+   "LAUZ",
+   "M4RY",
+   "MISSMELODY",
+   "MRTI"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2558380",
   "url": "https://www.technoairlines.com/event/%e2%99%a2-groove-street-%e2%99%a2-aeden-2027-02-20",
   "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-der-weisse-hase-berlin-2027-01-08",
@@ -47414,5 +47427,49 @@
   "url": "https://www.technoairlines.com/event/john-summit-at-halle-622-halle-622-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-komplex-berlin-berlin-2027-01-02",
+  "club": "komplex-berlin-berlin",
+  "date": "2027-01-02",
+  "time": "ab 18:00",
+  "title": "Karsten Schmidt vs. Marty Mc Fly on Ice",
+  "djs": [
+   "Karsten Schmidt"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616086",
+  "url": "https://www.technoairlines.com/event/karsten-schmidt-vs-marty-mc-fly-on-ice-komplex-berlin-2027-01-02",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-komplex-berlin-berlin-2027-02-20",
+  "club": "komplex-berlin-berlin",
+  "date": "2027-02-20",
+  "time": "ab 18:00",
+  "title": "FEMQUENCY on Ice",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609528",
+  "url": "https://www.technoairlines.com/event/femquency-on-ice-komplex-berlin-2027-02-20",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-lokschuppen-berlin-berlin-2027-02-21",
+  "club": "lokschuppen-berlin-berlin",
+  "date": "2027-02-21",
+  "time": "ab 23:00",
+  "title": "wieder: BOILER ROOM SETUP + MARKETPLACE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600896",
+  "url": "https://www.technoairlines.com/event/wieder-boiler-room-setup-marketplace-lokschuppen-berlin-2027-02-21",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
