@@ -48000,5 +48000,40 @@
   "url": "https://www.technoairlines.com/event/gundelach-dj-set-the-villa-2027-02-19",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-la-station-gare-des-mines-paris-2027-01-15",
+  "club": "la-station-gare-des-mines-paris",
+  "date": "2027-01-15",
+  "time": "23:00–06:00",
+  "title": "Dyketopia invites Magic Dyke*",
+  "djs": [
+   "Magic Dyke*",
+   "Karaba",
+   "Orion",
+   "Lua"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614850",
+  "url": "https://www.technoairlines.com/event/dyketopia-invites-magic-dyke-la-station-gare-des-mines-2027-01-15",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-la-station-gare-des-mines-paris-2027-01-16",
+  "club": "la-station-gare-des-mines-paris",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "churi churi",
+  "djs": [
+   "To Van Kao"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614867",
+  "url": "https://www.technoairlines.com/event/churi-churi-la-station-gare-des-mines-2027-01-16",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
