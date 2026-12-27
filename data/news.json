@@ -1340,5 +1340,45 @@
   "djs": [],
   "note": "Early-Raver-Tickets sind ausverkauft, jetzt gilt Normal Raver: Samstag 73 €, Sonntag 48 € (zzgl. Gebühr).",
   "url": "https://www.hardcultr.com/festivals/rotterdam-rave-festival-2027-ahoy/"
+ },
+ {
+  "id": "2026-12-27-fly-festival-glasgow",
+  "at": 1798353060872,
+  "kind": "festival",
+  "festival": "FLY Festival Glasgow",
+  "festivalId": "fly-festival-glasgow",
+  "event": "21.–23.05.2027, Riverside Museum",
+  "djs": [
+   "X CLUB.",
+   "TWOFACED"
+  ],
+  "note": "Neuer Festival-Tipp: FLY Festival Glasgow mit X CLUB. b2b Sam Alfred und TWOFACED b2b Bella Claxton am Sonntag.",
+  "url": "https://www.skiddle.com/news/all/fly-festival-glasgow-2027-lineup-tickets/62232/"
+ },
+ {
+  "id": "2026-12-27-pangea-festival",
+  "at": 1798353060872,
+  "kind": "festival",
+  "festival": "About You Pangea Festival",
+  "festivalId": "pangea-festival",
+  "event": "05.–08.08.2027, Pütnitz",
+  "djs": [
+   "Ueberrest"
+  ],
+  "note": "Neuer Festival-Tipp: Ueberrest spielt beim Pangea Festival an der Ostsee.",
+  "url": "https://www.festivalhopper.de/festival/pangea-festival-2027"
+ },
+ {
+  "id": "2026-12-27-boardmasters",
+  "at": 1798353060872,
+  "kind": "festival",
+  "festival": "Boardmasters",
+  "festivalId": "boardmasters",
+  "event": "04.–08.08.2027, Newquay",
+  "djs": [
+   "Chris Stussy"
+  ],
+  "note": "Neuer Festival-Tipp: Chris Stussy ist Headliner am Donnerstag beim Boardmasters in Cornwall.",
+  "url": "https://www.officialcharts.com/chart-news/boardmasters-lineup-2027-chase-and-status-disclosure-wolf-alice-chris-stassy-tickets/"
  }
 ]
