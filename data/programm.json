@@ -47514,5 +47514,60 @@
   "url": "https://www.technoairlines.com/event/techno-womxn-open-decks-social-venue-mot-2027-01-21",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-garage-noord-amsterdam-2027-02-21",
+  "club": "garage-noord-amsterdam",
+  "date": "2027-02-21",
+  "time": "ab 12:00",
+  "title": "Sexyrecs x KAIROS 15 hours",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613212",
+  "url": "https://www.technoairlines.com/event/sexyrecs-x-kairos-15-hours-garage-noord-2027-02-21",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-panama-amsterdam-2027-02-20",
+  "club": "panama-amsterdam",
+  "date": "2027-02-20",
+  "time": "23:00–05:00",
+  "title": "Komplott",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610565",
+  "url": "https://www.technoairlines.com/event/komplott-panama-2027-02-20",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-thuishaven-amsterdam-2027-02-21",
+  "club": "thuishaven-amsterdam",
+  "date": "2027-02-21",
+  "time": "ab 13:00",
+  "title": "21 FEB - Thuishaven with Charlie Sparks / David Löhlein / Nyra",
+  "djs": [
+   "Charlie Sparks",
+   "Alycia Bezgo",
+   "David Löhlein",
+   "AMMARA",
+   "BIIANCO",
+   "franck",
+   "DJ Cringey",
+   "TOXIMAMI",
+   "Nyra",
+   "STORM",
+   "THISO",
+   "Trias Kinetica"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600593",
+  "url": "https://www.technoairlines.com/event/thuishaven-with-alycia-bezgo-b2b-david-lohlein-thuishaven-2027-02-21",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
