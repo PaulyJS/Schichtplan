@@ -47865,5 +47865,22 @@
   "url": "https://www.technoairlines.com/event/new-year-bayram-ozcan-yazz-kralice-frankhan-selectist-2027-01-01",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-folklor-lausanne-2026-12-31",
+  "club": "folklor-lausanne",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "New Year's Eve /// Tribute To Studio 54",
+  "djs": [
+   "Adolpho & Franky",
+   "TT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602983",
+  "url": "https://www.technoairlines.com/event/new-years-eve-tribute-to-studio-54-folklor-2026-12-31",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
