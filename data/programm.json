@@ -47928,5 +47928,21 @@
   "url": "https://www.technoairlines.com/event/collect-w-algo-collect-lx-factory-2026-12-30",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-le-transbordeur-lyon-2027-02-20",
+  "club": "le-transbordeur-lyon",
+  "date": "2027-02-20",
+  "time": "",
+  "title": "Worakls at Le Transbordeur",
+  "djs": [
+   "Worakls"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://worakls.fr/",
+  "url": "https://www.technoairlines.com/event/worakls-at-le-transbordeur-le-transbordeur-2027-02-20",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  }
 ]
