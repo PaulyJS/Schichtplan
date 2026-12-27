@@ -12363,14 +12363,19 @@
   "club": "the-white-hotel-salford",
   "date": "2027-01-09",
   "time": "ab 23:59",
-  "title": "Bodyworks 7: TBA",
-  "djs": [],
+  "title": "Bodyworks DJs & Associates",
+  "djs": [
+   "Kop-Z",
+   "Venedotian Machine Complex",
+   "TOOT",
+   "S3ROC"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2601970",
   "url": "https://www.technoairlines.com/event/bodyworks-7-tba-the-white-hotel-2027-01-09",
   "addedAt": 1797505341252,
-  "updatedAt": 1797505341252
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-tresor-berlin-2027-01-09",
