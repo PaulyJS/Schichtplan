@@ -720,13 +720,15 @@
   "date": "2026-12-27",
   "time": "ab 22:00",
   "title": "Pimpernel All Night Long",
-  "djs": [],
+  "djs": [
+   "Luvin'Lou"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2601669",
   "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2026-12-27",
   "addedAt": 1797504719610,
-  "updatedAt": 1797504719610
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-radial-london-2026-12-27",
