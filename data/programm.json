@@ -32642,16 +32642,19 @@
   "time": "ab 16:00",
   "title": "Our House Daytime Xmas & End of Year Party",
   "djs": [
-   "Ben Stevens",
    "Brandon Block",
-   "Rob Tissera"
+   "Rob Tissera",
+   "Dale Castell",
+   "SAM",
+   "Deano",
+   "Shan (DE)"
   ],
   "price": "",
   "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/Mint-Warehouse/Our-House-Daytime-Xmas--End-of-Year-Party/43032114/",
-  "url": "https://www.technoairlines.com/event/our-house-daytime-xmas-end-of-year-party-mint-warehouse-2026-12-27-our-house-daytime-xmas-end-of-year-party-leeds-m",
+  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/Mint-Warehouse/Our-House-Daytime-Xmas--End-of-Year-Party/43032114/?sktag=15926",
+  "url": "https://www.technoairlines.com/event/our-house-daytime-xmas-end-of-year-party-mint-warehouse-2026-12-27",
   "addedAt": 1797850269809,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-the-warehouse-leeds-2027-02-05",
