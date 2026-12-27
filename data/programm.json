@@ -13352,14 +13352,15 @@
   "title": "CDVR with XDB",
   "djs": [
    "XDB",
-   "Axis Mundi"
+   "Axis Mundi",
+   "Mar Bravo"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2557820",
   "url": "https://www.technoairlines.com/event/mad-wax-with-xdb-cadavra-2027-01-15",
   "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-cieloterra-rom-2027-01-15",
@@ -14868,14 +14869,16 @@
   "title": "CERTAIN CLUB w/ Reflex Blue",
   "djs": [
    "Reflex Blue",
-   "Certain People"
+   "Certain People",
+   "Emi Koto",
+   "Fuentes-Guerra"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2590658",
   "url": "https://www.technoairlines.com/event/certain-club-with-liquid-earth-cadavra-2027-01-16",
   "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-climax-institutes-stuttgart-2027-01-16",
@@ -18883,14 +18886,16 @@
   "title": "CDVR with Andrew James Gustav + Malika",
   "djs": [
    "Andrew James Gustav",
-   "Malika"
+   "Malika",
+   "DANIL0",
+   "ANGEL"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2591419",
   "url": "https://www.technoairlines.com/event/mdc-agency-showcase-with-andrew-james-gustav-malika-cadavra-2027-01-23",
   "addedAt": 1797591685020,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-city-hall-barcelona-2027-01-23",
@@ -47942,6 +47947,20 @@
   "priceMin": null,
   "ticketUrl": "https://worakls.fr/",
   "url": "https://www.technoairlines.com/event/worakls-at-le-transbordeur-le-transbordeur-2027-02-20",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-sala-el-sol-madrid-2026-12-30",
+  "club": "sala-el-sol-madrid",
+  "date": "2026-12-30",
+  "time": "23:59–05:00",
+  "title": "Elements Cave",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613683",
+  "url": "https://www.technoairlines.com/event/elements-cave-sala-el-sol-2026-12-30",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
  }
