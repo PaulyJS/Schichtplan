@@ -43317,50 +43317,50 @@
   "title": "STRUCTONE X STUDIO",
   "djs": [
    "Ignez",
-   "Amotik",
-   "Len Faki"
+   "Amotik"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2612636",
   "url": "https://www.technoairlines.com/event/structone-x-studio-studio-club-2027-01-15",
   "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-studio-club-malaga-2027-01-22",
   "club": "studio-club-malaga",
   "date": "2027-01-22",
   "time": "ab 23:59",
-  "title": "Studio Club Invites: Skream",
+  "title": "STRUCTONE X STUDIO",
   "djs": [
-   "Skream"
+   "Alba Franch",
+   "Grace Dahl",
+   "Lady Starlight"
   ],
   "price": "",
   "priceMin": null,
-  "ticketUrl": "https://www.studioclub.es/eventos/#/events",
-  "url": "https://www.technoairlines.com/event/studio-club-invites-skream-studio-club-2027-01-22",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/structone-x-studio-malaga-studio-club-2027-01-22-CiNXSNSu4dVAUSFdXrwVT",
+  "url": "https://www.technoairlines.com/event/structone-x-studio-studio-club-2027-01-22",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-studio-club-malaga-2027-01-29",
   "club": "studio-club-malaga",
   "date": "2027-01-29",
   "time": "ab 23:59",
-  "title": "Studio Club Invites: Arielle Free, Bella, Jennifer Loveless, Massimiliano Pagliara",
+  "title": "STRUCTONE X STUDIO",
   "djs": [
-   "Arielle Free",
-   "Bella",
-   "Jennifer Loveless",
-   "Massimiliano Pagliara"
+   "Arcfilter",
+   "Dasha Rush",
+   "Phara"
   ],
   "price": "",
   "priceMin": null,
-  "ticketUrl": "https://www.studioclub.es/eventos/#/events",
-  "url": "https://www.technoairlines.com/event/studio-club-invites-arielle-free-bella-jennifer-loveless-massimili-studio-club-2027-01-29",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/structone-x-studio-malaga-studio-club-2027-01-29-CiNXVvPMFpT8MbPEdafWV",
+  "url": "https://www.technoairlines.com/event/structone-x-studio-studio-club-2027-01-29",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
  },
  {
   "id": "p-folklor-lausanne-2027-01-02",
@@ -47961,6 +47961,25 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2613683",
   "url": "https://www.technoairlines.com/event/elements-cave-sala-el-sol-2026-12-30",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-studio-club-malaga-2027-01-30",
+  "club": "studio-club-malaga",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "Studio Club Invites: Calvin Clarke, Classmatic, Felipe Bravo, Samuel Deep",
+  "djs": [
+   "Calvin Clarke",
+   "Classmatic",
+   "Felipe Bravo",
+   "Samuel Deep"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/studio-club-invites-calvin-clarke-classmatic-felipe-bravo-samuel-deep-malaga-studio-club-2027-01-30-CiNXVzvTJb3Bhit5p1hiP",
+  "url": "https://www.technoairlines.com/event/studio-club-invites-calvin-clarke-classmatic-felipe-bravo-samuel-d-studio-club-2027-01-30",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
  }
