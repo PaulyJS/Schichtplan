@@ -1380,5 +1380,59 @@
   ],
   "note": "Neuer Festival-Tipp: Chris Stussy ist Headliner am Donnerstag beim Boardmasters in Cornwall.",
   "url": "https://www.officialcharts.com/chart-news/boardmasters-lineup-2027-chase-and-status-disclosure-wolf-alice-chris-stassy-tickets/"
+ },
+ {
+  "id": "2026-12-28-a-state-of-trance-rotterdam",
+  "at": 1798439353989,
+  "kind": "festival",
+  "festival": "A State of Trance Rotterdam",
+  "festivalId": "a-state-of-trance-rotterdam",
+  "event": "26.–27.02.2027, Rotterdam Ahoy",
+  "djs": [
+   "Ben Gold"
+  ],
+  "note": "Neuer Festival-Tipp: Ben Gold spielt am Freitag bei A State of Trance in Rotterdam.",
+  "url": "https://festivalfans.nl/event/a-state-trance-festival/"
+ },
+ {
+  "id": "2026-12-28-tomorrowland-winter",
+  "at": 1798439353989,
+  "kind": "festival",
+  "festival": "Tomorrowland Winter",
+  "festivalId": "tomorrowland-winter",
+  "event": "20.–27.03.2027, Alpe d'Huez",
+  "djs": [
+   "Benwal",
+   "Serafina",
+   "ALT8"
+  ],
+  "note": "Neuer Festival-Tipp: Benwal, Serafina und ALT8 b2b Emilija spielen bei Tomorrowland Winter in Alpe d'Huez.",
+  "url": "https://lineupscout.com/tomorrowland-winter"
+ },
+ {
+  "id": "2026-12-28-best-kept-secret",
+  "at": 1798439353989,
+  "kind": "festival",
+  "festival": "Best Kept Secret",
+  "festivalId": "best-kept-secret",
+  "event": "11.–13.06.2027, Hilvarenbeek",
+  "djs": [
+   "Benwal"
+  ],
+  "note": "Neuer Festival-Tipp: Benwal spielt am Samstag beim Best Kept Secret.",
+  "url": "https://festivalfans.nl/event/best-kept-secret-festival/"
+ },
+ {
+  "id": "2026-12-28-tinderbox",
+  "at": 1798439353989,
+  "kind": "festival",
+  "festival": "Tinderbox",
+  "festivalId": "tinderbox",
+  "event": "24.–26.06.2027, Odense",
+  "djs": [
+   "Benwal"
+  ],
+  "note": "Neuer Festival-Tipp: Benwal spielt auf der Magicbox-Bühne beim Tinderbox in Odense.",
+  "url": "https://www.festivaloversigt.dk/festival/tinderbox/2027"
  }
 ]

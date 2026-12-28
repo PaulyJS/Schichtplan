@@ -8732,5 +8732,27 @@
   "url": "https://ra.co/events/2551839",
   "addedAt": 1798439111307,
   "updatedAt": 1798439111307
+ },
+ {
+  "time": "",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://dice.fm/event/g7ox6b-antidoto-club-presents-benwal-next-door-4th-feb-teatro-magno-madrid-tickets",
+  "saleNote": "",
+  "note": "",
+  "id": "2027-02-04-madrid-teatro-magno-benwal",
+  "title": "Antidoto Club presents Benwal: Next Door",
+  "date": "2027-02-04",
+  "venue": "Teatro Magno",
+  "city": "Madrid",
+  "country": "ES",
+  "djs": [
+   "Benwal"
+  ],
+  "url": "https://oazis.app/en/profile/benwal",
+  "addedAt": 1798439353989,
+  "updatedAt": 1798439353989
  }
 ]
