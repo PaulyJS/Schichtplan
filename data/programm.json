@@ -47367,5 +47367,24 @@
   "url": "https://www.technoairlines.com/event/impulse-x-module-module-2027-01-16",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2027-01-16",
+  "club": "stk47-warehouse-krakau",
+  "date": "2027-01-16",
+  "time": "23:00–08:00",
+  "title": "4SOME Invites - Comrade Martin",
+  "djs": [
+   "Comrade Martin",
+   "Poliarnia",
+   "Nicera",
+   "Veysi"
+  ],
+  "price": "ab 50 zł (ca. 12 €)",
+  "priceMin": 12,
+  "ticketUrl": "https://ra.co/events/2617773",
+  "url": "https://www.technoairlines.com/event/4some-invites-comrade-martin-stk47-warehouse-2027-01-16",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
  }
 ]
