@@ -47619,5 +47619,24 @@
   "url": "https://www.technoairlines.com/event/rythmo-with-patrick-zigon-traumraum-%c2%b7-konstanz-romantica-2027-01-08",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-left-bank-tiflis-2027-01-02",
+  "club": "left-bank-tiflis",
+  "date": "2027-01-02",
+  "time": "22:00–08:00",
+  "title": "Free Saturdays: 5nipss b2b HerShey • Dali • Memotech",
+  "djs": [
+   "5nipss",
+   "HerShey",
+   "Dali",
+   "Memotech"
+  ],
+  "price": "Eintritt frei",
+  "priceMin": 0,
+  "ticketUrl": "https://ra.co/events/2618090",
+  "url": "https://www.technoairlines.com/event/free-saturdays-5nipss-b2b-hershey-dali-memotech-left-bank-2027-01-02",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
  }
 ]
