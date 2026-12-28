@@ -47203,5 +47203,26 @@
   "url": "https://www.technoairlines.com/event/bad-behaviour-groove-techno-stollen-134-2027-01-08",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-cabaret-voltaire-edinburgh-2027-01-14",
+  "club": "cabaret-voltaire-edinburgh",
+  "date": "2027-01-14",
+  "time": "23:00–03:00",
+  "title": "GDT: 'EVERYBODY DANCE' // 2027 WEEKLY THURSDAY LAUNCH // 14.01.27",
+  "djs": [
+   "Groove Theory",
+   "phatbelly",
+   "Mixfits",
+   "cara hegarty",
+   "NUTS",
+   "HWU DJ Soc"
+  ],
+  "price": "ab 4 £ (ca. 5 €)",
+  "priceMin": 5,
+  "ticketUrl": "https://ra.co/events/2617527",
+  "url": "https://www.technoairlines.com/event/gdt-everybody-dance-2027-weekly-thursday-launch-14-01-27-cabaret-voltaire-2027-01-14",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
  }
 ]
