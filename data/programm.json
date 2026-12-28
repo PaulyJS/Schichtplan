@@ -2024,14 +2024,15 @@
    "Pixie (US)",
    "MANTIS",
    "MINI S",
-   "Gory"
+   "Gory",
+   "AMAR DURGA"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2598950",
   "url": "https://www.technoairlines.com/event/imperialistic-silvestr-nye-night-2026-cross-club-2026-12-31",
   "addedAt": 1797591633904,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-culture-box-kopenhagen-2026-12-31",
@@ -47542,6 +47543,26 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2600571",
   "url": "https://www.technoairlines.com/event/freitagnacht-with-david-puentez-pacha-munchen-2028-01-22",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-bike-jesus-prag-2027-02-06",
+  "club": "bike-jesus-prag",
+  "date": "2027-02-06",
+  "time": "23:00–06:00",
+  "title": "BAD GROOVE by HYPE & REAL",
+  "djs": [
+   "PRDELANZA",
+   "Mother Menace",
+   "DARDANELLA",
+   "Katrixia",
+   "XENEA LUMRA"
+  ],
+  "price": "400 CZK (ca. 16 €)",
+  "priceMin": 16,
+  "ticketUrl": "https://ra.co/events/2618073",
+  "url": "https://www.technoairlines.com/event/bad-groove-by-hype-real-bike-jesus-2027-02-06",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
  }
