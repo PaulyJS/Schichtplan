@@ -47602,5 +47602,22 @@
   "url": "https://www.technoairlines.com/event/neon-pres-fantasm-at-terminal-1-cinecitta-world-2027-01-16",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-romantica-stuttgart-2027-01-08",
+  "club": "romantica-stuttgart",
+  "date": "2027-01-08",
+  "time": "23:59–08:00",
+  "title": "Rythmo with Patrick Zigon (Traumraum · Konstanz)",
+  "djs": [
+   "Patrick Zigon",
+   "Jochen Junker"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618075",
+  "url": "https://www.technoairlines.com/event/rythmo-with-patrick-zigon-traumraum-%c2%b7-konstanz-romantica-2027-01-08",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
  }
 ]
