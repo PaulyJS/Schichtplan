@@ -47168,5 +47168,21 @@
   "url": "https://www.technoairlines.com/event/blur-weekend-3rd-edition-x-casa-voyagers-10y-umi-2027-01-29",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-turbina-budapest-2027-01-15",
+  "club": "turbina-budapest",
+  "date": "2027-01-15",
+  "time": "ab 22:30",
+  "title": "KAKAÓ w/ CHARLIE SPARKS",
+  "djs": [
+   "Charlie Sparks"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/kakao-w-charlie-sparks-budapest-turbina-kulturalis-kozpont-2027-01-15-CiJdBpUqHfiH9z6xQFesk",
+  "url": "https://www.technoairlines.com/event/kakao-w-charlie-sparks-turbina-kulturalis-kozpont-2027-01-15",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
  }
 ]
