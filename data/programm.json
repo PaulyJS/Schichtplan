@@ -47116,5 +47116,29 @@
   "url": "https://www.technoairlines.com/event/neutrum-x-silikon-aeden-x-marmorbar-fields-spaces-2027-02-05",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-exit-club-brno-2026-12-31",
+  "club": "exit-club-brno",
+  "date": "2026-12-31",
+  "time": "21:00–09:00",
+  "title": "NYE Marathon 2026 - EXIT BRNO",
+  "djs": [
+   "Orbith",
+   "Jaqullin",
+   "Denysa",
+   "Alexx",
+   "Gati",
+   "Bastien",
+   "Misha",
+   "ADHD",
+   "Michael__K"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618049",
+  "url": "https://www.technoairlines.com/event/nye-marathon-2026-exit-brno-exit-club-2026-12-31",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
  }
 ]
