@@ -29417,7 +29417,7 @@
   "club": "renate-berlin",
   "date": "2027-01-30",
   "time": "ab 22:00",
-  "title": "Renate Klubnacht with John Loveless, Hanna Baertig, Natascha Kann, Asa Tate, Hitomi",
+  "title": "Renate Klubnacht with John Loveless, Hanna Baertig, Natascha Kann, Asa Tate, Hitomi, Bliss Inc",
   "djs": [
    "Hanna Baertig",
    "Natascha Kann",
@@ -29437,7 +29437,7 @@
   "ticketUrl": "https://ra.co/events/2606965",
   "url": "https://www.technoairlines.com/event/renate-klubnacht-daytime-with-zuflucht-records-tokonoma-vinile-in-renate-2027-01-30",
   "addedAt": 1797850010407,
-  "updatedAt": 1798282276846
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-ritter-butzke-berlin-2026-12-31",
@@ -29857,7 +29857,7 @@
   "club": "sensorium-berlin",
   "date": "2026-12-31",
   "time": "ab 23:00",
-  "title": "[8]: NYE w/ SLAYWITME, Jana Woodstock, Hannah Parent, Onleash, ASCHE & many m0re [2 STAGES]",
+  "title": "[8]: NYE w/ SLAYWITME, Jana Woodstock, Hannah Parent, Onleash, ASCHE & many m0re [3 STAGES]",
   "djs": [
    "Jana Woodstock",
    "Onleash",
@@ -29877,14 +29877,14 @@
   "ticketUrl": "https://ra.co/events/2548527",
   "url": "https://www.technoairlines.com/event/nye-with-forever-endless-unlimited-clubbing-tba-warschauer-platz-18-10245-berlin-2026-12-31",
   "addedAt": 1797850010407,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-sensorium-berlin-2027-01-01",
   "club": "sensorium-berlin",
   "date": "2027-01-01",
   "time": "ab 21:00",
-  "title": "KJLUBNACHT",
+  "title": "KLUBNACHT",
   "djs": [
    "Daviti",
    "Grippe",
@@ -29897,7 +29897,7 @@
   "ticketUrl": "https://ra.co/events/2590584",
   "url": "https://www.technoairlines.com/event/kjlubnacht-sensorium-2027-01-01",
   "addedAt": 1797850010407,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-sensorium-berlin-2027-01-02",
@@ -29908,14 +29908,18 @@
   "djs": [
    "ChéRebel",
    "OZZI (NY)",
-   "Ankit"
+   "Ankit",
+   "Maximus",
+   "Ragged Ria",
+   "soph401",
+   "jaynetics"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2590586",
   "url": "https://www.technoairlines.com/event/senso-sensorium-2027-01-02",
   "addedAt": 1797850010407,
-  "updatedAt": 1798282276846
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-sensorium-berlin-2027-01-06",
@@ -29943,7 +29947,7 @@
   "club": "void-club-hall-berlin",
   "date": "2027-01-02",
   "time": "ab 23:00",
-  "title": "Dionys & Glovex: Hardtechno x Trance/Bounce Rave(2 Floors) | 6€ Tickets",
+  "title": "Dionys & Glovex: Hardtechno x Trance/Bounce Rave(2 Floors)",
   "djs": [
    "Brizze",
    "TEZMA",
@@ -29957,7 +29961,7 @@
   "ticketUrl": "https://ra.co/events/2556021",
   "url": "https://www.technoairlines.com/event/dionys-hardtechno-x-trance-bounce-rave2-floors-void-club-hall-2027-01-02",
   "addedAt": 1797850010407,
-  "updatedAt": 1798368628728
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-void-club-hall-berlin-2027-01-29",
@@ -33022,14 +33026,15 @@
    "Coexist",
    "phoenix",
    "anamorphotic",
-   "Ricxrdi"
+   "Ricxrdi",
+   "RINALUCKY"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2604741",
   "url": "https://www.technoairlines.com/event/flinta-open-decks-2026-finale-crack-bellmer-2026-12-28",
   "addedAt": 1798023084487,
-  "updatedAt": 1798195769578
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-humboldthain-club-berlin-2026-12-29",
@@ -33357,14 +33362,18 @@
   "time": "ab 23:00",
   "title": "VOID pres. Trance, Hardtechno & Bounce Night (2 Floors)",
   "djs": [
-   "Brizze"
+   "Brizze",
+   "Gianni Noel",
+   "Luca Hagenmüller",
+   "Dubshroud",
+   "SASAXX"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2614820",
   "url": "https://www.technoairlines.com/event/void-pres-trance-hardtechno-bounce-night-2-floors-void-club-hall-2027-01-15",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-crack-bellmer-berlin-2027-01-17",
@@ -40384,14 +40393,18 @@
   "time": "ab 23:00",
   "title": "FREE PARTY with Techno and Drum & Bass",
   "djs": [
-   "Upzet"
+   "Upzet",
+   "Honschu Lee",
+   "Modulatos",
+   "Will Tempo",
+   "Kumatai"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2613648",
   "url": "https://www.technoairlines.com/event/free-party-with-techno-and-drum-bass-void-club-hall-2027-01-01",
   "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-rote-sonne-munchen-2027-01-01",
@@ -44699,14 +44712,18 @@
    "LAUZ",
    "M4RY",
    "MISSMELODY",
-   "MRTI"
+   "MRTI",
+   "Parisha",
+   "Pura Solenne",
+   "SASAXX",
+   "sterni"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2558380",
   "url": "https://www.technoairlines.com/event/%e2%99%a2-groove-street-%e2%99%a2-aeden-2027-02-20",
   "addedAt": 1798282276846,
-  "updatedAt": 1798368628728
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-der-weisse-hase-berlin-2027-01-08",
@@ -47042,6 +47059,61 @@
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/lena-willikens-dimensionless-unity-dj-ass-tits-antwerp-club-traum-2027-02-20-Ci8pcbPibXRkpbYTWCqov",
   "url": "https://www.technoairlines.com/event/lena-willikens-dimensionless-unity-dj-ass-tits-club-traum-2027-02-20-lena-willikens-dimensionless-unity-dj-ass-tits-a",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-crack-bellmer-berlin-2027-01-07",
+  "club": "crack-bellmer-berlin",
+  "date": "2027-01-07",
+  "time": "22:00–04:00",
+  "title": "RECOVERY SESSION",
+  "djs": [
+   "Oda Handzahm",
+   "VIPE",
+   "fiber.optyik"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618106",
+  "url": "https://www.technoairlines.com/event/recovery-session-crack-bellmer-2027-01-07",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-rso-berlin-berlin-2027-01-30",
+  "club": "rso-berlin-berlin",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "XTRUDE w/ Blue Hour, Dasha Rush, Hyperaktivist, NEUX and Zisko",
+  "djs": [
+   "Blue Hour",
+   "Dasha Rush",
+   "Gloria Rose",
+   "Hyperaktivist",
+   "NEUX",
+   "Pooja B",
+   "Sina XX",
+   "Zisko"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605073",
+  "url": "https://www.technoairlines.com/event/xtrude-w-blue-hour-dasha-rush-hyperaktivist-neux-and-zisko-rso-berlin-2027-01-30",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-aeden-berlin-2027-02-05",
+  "club": "aeden-berlin",
+  "date": "2027-02-05",
+  "time": "23:00–10:00",
+  "title": "NEUTRUM X SILIKON",
+  "djs": [],
+  "price": "18 €",
+  "priceMin": 18,
+  "ticketUrl": "https://ra.co/events/2595434",
+  "url": "https://www.technoairlines.com/event/neutrum-x-silikon-aeden-x-marmorbar-fields-spaces-2027-02-05",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
  }
