@@ -47386,5 +47386,38 @@
   "url": "https://www.technoairlines.com/event/4some-invites-comrade-martin-stk47-warehouse-2027-01-16",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-bootshaus-koln-2027-02-19",
+  "club": "bootshaus-koln",
+  "date": "2027-02-19",
+  "time": "22:00–05:00",
+  "title": "Max Dean b2b LUKE DEAN pres. by Bootshaus",
+  "djs": [
+   "Max Dean",
+   "Luke Dean"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617751",
+  "url": "https://www.technoairlines.com/event/max-dean-b2b-luke-dean-pres-by-bootshaus-bootshaus-2027-02-19",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-schrotty-koln-2027-02-20",
+  "club": "schrotty-koln",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "CHRISSYJEEY all night long @Schrotty Club",
+  "djs": [
+   "Chrissyjeey"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/chrissyjeey-all-night-long-schrotty-club-schrotty-2027-02-20-chrissyjeey-all-night-long-schrotty-club-cologne",
+  "url": "https://www.technoairlines.com/event/chrissyjeey-all-night-long-schrotty-club-schrotty-2027-02-20-chrissyjeey-all-night-long-schrotty-club-cologne",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
  }
 ]
