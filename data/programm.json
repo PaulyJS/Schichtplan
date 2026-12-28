@@ -47318,5 +47318,33 @@
   "url": "https://www.technoairlines.com/event/fremd-x-wdm-wdm-2027-02-12",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-kastel-istanbul-2027-01-01",
+  "club": "kastel-istanbul",
+  "date": "2027-01-01",
+  "time": "22:00–05:00",
+  "title": "Kastel RESIDENTS",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618142",
+  "url": "https://www.technoairlines.com/event/kastel-residents-kastel-2027-01-01",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-kastel-istanbul-2027-01-02",
+  "club": "kastel-istanbul",
+  "date": "2027-01-02",
+  "time": "ab 22:00",
+  "title": "Kastel RESIDENTS",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618147",
+  "url": "https://www.technoairlines.com/event/kastel-residents-kastel-2027-01-02",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
  }
 ]
