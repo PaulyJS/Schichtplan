@@ -2740,11 +2740,11 @@
   "price": null,
   "priceMin": null,
   "ticketUrl": "",
-  "url": "https://www.technoairlines.com/event/rotb-w-hurts-jor-maevn-syka-b2b-thuzu-tavi-club-vaag-2027-01-09",
+  "url": "https://www.technoairlines.com/event/rotb-w-hurts-jor-maevn-syka-b2b-thuzu-tavi-club-vaag-2027-01-09-rotb-w-hurts-jor-maevn-syka-b2b-thuzu-tavi-antwe",
   "saleNote": "",
   "note": "Zuordnung „Hurts“ und „Jor“ zu den Crew-DJs vermutet, nicht bestätigt.",
   "addedAt": 1797920862640,
-  "updatedAt": 1797920862640
+  "updatedAt": 1798439111307
  },
  {
   "id": "2027-01-09-barcelona-nitsa-cleopard2000",
@@ -3539,11 +3539,11 @@
   "price": null,
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/event/glow-in-the-dark-crazy-carnival-special-2027/01a1a152-b731-72fd-9bbd-5d0cb23156c7?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
-  "url": "https://www.technoairlines.com/event/glow-in-the-dark-crazy-carnival-special-2027-maassilo-2027-01-23",
+  "url": "https://www.technoairlines.com/event/glow-in-the-dark-crazy-carnival-special-2027-maassilo-2027-01-23-glow-in-the-dark-crazy-carnival-special-2027-rot",
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1798439111307
  },
  {
   "id": "2027-01-23-utrecht-basis",
@@ -5395,12 +5395,12 @@
   ],
   "labels": [],
   "flagship": false,
-  "price": "30 € (Phase 3)",
+  "price": "30 €",
   "priceMin": 30,
   "ticketUrl": "https://watxheat069.ticket.io/BZ9qeZii/",
-  "url": "https://www.darkxnash.de/en/pages/techno-calendar",
+  "url": "https://watxheat069.ticket.io/BZ9qeZii/",
   "addedAt": 1797257265091,
-  "updatedAt": 1798267336199,
+  "updatedAt": 1798439111307,
   "note": "Termin 19.02. laut Ticketshop und Programm des ZOOM; Resident Advisor nennt fälschlich den 12.02."
  },
  {
@@ -6507,11 +6507,11 @@
   "price": null,
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/event/cube-pyramid-rave/01a259fb-2e15-7b85-8296-b79dd7386d9e?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
-  "url": "https://www.technoairlines.com/event/cube-pyramid-rave-goja-music-hall-2027-03-12",
+  "url": "https://www.technoairlines.com/event/cube-pyramid-rave-goja-music-hall-2027-03-12-cube-pyramid-rave-prague-goja-music-hall-2027-03",
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1798439111307
  },
  {
   "id": "2027-03-12-wien-o-der-klub",
@@ -8619,5 +8619,118 @@
   "note": "",
   "addedAt": 1798093957522,
   "updatedAt": 1798093957522
+ },
+ {
+  "time": "23:00–05:00",
+  "labels": [],
+  "flagship": false,
+  "price": "25 €",
+  "priceMin": 25,
+  "ticketUrl": "https://ra.co/events/2618103",
+  "saleNote": "",
+  "note": "",
+  "id": "2027-02-13-rom-cinecitta-world-neon-nikolina",
+  "title": "NEON pres. Indira Paganotto – NIKOLINA (Terminal 1)",
+  "date": "2027-02-13",
+  "venue": "Cinecittà World",
+  "city": "Rom",
+  "country": "IT",
+  "djs": [
+   "Nikolina",
+   "Indira Paganotto"
+  ],
+  "url": "https://ra.co/events/2618103",
+  "addedAt": 1798439111307,
+  "updatedAt": 1798439111307
+ },
+ {
+  "time": "23:00–06:00",
+  "labels": [],
+  "flagship": false,
+  "price": "20 €",
+  "priceMin": 20,
+  "ticketUrl": "https://ra.co/events/2617853",
+  "saleNote": "",
+  "note": "Weitere Namen folgen",
+  "id": "2027-03-12-wien-das-werk-herzfrequenz-devoted",
+  "title": "HERZFREQUENZ × DEVOTED",
+  "date": "2027-03-12",
+  "venue": "Das Werk",
+  "city": "Wien",
+  "country": "AT",
+  "djs": [
+   "Kø:lab",
+   "Joey",
+   "Crystal O"
+  ],
+  "url": "https://ra.co/events/2617853",
+  "addedAt": 1798439111307,
+  "updatedAt": 1798439111307
+ },
+ {
+  "time": "23:00–09:00",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2551837",
+  "saleNote": "",
+  "note": "Line-up folgt, bisher nur Kø:lab genannt",
+  "id": "2027-09-25-berlin-ost-devoted",
+  "title": "DEVOTED",
+  "date": "2027-09-25",
+  "venue": "OST",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "Kø:lab"
+  ],
+  "url": "https://ra.co/events/2551837",
+  "addedAt": 1798439111307,
+  "updatedAt": 1798439111307
+ },
+ {
+  "time": "ab 23:00",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2551838",
+  "saleNote": "",
+  "note": "Line-up folgt, bisher nur Kø:lab genannt",
+  "id": "2027-10-29-berlin-ost-devoted",
+  "title": "DEVOTED",
+  "date": "2027-10-29",
+  "venue": "OST",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "Kø:lab"
+  ],
+  "url": "https://ra.co/events/2551838",
+  "addedAt": 1798439111307,
+  "updatedAt": 1798439111307
+ },
+ {
+  "time": "ab 23:00",
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2551839",
+  "saleNote": "",
+  "note": "Line-up folgt, bisher nur Kø:lab genannt",
+  "id": "2027-11-26-berlin-ost-devoted",
+  "title": "DEVOTED",
+  "date": "2027-11-26",
+  "venue": "OST",
+  "city": "Berlin",
+  "country": "DE",
+  "djs": [
+   "Kø:lab"
+  ],
+  "url": "https://ra.co/events/2551839",
+  "addedAt": 1798439111307,
+  "updatedAt": 1798439111307
  }
 ]
