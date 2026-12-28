@@ -47346,5 +47346,26 @@
   "url": "https://www.technoairlines.com/event/kastel-residents-kastel-2027-01-02",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-module-kopenhagen-2027-01-16",
+  "club": "module-kopenhagen",
+  "date": "2027-01-16",
+  "time": "23:59–08:00",
+  "title": "IMPULSE X MODULE",
+  "djs": [
+   "CENKK",
+   "Baime",
+   "Erik Lyd",
+   "Mousan Corr",
+   "Zinkernaegel",
+   "Aja Gulris"
+  ],
+  "price": "ab 70 DKK (ca. 9 €)",
+  "priceMin": 9,
+  "ticketUrl": "https://ra.co/events/2617806",
+  "url": "https://www.technoairlines.com/event/impulse-x-module-module-2027-01-16",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
  }
 ]
