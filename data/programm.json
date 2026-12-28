@@ -47184,5 +47184,24 @@
   "url": "https://www.technoairlines.com/event/kakao-w-charlie-sparks-turbina-kulturalis-kozpont-2027-01-15",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-stollen-134-dortmund-2027-01-08",
+  "club": "stollen-134-dortmund",
+  "date": "2027-01-08",
+  "time": "23:00–06:00",
+  "title": "BAD BEHAVIOUR: Groove & Techno",
+  "djs": [
+   "ALICE",
+   "BAUCO",
+   "BIIMELS",
+   "TRACKVERWALTER"
+  ],
+  "price": "10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2617864",
+  "url": "https://www.technoairlines.com/event/bad-behaviour-groove-techno-stollen-134-2027-01-08",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
  }
 ]
