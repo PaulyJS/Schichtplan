@@ -1434,5 +1434,58 @@
   ],
   "note": "Neuer Festival-Tipp: Benwal spielt auf der Magicbox-Bühne beim Tinderbox in Odense.",
   "url": "https://www.festivaloversigt.dk/festival/tinderbox/2027"
+ },
+ {
+  "id": "2026-12-28-echelon-kuko",
+  "at": 1798439540737,
+  "kind": "lineup",
+  "festival": "Echelon Festival",
+  "festivalId": "echelon-festival",
+  "event": "13.–14.08.2027, Bad Aibling",
+  "djs": [
+   "KUKO"
+  ],
+  "note": "KUKO steht jetzt auf der offiziellen Line-up-Seite des Echelon Festivals.",
+  "url": "https://www.echelon-festival.de/line-up/"
+ },
+ {
+  "id": "2026-12-28-awakenings-ticket",
+  "at": 1798439540737,
+  "kind": "ticket",
+  "festival": "Awakenings Festival",
+  "festivalId": "awakenings-festival",
+  "event": "09.–11.07.2027",
+  "djs": [],
+  "note": "Die regulären Samstagstickets sind ausverkauft; Freitag, Sonntag und 3-Tages-Pässe gibt es noch.",
+  "url": "https://festivalfans.nl/event/awakenings-festival/"
+ },
+ {
+  "id": "2026-12-28-hideout-festival",
+  "at": 1798439540737,
+  "kind": "festival",
+  "festival": "Hideout Festival",
+  "festivalId": "hideout-festival",
+  "event": "29.06.–02.07.2027, Zrće Beach",
+  "djs": [
+   "Chris Stussy",
+   "DJ Heartstring",
+   "Malugi",
+   "TWOFACED"
+  ],
+  "note": "Neuer Festival-Tipp: Chris Stussy, DJ Heartstring, Malugi und TWOFACED spielen beim Hideout in Kroatien.",
+  "url": "https://readdork.com/news/hideout-festival-2027-first-wave-lineup-ceb60b5c78"
+ },
+ {
+  "id": "2026-12-28-duro-xxl",
+  "at": 1798439540737,
+  "kind": "festival",
+  "festival": "Duro Festival XXL",
+  "festivalId": "duro-xxl",
+  "event": "26.–27.03.2027, Montmeló",
+  "djs": [
+   "Serafina"
+  ],
+  "note": "Neuer Festival-Tipp: Serafina ist für das Hard-Techno-Festival Duro XXL bei Barcelona angekündigt.",
+  "url": "https://durofestival.com/"
  }
 ]

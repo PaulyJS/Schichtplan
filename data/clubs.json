@@ -10925,12 +10925,12 @@
   "cityAlt": "Frankfurt",
   "country": "DE",
   "type": "Kulturzentrum",
-  "note": "Stammdaten folgen (Adresse).",
   "addedAt": 1797575091330,
   "lat": 50.066667,
   "lng": 8.247222,
   "website": "https://www.schlachthof-wiesbaden.de",
-  "capacity": 2400
+  "capacity": 2400,
+  "address": "Murnaustraße 1, 65189 Wiesbaden"
  },
  {
   "id": "kaiserlounge-ellmau",
@@ -11019,8 +11019,9 @@
   "name": "Das Viertel",
   "city": "Basel",
   "country": "CH",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "Münchensteinerstrasse 81, 4052 Basel",
+  "website": "https://dasviertel.ch"
  },
  {
   "id": "e-werk-kulturzentrum-nurnberg",
@@ -11460,8 +11461,10 @@
   "lat": 53.50715,
   "lng": 11.09524,
   "type": "Halle",
-  "note": "Skihalle. Stammdaten folgen (Adresse).",
-  "addedAt": 1798007476340
+  "addedAt": 1798007476340,
+  "address": "Zur Winterwelt 1, 19243 Wittenburg",
+  "website": "https://www.alpincenter.com",
+  "note": "Skihalle."
  },
  {
   "id": "zorlu-psm-istanbul",
@@ -11474,8 +11477,9 @@
   "aliases": [
    "Zorlu Performing Arts Center"
   ],
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1798007476340
+  "addedAt": 1798007476340,
+  "address": "Zorlu Center, Levazım Mah., 34340 Istanbul",
+  "website": "https://www.zorlupsm.com"
  },
  {
   "id": "stoppelmarkt-vechta",
@@ -11734,5 +11738,33 @@
   ],
   "note": "Koordinaten folgen.",
   "addedAt": 1798267188259
+ },
+ {
+  "id": "teatro-magno-madrid",
+  "name": "Teatro Magno",
+  "city": "Madrid",
+  "country": "ES",
+  "area": "Centro",
+  "address": "Calle de Cedaceros 7, 28014 Madrid",
+  "website": "https://teatromagno.com",
+  "aliases": [
+   "Club Magno"
+  ],
+  "sources": {},
+  "addedAt": 1798439540737
+ },
+ {
+  "id": "cinecitta-world-rom",
+  "name": "Cinecittà World",
+  "city": "Rom",
+  "cityAlt": "Rome",
+  "country": "IT",
+  "address": "Via di Castel Romano 200, 00128 Rom",
+  "type": "Freizeitpark",
+  "sources": {
+   "ra": "https://ra.co/events/2618103"
+  },
+  "note": "Halle „Terminal 1“",
+  "addedAt": 1798439540737
  }
 ]
