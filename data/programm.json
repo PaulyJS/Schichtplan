@@ -47450,5 +47450,22 @@
   "url": "https://www.technoairlines.com/event/ghaliafriends-e1-2027-01-23",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-le-transbordeur-lyon-2027-01-16",
+  "club": "le-transbordeur-lyon",
+  "date": "2027-01-16",
+  "time": "23:30–05:00",
+  "title": "BASED ON REAL FACTS by ABSTRAAL with ANII",
+  "djs": [
+   "Abstraal",
+   "ANII"
+  ],
+  "price": "15 €",
+  "priceMin": 15,
+  "ticketUrl": "https://ra.co/events/2610073",
+  "url": "https://ra.co/events/2610073",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
  }
 ]
