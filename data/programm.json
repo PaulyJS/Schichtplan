@@ -44249,14 +44249,16 @@
   "time": "ab 23:59",
   "title": "ACTIVATE: Adam Beyer & guests",
   "djs": [
-   "Adam Beyer"
+   "Adam Beyer",
+   "Gary Beck",
+   "Christie"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2614939",
   "url": "https://www.technoairlines.com/event/activate-adam-beyer-guests-mia-mao-2027-02-19",
   "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-nouveau-casino-paris-2027-01-08",
