@@ -39887,13 +39887,19 @@
   "date": "2027-01-23",
   "time": "ab 22:00",
   "title": "NIGHT SWETS - THE FOURTH EDITION",
-  "djs": [],
+  "djs": [
+   "Izzy Bolt",
+   "S3ROC",
+   "FOULMOUTH",
+   "Selvasolstice",
+   "CBABY"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2613548",
   "url": "https://www.technoairlines.com/event/night-swets-the-fourth-edition-the-dba-2027-01-23",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-the-dba-manchester-2027-01-29",
@@ -47465,6 +47471,59 @@
   "priceMin": 15,
   "ticketUrl": "https://ra.co/events/2610073",
   "url": "https://ra.co/events/2610073",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-stage-radio-manchester-2027-01-29-2",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-29",
+  "time": "23:00–04:00",
+  "title": "Culina Collective",
+  "djs": [
+   "CARALUS",
+   "Chevé Tabs"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618096",
+  "url": "https://www.technoairlines.com/event/culina-collective-stage-radio-2027-01-29",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-stage-radio-manchester-2027-01-30-2",
+  "club": "stage-radio-manchester",
+  "date": "2027-01-30",
+  "time": "23:00–04:00",
+  "title": "Toby Simpson at Stage and Radio",
+  "djs": [
+   "Toby Simpson",
+   "Bocca",
+   "Jaisher",
+   "Rasco",
+   "RT"
+  ],
+  "price": "8 £ (ca. 9 €)",
+  "priceMin": 9,
+  "ticketUrl": "https://ra.co/events/2617757",
+  "url": "https://www.technoairlines.com/event/toby-simpson-at-stage-and-radio-stage-radio-2027-01-30",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-hidden-manchester-2027-02-06-2",
+  "club": "hidden-manchester",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Parallel: Phonetraxxx All Night Long (Live & DJ)",
+  "djs": [
+   "Phone Traxxx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610822",
+  "url": "https://www.technoairlines.com/event/parallel-phonetraxxx-all-night-long-live-dj-hidden-2027-02-06",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
  }
