@@ -47224,5 +47224,45 @@
   "url": "https://www.technoairlines.com/event/gdt-everybody-dance-2027-weekly-thursday-launch-14-01-27-cabaret-voltaire-2027-01-14",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-golden-pudel-club-hamburg-2027-01-29",
+  "club": "golden-pudel-club-hamburg",
+  "date": "2027-01-29",
+  "time": "22:00–06:00",
+  "title": "4EO - 4 each other",
+  "djs": [
+   "8thouse",
+   "Biiiird",
+   "beccs",
+   "dj fako",
+   "Elle C Ductive"
+  ],
+  "price": "10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2617836",
+  "url": "https://www.technoairlines.com/event/4eo-4-each-other-golden-pudel-club-2027-01-29",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-golden-pudel-club-hamburg-2027-02-19",
+  "club": "golden-pudel-club-hamburg",
+  "date": "2027-02-19",
+  "time": "22:00–06:00",
+  "title": "fuego",
+  "djs": [
+   "charis",
+   "Ibizer",
+   "LAIDA",
+   "Laundry Service",
+   "Rambozambo"
+  ],
+  "price": "10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2617839",
+  "url": "https://www.technoairlines.com/event/fuego-golden-pudel-club-2027-02-19",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
  }
 ]
