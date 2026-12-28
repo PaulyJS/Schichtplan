@@ -124,14 +124,15 @@
    "ADMNTi",
    "Sam Bangura",
    "PACH",
-   "Jordan Masters"
+   "Jordan Masters",
+   "Buddy Love"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2584568",
   "url": "https://www.technoairlines.com/event/beeyou-xmas-gathering-london-fold-2026-12-28",
   "addedAt": 1797504554631,
-  "updatedAt": 1797850019885
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-fundbureau-hamburg-2026-12-28",
@@ -27085,14 +27086,15 @@
   "djs": [
    "trainsbopping",
    "it_dont_Matt.er",
-   "alterum"
+   "alterum",
+   "cikatris"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2583350",
   "url": "https://www.technoairlines.com/event/pink-alien-party-out-of-orbit-rave-venue-mot-2027-02-11",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-xoyo-london-2027-02-11",
@@ -30419,7 +30421,7 @@
   "club": "koko-london",
   "date": "2026-12-31",
   "time": "ab 21:00",
-  "title": "KOKO Electronic: NYE - Artwork, Make A Dance, + more",
+  "title": "KOKO Electronic: NYE - Artwork, Make A Dance, + more [SOLD OUT]",
   "djs": [
    "Artwork",
    "Make A Dance",
@@ -30431,7 +30433,7 @@
   "ticketUrl": "https://ra.co/events/2533529",
   "url": "https://www.technoairlines.com/event/koko-electronic-nye-artwork-make-a-dance-more-koko-2026-12-31",
   "addedAt": 1797850019885,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-ministry-of-sound-london-2026-12-31",
@@ -30463,13 +30465,21 @@
   "date": "2026-12-31",
   "time": "ab 23:00",
   "title": "n Y e",
-  "djs": [],
+  "djs": [
+   "Xterea",
+   "Ben Vince",
+   "Conrad Pack",
+   "DJ Lycox",
+   "mi-el",
+   "Sou Varine",
+   "Mike Levitt"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2583949",
   "url": "https://www.technoairlines.com/event/n-y-e-ormside-projects-2026-12-31",
   "addedAt": 1797850019885,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-ormside-projects-london-2027-01-09",
@@ -40751,18 +40761,19 @@
   "club": "radial-london",
   "date": "2027-02-12",
   "time": "ab 21:00",
-  "title": "INTO SOLA invites AMORAL + Guests (TBA)",
+  "title": "INTO SOLA with AMORAL + ISA + more",
   "djs": [
    "Ben Watson",
    "David Scott",
-   "AMORAL"
+   "AMORAL",
+   "ISA"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2610341",
   "url": "https://www.technoairlines.com/event/into-sola-invites-tba-2027-02-12",
   "addedAt": 1798109577670,
-  "updatedAt": 1798282276846
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-xoyo-london-2027-02-18",
@@ -47419,6 +47430,24 @@
   "priceMin": null,
   "ticketUrl": "https://www.technoairlines.com/event/chrissyjeey-all-night-long-schrotty-club-schrotty-2027-02-20-chrissyjeey-all-night-long-schrotty-club-cologne",
   "url": "https://www.technoairlines.com/event/chrissyjeey-all-night-long-schrotty-club-schrotty-2027-02-20-chrissyjeey-all-night-long-schrotty-club-cologne",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-e1-london-2027-01-23-2",
+  "club": "e1-london",
+  "date": "2027-01-23",
+  "time": "23:00–05:00",
+  "title": "ghalia&friends",
+  "djs": [
+   "Cem Ozden",
+   "Ghalia Edrees",
+   "Tomæ"
+  ],
+  "price": "33 £ (ca. 38 €)",
+  "priceMin": 38,
+  "ticketUrl": "https://ra.co/events/2616323",
+  "url": "https://www.technoairlines.com/event/ghaliafriends-e1-2027-01-23",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
  }
