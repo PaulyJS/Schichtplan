@@ -34,7 +34,10 @@
   "note": "Ab 17:30 Uhr",
   "ticketUrl": "https://tickets.arena-rave.de/b8ba31c5483b4466a7273f691a27ddcb/tickets",
   "url": "https://www.darkxnash.de/en/pages/techno-calendar",
-  "changedAt": 1798093960650
+  "changedAt": 1798093960650,
+  "price": "ab 59,99 €",
+  "priceMin": 59.99,
+  "saleNote": "Premium-Sitzplatz 119 € (laut Barclays Arena)"
  },
  {
   "id": "modul-air-festival",
@@ -78,14 +81,19 @@
   "start": "2027-04-17",
   "dateText": "17.–18.04.",
   "days": 2,
-  "loc": "Max Nachttheater, Kiel",
+  "loc": "MAX Nachttheater, Kiel",
   "country": "DE",
   "typ": "Stadt",
   "sound": "Trance",
   "fit": 1,
-  "lineup": "Keiner aus deiner Liste gefunden",
+  "lineup": "2027 bestätigt: XiJaro & Pitch, Ronski Speed & DJ T.H., Miss Cortex, DJ Phoenix, DJ Rico (weitere Namen folgen)",
   "note": "Reiner Trance-Fokus",
-  "url": "https://www.festivalhopper.de/festivals-2027.php"
+  "url": "https://www.festivalhopper.de/festival/trance-world-festival",
+  "price": "ab 15 €",
+  "priceMin": 15,
+  "ticketUrl": "https://shop.snapticket.de/event/trance-world-festival-zykoao",
+  "saleNote": "Danach 18 € und 20 €, Abendkasse 25 €",
+  "changedAt": 1798439405388
  },
  {
   "id": "arena-rave-stendal",
@@ -157,10 +165,11 @@
   "typ": "Camping",
   "sound": "Hard Techno, Frenchcore, Hardtek",
   "fit": 2,
-  "lineup": "2027 bestätigt: KUKO, Ueberrest (+ Onlynumbers, Lekkerfaces, Natte Visstick …)",
+  "lineup": "2027 bestätigt: KUKO, Ueberrest (beide Do 06.05., Mirage Ø) (+ Schrotthagen, Natte Visstick, Onlynumbers, Vieze Asbak, Klofama, Amygdala, Lekkerfaces b2b Mind Compressor, Dr Donk …)",
   "note": "Größtes Hard-Dance-Open-Air Frankreichs; Datum je nach Quelle 06.–08. oder 06.–09.05.",
-  "url": "https://www.technoairlines.com/festival/insane-festival-apt-france-2027",
-  "changedAt": 1798007430265
+  "url": "https://insanefestival.com/en/line-up",
+  "changedAt": 1798007430265,
+  "ticketUrl": "https://www.billetweb.fr/insane-festival-2027-11th-dition"
  },
  {
   "id": "extrema-outdoor",
@@ -1588,9 +1597,9 @@
  },
  {
   "tba": false,
-  "price": "",
-  "priceMin": null,
-  "saleNote": "",
+  "price": "79 € (Phase 2)",
+  "priceMin": 79,
+  "saleNote": "Blind-Tickets und Phase 1 (69 €) ausverkauft, Phase 2 läuft (Stand 28.12.)",
   "note": "Indoor-Festival in einem Erlebnisbad",
   "changedAt": 1798093960650,
   "id": "waterland-espoo",
@@ -1764,7 +1773,7 @@
   "tba": false,
   "expected": null,
   "price": "2.855 DKK (Partout, 3 Tage)",
-  "priceMin": 2855,
+  "priceMin": 383,
   "ticketUrl": "https://shop.tinderbox.dk/",
   "saleNote": "",
   "id": "tinderbox",
