@@ -21877,15 +21877,15 @@
   "id": "p-wdm-hannover-2027-01-29",
   "club": "wdm-hannover",
   "date": "2027-01-29",
-  "time": "ab 23:00",
+  "time": "23:00–06:00",
   "title": "STIGMA",
   "djs": [],
-  "price": "",
-  "priceMin": null,
+  "price": "ab 10 €",
+  "priceMin": 10,
   "ticketUrl": "https://ra.co/events/2601160",
   "url": "https://ra.co/events/2601160",
   "addedAt": 1797505039855,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798455163690
  },
  {
   "id": "p-weekend-club-berlin-2027-01-29",
@@ -47262,6 +47262,60 @@
   "priceMin": 10,
   "ticketUrl": "https://ra.co/events/2617839",
   "url": "https://www.technoairlines.com/event/fuego-golden-pudel-club-2027-02-19",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-wdm-hannover-2027-01-29-2",
+  "club": "wdm-hannover",
+  "date": "2027-01-29",
+  "time": "23:00–06:00",
+  "title": "WDM Klubnacht w/ Lenn Reich, Szunflower, Vektra",
+  "djs": [
+   "Vektra",
+   "Szunflower",
+   "Lenn Reich"
+  ],
+  "price": "ab 10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2617826",
+  "url": "https://www.technoairlines.com/event/wdm-klubnacht-w-lenn-reich-szunflower-vektra-wdm-2027-01-29",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-wdm-hannover-2027-02-05",
+  "club": "wdm-hannover",
+  "date": "2027-02-05",
+  "time": "23:00–06:00",
+  "title": "WDM Klubnacht with 3,142, Van Kost & VIVUS",
+  "djs": [
+   "vanKost",
+   "VIVUS",
+   "3,142"
+  ],
+  "price": "ab 10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2617845",
+  "url": "https://www.technoairlines.com/event/wdm-klubnacht-with-3142-van-kost-vivus-wdm-2027-02-05",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-wdm-hannover-2027-02-12",
+  "club": "wdm-hannover",
+  "date": "2027-02-12",
+  "time": "23:00–06:00",
+  "title": "FREMD X WDM",
+  "djs": [
+   "YASS CHÄTTMANN",
+   "Tom F",
+   "S2TF"
+  ],
+  "price": "ab 10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2617863",
+  "url": "https://www.technoairlines.com/event/fremd-x-wdm-wdm-2027-02-12",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
  }
