@@ -11001,18 +11001,18 @@
   "country": "ES",
   "lat": 39.61667,
   "lng": 2.98333,
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "Camí de Bunyola s/n, 07009 Palma"
  },
  {
   "id": "clwd-sofia",
   "name": "Clwd",
   "city": "Sofia",
   "country": "BG",
-  "note": "Stammdaten folgen (Adresse).",
   "addedAt": 1797575091330,
   "lat": 42.69398,
-  "lng": 23.33635
+  "lng": 23.33635,
+  "address": "Shipka Street 6, 1504 Sofia"
  },
  {
   "id": "das-viertel-basel",
@@ -11169,8 +11169,9 @@
   "cityAlt": "Bucharest",
   "country": "RO",
   "type": "Halle",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "note": "Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "Bulevardul Ficusului 44, Sector 1, Bukarest"
  },
  {
   "id": "pettelaarse-schans-s-hertogenbosch",
@@ -11314,8 +11315,8 @@
    "Galopprennbahn",
    "Münchner Galopprennbahn"
   ],
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797921205988
+  "addedAt": 1797921205988,
+  "address": "Graf-Lehndorff-Straße 36, 81929 München"
  },
  {
   "id": "iga-park-rostock",

@@ -2352,14 +2352,14 @@
   ],
   "labels": [],
   "flagship": false,
-  "price": null,
-  "priceMin": null,
+  "price": "ab 27 € (laut RA)",
+  "priceMin": 27,
   "ticketUrl": "https://ra.co/events/2590184",
   "url": "https://www.technoairlines.com/event/danzu-presents-luciano-son-fusteret-2027-01-01",
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1798525994238
  },
  {
   "id": "2027-01-02-barcelona-input-240kmh-zwilling-wilderich-dvaid",
