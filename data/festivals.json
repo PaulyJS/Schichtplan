@@ -1836,5 +1836,27 @@
   "url": "https://durofestival.com/",
   "lineup": "2027 bestätigt: Serafina (+ Restricted, Onlynumbers b2b Natte Visstick, SNTS, Paul Elstak, Ush …)",
   "changedAt": 1798439540737
+ },
+ {
+  "id": "soundvault-festival",
+  "name": "SoundVault Festival",
+  "start": "2027-05-21",
+  "dateText": "21.–22.05.",
+  "days": 2,
+  "loc": "Hanasaari Power Plant, Helsinki",
+  "country": "FI",
+  "typ": "Stadt",
+  "sound": "Techno, Hard Techno, Hardstyle, Drum & Bass",
+  "fit": 2,
+  "note": "Hard-Techno-Block neben Hardstyle und Drum & Bass",
+  "url": "https://www.soundvaultfi.com/festival/",
+  "tba": false,
+  "expected": "",
+  "lineup": "2027 bestätigt: Kobosil, Ben Techy, Somewhen (+ BENNETT, BYØRN, In Verruf, Nicolas Julian, NOTMYTYPE, OMAKS, SANTØS, SLVL, Toxic Machinery, Angerfist, Rebelion, Zatox …)",
+  "changedAt": 1798525699914,
+  "price": "179 € (2 Tage, zzgl. Gebühr)",
+  "priceMin": 179,
+  "ticketUrl": "https://www.soundvaultfi.com/festival/#tickets",
+  "saleNote": "Second Release bis 04.01.2027, danach teurer"
  }
 ]

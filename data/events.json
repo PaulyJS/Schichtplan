@@ -1577,7 +1577,11 @@
    "XIMA",
    "Talia Dorr",
    "Alas",
-   "Alba Franch"
+   "Alba Franch",
+   "Astra (7)",
+   "ozzwald",
+   "Cobb Douglas",
+   "MATHILDA (2)"
   ],
   "labels": [
    "Polyamor",
@@ -1590,7 +1594,7 @@
   "url": "https://ra.co/events/2446798",
   "note": "Ca. 45 Acts – Line-up hier nur teilweise",
   "addedAt": 1797257265091,
-  "updatedAt": 1798180011761
+  "updatedAt": 1798525699914
  },
  {
   "id": "2026-12-30-bruessel-expo-fcknye",
@@ -3444,7 +3448,8 @@
   "city": "Manchester",
   "country": "UK",
   "djs": [
-   "TWOFACED"
+   "TWOFACED",
+   "seretide"
   ],
   "labels": [],
   "flagship": false,
@@ -3455,7 +3460,7 @@
   "saleNote": "",
   "note": "",
   "addedAt": 1798093667415,
-  "updatedAt": 1798093667415
+  "updatedAt": 1798525699914
  },
  {
   "id": "2027-01-23-mannheim-das-zimmer",
@@ -3713,7 +3718,8 @@
    "Pixie Dust",
    "Saphyr",
    "senaitstar",
-   "Stëh"
+   "Stëh",
+   "LEO.PARDYY"
   ],
   "labels": [],
   "flagship": false,
@@ -3723,7 +3729,7 @@
   "url": "https://ra.co/events/2578961",
   "note": "George Radsport als „GEORGE aka DR.RADSPORT“",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1798525699914
  },
  {
   "id": "2027-01-29-hamburg-uebel-gefaehrlich-polyamor-mika-heggemann",
@@ -4527,7 +4533,10 @@
   "city": "Warschau",
   "country": "PL",
   "djs": [
-   "Ueberrest"
+   "Ueberrest",
+   "Claude Degas",
+   "Robi Lora",
+   "Robsessive"
   ],
   "labels": [],
   "flagship": false,
@@ -4538,7 +4547,7 @@
   "saleNote": "",
   "note": "Line-up noch nicht komplett",
   "addedAt": 1797661284633,
-  "updatedAt": 1797661284633
+  "updatedAt": 1798525699914
  },
  {
   "id": "2027-02-06-amsterdam-levenslang-polyamor",
@@ -6950,6 +6959,7 @@
   "country": "NL",
   "djs": [
    "Nikolina",
+   "Serafina",
    "999999999",
    "Azzurro",
    "Cynthia Spiering",
@@ -6971,7 +6981,7 @@
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1798525699914
  },
  {
   "id": "2027-03-20-warschau-smolna",
@@ -8754,5 +8764,117 @@
   "url": "https://oazis.app/en/profile/benwal",
   "addedAt": 1798439353989,
   "updatedAt": 1798439353989
+ },
+ {
+  "id": "2027-02-12-frankfurt-am-main-zoom-heat",
+  "title": "Heat Half Night Long – Paraçek b2b DJ Dreckisch",
+  "date": "2027-02-12",
+  "time": "23:00–06:30",
+  "venue": "ZOOM",
+  "city": "Frankfurt am Main",
+  "country": "DE",
+  "djs": [
+   "Paraçek",
+   "DJ Dreckisch",
+   "Nikush"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "32 €",
+  "priceMin": 32,
+  "ticketUrl": "https://ra.co/events/2605899",
+  "url": "https://ra.co/events/2605899",
+  "saleNote": "Ausverkauft, Resale-Warteliste bei RA (Stand 29.12.)",
+  "note": "Weiterer Termin am 19.02.",
+  "addedAt": 1798525699914,
+  "updatedAt": 1798525699914
+ },
+ {
+  "id": "2027-02-13-hannover-indiego-glocksee-needmorelove",
+  "title": "NeedMoreLove – unceen x NeedMoreSpeed",
+  "date": "2027-02-13",
+  "time": "23:00–07:00",
+  "venue": "Indiego Glocksee",
+  "city": "Hannover",
+  "country": "DE",
+  "djs": [
+   "t e s t p r e s s",
+   "ANDATA",
+   "Bouncy Bitch",
+   "Pamela Rave",
+   "5euroGoldi",
+   "LAURIX (DE)",
+   "Melushka",
+   "VIVUS",
+   "Cat-J",
+   "BOUNCEBACK"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599100",
+  "url": "https://ra.co/events/2599100",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798525699914,
+  "updatedAt": 1798525699914
+ },
+ {
+  "id": "2027-02-19-hamburg-edelfettwerk-verknipt-germany",
+  "title": "VERKNIPT Germany – Hamburg (Nacht 1)",
+  "date": "2027-02-19",
+  "time": "23:00–06:00",
+  "venue": "EDELFETTWERK",
+  "city": "Hamburg",
+  "country": "DE",
+  "djs": [
+   "Charleen Herzig",
+   "DIKKE BAAP",
+   "Nachtigaller",
+   "Shilo",
+   "TOXIC MACHINERY",
+   "SLVL"
+  ],
+  "labels": [
+   "Verknipt"
+  ],
+  "flagship": true,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618545",
+  "url": "https://ra.co/events/2618545",
+  "saleNote": "Vorverkauf startet am 30.12. um 12:00 Uhr",
+  "note": "",
+  "addedAt": 1798525699914,
+  "updatedAt": 1798525699914
+ },
+ {
+  "id": "2027-02-20-hamburg-edelfettwerk-verknipt-germany",
+  "title": "VERKNIPT Germany – Hamburg (Nacht 2)",
+  "date": "2027-02-20",
+  "time": "23:00–06:00",
+  "venue": "EDELFETTWERK",
+  "city": "Hamburg",
+  "country": "DE",
+  "djs": [
+   "Callush",
+   "Sodabass",
+   "KOTORRI",
+   "SKKIN VELVET",
+   "SLVL"
+  ],
+  "labels": [
+   "Verknipt"
+  ],
+  "flagship": true,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618545",
+  "url": "https://ra.co/events/2618545",
+  "saleNote": "Vorverkauf startet am 30.12. um 12:00 Uhr",
+  "note": "",
+  "addedAt": 1798525699914,
+  "updatedAt": 1798525699914
  }
 ]
