@@ -8890,5 +8890,102 @@
   "note": "",
   "addedAt": 1798525699914,
   "updatedAt": 1798525699914
+ },
+ {
+  "id": "2026-12-31-lille-bazaar-st-so-patate-douce-nouvel-an",
+  "title": "Patate Douce — Nouvel An 2027",
+  "date": "2026-12-31",
+  "time": "20:00–06:00",
+  "venue": "Bazaar St-So",
+  "city": "Lille",
+  "country": "FR",
+  "djs": [
+   "Bigo",
+   "Chirp",
+   "Ciel.",
+   "Gy Forpe",
+   "Jungle Sauce",
+   "Justin Tinderdate",
+   "Elotrance",
+   "Ladylake",
+   "Lamar Le Vrai",
+   "Lauren Lo Sung",
+   "Fabio Santos",
+   "Lavion",
+   "RER C",
+   "Scimia",
+   "Spate",
+   "Meira",
+   "Victor"
+  ],
+  "labels": [
+   "Patate Douce"
+  ],
+  "flagship": false,
+  "price": "29,99 €",
+  "priceMin": 29.99,
+  "ticketUrl": "https://shotgun.live/en/events/patate-douce-nouvel-an-2027",
+  "url": "https://shotgun.live/en/events/patate-douce-nouvel-an-2027",
+  "saleNote": "",
+  "note": "Justin Tinderdate b2b Elotrance (auf Shotgun als „Elo“); Lauren Lo Sung b2b Fabio Santos; Lavion live; Line-up „and more“.",
+  "addedAt": 1798555362389,
+  "updatedAt": 1798555362389
+ },
+ {
+  "id": "2027-01-08-dresden-strasse-e-fallout-azzel-447",
+  "title": "FALLOUT with AZZEL 447",
+  "date": "2027-01-08",
+  "time": "22:00–05:00",
+  "venue": "Strasse E (Reithalle)",
+  "city": "Dresden",
+  "country": "DE",
+  "djs": [
+   "AZZEL 447",
+   "Acina",
+   "Elotrance",
+   "Justin Tinderdate",
+   "Juan Alejandro",
+   "NYXEA"
+  ],
+  "labels": [
+   "FALLOUT"
+  ],
+  "flagship": false,
+  "price": "22,90 €",
+  "priceMin": 22.9,
+  "ticketUrl": "https://ra.co/events/2569554",
+  "url": "https://ra.co/events/2569554",
+  "saleNote": "",
+  "note": "Elotrance b2b Justin Tinderdate.",
+  "addedAt": 1798555362389,
+  "updatedAt": 1798555362389
+ },
+ {
+  "id": "2027-01-23-muenchen-rote-sonne-klubromantik",
+  "title": "Klubromantik w/ 3LEEZA",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "venue": "Rote Sonne",
+  "city": "München",
+  "country": "DE",
+  "djs": [
+   "3LEEZA",
+   "DJ Yugo",
+   "Emby",
+   "SCLR",
+   "TRACK8"
+  ],
+  "labels": [
+   "Klubromantik"
+  ],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617325",
+  "url": "https://ra.co/events/2617325",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798555362389,
+  "updatedAt": 1798555362389
  }
 ]
