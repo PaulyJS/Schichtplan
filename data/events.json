@@ -2082,17 +2082,29 @@
   "venue": "Circuit de Barcelona-Catalunya",
   "city": "Barcelona",
   "country": "ES",
-  "djs": [],
+  "djs": [
+   "999999999",
+   "Adam Beyer",
+   "Luciano",
+   "Paco Osuna",
+   "Cera Khin",
+   "Daria Kolosova",
+   "Clara Cuvé b2b BIIA",
+   "Estella Boersma",
+   "Andrés Campo"
+  ],
   "labels": [
    "Unreal"
   ],
   "flagship": true,
-  "priceMin": null,
+  "priceMin": 66,
   "url": "https://www.unrealgermany.de/",
   "saleNote": "",
   "note": "Unreal-Stagehosting beim Elrow Festival; Line-up nicht geprüft Die Unreal-Website zeigt „Sold out“ bei allen Terminen an (vermutlich Platzhalter), tatsächliche Verfügbarkeit offen.",
   "addedAt": 1797257265091,
-  "updatedAt": 1798093957522
+  "updatedAt": 1798525848314,
+  "price": "ab 66 € (Phase 6)",
+  "ticketUrl": "https://www.enterticket.es/eventos/elrow-new-years-day-festival-barcelona-2027-995013"
  },
  {
   "id": "2027-01-01-basel-nordstern-day-one-kobosil",
@@ -6974,14 +6986,14 @@
   ],
   "labels": [],
   "flagship": false,
-  "price": null,
-  "priceMin": null,
+  "price": "ab 52,50 €",
+  "priceMin": 52.5,
   "ticketUrl": "https://ra.co/events/2609655",
   "url": "https://www.technoairlines.com/event/rotterdam-rave-spring-special-2027-maassilo-2027-03-20",
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1798525699914
+  "updatedAt": 1798525848314
  },
  {
   "id": "2027-03-20-warschau-smolna",
