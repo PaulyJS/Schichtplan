@@ -49569,5 +49569,91 @@
   "url": "https://www.technoairlines.com/event/klub-camina-elli-acula-paula-tape-wilt-1client-karmen-camina-2027-02-13",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-romantica-stuttgart-2027-01-03",
+  "club": "romantica-stuttgart",
+  "date": "2027-01-03",
+  "time": "ab 23:30",
+  "title": "BUNTER HUND am SONNTAG mit VIKOSH",
+  "djs": [
+   "VIKOSH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619051",
+  "url": "https://www.technoairlines.com/event/bunter-hund-am-sonntag-mit-vikosh-romantica-2027-01-03",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-lehmann-club-stuttgart-2027-01-08",
+  "club": "lehmann-club-stuttgart",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "LEHMANN SCHRANZNACHT",
+  "djs": [
+   "Ornella",
+   "Nachtigaller",
+   "EDNA",
+   "GAAAS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619616",
+  "url": "https://www.technoairlines.com/event/lehmann-schranznacht-lehmann-club-2027-01-08",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-lehmann-club-stuttgart-2027-01-09",
+  "club": "lehmann-club-stuttgart",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Deborah De Luca + SUPPORT",
+  "djs": [
+   "Deborah De Luca"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619621",
+  "url": "https://www.technoairlines.com/event/deborah-de-luca-support-lehmann-club-2027-01-09",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-lehmann-club-stuttgart-2027-01-16",
+  "club": "lehmann-club-stuttgart",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "Lehmann ClubNACHT with Oscar Mulero, VIL, Yasmin Regisford, ROT.TON",
+  "djs": [
+   "Oscar Mulero",
+   "VIL (PT)",
+   "Yasmin Regisford",
+   "ROT.TON"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619627",
+  "url": "https://www.technoairlines.com/event/lehmann-clubnacht-with-oscar-mulero-vil-yasmin-regisford-rot-ton-lehmann-club-2027-01-16",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-lehmann-club-stuttgart-2027-01-29",
+  "club": "lehmann-club-stuttgart",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "LEHMANN CONCRETE with Natte Visstick",
+  "djs": [
+   "Natte Visstick"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619628",
+  "url": "https://www.technoairlines.com/event/lehmann-concrete-with-natte-visstick-lehmann-club-2027-01-29",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
  }
 ]
