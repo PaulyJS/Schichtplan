@@ -48244,5 +48244,19 @@
   "url": "https://www.technoairlines.com/event/carol-nyx-moog-2027-01-10",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-nordstern-basel-2027-01-23",
+  "club": "nordstern-basel",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Klubnacht",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619418",
+  "url": "https://www.technoairlines.com/event/klubnacht-nordstern-2027-01-23",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
  }
 ]
