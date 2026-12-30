@@ -48840,5 +48840,22 @@
   "url": "https://www.technoairlines.com/event/victor-ruiz-hangaren-2027-02-06",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-prozak-2-0-krakau-2027-01-02",
+  "club": "prozak-2-0-krakau",
+  "date": "2027-01-02",
+  "time": "ab 23:59",
+  "title": "State of LOVE - Prozak 2.0",
+  "djs": [
+   "Meg (PL)",
+   "Kuriozum"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619552",
+  "url": "https://www.technoairlines.com/event/state-of-love-prozak-2-0-prozak-2-0-2027-01-02",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
  }
 ]
