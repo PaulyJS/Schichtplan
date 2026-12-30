@@ -10404,9 +10404,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/event/vieze-asbak-by-artofurbanlife-onlyraves-kore-floor/01a1facb-2813-7294-b465-5151782c1250",
-  "url": "https://www.technoairlines.com/event/vieze-asbak-by-artofurbanlife-onlyraves-k-o-r-e-floor-schrotty-2027-01-09-vieze-asbak-by-artofurbanlife-onlyraves-kore-flo",
+  "url": "https://www.technoairlines.com/event/vieze-asbak-by-artofurbanlife-onlyraves-k-o-r-e-floor-schrotty-2027-01-09",
   "addedAt": 1797504688159,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-sekta-selekta-krakau-2027-01-09",
@@ -46259,9 +46259,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.technoairlines.com/event/chrissyjeey-all-night-long-schrotty-club-schrotty-2027-02-20-chrissyjeey-all-night-long-schrotty-club-cologne",
-  "url": "https://www.technoairlines.com/event/chrissyjeey-all-night-long-schrotty-club-schrotty-2027-02-20-chrissyjeey-all-night-long-schrotty-club-cologne",
+  "url": "https://www.technoairlines.com/event/chrissyjeey-all-night-long-schrotty-club-schrotty-2027-02-20",
   "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-e1-london-2027-01-23-2",
@@ -48855,6 +48855,40 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619552",
   "url": "https://www.technoairlines.com/event/state-of-love-prozak-2-0-prozak-2-0-2027-01-02",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-jaki-koln-2027-01-22",
+  "club": "jaki-koln",
+  "date": "2027-01-22",
+  "time": "ab 23:30",
+  "title": "JAKI presents: AARON GEHRIG & Hen Greca",
+  "djs": [
+   "AARON GEHRIG",
+   "Hen Greca"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619474",
+  "url": "https://www.technoairlines.com/event/jaki-presents-aaron-gehrig-hen-greca-jaki-2027-01-22",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-jaki-koln-2027-01-29",
+  "club": "jaki-koln",
+  "date": "2027-01-29",
+  "time": "ab 23:30",
+  "title": "JAKI presents: Delight with Kiosk Force & Cosmo",
+  "djs": [
+   "Kiosk Force",
+   "Cosmo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619478",
+  "url": "https://www.technoairlines.com/event/jaki-presents-delight-with-kiosk-force-cosmo-jaki-2027-01-29",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  }
