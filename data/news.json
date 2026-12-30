@@ -1542,5 +1542,18 @@
   "djs": [],
   "note": "Early Bird (169 € Weekend ohne Camping) endet heute, 30.12., um 23:59; danach startet Phase 1.",
   "url": "https://nibirii-festival.ticket.io/"
+ },
+ {
+  "id": "2026-12-30-electric-love-somewhen",
+  "at": 1798612199259,
+  "kind": "lineup",
+  "festival": "Electric Love",
+  "festivalId": "electric-love",
+  "event": "08.–10.07.2027, Salzburgring",
+  "djs": [
+   "Somewhen"
+  ],
+  "note": "Somewhen ist neu im Line-up für 2027 gelistet.",
+  "url": "https://www.technoairlines.com/festival/electric-love-festival-salzburgring-austria-2027"
  }
 ]

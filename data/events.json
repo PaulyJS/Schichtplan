@@ -2313,7 +2313,7 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Hidden-%40-Downtex-Mill/Teletech-NYD-MANCHESTER/43119574/",
   "saleNote": "",
-  "note": "",
+  "note": "GIØ laut technobeatscloud.",
   "title": "Teletech: NYD Manchester",
   "date": "2027-01-01",
   "venue": "Hidden",
@@ -2321,6 +2321,7 @@
   "country": "UK",
   "djs": [
    "GEORGE RADSPORT",
+   "GIØ",
    "Hortense de Beauharnais",
    "Kalte Liebe",
    "Shanixx",
@@ -2336,7 +2337,7 @@
   "url": "https://www.technoairlines.com/event/teletech-nyd-manchester-hidden-2027-01-01",
   "id": "2027-01-01-manchester-hidden",
   "addedAt": 1797417295152,
-  "updatedAt": 1798180412374
+  "updatedAt": 1798612199259
  },
  {
   "id": "2027-01-01-palma-son-fusteret",
@@ -2377,10 +2378,11 @@
    "240 KM/H"
   ],
   "flagship": false,
-  "priceMin": null,
+  "priceMin": 22,
   "url": "https://ra.co/promoters/123738",
   "addedAt": 1797257265091,
-  "updatedAt": 1797257265091
+  "updatedAt": 1798612199259,
+  "price": "ab 22 €"
  },
  {
   "id": "2027-01-02-madrid-fabrik",
@@ -2402,14 +2404,14 @@
   ],
   "labels": [],
   "flagship": false,
-  "price": null,
-  "priceMin": null,
+  "price": "ab 72 €",
+  "priceMin": 72,
   "ticketUrl": "https://fever.pxf.io/c/8062654/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F664036",
   "url": "https://www.technoairlines.com/event/matinal-loop-nyd-festival-fabrik-2027-01-02",
   "saleNote": "",
   "note": "",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1798612199259
  },
  {
   "time": "ab 23:59",
@@ -4096,14 +4098,14 @@
   ],
   "labels": [],
   "flagship": false,
-  "price": null,
-  "priceMin": null,
+  "price": "ab 800 TRY",
+  "priceMin": 800,
   "ticketUrl": "https://bgc.li/liB/Nqf1RCox",
   "url": "https://www.technoairlines.com/event/gio-boulevard-x-no-more-silence-suma-han-2027-01-30",
   "saleNote": "",
   "note": "",
   "addedAt": 1798180412374,
-  "updatedAt": 1798180412374
+  "updatedAt": 1798612199259
  },
  {
   "id": "2027-01-30-kopenhagen-hangaren",
@@ -5082,14 +5084,14 @@
    "Teletech"
   ],
   "flagship": false,
-  "price": null,
-  "priceMin": null,
+  "price": "ab 38 £",
+  "priceMin": 38,
   "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/Hidden/TELETECH-Hidden-Manchester-Ueberrest-More/43342120/",
   "url": "https://www.technoairlines.com/event/teletech-hidden-manchester-ueberrest-more-hidden-2027-02-12",
   "saleNote": "",
   "note": "",
   "addedAt": 1797920862640,
-  "updatedAt": 1798007330631
+  "updatedAt": 1798612199259
  },
  {
   "id": "2027-02-12-marseille-petit-cab",
@@ -5181,12 +5183,13 @@
   ],
   "labels": [],
   "flagship": false,
-  "priceMin": null,
+  "priceMin": 25,
   "ticketUrl": "https://ra.co/events/2602441",
   "url": "https://ra.co/events/2602441",
   "note": "Preis siehe RA.",
   "addedAt": 1797323868220,
-  "updatedAt": 1797661381868
+  "updatedAt": 1798612199259,
+  "price": "ab 25 €"
  },
  {
   "id": "2027-02-13-antwerpen-antwerp-expo",
@@ -9267,5 +9270,84 @@
   "note": "House-Abend; Zuordnung des Namens Nyra unsicher.",
   "addedAt": 1798611876251,
   "updatedAt": 1798611876251
+ },
+ {
+  "id": "2027-01-22-basel-nordstern-mika-heggemann",
+  "title": "Mika Heggemann – All Night Long",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "venue": "Nordstern",
+  "city": "Basel",
+  "country": "CH",
+  "djs": [
+   "Mika Heggemann"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://tickets.nordstern.com/en/c/mika-heggemann-all-night-long-2676",
+  "url": "https://www.nordstern.com/events",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798612199259,
+  "updatedAt": 1798612199259
+ },
+ {
+  "id": "2027-08-28-detern-burg-stickhausen-hard-noise-burg",
+  "title": "Hard.Noise Burg Festival",
+  "date": "2027-08-28",
+  "time": "10:00–23:59",
+  "venue": "Burg Stickhausen",
+  "city": "Detern",
+  "country": "DE",
+  "djs": [
+   "Ueberrest",
+   "Angerfist",
+   "DJ Rush",
+   "Azzel",
+   "Vendex",
+   "Luke Madness",
+   "L.ZWO",
+   "Poltergst"
+  ],
+  "labels": [],
+  "flagship": true,
+  "price": "50 € zzgl. Gebühr (Phase 3)",
+  "priceMin": 50,
+  "ticketUrl": "https://www.hardcultr.com/festivals/hard-noise-burg-festival-detern-2027/",
+  "url": "https://www.hardcultr.com/festivals/hard-noise-burg-festival-detern-2027/",
+  "saleNote": "Phase 3: 50 € (53,50 € inkl. Gebühren), ab 6 Tickets je 42 €",
+  "note": "Eintägiges Open Air, weitere Acts folgen.",
+  "addedAt": 1798612199259,
+  "updatedAt": 1798612199259
+ },
+ {
+  "id": "2027-08-21-mannheim-maimarkt-electric-horizon",
+  "title": "Electric Horizon Festival",
+  "date": "2027-08-21",
+  "time": "",
+  "venue": "Maimarkt",
+  "city": "Mannheim",
+  "country": "DE",
+  "djs": [
+   "LEVT",
+   "Lilly Palmer",
+   "Luciid",
+   "Reinier Zonneveld",
+   "Bovski",
+   "Kotorri",
+   "Ornella"
+  ],
+  "labels": [],
+  "flagship": true,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://www.electric-horizon.com/tickets",
+  "url": "https://www.technoairlines.com/festival/electric-horizon-festival-mannheim-germany-2027",
+  "saleNote": "",
+  "note": "Eintägiges Festival; Line-up laut technoairlines, weitere Acts möglich.",
+  "addedAt": 1798612199259,
+  "updatedAt": 1798612199259
  }
 ]

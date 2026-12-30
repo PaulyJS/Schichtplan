@@ -314,9 +314,10 @@
   "typ": "Camping",
   "sound": "Techno, Hardstyle, EDM",
   "fit": 1,
-  "lineup": "Nicht geprüft",
+  "lineup": "2027 noch kein Crew-DJ (bisher Ran-D, Brennan Heart, Da Tweekaz, Harris & Ford, Neelix, Ely Oaks, Sickmode, Luke Madness, Bovski …)",
   "note": "Camping nicht geprüft",
-  "url": "https://raveintograve.de/"
+  "url": "https://www.technoairlines.com/festival/between-the-seas-techno-festival-kropp-germany-2027",
+  "ticketUrl": "https://between-the-seas-eventmanagement-5glh.vivenushop.com/event/between-the-seas-festival-2027-a3d1p5"
  },
  {
   "id": "affenkafig-festival",
@@ -329,9 +330,11 @@
   "typ": "Camping",
   "sound": "Techno",
   "fit": 1,
-  "lineup": "Nicht geprüft",
-  "note": "Camping nicht geprüft",
-  "url": "https://raveintograve.de/"
+  "lineup": "2027: 13 Acts angekündigt, Namen nur als Bilder auf der Website (nicht geprüft)",
+  "note": "Flugplatz Mendig; Camping und Caravan verfügbar (Fr 12 Uhr bis So 16 Uhr).",
+  "url": "https://www.affenkaefig-festival.de/",
+  "ticketUrl": "https://www.affenkaefig-festival.de/event/affenkaefig-festival-2027/",
+  "saleNote": "X-Mas-Deal läuft bis 03.01.2027, 00:00 Uhr (Preis nicht genannt)"
  },
  {
   "id": "waves-open-air",
@@ -345,8 +348,11 @@
   "sound": "Techno, Schranz",
   "fit": 2,
   "lineup": "2027 bestätigt: Callush, Kø:lab (+ Aiden, O.B.I., Angerfist, Mad Dog, Neon Graveyard, HOOM, SAIKA, Negitiv …) · Vorjahr (2026): Kuko",
-  "url": "https://www.festivalhopper.de/festivals/genre/techno",
-  "changedAt": 1797575157579
+  "url": "https://www.festivalhopper.de/festival/waves-open-air-festival-2027",
+  "changedAt": 1797575157579,
+  "price": "ab 56,90 € (Phase 1)",
+  "priceMin": 56.9,
+  "saleNote": "Phasen 56,90 / 61,90 / 66,90 / 71,90 / 76,90 / 81,90 € (laut festivalhopper.de; aktuelle Phase nicht geprüft)"
  },
  {
   "id": "hive-festival",
@@ -411,7 +417,7 @@
   "typ": "Camping",
   "sound": "Techno, Schranz, Hard Techno",
   "fit": 2,
-  "lineup": "2027 noch kein Crew-DJ (bisher Tekkschuster, Tekkstreetboyz)",
+  "lineup": "2027 noch kein Crew-DJ (bisher Poltergst, Azzel 447, TiefundTon, Tekkschuster, Unicorn On K, Neon Graveyard, Fabitekk, Tekkstreetboyz, Ostrausch, Noisetime)",
   "note": "Camping möglich.",
   "url": "https://heidewitzka-festival.com",
   "price": "ab 69 € (Weekend), mit Camping ab 89 €",
@@ -510,10 +516,10 @@
   "typ": "Camping",
   "sound": "EDM, Techno, Hardstyle",
   "fit": 2,
-  "lineup": "2027 bestätigt: Kobosil, Ueberrest (mit DJ Azzel447 alias Felix Lobrecht, Sa 10.07., Club Circus) (+ Sara Landry, A.N.I., Yoshiko, Natte Visstick, Lekkerfaces, Headhunterz, BUNT. b2b The Chainsmokers …) · Vorjahr (2026): Kuko",
+  "lineup": "2027 bestätigt: Kobosil, Somewhen, Ueberrest (mit DJ Azzel447 alias Felix Lobrecht, Sa 10.07., Club Circus) (+ Sara Landry, A.N.I., Yoshiko, Natte Visstick, Lekkerfaces, Headhunterz, BUNT. b2b The Chainsmokers …) · Vorjahr (2026): Kuko",
   "note": "Warm-up am 07.07.",
   "url": "https://www.electriclove.at",
-  "changedAt": 1797417391837,
+  "changedAt": 1798612199259,
   "saleNote": "Tickets über die offizielle Website im Verkauf (Preise nicht geprüft)",
   "ticketUrl": "https://www.electriclove.at"
  },
