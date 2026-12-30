@@ -1726,14 +1726,17 @@
   "time": "ab 23:59",
   "title": "NYE at Kurzweil with Ata",
   "djs": [
-   "Ata"
+   "Ata",
+   "Thomas Hammann",
+   "Phonk D",
+   "Resit Can"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2596000",
   "url": "https://www.technoairlines.com/event/nye-at-kurzweil-with-ata-galerie-kurzweil-2026-12-31",
   "addedAt": 1797505120205,
-  "updatedAt": 1797505120205
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-gare-porto-porto-2026-12-31",
