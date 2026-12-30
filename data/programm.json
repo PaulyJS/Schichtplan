@@ -7699,14 +7699,16 @@
   "djs": [
    "TRANZ",
    "Ahku",
-   "Y4R4"
+   "Y4R4",
+   "Tokoloshe",
+   "UNAI"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2522138",
   "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2027-01-06",
   "addedAt": 1797504644928,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-kult-belgrad-2027-01-06",
@@ -36457,7 +36459,7 @@
   "club": "club-john-doe-amsterdam",
   "date": "2027-01-02",
   "time": "ab 23:00",
-  "title": "Stuck in a Loop with GWEN DE LIEN (BG), Dinant van Tongeren (BE) - from (hard)house to techno",
+  "title": "Stuck in a Loop with GWEN DE LIEN (BG), Joris Turenhout (NL) - from (hard)house to techno",
   "djs": [
    "GWEN DE LIEN",
    "Joris Turenhout",
@@ -36468,7 +36470,7 @@
   "ticketUrl": "https://ra.co/events/2613501",
   "url": "https://www.technoairlines.com/event/stuck-in-a-loop-with-gwen-de-lien-bg-dinant-van-tongeren-be-fro-club-john-doe-2027-01-02",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-club-john-doe-amsterdam-2027-01-04",
@@ -41315,14 +41317,18 @@
   "time": "ab 23:00",
   "title": "Shelter presents: MPH Forever",
   "djs": [
-   "MPH"
+   "MPH",
+   "Prozak (IRL)",
+   "ZUKE",
+   "Lorain",
+   "nik-ey"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2551680",
   "url": "https://www.technoairlines.com/event/shelter-presents-mph-forever-shelter-2027-02-19",
   "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-sissis-amsterdam-2027-02-19",
@@ -48110,5 +48116,84 @@
   "url": "https://www.technoairlines.com/event/paradox-tuesday-special-xoyo-2027-02-02",
   "addedAt": 1798541560985,
   "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-radion-amsterdam-2027-02-07",
+  "club": "radion-amsterdam",
+  "date": "2027-02-07",
+  "time": "ab 22:00",
+  "title": "VAULT WKNDR SUNDAY-NIGHT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/vault-wkndr-sunday-night-amsterdam-radion-2027-02-07-Chw1uJxxcsCijGjzMdChD",
+  "url": "https://www.technoairlines.com/event/vault-wkndr-sunday-night-radion-2027-02-07",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-sissis-amsterdam-2027-02-13",
+  "club": "sissis-amsterdam",
+  "date": "2027-02-13",
+  "time": "ab 23:00",
+  "title": "Sissi's Saturday by OG Records",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619260",
+  "url": "https://www.technoairlines.com/event/sissis-saturday-by-og-records-sissis-amsterdam-2027-02-13",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-doka-amsterdam-2027-01-29",
+  "club": "doka-amsterdam",
+  "date": "2027-01-29",
+  "time": "23:59–06:00",
+  "title": "Doka Studio with Lefto Early Bird - Mowgli",
+  "djs": [
+   "Mowgli (NL)",
+   "Lefto Early Bird"
+  ],
+  "price": "14 €",
+  "priceMin": 14,
+  "ticketUrl": "https://ra.co/events/2619220",
+  "url": "https://www.technoairlines.com/event/doka-studio-with-lefto-early-bird-mowgli-doka-2027-01-29",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-club-annie-amsterdam-2027-01-22",
+  "club": "club-annie-amsterdam",
+  "date": "2027-01-22",
+  "time": "23:59–06:00",
+  "title": "Italorator",
+  "djs": [
+   "David Vunk",
+   "Inez",
+   "Marsman"
+  ],
+  "price": "10–20 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2608583",
+  "url": "https://www.technoairlines.com/event/italorator-club-annie-2027-01-22",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-club-annie-amsterdam-2027-02-06",
+  "club": "club-annie-amsterdam",
+  "date": "2027-02-06",
+  "time": "23:59–05:00",
+  "title": "TDJ",
+  "djs": [
+   "TDJ"
+  ],
+  "price": "20 €",
+  "priceMin": 20,
+  "ticketUrl": "https://ra.co/events/2608587",
+  "url": "https://www.technoairlines.com/event/tdj-club-annie-2027-02-06",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
  }
 ]
