@@ -12726,15 +12726,17 @@
   "id": "p-teritorija-riga-2027-01-15",
   "club": "teritorija-riga",
   "date": "2027-01-15",
-  "time": "ab 23:00",
+  "time": "23:00–09:00",
   "title": "COSMO RAVE: POLARIS",
-  "djs": [],
+  "djs": [
+   "Dj Mulder"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2544027",
-  "url": "https://www.technoairlines.com/event/cosmo-rave-polaris-teritorija-2027-01-15",
+  "url": "https://ra.co/events/2544027",
   "addedAt": 1797591407712,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-the-glove-that-fits-london-2027-01-15",
@@ -36433,9 +36435,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2544789",
-  "url": "https://www.technoairlines.com/event/cosmo-rave-venus-x-mars-teritorija-2027-02-12",
+  "url": "https://ra.co/events/2544789",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-liquid-club-san-gwann-2027-02-05",
