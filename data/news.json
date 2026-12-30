@@ -1513,5 +1513,34 @@
   "djs": [],
   "note": "Terminal V verkauft laut Website die letzte Preisstufe: Fr 65 £, Sa/So je 85 £, 3 Tage 199 £ (zzgl. Gebühr).",
   "url": "https://terminalv.co.uk/festival/tickets"
+ },
+ {
+  "id": "2026-12-30-nibirii-lineup",
+  "at": 1798611962195,
+  "kind": "lineup",
+  "festival": "Nibirii Festival",
+  "festivalId": "nibirii-festival",
+  "event": "27.–29.08.2027, Düren",
+  "djs": [
+   "Kobosil",
+   "Nikolina",
+   "Paraçek",
+   "PRADA2000",
+   "Somewhen",
+   "Ueberrest"
+  ],
+  "note": "Erste Line-up-Welle: Kobosil, Nikolina, Paraçek b2b Ely Oaks, PRADA2000, Somewhen und Ueberrest.",
+  "url": "https://edmnomad.com/nibirii-2027-reveals-first-line-up-wave-with-kobosil-hedex-eksman-and-neelix/"
+ },
+ {
+  "id": "2026-12-30-nibirii-early-bird",
+  "at": 1798611962195,
+  "kind": "ticket",
+  "festival": "Nibirii Festival",
+  "festivalId": "nibirii-festival",
+  "event": "27.–29.08.2027, Düren",
+  "djs": [],
+  "note": "Early Bird (169 € Weekend ohne Camping) endet heute, 30.12., um 23:59; danach startet Phase 1.",
+  "url": "https://nibirii-festival.ticket.io/"
  }
 ]

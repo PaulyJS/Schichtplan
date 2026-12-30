@@ -958,14 +958,14 @@
   "typ": "Camping",
   "sound": "Techno, Hard Techno, Trance",
   "fit": 2,
-  "lineup": "2027 noch nicht angekündigt · Line-up-Seite ohne Jahresangabe (vermutlich 2026): Adrián Mills, Callush, Cara Elizabeth, Cleopard2000, Cloudy, davyboi, DJ Gigola, George Radsport, GIØ, HiTMiLØW, Idemi, Klangkuenstler, KUKO, LEVT, Malugi, Mika Heggemann, Paraçek, Pegassi, PRADA2000, Serafina, snoritz, Somewhen, t e s t p r e s s, Trancemaster Krause, WILDERÍCH, zwilling. (+ I Hate Models, Alignment, Schrotthagen …)",
-  "note": "Camping nicht geprüft Unreal Monumental Tour am Fr 27.08.2027; offizielles Line-up 2027 steht noch aus.",
+  "lineup": "2027 bestätigt (erste Welle): Kobosil, Nikolina, Paraçek b2b Ely Oaks, PRADA2000, Somewhen, Ueberrest (+ A.N.I., AZZEL 447, Deborah De Luca, Hedex & Eksman, Jazzy, Koven, Natte Visstick, Neelix, Negitiv, Onlynumbers, Saika, Schrotthagen) · Vorjahr (2026): Adrián Mills, Callush, Cara Elizabeth, Cleopard2000, Cloudy, davyboi, DJ Gigola, George Radsport, GIØ, HiTMiLØW, Idemi, Klangkuenstler, KUKO, LEVT, Malugi, Mika Heggemann, Paraçek, Pegassi, PRADA2000, Serafina, snoritz, Somewhen, t e s t p r e s s, Trancemaster Krause, WILDERÍCH, zwilling.",
+  "note": "Unreal Monumental Tour am Fr 27.08.2027. Weitere Acts folgen. Vorjahres-Line-up nach der Festival-Website (dort ohne Jahresangabe).",
   "url": "https://nibirii.com",
   "ticketUrl": "https://nibirii-festival.ticket.io/",
   "price": "ab 169 € (Weekend, Early Bird)",
   "priceMin": 169,
-  "saleNote": "Early Bird 169 € (ohne Camping), Camping 89 €, New-Gen-Ticket (unter 21) mit Camping 209 €",
-  "changedAt": 1798180576884
+  "saleNote": "Early Bird 169 € (Weekend, ohne Camping) endet am 30.12.2026 um 23:59, danach Phase 1; Camping 89 €, New-Gen-Ticket (unter 21) mit Camping 209 €",
+  "changedAt": 1798611962195
  },
  {
   "id": "240-back-home",
