@@ -34711,7 +34711,7 @@
   "club": "nitsa-barcelona",
   "date": "2027-01-23",
   "time": "ab 23:59",
-  "title": "Nitsa → Somoslas: Jay Jackson (fka.m4a) · TSHA / Astin → ExtraMostra: .VRIL · Mareena · Dj Fra",
+  "title": "Nitsa → Somoslas: TSHA · Jay Jackson (fka.m4a) / Astin → ExtraMostra: .VRIL · Mareena · Dj Fra",
   "djs": [
    ".VRIL",
    "Jay Jackson",
@@ -34725,7 +34725,7 @@
   "ticketUrl": "https://ra.co/events/2615452",
   "url": "https://www.technoairlines.com/event/astin-somoslas-jay-jackson-fka-m4a-%c2%b7-tsha-astin-extramostra-nitsa-2027-01-23",
   "addedAt": 1798023084487,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-bikini-barcelona-barcelona-2027-01-29",
@@ -48226,6 +48226,22 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619430",
   "url": "https://www.technoairlines.com/event/argia-fomo-fomo-2027-01-16",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-10",
+  "club": "moog-barcelona",
+  "date": "2027-01-10",
+  "time": "ab 23:59",
+  "title": "Carol Nyx",
+  "djs": [
+   "Carol Nyx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619377",
+  "url": "https://www.technoairlines.com/event/carol-nyx-moog-2027-01-10",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  }
