@@ -48258,5 +48258,37 @@
   "url": "https://www.technoairlines.com/event/klubnacht-nordstern-2027-01-23",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-klub-20-44-belgrad-2027-01-02",
+  "club": "klub-20-44-belgrad",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Facets / PTŽC",
+  "djs": [
+   "Facets"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619590",
+  "url": "https://www.technoairlines.com/event/facets-ptzc-klub-20-44-2027-01-02",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-klub-20-44-belgrad-2026-12-31-2",
+  "club": "klub-20-44-belgrad",
+  "date": "2026-12-31",
+  "time": "ab 17:00",
+  "title": "FRØM NYE MATINEE AT 20/44",
+  "djs": [
+   "M E L I"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619342",
+  "url": "https://www.technoairlines.com/event/from-nye-matinee-at-20-44-klub-20-44-2026-12-31",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
  }
 ]
