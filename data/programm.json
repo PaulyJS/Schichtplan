@@ -24097,14 +24097,19 @@
   "club": "la-cheetah-club-glasgow",
   "date": "2027-02-05",
   "time": "ab 23:00",
-  "title": "Lezure 12th Bday: *** ***** b2b ******",
-  "djs": [],
+  "title": "Lezure 12th Bday: mad miran b2b Pariah",
+  "djs": [
+   "mad miran",
+   "Pariah",
+   "Sloan (2)",
+   "Civic Grief"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2594845",
   "url": "https://www.technoairlines.com/event/lezure-12th-bday-b2b-la-cheetah-club-2027-02-05",
   "addedAt": 1797504938084,
-  "updatedAt": 1797504938084
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-les-enfants-brillants-barcelona-2027-02-05",
@@ -39877,9 +39882,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/fly-joss-dean-glasgow-sub-club-2027-02-18-CdZzNtZMqPP47MZiL1vxa",
-  "url": "https://www.technoairlines.com/event/fly-joss-dean-sub-club-2027-02-18-fly-joss-dean-glasgow-sub-club-2027-02-18-CdZzNt",
+  "url": "https://www.technoairlines.com/event/fly-joss-dean-sub-club-2027-02-18",
   "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-the-telegraph-building-belfast-2027-02-06",
@@ -48714,6 +48719,22 @@
   "priceMin": 0,
   "ticketUrl": "https://ra.co/events/2619428",
   "url": "https://www.technoairlines.com/event/hidden-love-presents-le4h-all-night-long-nye-special-pawn-shop-2026-12-31",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-sub-club-glasgow-2027-02-24",
+  "club": "sub-club-glasgow",
+  "date": "2027-02-24",
+  "time": "ab 23:00",
+  "title": "LUUK VAN DIJK | ALL NIGHT LONG",
+  "djs": [
+   "Luuk van Dijk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/luuk-van-dijk-all-night-long-glasgow-sub-club-2027-02-24-ChavmcBB5ViWE3pnhrnqw",
+  "url": "https://www.technoairlines.com/event/luuk-van-dijk-all-night-long-sub-club-2027-02-24",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  }
