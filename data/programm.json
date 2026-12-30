@@ -48891,5 +48891,43 @@
   "url": "https://www.technoairlines.com/event/jaki-presents-delight-with-kiosk-force-cosmo-jaki-2027-01-29",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-distrikt-leeds-2027-01-29",
+  "club": "distrikt-leeds",
+  "date": "2027-01-29",
+  "time": "ab 18:00",
+  "title": "Distrikt presents Terry Francis, dj sweet6teen, Dav (Live), No Brainers",
+  "djs": [
+   "Terry Francis",
+   "dj sweet6teen",
+   "Dav"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619322",
+  "url": "https://www.technoairlines.com/event/distrikt-presents-terry-francis-dj-sweet6teen-dav-live-no-brainer-distrikt-2027-01-29",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-distrikt-leeds-2027-02-05",
+  "club": "distrikt-leeds",
+  "date": "2027-02-05",
+  "time": "ab 18:00",
+  "title": "Distrikt presents Unai Trotti B2B Z@p, Muster Men, Bunney, Oscar (Mitha)",
+  "djs": [
+   "Unai Trotti",
+   "Z@p",
+   "Muster Men",
+   "Bunney",
+   "Oscar (MITHA)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619146",
+  "url": "https://www.technoairlines.com/event/distrikt-presents-unai-trotti-b2b-zp-muster-men-bunney-oscar-mith-distrikt-2027-02-05",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
  }
 ]
