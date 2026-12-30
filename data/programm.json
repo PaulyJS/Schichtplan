@@ -19079,14 +19079,16 @@
   "title": "Marco Shuttle at ANFANG",
   "djs": [
    "Marco Shuttle",
-   "Unkle Fon"
+   "Unkle Fon",
+   "Gancho",
+   "John Garcia"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2557829",
   "url": "https://www.technoairlines.com/event/marco-shuttle-at-anfang-cadavra-2027-01-28",
   "addedAt": 1797591685020,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-club-vaag-antwerpen-2027-01-28",
@@ -24963,9 +24965,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://fever.pxf.io/c/8062654/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F745903",
-  "url": "https://www.technoairlines.com/event/techno-flamenco-xxl-festival-fabrik-madrid-6-de-febrero-fabrik-2027-02-06-techno-flamenco-xxl-festival-fabrik-madrid-6-de-",
+  "url": "https://www.technoairlines.com/event/techno-flamenco-xxl-festival-fabrik-madrid-6-de-febrero-fabrik-2027-02-06",
   "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-fold-london-2027-02-06",
@@ -45731,14 +45733,18 @@
   "club": "sala-el-sol-madrid",
   "date": "2026-12-30",
   "time": "23:59–05:00",
-  "title": "Elements Cave",
-  "djs": [],
+  "title": "Elements Cave - Kimmu + Pulpix + FØNNZER",
+  "djs": [
+   "Kimmu",
+   "FØNNZER",
+   "Pulpix"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2613683",
   "url": "https://www.technoairlines.com/event/elements-cave-sala-el-sol-2026-12-30",
   "addedAt": 1798368628728,
-  "updatedAt": 1798368628728
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-studio-club-malaga-2027-01-30",
@@ -48989,6 +48995,41 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619777",
   "url": "https://www.technoairlines.com/event/low-steppa-from-the-vault-xoyo-2027-02-13",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-the-bassement-madrid-2027-01-16",
+  "club": "the-bassement-madrid",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "Laster Club presents RESIDENTS NIGHT vol. II",
+  "djs": [
+   "Liszt",
+   "D-Leria",
+   "Roll Dann",
+   "Nastia Reigel",
+   "Shadow Hrym (ES)",
+   "Hadone"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619234",
+  "url": "https://www.technoairlines.com/event/laster-club-presents-residents-night-vol-ii-the-bassement-2027-01-16",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-sala-independance-club-madrid-2027-02-05",
+  "club": "sala-independance-club-madrid",
+  "date": "2027-02-05",
+  "time": "ab 23:59",
+  "title": "RaveOut500 4ºANIVERSARIO",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619185",
+  "url": "https://www.technoairlines.com/event/raveout500-4oaniversario-sala-independance-club-2027-02-05",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  }
