@@ -2143,14 +2143,15 @@
   "djs": [
    "Volkan Gunduz",
    "Ymir",
-   "Manendria"
+   "Manendria",
+   "FAITH"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://bgc.li/liB/XlOPaP88",
   "url": "https://www.technoairlines.com/event/new-years-eve-2027-kastel-kastel-2026-12-31",
   "addedAt": 1797591484254,
-  "updatedAt": 1798282276846
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-kater-blau-berlin-2026-12-31",
@@ -48751,6 +48752,36 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619253",
   "url": "https://www.technoairlines.com/event/kaiku-presents-trevor-deep-jr-all-night-long-kaiku-2027-01-02",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-flux-istanbul-2027-01-16",
+  "club": "flux-istanbul",
+  "date": "2027-01-16",
+  "time": "ab 22:00",
+  "title": "BOUNCE NIGHT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/7jg179EA",
+  "url": "https://www.technoairlines.com/event/bounce-night-flux-2027-01-16",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-klein-phonix-istanbul-2027-01-22",
+  "club": "klein-phonix-istanbul",
+  "date": "2027-01-22",
+  "time": "ab 21:00",
+  "title": "OLYMPE | Klein Phönix",
+  "djs": [
+   "OLYMPE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://bgc.li/liB/ktVkoJs6",
+  "url": "https://www.technoairlines.com/event/olympe-klein-phonix-klein-phonix-2027-01-22",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  }
