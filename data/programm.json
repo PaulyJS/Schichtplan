@@ -24741,14 +24741,16 @@
   "club": "blindspot-bukarest",
   "date": "2027-02-06",
   "time": "ab 23:00",
-  "title": "Zenyth V",
-  "djs": [],
+  "title": "Zenyth - The Lovers",
+  "djs": [
+   "BUTCHER BABY"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2568010",
   "url": "https://www.technoairlines.com/event/zenyth-v-blindspot-2027-02-06",
   "addedAt": 1797591352831,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-block-dublin-2027-02-06",
