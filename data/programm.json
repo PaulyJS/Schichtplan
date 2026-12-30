@@ -43163,14 +43163,18 @@
   "club": "petit-bain-paris",
   "date": "2027-01-29",
   "time": "ab 20:00",
-  "title": "Room 22 XXL: Club edition",
-  "djs": [],
+  "title": "Room 22 : Matrixxman, Introversion, Hanaka, Serō",
+  "djs": [
+   "Matrixxman",
+   "Introversion",
+   "Serō"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2616774",
   "url": "https://www.technoairlines.com/event/room-22-xxl-club-edition-petit-bain-2027-01-29",
   "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-rex-club-paris-2027-02-19",
@@ -49221,6 +49225,38 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619450",
   "url": "https://www.technoairlines.com/event/fraedag-ben-sims-jaeger-2027-02-19",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-sacre-paris-2027-02-12",
+  "club": "sacre-paris",
+  "date": "2027-02-12",
+  "time": "ab 23:30",
+  "title": "Sacré présente: JACK MARLOW",
+  "djs": [
+   "JACK MARLOW"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619203",
+  "url": "https://www.technoairlines.com/event/sacre-presente-jack-marlow-sacre-2027-02-12",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-sacre-paris-2027-02-20",
+  "club": "sacre-paris",
+  "date": "2027-02-20",
+  "time": "ab 23:30",
+  "title": "Sacré présente: Dombresky",
+  "djs": [
+   "Dombresky"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619199",
+  "url": "https://www.technoairlines.com/event/sacre-presente-dombresky-sacre-2027-02-20",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  }
