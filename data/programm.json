@@ -49053,5 +49053,123 @@
   "url": "https://www.technoairlines.com/event/take-it-easy-17-years-studionotte-2027-01-16",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-pimpernel-munchen-2027-01-17",
+  "club": "pimpernel-munchen",
+  "date": "2027-01-17",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "Sonson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619397",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2027-01-17",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-pimpernel-munchen-2027-01-18",
+  "club": "pimpernel-munchen",
+  "date": "2027-01-18",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "Thomas Stieler"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619398",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2027-01-18",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-pimpernel-munchen-2027-01-19",
+  "club": "pimpernel-munchen",
+  "date": "2027-01-19",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "RIØ (DE)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619402",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2027-01-19",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-pimpernel-munchen-2027-01-20",
+  "club": "pimpernel-munchen",
+  "date": "2027-01-20",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "Phil Kamp"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619407",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2027-01-20",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-pimpernel-munchen-2027-01-21",
+  "club": "pimpernel-munchen",
+  "date": "2027-01-21",
+  "time": "ab 22:00",
+  "title": "Pimpernel All Night Long",
+  "djs": [
+   "Steffen Lengler"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619413",
+  "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2027-01-21",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-bahnwarter-thiel-munchen-2027-01-22",
+  "club": "bahnwarter-thiel-munchen",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "Tragedie mit Teenage Mutants",
+  "djs": [
+   "Bertolt Frech",
+   "JENKA",
+   "subcutan",
+   "Teenage Mutants",
+   "Tonino"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619272",
+  "url": "https://www.technoairlines.com/event/tragedie-mit-teenage-mutants-bahnwarter-thiel-2027-01-22",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-bahnwarter-thiel-munchen-2027-01-23",
+  "club": "bahnwarter-thiel-munchen",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "Samstag mit Solee",
+  "djs": [
+   "CaMi",
+   "Mellowflex",
+   "Solee"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619275",
+  "url": "https://www.technoairlines.com/event/samstag-mit-solee-bahnwarter-thiel-2027-01-23",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
  }
 ]
