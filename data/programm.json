@@ -21244,14 +21244,16 @@
   "club": "adam-riese-frankfurt-am-main",
   "date": "2027-01-30",
   "time": "ab 23:00",
-  "title": "Heat x Vendex",
-  "djs": [],
+  "title": "Heat Schranz Sesh Seasonopening 2027 w/ Vendex",
+  "djs": [
+   "Vendex"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2523885",
-  "url": "https://www.technoairlines.com/event/heat-x-vendex-adam-riese-2027-01-30",
+  "url": "https://www.technoairlines.com/event/heat-schranz-sesh-seasonopening-2027-w-vendex-adam-riese-strase-2027-01-30",
   "addedAt": 1797504731451,
-  "updatedAt": 1797504731451
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-akvarium-klub-budapest-2027-01-30",
@@ -24605,9 +24607,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/event/fluid-w-chris-liebing-anna-reusch/01a266f0-68da-7065-a050-bbc3af7ab1d6",
-  "url": "https://www.technoairlines.com/event/fluid-w-chris-liebing-anna-reusch-zoom-frankfurt-2027-02-05-fluid-w-chris-liebing-anna-reusch-frankfurt-zoom",
+  "url": "https://www.technoairlines.com/event/fluid-w-chris-liebing-anna-reusch-zoom-frankfurt-2027-02-05",
   "addedAt": 1797504731451,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-93-feet-east-london-2027-02-06",
@@ -30393,9 +30395,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/event/heat-x-azzel-447/01a14657-f587-78a6-b983-4a3226e621f1",
-  "url": "https://www.technoairlines.com/event/heat-x-azzel-447-adam-riese-2027-02-12-heat-x-azzel-447-frankfurt-adam-riese-2027-02-12",
+  "url": "https://www.technoairlines.com/event/heat-x-azzel-447-adam-riese-2027-02-12",
   "addedAt": 1797850140591,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-elipamanoke-leipzig-2027-01-06",
