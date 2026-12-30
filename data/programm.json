@@ -15781,14 +15781,15 @@
   "title": "Communion: Jen Cardini, Melk & KiT",
   "djs": [
    "Jen Cardini",
-   "Kit (UK)"
+   "Kit (UK)",
+   "MELK (2)"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2594513",
   "url": "https://www.technoairlines.com/event/communion-jen-cardini-melk-kit-gut-level-2027-01-22",
   "addedAt": 1797504948880,
-  "updatedAt": 1797504948880
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-hidden-manchester-2027-01-22",
@@ -49455,6 +49456,64 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619683",
   "url": "https://www.technoairlines.com/event/capodanno-27-cieloterra-2026-12-31",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-the-system-sheffield-2026-12-31",
+  "club": "the-system-sheffield",
+  "date": "2026-12-31",
+  "time": "19:00–04:00",
+  "title": "NYE at The System",
+  "djs": [
+   "Benedict",
+   "Gross Rodriguez",
+   "MELK (2)",
+   "Mucho Maas",
+   "Nonna Fab",
+   "Pantone",
+   "Robyn Jade",
+   "Sunny Side Up"
+  ],
+  "price": "5–15 £",
+  "priceMin": 5,
+  "ticketUrl": "https://ra.co/events/2581586",
+  "url": "https://www.technoairlines.com/event/nye-at-the-system-the-system-2026-12-31",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-the-system-sheffield-2027-01-29",
+  "club": "the-system-sheffield",
+  "date": "2027-01-29",
+  "time": "21:00–03:00",
+  "title": "Kylie Wears Berghaus (Sheffield Debut)",
+  "djs": [
+   "Kylie Wears Berghaus",
+   "Jodie-Tyler",
+   "MELK (2)"
+  ],
+  "price": "8 £",
+  "priceMin": 8,
+  "ticketUrl": "https://ra.co/events/2533406",
+  "url": "https://www.technoairlines.com/event/kylie-wears-berghaus-sheffield-debut-the-system-2027-01-29",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-the-system-sheffield-2027-02-13",
+  "club": "the-system-sheffield",
+  "date": "2027-02-13",
+  "time": "ab 21:00",
+  "title": "The System presents: Luke Una, Nonna Fab",
+  "djs": [
+   "Luke Una",
+   "Nonna Fab"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2545732",
+  "url": "https://www.technoairlines.com/event/the-system-presents-luke-una-nonna-fab-the-system-2027-02-13",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  }
