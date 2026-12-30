@@ -10718,13 +10718,18 @@
   "date": "2027-01-09",
   "time": "ab 23:00",
   "title": "Connect 4 Presents: Twisted",
-  "djs": [],
+  "djs": [
+   "Tim Reaper",
+   "Junior Buzz",
+   "e-kitty",
+   "Krunx "
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2601431",
   "url": "https://www.technoairlines.com/event/connect-4-presents-twisted-venue-mot-2027-01-09",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-virage-paris-2027-01-09",
@@ -21737,9 +21742,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/event/shogun-sessions-x-fabriclive/01a1e23a-7d78-77a5-bab6-e657ba2ba9df",
-  "url": "https://www.technoairlines.com/event/shogun-sessions-x-fabriclive-fabric-london-2027-01-30",
+  "url": "https://www.technoairlines.com/event/fabriclive-x-shogun-fabric-2027-01-30",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-fabric-london-2027-01-30-3",
@@ -29369,14 +29374,15 @@
    "Sharnie",
    "MUSCLECARS",
    "Bok Bok",
-   "Ikonika"
+   "Ikonika",
+   "Jossy Mitsu"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/London/Colour-Factory/Colour-Factory-NYE/43261364/",
   "url": "https://www.technoairlines.com/event/colour-factory-nye-batu-kode9-musclecars-manami-colour-factory-2026-12-31",
   "addedAt": 1797850019885,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-e1-london-2026-12-31",
@@ -38133,14 +38139,15 @@
    "Francesco Poggi",
    "Enrico Chirchiello",
    "erroneous",
-   "LOVERDOSE"
+   "LOVERDOSE",
+   "Johnny Fiore"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2614077",
   "url": "https://www.technoairlines.com/event/vanity-afterhours-nye-nyd-from-4am-till-midday-fire-lightbox-2026-12-31",
   "addedAt": 1798023084487,
-  "updatedAt": 1798282276846
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-egg-london-london-2027-01-02",
@@ -38267,9 +38274,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/London/Lightbox-London%2C/AM-After-Hours/43250874/",
-  "url": "https://www.technoairlines.com/event/am-after-hours-fire-2027-01-16",
+  "url": "https://www.technoairlines.com/event/am-after-hours-fire-lightbox-2027-01-16",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-koko-london-2027-01-16",
@@ -38360,9 +38367,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/sinistry-presents-hard-trance-europe-the-10th-anniversary-london-xoyo-2027-01-23-CfiE3FR1u58YxokjGW8DH",
-  "url": "https://www.technoairlines.com/event/sinistry-presents-hard-trance-europe-the-10th-anniversary-xoyo-2027-01-23-sinistry-presents-hard-trance-europe-the-10th-an",
+  "url": "https://www.technoairlines.com/event/sinistry-presents-hard-trance-europe-the-10th-anniversary-xoyo-2027-01-23",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-fire-lightbox-london-2027-01-23-2",
@@ -38502,7 +38509,7 @@
   "club": "colour-factory-london",
   "date": "2027-02-12",
   "time": "ab 22:00",
-  "title": "Melodies International Valentines party with Yukari BB, Red Greg & Mafalda",
+  "title": "You're a Melody - Valentine's special with Yukari BB, Red Greg & Mafalda",
   "djs": [
    "Yukari BB",
    "Red Greg",
@@ -38513,7 +38520,7 @@
   "ticketUrl": "https://ra.co/events/2603664",
   "url": "https://www.technoairlines.com/event/melodies-international-valentines-party-with-yukari-bb-red-greg-maf-colour-factory-2027-02-12",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-fold-london-2027-02-12",
@@ -48966,6 +48973,22 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619278",
   "url": "https://www.technoairlines.com/event/riktus-2027-open-season-with-skryption-ministerium-club-2027-01-09",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-xoyo-london-2027-02-13",
+  "club": "xoyo-london",
+  "date": "2027-02-13",
+  "time": "ab 23:00",
+  "title": "Low Steppa: From The Vault",
+  "djs": [
+   "Low Steppa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619777",
+  "url": "https://www.technoairlines.com/event/low-steppa-from-the-vault-xoyo-2027-02-13",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  }
