@@ -6758,14 +6758,15 @@
    "Aleksandra Słyż",
    "ALLG",
    "dj neurospicy",
-   "Kitty Sarcasm"
+   "Kitty Sarcasm",
+   "monka"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2595621",
   "url": "https://www.technoairlines.com/event/avanti-benefit-for-feminoteka-tba-2027-01-02",
   "addedAt": 1797591215725,
-  "updatedAt": 1798541560985
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-karmakoma-belgrad-2027-01-02",
@@ -17948,13 +17949,17 @@
   "date": "2027-01-23",
   "time": "ab 22:00",
   "title": "Wax District",
-  "djs": [],
+  "djs": [
+   "SKFF",
+   "FM (PL)",
+   "Smansky"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2601503",
   "url": "https://www.technoairlines.com/event/wax-district-mastak-2027-01-23",
   "addedAt": 1797591847206,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-mia-mao-paris-2027-01-23",
@@ -37285,9 +37290,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/ark-hot-since-82-warsaw-oczki-2027-02-12-ChSrCvULtrNRm69az1EHd",
-  "url": "https://www.technoairlines.com/event/ark-hot-since-82-oczki-2027-02-12-ark-hot-since-82-warsaw-oczki-2027-02-12-ChSrCvU",
+  "url": "https://www.technoairlines.com/event/ark-hot-since-82-oczki-2027-02-12",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-smolna-warschau-2027-02-13",
@@ -40840,14 +40845,21 @@
   "time": "ab 23:00",
   "title": "J1 Clubnight x Inner Tension",
   "djs": [
-   "Anthony Rother"
+   "Anthony Rother",
+   "DJ MELL G",
+   "Olivia",
+   "Reka Zalan",
+   "JANEIN",
+   "Blazej Malinowski",
+   "Spectribe",
+   "TAMTEN"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618719",
   "url": "https://www.technoairlines.com/event/j1-clubnight-x-inner-tension-jasna-1-2027-01-22",
   "addedAt": 1798109577670,
-  "updatedAt": 1798541560985
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-jasna-1-warschau-2027-01-23",
@@ -49653,6 +49665,33 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619628",
   "url": "https://www.technoairlines.com/event/lehmann-concrete-with-natte-visstick-lehmann-club-2027-01-29",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-luzztro-warschau-2026-12-31",
+  "club": "luzztro-warschau",
+  "date": "2026-12-31",
+  "time": "ab 23:00",
+  "title": "NOC SYLWLuzztroWA 26/27",
+  "djs": [
+   "Julo (PL)",
+   "Meskalino",
+   "KoZa",
+   "Seb Skalski",
+   "Jerry M",
+   "KEVS",
+   "HANICZ",
+   "SeBAss",
+   "Mabu",
+   "Claude Degas",
+   "blessthemess",
+   "ONIMAL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619469",
+  "url": "https://www.technoairlines.com/event/noc-sylwluzztrowa-26-27-luzztro-2026-12-31",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  }
