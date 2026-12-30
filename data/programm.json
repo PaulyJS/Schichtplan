@@ -45864,9 +45864,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/lena-willikens-dimensionless-unity-dj-ass-tits-antwerp-club-traum-2027-02-20-Ci8pcbPibXRkpbYTWCqov",
-  "url": "https://www.technoairlines.com/event/lena-willikens-dimensionless-unity-dj-ass-tits-club-traum-2027-02-20-lena-willikens-dimensionless-unity-dj-ass-tits-a",
+  "url": "https://www.technoairlines.com/event/lena-willikens-dimensionless-unity-dj-ass-tits-club-traum-2027-02-20",
   "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-crack-bellmer-berlin-2027-01-07",
@@ -48193,6 +48193,23 @@
   "priceMin": 20,
   "ticketUrl": "https://ra.co/events/2608587",
   "url": "https://www.technoairlines.com/event/tdj-club-annie-2027-02-06",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-traum-antwerpen-2027-01-29",
+  "club": "traum-antwerpen",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "BAVR B2B DC Noises ALL-NIGHT-LONG",
+  "djs": [
+   "BAVR",
+   "DC Noises"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619194",
+  "url": "https://www.technoairlines.com/event/bavr-b2b-dc-noises-all-night-long-traum-2027-01-29",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  }
