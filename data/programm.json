@@ -36121,9 +36121,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/index-julian-fijma-all-night-long-dublin-index-dublin-2027-02-05-CggTjmMS9hesHpmwdrSRn",
-  "url": "https://www.technoairlines.com/event/index-julian-fijma-all-night-long-index-dublin-2027-02-05-index-julian-fijma-all-night-long-dublin-index-d",
+  "url": "https://www.technoairlines.com/event/index-julian-fijma-all-night-long-index-dublin-2027-02-05",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-index-dublin-2027-02-06",
@@ -48696,6 +48696,22 @@
   "priceMin": 18.9,
   "ticketUrl": "https://www.eventim.de/noapp/event/22152061/",
   "url": "https://www.mvp.de/dresden/veranstaltungen/nostalgia-mega-90er-rave/",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-pawn-shop-dublin-2026-12-31",
+  "club": "pawn-shop-dublin",
+  "date": "2026-12-31",
+  "time": "23:00–03:00",
+  "title": "Hidden Love presents: LE4H All Night Long NYE Special",
+  "djs": [
+   "LE4H"
+  ],
+  "price": "Eintritt frei",
+  "priceMin": 0,
+  "ticketUrl": "https://ra.co/events/2619428",
+  "url": "https://www.technoairlines.com/event/hidden-love-presents-le4h-all-night-long-nye-special-pawn-shop-2026-12-31",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  }
