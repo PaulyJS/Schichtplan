@@ -49185,5 +49185,43 @@
   "url": "https://www.technoairlines.com/event/polymanie-tekk-mtw-2027-01-16",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-jaeger-oslo-2027-02-12",
+  "club": "jaeger-oslo",
+  "date": "2027-02-12",
+  "time": "ab 23:00",
+  "title": "Frædag: Ewan McVicar",
+  "djs": [
+   "Ewan McVicar",
+   "G-HA",
+   "Olanskii",
+   "Øyvind Morken"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619480",
+  "url": "https://www.technoairlines.com/event/fraedag-ewan-mcvicar-jaeger-2027-02-12",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-jaeger-oslo-2027-02-19",
+  "club": "jaeger-oslo",
+  "date": "2027-02-19",
+  "time": "ab 22:00",
+  "title": "Frædag: Ben Sims",
+  "djs": [
+   "Ben Sims",
+   "Bellicose",
+   "G-HA",
+   "Olanskii"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619450",
+  "url": "https://www.technoairlines.com/event/fraedag-ben-sims-jaeger-2027-02-19",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
  }
 ]
