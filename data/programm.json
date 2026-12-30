@@ -48677,5 +48677,26 @@
   "url": "https://www.technoairlines.com/event/liquid-frequency-presents-grant-dell-at-lab11-lab11-2027-01-22",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-strasse-e-dresden-2027-01-09",
+  "club": "strasse-e-dresden",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "NOSTALGIA - MEGA 90er RAVE",
+  "djs": [
+   "Guru Josh Project",
+   "DJ Falk",
+   "Danny P",
+   "NOSTALGIA DJ Team",
+   "Zoundshine",
+   "Speedraver"
+  ],
+  "price": "ab 18,90 €",
+  "priceMin": 18.9,
+  "ticketUrl": "https://www.eventim.de/noapp/event/22152061/",
+  "url": "https://www.mvp.de/dresden/veranstaltungen/nostalgia-mega-90er-rave/",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
  }
 ]
