@@ -49032,5 +49032,26 @@
   "url": "https://www.technoairlines.com/event/raveout500-4oaniversario-sala-independance-club-2027-02-05",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-studionotte-mailand-2027-01-16",
+  "club": "studionotte-mailand",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "TAKE IT EASY 17 YEARS",
+  "djs": [
+   "Fabio Alampi",
+   "Dirty Channels",
+   "Memoryman aka Uovo",
+   "Bugsy",
+   "Tayga",
+   "Fabrizio Fattore"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619227",
+  "url": "https://www.technoairlines.com/event/take-it-easy-17-years-studionotte-2027-01-16",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
  }
 ]
