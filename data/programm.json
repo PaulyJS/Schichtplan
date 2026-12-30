@@ -48737,5 +48737,21 @@
   "url": "https://www.technoairlines.com/event/luuk-van-dijk-all-night-long-sub-club-2027-02-24",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-kaiku-helsinki-2027-01-02",
+  "club": "kaiku-helsinki",
+  "date": "2027-01-02",
+  "time": "ab 22:00",
+  "title": "Kaiku presents: Trevor Deep Jr. All Night Long",
+  "djs": [
+   "Trevor Deep Jr"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619253",
+  "url": "https://www.technoairlines.com/event/kaiku-presents-trevor-deep-jr-all-night-long-kaiku-2027-01-02",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
  }
 ]
