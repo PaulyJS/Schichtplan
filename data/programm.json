@@ -45085,14 +45085,17 @@
   "club": "karmen-camina-strasbourg",
   "date": "2027-01-29",
   "time": "ab 22:30",
-  "title": "SOUND OF KARMEN [TBA]",
-  "djs": [],
+  "title": "SOUND OF KARMEN [Edward • Timeless Rhythms • YUME]",
+  "djs": [
+   "Edward",
+   "Timeless Rhythms"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2617002",
   "url": "https://www.technoairlines.com/event/sound-of-karmen-tba-karmen-camina-2027-01-29",
   "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
+  "updatedAt": 1798628018517
  },
  {
   "id": "p-karmen-camina-strasbourg-2027-02-20",
@@ -49514,6 +49517,56 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2545732",
   "url": "https://www.technoairlines.com/event/the-system-presents-luke-una-nonna-fab-the-system-2027-02-13",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-02-06",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "KLUB CAMINA [TBA]",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619484",
+  "url": "https://www.technoairlines.com/event/klub-camina-tba-karmen-camina-2027-02-06",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-02-11",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-02-11",
+  "time": "ab 17:00",
+  "title": "COMBO CLUB [Letherique & Post Traumatic]",
+  "djs": [
+   "Letherique",
+   "Post Traumatic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619466",
+  "url": "https://www.technoairlines.com/event/combo-club-letherique-post-traumatic-karmen-camina-2027-02-11",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-02-13",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-02-13",
+  "time": "ab 23:00",
+  "title": "KLUB CAMINA [Elli Acula • Paula Tape • wilt • 1client]",
+  "djs": [
+   "Elli Acula",
+   "Paula Tape",
+   "wilt",
+   "1client"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619444",
+  "url": "https://www.technoairlines.com/event/klub-camina-elli-acula-paula-tape-wilt-1client-karmen-camina-2027-02-13",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  }
