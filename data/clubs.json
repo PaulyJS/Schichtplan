@@ -10937,8 +10937,9 @@
   "name": "Kaiserlounge Ellmau",
   "city": "Ellmau",
   "country": "AT",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1797575091330
+  "note": "Bergrestaurant auf ca. 1.500 m; Koordinaten folgen.",
+  "addedAt": 1797575091330,
+  "address": "Bergstation Hartkaiserbahn, 6352 Ellmau"
  },
  {
   "id": "parktheater-kempten",
@@ -11763,5 +11764,108 @@
   },
   "note": "Halle „Terminal 1“",
   "addedAt": 1798439540737
+ },
+ {
+  "id": "club-annie-amsterdam",
+  "name": "Club Annie",
+  "city": "Amsterdam",
+  "country": "NL",
+  "address": "Lijnbaansgracht 238, 1017 PH Amsterdam",
+  "lat": 52.36482,
+  "lng": 4.88199,
+  "website": "https://clubannie.nl",
+  "sound": "Techno · House",
+  "aliases": [
+   "Annie"
+  ],
+  "sources": {
+   "ra": "https://ra.co/clubs/307373",
+   "technoairlines": "https://www.technoairlines.com/club/club-annie-amsterdam"
+  },
+  "addedAt": 1798612201234
+ },
+ {
+  "id": "the-system-sheffield",
+  "name": "The System",
+  "city": "Sheffield",
+  "country": "UK",
+  "address": "6-8 Botsford Street, Sheffield S3 9PF",
+  "lat": 53.39457,
+  "lng": -1.4733,
+  "sound": "House · Electronic",
+  "capacity": 300,
+  "sources": {
+   "ra": "https://ra.co/clubs/299702",
+   "technoairlines": "https://www.technoairlines.com/club/the-system-sheffield"
+  },
+  "addedAt": 1798612201234
+ },
+ {
+  "id": "le-gall-porto-san-giorgio",
+  "name": "Le Gall",
+  "city": "Porto San Giorgio",
+  "country": "IT",
+  "address": "Lungomare Gramsci Nord, 63822 Porto San Giorgio (FM)",
+  "sound": "Techno",
+  "note": "Koordinaten folgen.",
+  "sources": {
+   "ra": "https://ra.co/events/2619141"
+  },
+  "addedAt": 1798612201234
+ },
+ {
+  "id": "bazaar-st-so-lille",
+  "name": "Bazaar St-So",
+  "city": "Lille",
+  "country": "FR",
+  "address": "Rue Camille Guérin, 59800 Lille",
+  "lat": 50.62681,
+  "lng": 3.07382,
+  "capacity": 1500,
+  "type": "Eventlocation",
+  "sources": {
+   "abcsalles": "https://www.abcsalles.com/lieu/bazaar-st-so"
+  },
+  "addedAt": 1798612201234
+ },
+ {
+  "id": "strasse-e-dresden",
+  "name": "Strasse E",
+  "city": "Dresden",
+  "country": "DE",
+  "address": "Werner-Hartmann-Straße 2, 01099 Dresden",
+  "website": "https://www.strasse-e.de",
+  "type": "Kulturzentrum",
+  "aliases": [
+   "Strasse E (Reithalle)",
+   "Reithalle Strasse E",
+   "Straße E"
+  ],
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798612201234
+ },
+ {
+  "id": "burg-stickhausen-detern",
+  "name": "Burg Stickhausen",
+  "city": "Detern",
+  "country": "DE",
+  "address": "Burgstraße 3, 26847 Detern",
+  "type": "Open-Air-/Eventgelände",
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798612201234
+ },
+ {
+  "id": "maimarkt-mannheim",
+  "name": "Maimarkt",
+  "city": "Mannheim",
+  "country": "DE",
+  "type": "Messe",
+  "address": "Xaver-Fuhr-Straße 101, 68163 Mannheim",
+  "aliases": [
+   "Maimarkt Mannheim",
+   "Maimarkthalle"
+  ],
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798612201234
  }
 ]
