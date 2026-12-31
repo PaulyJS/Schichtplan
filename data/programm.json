@@ -38808,36 +38808,42 @@
   "id": "p-amnesia-milano-mailand-2027-01-01",
   "club": "amnesia-milano-mailand",
   "date": "2027-01-01",
-  "time": "",
-  "title": "Obskür",
+  "time": "01:00–08:00",
+  "title": "NYE with OBSKÜR, Fiorella, Lolla Fedolfi",
   "djs": [
-   "Obskür"
+   "Obskür",
+   "Fiorella",
+   "Lolla Fedolfi",
+   "WHITE OFF",
+   "Proudly People",
+   "Michele Arcieri",
+   "Valerie Fox"
   ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://amnesiamilano.com/",
-  "url": "https://www.technoairlines.com/event/obskur-amnesia-milano-2027-01-01",
+  "price": "ab 30 €",
+  "priceMin": 30,
+  "ticketUrl": "https://ra.co/events/2619943",
+  "url": "https://www.technoairlines.com/event/nye-with-obskur-fiorella-lolla-fedolfi-amnesia-milano-2027-01-01",
   "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-amnesia-milano-mailand-2027-01-09",
   "club": "amnesia-milano-mailand",
   "date": "2027-01-09",
-  "time": "",
-  "title": "Marco Faraone",
+  "time": "ab 23:30",
+  "title": "Marco Faraone, Michele Arcieri b2b CLELIA, Donato Emme",
   "djs": [
    "Marco Faraone",
    "Michele Arcieri",
-   "Clelia",
+   "CLELIA",
    "Donato Emme"
   ],
   "price": "",
   "priceMin": null,
-  "ticketUrl": "https://amnesiamilano.com/",
-  "url": "https://www.technoairlines.com/event/marco-faraone-amnesia-milano-2027-01-09",
+  "ticketUrl": "https://ra.co/events/2619945",
+  "url": "https://www.technoairlines.com/event/marco-faraone-michele-arcieri-b2b-clelia-donato-emme-amnesia-milano-2027-01-09",
   "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-circolo-amelia-mailand-2027-01-23",
@@ -50558,6 +50564,42 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619978",
   "url": "https://www.technoairlines.com/event/silent-pres-dj-rush-j-fernandes-lab-theclub-2027-02-19",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-apophis-club-mailand-2027-01-02",
+  "club": "apophis-club-mailand",
+  "date": "2027-01-02",
+  "time": "ab 23:30",
+  "title": "X Season: SK Showcase",
+  "djs": [
+   "DJ Skizzo",
+   "WHITE OFF"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620225",
+  "url": "https://www.technoairlines.com/event/x-season-sk-showcase-apophis-club-2027-01-02",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-amnesia-milano-mailand-2027-01-23",
+  "club": "amnesia-milano-mailand",
+  "date": "2027-01-23",
+  "time": "ab 23:30",
+  "title": "Marsolo, Sean Afful b2b Garon, Calliope",
+  "djs": [
+   "Marsolo",
+   "Sean Afful",
+   "Garon",
+   "Calliope"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619955",
+  "url": "https://www.technoairlines.com/event/marsolo-sean-afful-b2b-garon-calliope-amnesia-milano-2027-01-23",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
  }
