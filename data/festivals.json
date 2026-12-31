@@ -629,11 +629,11 @@
   "fit": 3,
   "lineup": "2027 bestätigt: Paraçek, PRADA2000, DJ Dreckisch, Mika Heggemann, Nikolina, LEVT, davyboi, Nyra (+ I Hate Models, Boris Brejcha, Felix Kröcher, Schrotthagen, Trancestrudel, Lola Cerise …)",
   "note": "6 Stages, Camping am See",
-  "saleNote": "Festivalticket 179,99 € (Preisstufe 1), mit Camping A 234,99 €; Samstag VIP ausverkauft (Stand 25.12.)",
+  "saleNote": "Festivalticket jetzt Preisstufe 2 (184,99 €), mit Camping A 239,99 €, 2 Tage 169,99 €; Samstag VIP ausverkauft (Stand 31.12.)",
   "ticketUrl": "https://shop.seayou-festival.de/festivaltickets",
   "url": "https://www.seayou-festival.de",
-  "changedAt": 1798698475595,
-  "price": "3 Tage 179,99 € · Tag ab 94,99 €",
+  "changedAt": 1798698646266,
+  "price": "3 Tage 184,99 € · Tag ab 94,99 €",
   "priceMin": 94.99
  },
  {
@@ -968,10 +968,10 @@
   "note": "Unreal Monumental Tour am Fr 27.08.2027. Weitere Acts folgen. Vorjahres-Line-up nach der Festival-Website (dort ohne Jahresangabe).",
   "url": "https://nibirii.com",
   "ticketUrl": "https://nibirii-festival.ticket.io/",
-  "price": "ab 169 € (Weekend, Early Bird)",
-  "priceMin": 169,
-  "saleNote": "Early Bird 169 € (Weekend, ohne Camping) endet am 30.12.2026 um 23:59, danach Phase 1; Camping 89 €, New-Gen-Ticket (unter 21) mit Camping 209 €",
-  "changedAt": 1798611962195
+  "price": "ab 189 € (Weekend, Phase 1)",
+  "priceMin": 189,
+  "saleNote": "Early Bird (169 €) beendet; Weekend jetzt 189 € in Phase 1 (ohne Camping), Camping 89 €, New-Gen-Ticket (unter 21) mit Camping 209 € (Stand 31.12.)",
+  "changedAt": 1798698646266
  },
  {
   "id": "240-back-home",
@@ -1294,11 +1294,11 @@
  {
   "tba": false,
   "expected": "",
-  "price": null,
-  "priceMin": null,
+  "price": "ab 250 zł (So) · Fr/Sa je 360 zł · 3 Tage 810 zł",
+  "priceMin": 250,
   "ticketUrl": "https://www.audioriver.pl/tickets/",
-  "saleNote": "",
-  "changedAt": 1797921128228,
+  "saleNote": "Zzgl. Servicegebühr; Camping 199 zł (Stand 31.12.)",
+  "changedAt": 1798698646266,
   "id": "audioriver-festival",
   "name": "Audioriver Festival",
   "start": "2027-07-09",
@@ -1514,15 +1514,15 @@
   "typ": "Stadt",
   "sound": "House, Techno",
   "fit": 1,
-  "url": "https://www.technoairlines.com/festival/embrace-ldn-london-united-kingdom-2027",
-  "ticketUrl": "",
-  "lineup": "2027 bestätigt: KETTAMA",
+  "url": "https://www.embraceldn.co.uk/",
+  "ticketUrl": "https://www.embraceldn.co.uk/",
+  "lineup": "2027 bestätigt: KETTAMA (b2b Josh Baker b2b Prospa)",
   "note": "",
   "tba": false,
   "priceMin": null,
   "price": "",
-  "saleNote": "",
-  "changedAt": 1798007430265
+  "saleNote": "Alle drei Tage laut Festival-Website ausverkauft (Stand 31.12.)",
+  "changedAt": 1798698646266
  },
  {
   "id": "wild-gardens",

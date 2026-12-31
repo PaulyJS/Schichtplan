@@ -1555,5 +1555,27 @@
   ],
   "note": "Somewhen ist neu im Line-up für 2027 gelistet.",
   "url": "https://www.technoairlines.com/festival/electric-love-festival-salzburgring-austria-2027"
+ },
+ {
+  "id": "2026-12-31-nibirii-phase-1",
+  "at": 1798698646266,
+  "kind": "ticket",
+  "festival": "Nibirii Festival",
+  "festivalId": "nibirii-festival",
+  "event": "27.–29.08.2027",
+  "djs": [],
+  "note": "Early Bird ist vorbei: Das Weekend-Ticket kostet jetzt 189 € (Phase 1, vorher 169 €).",
+  "url": "https://nibirii-festival.ticket.io/"
+ },
+ {
+  "id": "2026-12-31-sea-you-preisstufe-2",
+  "at": 1798698646266,
+  "kind": "ticket",
+  "festival": "Sea You Festival",
+  "festivalId": "sea-you-festival",
+  "event": "16.–18.07.2027",
+  "djs": [],
+  "note": "Preisstufe 2 läuft: Das Festivalticket kostet jetzt 184,99 € (vorher 179,99 €).",
+  "url": "https://shop.seayou-festival.de/festivaltickets"
  }
 ]
