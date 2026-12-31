@@ -51132,5 +51132,22 @@
   "url": "https://www.club-exil.at/en",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-kauz-zurich-2027-01-22",
+  "club": "kauz-zurich",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "kuchenfabrik",
+  "djs": [
+   "Amount",
+   "Aramiss"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619947",
+  "url": "https://www.technoairlines.com/event/kuchenfabrik-kauz-2027-01-22",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
