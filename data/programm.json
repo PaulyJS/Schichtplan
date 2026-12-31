@@ -11285,8 +11285,8 @@
   "id": "p-cross-club-prag-2027-01-15",
   "club": "cross-club-prag",
   "date": "2027-01-15",
-  "time": "ab 20:00",
-  "title": "MANTIS DJANE INVITES Vol.3 & GLOBAL FREQUENCY",
+  "time": "ab 22:30",
+  "title": "GLOBAL FREQUENCIES",
   "djs": [
    "SAVBEA",
    "Serioes & Legendaer",
@@ -11297,7 +11297,7 @@
   "ticketUrl": "https://ra.co/events/2619440",
   "url": "https://www.technoairlines.com/event/global-frequencies-cross-club-2027-01-15",
   "addedAt": 1797591633904,
-  "updatedAt": 1798628018517
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-culture-box-kopenhagen-2027-01-15",
@@ -48657,14 +48657,15 @@
   "title": "DRUMBASTERDS NIGHT & PSYTRANCE NIGHT",
   "djs": [
    "Psyla",
-   "Volume Plus"
+   "Volume Plus",
+   "Plus One"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619434",
   "url": "https://www.technoairlines.com/event/drumbasterds-night-psytrance-night-cross-club-2027-01-09",
   "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-cross-club-prag-2027-01-10",
@@ -50885,6 +50886,134 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2620141",
   "url": "https://www.technoairlines.com/event/aie-des-mines-la-station-gare-des-mines-2027-02-05",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-cross-club-prag-2027-01-12",
+  "club": "cross-club-prag",
+  "date": "2027-01-12",
+  "time": "20:00–05:00",
+  "title": "TECHNO NIGHT",
+  "djs": [
+   "Masked Mike"
+  ],
+  "price": "frei",
+  "priceMin": 0,
+  "ticketUrl": "https://ra.co/events/2620268",
+  "url": "https://www.technoairlines.com/event/techno-night-cross-club-2027-01-12",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-cross-club-prag-2027-01-13",
+  "club": "cross-club-prag",
+  "date": "2027-01-13",
+  "time": "ab 20:00",
+  "title": "PSYTRANCE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620269",
+  "url": "https://www.technoairlines.com/event/psytrance-cross-club-2027-01-13",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-cross-club-prag-2027-01-19",
+  "club": "cross-club-prag",
+  "date": "2027-01-19",
+  "time": "ab 20:00",
+  "title": "TECHNO NIGHT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620273",
+  "url": "https://www.technoairlines.com/event/techno-night-cross-club-2027-01-19",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-cross-club-prag-2027-01-25",
+  "club": "cross-club-prag",
+  "date": "2027-01-25",
+  "time": "ab 20:00",
+  "title": "LOS TEKKENOS BENEFICE WERČA",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620290",
+  "url": "https://www.technoairlines.com/event/los-tekkenos-benefice-werca-cross-club-2027-01-25",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-cross-club-prag-2027-01-26",
+  "club": "cross-club-prag",
+  "date": "2027-01-26",
+  "time": "21:00–05:00",
+  "title": "VANTA FUNTA #3",
+  "djs": [
+   "AMAR DURGA",
+   "JOKER",
+   "MOØF",
+   "Groove Minds",
+   "Cosi Kolektiv"
+  ],
+  "price": "frei",
+  "priceMin": 0,
+  "ticketUrl": "https://ra.co/events/2620093",
+  "url": "https://www.technoairlines.com/event/vanta-funta-3-cross-club-2027-01-26",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-cross-club-prag-2027-01-27",
+  "club": "cross-club-prag",
+  "date": "2027-01-27",
+  "time": "ab 20:00",
+  "title": "PSYTRANCE NIGHT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620294",
+  "url": "https://www.technoairlines.com/event/psytrance-night-cross-club-2027-01-27",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-cross-club-prag-2027-01-29",
+  "club": "cross-club-prag",
+  "date": "2027-01-29",
+  "time": "20:00–07:00",
+  "title": "TEKNO NIGHT & LIQUID WAVES",
+  "djs": [
+   "Dafx",
+   "Edo RhZ",
+   "DoC",
+   "Sailor",
+   "Dadosh",
+   "Tru Detective",
+   "Ejdm"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620298",
+  "url": "https://www.technoairlines.com/event/tekno-night-liquid-waves-cross-club-2027-01-29",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-cross-club-prag-2027-01-31",
+  "club": "cross-club-prag",
+  "date": "2027-01-31",
+  "time": "ab 22:00",
+  "title": "SUNDEJ SE SUNDAY",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620301",
+  "url": "https://www.technoairlines.com/event/sundej-se-sunday-cross-club-2027-01-31",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
  }
