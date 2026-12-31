@@ -5690,14 +5690,25 @@
   "time": "ab 14:00",
   "title": "01 JAN - De Thuishaven Nieuwjaarsdans with Tjade & Friends SOLD OUT",
   "djs": [
-   "Tjade"
+   "Tjade",
+   "Cromby",
+   "Merel Helderman",
+   "KINETIKS",
+   "DJ Frank",
+   "Jenny Cara",
+   "Kara Okay",
+   "LYLO",
+   "Mathijs Smit",
+   "S3PPA",
+   "Eileen",
+   "Kennedy"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2556918",
   "url": "https://www.technoairlines.com/event/de-thuishaven-nieuwjaarsdans-with-tjade-friends-thuishaven-2027-01-01",
   "addedAt": 1797504644928,
-  "updatedAt": 1798282276846
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-toffler-rotterdam-2027-01-01",
@@ -7281,14 +7292,15 @@
    "Ahku",
    "Y4R4",
    "Tokoloshe",
-   "UNAI"
+   "UNAI",
+   "DRTY"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2522138",
   "url": "https://www.technoairlines.com/event/raveland-hard-techno-hard-bounce-club-john-doe-2027-01-06",
   "addedAt": 1797504644928,
-  "updatedAt": 1798628018517
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-kult-belgrad-2027-01-06",
@@ -20499,14 +20511,16 @@
   "time": "ab 23:00",
   "title": "Horse Meat Disco",
   "djs": [
-   "Horse Meat Disco"
+   "Horse Meat Disco",
+   "Fafi Abdel Nour",
+   "Fancy Shews"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2592390",
   "url": "https://www.technoairlines.com/event/horse-meat-disco-the-other-side-2027-01-29",
   "addedAt": 1797504644928,
-  "updatedAt": 1797504644928
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-the-roundhouse-london-2027-01-29",
@@ -44740,15 +44754,28 @@
   "id": "p-garage-noord-amsterdam-2027-02-21",
   "club": "garage-noord-amsterdam",
   "date": "2027-02-21",
-  "time": "ab 12:00",
+  "time": "12:00–03:00",
   "title": "Sexyrecs x KAIROS 15 hours",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
+  "djs": [
+   "Jeroen Search",
+   "Just(e) Alex",
+   "PHARRISM",
+   "Kaiser (K S R)",
+   "KHAS",
+   "Laure Croft",
+   "Prance",
+   "Lucid Feel",
+   "Carmen Lisa",
+   "MAMBUCCA",
+   "Olav Koetje",
+   "BD50 Zazu"
+  ],
+  "price": "25 € (Abendkasse)",
+  "priceMin": 25,
   "ticketUrl": "https://ra.co/events/2613212",
   "url": "https://www.technoairlines.com/event/sexyrecs-x-kairos-15-hours-garage-noord-2027-02-21",
   "addedAt": 1798368628728,
-  "updatedAt": 1798368628728
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-panama-amsterdam-2027-02-20",
@@ -44761,33 +44788,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2610565",
   "url": "https://www.technoairlines.com/event/komplott-panama-2027-02-20",
-  "addedAt": 1798368628728,
-  "updatedAt": 1798368628728
- },
- {
-  "id": "p-thuishaven-amsterdam-2027-02-21",
-  "club": "thuishaven-amsterdam",
-  "date": "2027-02-21",
-  "time": "ab 13:00",
-  "title": "21 FEB - Thuishaven with Charlie Sparks / David Löhlein / Nyra",
-  "djs": [
-   "Charlie Sparks",
-   "Alycia Bezgo",
-   "David Löhlein",
-   "AMMARA",
-   "BIIANCO",
-   "franck",
-   "DJ Cringey",
-   "TOXIMAMI",
-   "Nyra",
-   "STORM",
-   "THISO",
-   "Trias Kinetica"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600593",
-  "url": "https://www.technoairlines.com/event/thuishaven-with-alycia-bezgo-b2b-david-lohlein-thuishaven-2027-02-21",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
  },
@@ -49118,5 +49118,237 @@
   "url": "https://www.technoairlines.com/event/aftercare-kauz-2027-01-09",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-01-03",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-03",
+  "time": "ab 23:00",
+  "title": "No Sundays Without Techno",
+  "djs": [
+   "Alex Sharp"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620256",
+  "url": "https://www.technoairlines.com/event/no-sundays-without-techno-club-john-doe-2027-01-03",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-01-08",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "UNDRGRND · Friday Night",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620425",
+  "url": "https://www.technoairlines.com/event/undrgrnd-%c2%b7-friday-night-club-john-doe-2027-01-08",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-01-10",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-10",
+  "time": "ab 23:00",
+  "title": "No Sundays Without Techno",
+  "djs": [
+   "Alex Sharp"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620259",
+  "url": "https://www.technoairlines.com/event/no-sundays-without-techno-club-john-doe-2027-01-10",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-01-15",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Radiant x UNDRGRND - Melodic & Peaktime Techno",
+  "djs": [
+   "Alex Sharp",
+   "Ides of March",
+   "Main Identity"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620389",
+  "url": "https://www.technoairlines.com/event/radiant-x-undrgrnd-melodic-peaktime-techno-club-john-doe-2027-01-15",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-01-17",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-17",
+  "time": "ab 23:00",
+  "title": "No Sundays Without Techno",
+  "djs": [
+   "Alex Sharp"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620262",
+  "url": "https://www.technoairlines.com/event/no-sundays-without-techno-club-john-doe-2027-01-17",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-01-22",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "UNDRGRND · Friday Night",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620426",
+  "url": "https://www.technoairlines.com/event/undrgrnd-%c2%b7-friday-night-club-john-doe-2027-01-22",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-01-24",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-24",
+  "time": "ab 23:00",
+  "title": "No Sundays Without Techno",
+  "djs": [
+   "Alex Sharp"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620263",
+  "url": "https://www.technoairlines.com/event/no-sundays-without-techno-club-john-doe-2027-01-24",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-01-29",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "UNDRGRND · Friday Night",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620427",
+  "url": "https://www.technoairlines.com/event/undrgrnd-%c2%b7-friday-night-club-john-doe-2027-01-29",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-01-31",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-01-31",
+  "time": "ab 23:00",
+  "title": "No Sundays Without Techno",
+  "djs": [
+   "Alex Sharp"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620264",
+  "url": "https://www.technoairlines.com/event/no-sundays-without-techno-club-john-doe-2027-01-31",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-bret-amsterdam-2027-02-05",
+  "club": "bret-amsterdam",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "Lola x BRET with David Vunk, Funk Fusion, Rozie",
+  "djs": [
+   "David Vunk",
+   "Rozie",
+   "Funk Fusion"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620195",
+  "url": "https://www.technoairlines.com/event/lola-x-bret-with-david-vunk-funk-fusion-rozie-bret-2027-02-05",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-02-05",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "UNDRGRND · Friday Night",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620475",
+  "url": "https://www.technoairlines.com/event/undrgrnd-%c2%b7-friday-night-club-john-doe-2027-02-05",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-bret-amsterdam-2027-02-06",
+  "club": "bret-amsterdam",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "PILOT with Kepler (4hrs)",
+  "djs": [
+   "Kepler"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620178",
+  "url": "https://www.technoairlines.com/event/pilot-with-kepler-4hrs-bret-2027-02-06",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-02-12",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-02-12",
+  "time": "ab 23:00",
+  "title": "UNDRGRND · Friday Night",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620476",
+  "url": "https://www.technoairlines.com/event/undrgrnd-%c2%b7-friday-night-club-john-doe-2027-02-12",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-club-john-doe-amsterdam-2027-02-19",
+  "club": "club-john-doe-amsterdam",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "UNDRGRND · Friday Night",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620477",
+  "url": "https://www.technoairlines.com/event/undrgrnd-%c2%b7-friday-night-club-john-doe-2027-02-19",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-bret-amsterdam-2027-02-21",
+  "club": "bret-amsterdam",
+  "date": "2027-02-21",
+  "time": "ab 06:00",
+  "title": "East End Dubs presents XL extENDed",
+  "djs": [
+   "East End Dubs"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620174",
+  "url": "https://www.technoairlines.com/event/east-end-dubs-presents-xl-extended-bret-2027-02-21",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
