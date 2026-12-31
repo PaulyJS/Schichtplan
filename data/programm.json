@@ -50403,5 +50403,21 @@
   "url": "https://www.technoairlines.com/event/hardfusion-garagen-2027-02-19",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-lx-factory-lissabon-2027-02-13",
+  "club": "lx-factory-lissabon",
+  "date": "2027-02-13",
+  "time": "ab 19:00",
+  "title": "Collect LX Factory presents... Sansibar",
+  "djs": [
+   "Sansibar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620039",
+  "url": "https://www.technoairlines.com/event/collect-lx-factory-presents-sansibar-collect-lx-factory-2027-02-13",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
