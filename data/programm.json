@@ -5740,14 +5740,17 @@
    "Demuja",
    "Lacchesi",
    "Tom Ries",
-   "Cryptofauna"
+   "Cryptofauna",
+   "Eline",
+   "Cristi Cons",
+   "Barbara Preisinger"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2599545",
   "url": "https://www.technoairlines.com/event/nye-circle-final-cut-tokonoma-club-2027-01-01",
   "addedAt": 1797504731451,
-  "updatedAt": 1797504731451
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-tresor-berlin-2027-01-01",
@@ -40990,14 +40993,19 @@
    "Julchen",
    "Ness",
    "Belgii",
-   "JD DEEW"
+   "JD DEEW",
+   "Paranormila",
+   "Etienne",
+   "DeGuzman",
+   "PLOYZZ",
+   "PENELOPE"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2613381",
   "url": "https://www.technoairlines.com/event/069-zero-six-nine-vol-vii-tanzhaus-west-2027-02-19",
   "addedAt": 1798195769578,
-  "updatedAt": 1798368628728
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-tokonoma-club-frankfurt-am-main-2027-02-19",
@@ -50081,6 +50089,20 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2620160",
   "url": "https://www.technoairlines.com/event/konversion-sneaky-petes-2027-02-22",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-tanzhaus-west-frankfurt-am-main-2027-02-13",
+  "club": "tanzhaus-west-frankfurt-am-main",
+  "date": "2027-02-13",
+  "time": "23:00–10:00",
+  "title": "Kabinett der Kuriositäten",
+  "djs": [],
+  "price": "20 €",
+  "priceMin": 20,
+  "ticketUrl": "https://ra.co/events/2620105",
+  "url": "https://www.technoairlines.com/event/kabinett-der-kuriositaten-tanzhaus-west-2027-02-13",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
  }
