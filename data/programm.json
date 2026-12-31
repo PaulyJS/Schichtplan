@@ -8031,7 +8031,7 @@
   "club": "kater-blau-berlin",
   "date": "2027-01-08",
   "time": "23:00–07:00",
-  "title": "Kater x 44 Hertz",
+  "title": "44 Hertz",
   "djs": [
    "Dilby",
    "Frau Kaufmann",
@@ -8047,7 +8047,7 @@
   "ticketUrl": "https://de.ra.co/events/2601433",
   "url": "https://www.technoairlines.com/event/44-hertz-kater-blau-2027-01-08",
   "addedAt": 1797425059840,
-  "updatedAt": 1798628018517
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-kauz-zurich-2027-01-08",
@@ -14291,14 +14291,15 @@
   "title": "KINKY MUSEUM: Daytime Sunday Kinky Event (#1)",
   "djs": [
    "Mr. Nylson",
-   "Falmarin"
+   "Falmarin",
+   "ChéRebel"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2607856",
   "url": "https://www.technoairlines.com/event/kinky-museum-daytime-sunday-kinky-event-1-amt-2027-01-17",
   "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-el-sotano-madrid-2027-01-17",
@@ -18418,26 +18419,6 @@
   "url": "https://www.technoairlines.com/event/s-society-le-sucre-2027-01-24",
   "addedAt": 1797591455583,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-lokschuppen-berlin-berlin-2027-01-24",
-  "club": "lokschuppen-berlin-berlin",
-  "date": "2027-01-24",
-  "time": "ab 15:00",
-  "title": "Rave4LittleHearts pres. KLING&KLANG, Julia Wulf, AMON + SUPRISE HEADLINER",
-  "djs": [
-   "Amøn",
-   "KLING&KLANG",
-   "Alex Friday",
-   "Filialleiter",
-   "Julia Wulf"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2589326",
-  "url": "https://www.technoairlines.com/event/rave4littlehearts-pres-surprise-headliner-lokschuppen-berlin-2027-01-24",
-  "addedAt": 1797504483287,
-  "updatedAt": 1798628018517
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-24-2",
@@ -28103,14 +28084,15 @@
    "Mezer The Architect",
    "Jessica Nightlife",
    "Organza",
-   "THEO (DE)"
+   "THEO (DE)",
+   "Travis or Alice"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2606936",
   "url": "https://www.technoairlines.com/event/renate-klubnacht-daytime-with-amy-dabbs-mezer-the-architect-renate-2027-01-16",
   "addedAt": 1797850010407,
-  "updatedAt": 1798541560985
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-renate-berlin-2027-01-23",
@@ -28454,14 +28436,15 @@
    "Paula Koski",
    "RUIZ OSC1",
    "SHDW",
-   "Shimmy Robin"
+   "Shimmy Robin",
+   "Dajusch"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2605069",
   "url": "https://www.technoairlines.com/event/xtrude-w-chris-liebing-human-safari-live-shdw-paula-koski-ruiz-os-rso-berlin-2027-01-16",
   "addedAt": 1797850010407,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-rso-berlin-berlin-2027-01-22",
@@ -31760,20 +31743,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-renate-berlin-2027-01-15",
-  "club": "renate-berlin",
-  "date": "2027-01-15",
-  "time": "ab 18:00",
-  "title": "Renate Klubnacht & Daytime with Antina's Hitster Quiz, Shapeshift & Flight Mode",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606931",
-  "url": "https://www.technoairlines.com/event/renate-klubnacht-daytime-with-antinas-hitster-quiz-shapeshift-fl-renate-2027-01-15",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-kitkatclub-berlin-2027-01-15-2",
   "club": "kitkatclub-berlin",
   "date": "2027-01-15",
@@ -31816,14 +31785,15 @@
    "Gianni Noel",
    "Luca Hagenmüller",
    "Dubshroud",
-   "SASAXX"
+   "SASAXX",
+   "Sonse"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2614820",
   "url": "https://www.technoairlines.com/event/void-pres-trance-hardtechno-bounce-night-2-floors-void-club-hall-2027-01-15",
   "addedAt": 1798023084487,
-  "updatedAt": 1798455163690
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-crack-bellmer-berlin-2027-01-17",
@@ -38697,14 +38667,15 @@
    "Will Tempo",
    "Kumatai",
    "Dino S",
-   "H.U.K"
+   "H.U.K",
+   "IHOPEIEXIST"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2613648",
   "url": "https://www.technoairlines.com/event/free-party-with-techno-and-drum-bass-void-club-hall-2027-01-01",
   "addedAt": 1798109577670,
-  "updatedAt": 1798628018517
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-rote-sonne-munchen-2027-01-01",
@@ -49857,6 +49828,105 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2620238",
   "url": "https://www.technoairlines.com/event/20-44-house-01-01-klub-20-44-2027-01-01",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-humboldthain-club-berlin-2027-01-09",
+  "club": "humboldthain-club-berlin",
+  "date": "2027-01-09",
+  "time": "21:00–06:00",
+  "title": "Neujahrsputz - gleichestadtgleicheleute x nebenwirkung",
+  "djs": [
+   "Lousta",
+   "Dodtcom",
+   "3MannSchleusenduo",
+   "die rote Sonne",
+   "Barbz",
+   "diesedj",
+   "Metachrom",
+   "Holle",
+   "Ciko",
+   "Tokio Kartell",
+   "Hans&Franky",
+   "Arninho",
+   "Lille Manu",
+   "Johannes Bieber"
+  ],
+  "price": "15 €",
+  "priceMin": 15,
+  "ticketUrl": "https://ra.co/events/2620112",
+  "url": "https://www.technoairlines.com/event/neujahrsputz-gleichestadtgleicheleute-x-nebenwirkung-humboldthain-club-2027-01-09",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-ohm-berlin-2027-01-09",
+  "club": "ohm-berlin",
+  "date": "2027-01-09",
+  "time": "23:59–08:00",
+  "title": "HEELIX",
+  "djs": [
+   "Abo Abo",
+   "Marco Maldarella",
+   "Toxido Mask",
+   "vp allowed"
+  ],
+  "price": "15 €",
+  "priceMin": 15,
+  "ticketUrl": "https://ra.co/events/2620041",
+  "url": "https://www.technoairlines.com/event/heelix-ohm-2027-01-09",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-ohm-berlin-2027-01-15",
+  "club": "ohm-berlin",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Ousia presents: Soul Remedies",
+  "djs": [
+   "Notte Infinita",
+   "Simone Bauer",
+   "ISA",
+   "Phalcon"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620096",
+  "url": "https://www.technoairlines.com/event/ousia-presents-soul-remedies-ohm-2027-01-15",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-kitkatclub-berlin-2027-02-14",
+  "club": "kitkatclub-berlin",
+  "date": "2027-02-14",
+  "time": "20:00–07:00",
+  "title": "PSYCHO Valentine",
+  "djs": [],
+  "price": "25 €",
+  "priceMin": 25,
+  "ticketUrl": "https://ra.co/events/2620332",
+  "url": "https://www.technoairlines.com/event/psycho-valentine-kitkatclub-2027-02-14",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-ritter-butzke-berlin-2027-02-20-2",
+  "club": "ritter-butzke-berlin",
+  "date": "2027-02-20",
+  "time": "ab 22:00",
+  "title": "KAS:ST",
+  "djs": [
+   "KAS:ST",
+   "TheAdvocate",
+   "BOHO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619999",
+  "url": "https://www.technoairlines.com/event/kasst-ritter-butzke-2027-02-20",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
  }
