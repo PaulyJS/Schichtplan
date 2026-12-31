@@ -51018,5 +51018,23 @@
   "url": "https://www.technoairlines.com/event/sundej-se-sunday-cross-club-2027-01-31",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-clwd-sofia-2027-02-20",
+  "club": "clwd-sofia",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "LONE ROMANTIC SHOWCASE with Maceo Plex",
+  "djs": [
+   "Maceo Plex",
+   "Raxon",
+   "Christian Nielsen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619960",
+  "url": "https://www.technoairlines.com/event/lone-romantic-showcase-with-maceo-plex-clwd-2027-02-20",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
