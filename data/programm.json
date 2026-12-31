@@ -49929,5 +49929,41 @@
   "url": "https://www.technoairlines.com/event/kasst-ritter-butzke-2027-02-20",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-rodeo-klub-budapest-2027-01-15",
+  "club": "rodeo-klub-budapest",
+  "date": "2027-01-15",
+  "time": "23:00–05:00",
+  "title": "SHANGRI-LA pres. BAGHEERA (FR) - 01.15. - RODEO",
+  "djs": [
+   "BAGHEERA",
+   "MANDIN",
+   "SVIATKO"
+  ],
+  "price": "3000 HUF",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620324",
+  "url": "https://www.technoairlines.com/event/shangri-la-pres-bagheera-fr-01-15-rodeo-rodeo-klub-2027-01-15",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-turbina-budapest-2027-01-16",
+  "club": "turbina-budapest",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Technokunst pres. Acidmoon with Luigi Tozzi - live",
+  "djs": [
+   "Luigi Tozzi",
+   "isu",
+   "Mode"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619997",
+  "url": "https://www.technoairlines.com/event/technokunst-pres-acidmoon-with-luigi-tozzi-live-turbina-2027-01-16",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
