@@ -22165,7 +22165,7 @@
   "club": "razzmatazz-barcelona",
   "date": "2027-01-30",
   "time": "ab 23:59",
-  "title": "RAZZCLUB: R De Rumba + Divorce From New York + Blasha & Allatt + The Lady Machine",
+  "title": "HUMAN: Blasha & Allatt, The Lady Machine // FUEGO: R De Rumba, Divorce From New York",
   "djs": [
    "Blasha & Allatt",
    "The Lady Machine",
@@ -22176,7 +22176,7 @@
   "ticketUrl": "https://ra.co/events/2608573",
   "url": "https://www.technoairlines.com/event/razzclub-r-de-rumba-divorce-from-new-york-blasha-allatt-the-l-razzmatazz-2027-01-30",
   "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-rex-club-paris-2027-01-30",
@@ -33863,14 +33863,15 @@
   "time": "ab 23:59",
   "title": "Krewe: uroz + Fede Zerdán",
   "djs": [
-   "uroz"
+   "uroz",
+   "Fede Zerdan"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2611915",
   "url": "https://www.technoairlines.com/event/krewe-uroz-fede-zerdan-laut-2027-01-09",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-nitsa-barcelona-2027-01-02",
@@ -46340,8 +46341,8 @@
   "id": "p-city-hall-barcelona-2027-01-04",
   "club": "city-hall-barcelona",
   "date": "2027-01-04",
-  "time": "ab 00:00",
-  "title": "MAJO ALARCO - SECRET ROOM - ALL NIGHT LONG",
+  "time": "ab 23:59",
+  "title": "MAJO ALARCÓN | SECRET ROOM | INDIE DANCE / MELODIC TECHNO ALL NIGHT LONG",
   "djs": [
    "Majo Alarcon"
   ],
@@ -46350,7 +46351,7 @@
   "ticketUrl": "https://ra.co/events/2618414",
   "url": "https://www.technoairlines.com/event/majo-alarco-secret-room-all-night-long-city-hall-2027-01-04",
   "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-city-hall-barcelona-2027-01-06",
@@ -49334,6 +49335,491 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2620174",
   "url": "https://www.technoairlines.com/event/east-end-dubs-presents-xl-extended-bret-2027-02-21",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2026-12-31-2",
+  "club": "city-hall-barcelona",
+  "date": "2026-12-31",
+  "time": "ab 23:59",
+  "title": "VALAK: All Night Long, Secret Room at City Hall",
+  "djs": [
+   "VALAK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/valak-all-night-long-secret-room-at-city-hall-barcelona-city-hall-barcelona-2026-12-31-CiLCiMhUHfR8V81jFLqH2",
+  "url": "https://www.technoairlines.com/event/valak-all-night-long-secret-room-at-city-hall-city-hall-barcelona-2026-12-31",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-03",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-03",
+  "time": "23:59–05:00",
+  "title": "STEPBY RAVE X STEPBY RADAR - SECRET ROOM - TECHNO",
+  "djs": [
+   "Neres",
+   "Riøri",
+   "3LETTERS",
+   "Mørtek"
+  ],
+  "price": "ab 10 € (bis 01:00 frei)",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620014",
+  "url": "https://www.technoairlines.com/event/stepby-rave-x-stepby-radar-secret-room-techno-city-hall-2027-01-03",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-06-2",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-06",
+  "time": "23:59–05:00",
+  "title": "ELI ERCOLANI - SECRET ROOM - HOUSE / TECH HOUSE ALL NIGHT LONG",
+  "djs": [
+   "Eli Ercolani"
+  ],
+  "price": "frei",
+  "priceMin": 0,
+  "ticketUrl": "https://ra.co/events/2619995",
+  "url": "https://www.technoairlines.com/event/eli-ercolani-secret-room-house-tech-house-all-night-long-city-hall-2027-01-06",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-09",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-09",
+  "time": "23:59–06:00",
+  "title": "TECHNO CULTURE - GANG'S OF TECH - SECRET ROOM",
+  "djs": [
+   "MEDINA",
+   "D.LORITEK",
+   "CARLOS RUIZ",
+   "BEN POLO"
+  ],
+  "price": "frei",
+  "priceMin": 0,
+  "ticketUrl": "https://ra.co/events/2620001",
+  "url": "https://www.technoairlines.com/event/techno-culture-gangs-of-tech-secret-room-city-hall-2027-01-09",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-11",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-11",
+  "time": "23:59–05:00",
+  "title": "KHALI - SECRET ROOM - TECHNO / HARD TECHNO ALL NIGHT LONG",
+  "djs": [
+   "KHALI"
+  ],
+  "price": "frei",
+  "priceMin": 0,
+  "ticketUrl": "https://ra.co/events/2620003",
+  "url": "https://www.technoairlines.com/event/khali-secret-room-techno-hard-techno-all-night-long-city-hall-2027-01-11",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-11",
+  "club": "moog-barcelona",
+  "date": "2027-01-11",
+  "time": "ab 23:59",
+  "title": "uroz",
+  "djs": [
+   "uroz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619915",
+  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-11",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-12",
+  "club": "moog-barcelona",
+  "date": "2027-01-12",
+  "time": "ab 23:00",
+  "title": "Rubén Seoane",
+  "djs": [
+   "Rubén Seoane"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619920",
+  "url": "https://www.technoairlines.com/event/ruben-seoane-moog-2027-01-12",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-13",
+  "club": "moog-barcelona",
+  "date": "2027-01-13",
+  "time": "ab 23:59",
+  "title": "Aiken + Serkin",
+  "djs": [
+   "Serkin",
+   "Aiken"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619927",
+  "url": "https://www.technoairlines.com/event/aiken-serkin-moog-2027-01-13",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-14",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-14",
+  "time": "23:59–05:00",
+  "title": "FIEBRE - LULU OBETKO ALL NIGHT LONG - MAIN ROOM",
+  "djs": [
+   "Lulu Obetko",
+   "SRG",
+   "Cami",
+   "Kor",
+   "Erko"
+  ],
+  "price": "bis 15 €",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620008",
+  "url": "https://www.technoairlines.com/event/fiebre-lulu-obetko-all-night-long-main-room-city-hall-2027-01-14",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-14-2",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-14",
+  "time": "23:59–05:00",
+  "title": "MACHANGO - SECRET ROOM - HOUSE / UK GARAGE / TECH HOUSE",
+  "djs": [
+   "Dadi Merydlemus",
+   "Mr. Tugs"
+  ],
+  "price": "frei",
+  "priceMin": 0,
+  "ticketUrl": "https://ra.co/events/2620007",
+  "url": "https://www.technoairlines.com/event/machango-secret-room-house-uk-garage-tech-house-city-hall-2027-01-14",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-14",
+  "club": "moog-barcelona",
+  "date": "2027-01-14",
+  "time": "ab 23:00",
+  "title": "uroz",
+  "djs": [
+   "uroz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620128",
+  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-14",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-15",
+  "club": "moog-barcelona",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "DAVE.IT + Ramiro López + Luzzatto",
+  "djs": [
+   "Ramiro Lopez",
+   "Lzztto",
+   "DAVE.IT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620130",
+  "url": "https://www.technoairlines.com/event/dave-it-ramiro-lopez-luzzatto-moog-2027-01-15",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-16",
+  "club": "moog-barcelona",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "Javi gOn",
+  "djs": [
+   "Javi gOn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620131",
+  "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-16",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-17",
+  "club": "moog-barcelona",
+  "date": "2027-01-17",
+  "time": "ab 23:59",
+  "title": "Ronze + Carol Nyx",
+  "djs": [
+   "Ronze",
+   "Carol Nyx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620133",
+  "url": "https://www.technoairlines.com/event/ronze-carol-nyx-moog-2027-01-17",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-18",
+  "club": "moog-barcelona",
+  "date": "2027-01-18",
+  "time": "ab 23:59",
+  "title": "uroz",
+  "djs": [
+   "uroz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620161",
+  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-18",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-19",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-19",
+  "time": "23:59–05:00",
+  "title": "TINY RAVE - RESIDENTS NIGHT - MAIN ROOM",
+  "djs": [
+   "KASTA",
+   "NEKROHARD",
+   "TWOSET"
+  ],
+  "price": "bis 15 €",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620018",
+  "url": "https://www.technoairlines.com/event/tiny-rave-residents-night-main-room-city-hall-2027-01-19",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-19",
+  "club": "moog-barcelona",
+  "date": "2027-01-19",
+  "time": "ab 23:59",
+  "title": "Men (L-Men-t)",
+  "djs": [
+   "DJ MEN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620165",
+  "url": "https://www.technoairlines.com/event/men-l-men-t-moog-2027-01-19",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-20",
+  "club": "moog-barcelona",
+  "date": "2027-01-20",
+  "time": "ab 23:59",
+  "title": "Kike Pravda + Rubén Seoane",
+  "djs": [
+   "Kike Pravda",
+   "Rubén Seoane"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620171",
+  "url": "https://www.technoairlines.com/event/kike-pravda-ruben-seoane-moog-2027-01-20",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-21",
+  "club": "moog-barcelona",
+  "date": "2027-01-21",
+  "time": "ab 23:59",
+  "title": "Bambi",
+  "djs": [
+   "BAMBI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620176",
+  "url": "https://www.technoairlines.com/event/bambi-moog-2027-01-21",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-22",
+  "club": "moog-barcelona",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Carlota",
+  "djs": [
+   "carlota."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620177",
+  "url": "https://www.technoairlines.com/event/carlota-moog-2027-01-22",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-23",
+  "club": "moog-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "Javi gOn",
+  "djs": [
+   "Javi gOn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620181",
+  "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-23",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-24",
+  "club": "moog-barcelona",
+  "date": "2027-01-24",
+  "time": "ab 23:59",
+  "title": "Carol Nyx",
+  "djs": [
+   "Carol Nyx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620183",
+  "url": "https://www.technoairlines.com/event/carol-nyx-moog-2027-01-24",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-25",
+  "club": "moog-barcelona",
+  "date": "2027-01-25",
+  "time": "ab 23:59",
+  "title": "uroz",
+  "djs": [
+   "uroz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620186",
+  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-25",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-26",
+  "club": "moog-barcelona",
+  "date": "2027-01-26",
+  "time": "ab 23:59",
+  "title": "Rubén Seoane",
+  "djs": [
+   "Rubén Seoane"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620189",
+  "url": "https://www.technoairlines.com/event/ruben-seoane-moog-2027-01-26",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-27",
+  "club": "moog-barcelona",
+  "date": "2027-01-27",
+  "time": "ab 23:59",
+  "title": "Next Up: RHITA + SanguzJ + Møvak + Carlota",
+  "djs": [
+   "RHITA",
+   "Sanguz J",
+   "carlota.",
+   "Møvak"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620194",
+  "url": "https://www.technoairlines.com/event/next-up-rhita-sanguzj-movak-carlota-moog-2027-01-27",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-28",
+  "club": "moog-barcelona",
+  "date": "2027-01-28",
+  "time": "ab 23:59",
+  "title": "uroz",
+  "djs": [
+   "uroz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620196",
+  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-28",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-29",
+  "club": "moog-barcelona",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "Men (L-Men-T)",
+  "djs": [
+   "DJ MEN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620197",
+  "url": "https://www.technoairlines.com/event/men-l-men-t-moog-2027-01-29",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-30",
+  "club": "moog-barcelona",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "Javi gOn",
+  "djs": [
+   "Javi gOn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620200",
+  "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-30",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-31",
+  "club": "moog-barcelona",
+  "date": "2027-01-31",
+  "time": "ab 23:59",
+  "title": "Carol Nyx",
+  "djs": [
+   "Carol Nyx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620202",
+  "url": "https://www.technoairlines.com/event/carol-nyx-moog-2027-01-31",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
  }
