@@ -50161,5 +50161,23 @@
   "url": "https://www.technoairlines.com/event/nine0nine-hafenklang-2027-01-22",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-kaiku-helsinki-2027-01-15",
+  "club": "kaiku-helsinki",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "pearl: Kangding Ray (FR)",
+  "djs": [
+   "Kangding Ray",
+   "Ozan",
+   "Jussi E"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620107",
+  "url": "https://www.technoairlines.com/event/pearl-kangding-ray-fr-kaiku-2027-01-15",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
