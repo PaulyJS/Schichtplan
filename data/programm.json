@@ -50529,5 +50529,36 @@
   "url": "https://www.technoairlines.com/event/cherry-house-disco-xoyo-xoyo-2027-02-25",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-sala-el-sol-madrid-2027-01-05",
+  "club": "sala-el-sol-madrid",
+  "date": "2027-01-05",
+  "time": "23:59–05:00",
+  "title": "Elements Cave",
+  "djs": [],
+  "price": "bis 15 €",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620421",
+  "url": "https://www.technoairlines.com/event/elements-cave-sala-el-sol-2027-01-05",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-lab-theclub-madrid-2027-02-19",
+  "club": "lab-theclub-madrid",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "Silent pres. DJ Rush + J Fernandes",
+  "djs": [
+   "DJ Rush",
+   "J Fernandes"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619978",
+  "url": "https://www.technoairlines.com/event/silent-pres-dj-rush-j-fernandes-lab-theclub-2027-02-19",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
