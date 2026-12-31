@@ -10308,14 +10308,20 @@
    "Tim Reaper",
    "Junior Buzz",
    "e-kitty",
-   "Krunx "
+   "Krunx ",
+   "lifeloose",
+   "Moscow T",
+   "Snoozy",
+   "Dogfish",
+   "DJ LESSONS",
+   "Rhi Spect"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2601431",
   "url": "https://www.technoairlines.com/event/connect-4-presents-twisted-venue-mot-2027-01-09",
   "addedAt": 1797504554631,
-  "updatedAt": 1798628018517
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-virage-paris-2027-01-09",
@@ -21311,22 +21317,6 @@
   "url": "https://www.technoairlines.com/event/fabriclive-x-shogun-fabric-2027-01-30",
   "addedAt": 1797504554631,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-fabric-london-2027-01-30-2",
-  "club": "fabric-london",
-  "date": "2027-01-30",
-  "time": "ab 14:00",
-  "title": "Shogun Sessions X FABRICLIVE",
-  "djs": [
-   "Bladerunner"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/event/shogun-sessions-x-fabriclive/01a1e23a-7d78-77a5-bab6-e657ba2ba9df",
-  "url": "https://www.technoairlines.com/event/fabriclive-x-shogun-fabric-2027-01-30",
-  "addedAt": 1797504554631,
-  "updatedAt": 1798628018517
  },
  {
   "id": "p-fabric-london-2027-01-30-3",
@@ -50421,6 +50411,122 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2620039",
   "url": "https://www.technoairlines.com/event/collect-lx-factory-presents-sansibar-collect-lx-factory-2027-02-13",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-egg-london-london-2027-01-13",
+  "club": "egg-london-london",
+  "date": "2027-01-13",
+  "time": "23:00–04:00",
+  "title": "Wednesday Club: House, Tech House, Electro & Hip Hop - Opening Party",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620129",
+  "url": "https://www.technoairlines.com/event/wednesday-club-house-tech-house-electro-hip-hop-opening-party-egg-london-2027-01-13",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-egg-london-london-2027-01-20",
+  "club": "egg-london-london",
+  "date": "2027-01-20",
+  "time": "ab 23:00",
+  "title": "Wednesday Club: House, Tech House, Electro & Hip Hop",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620132",
+  "url": "https://www.technoairlines.com/event/wednesday-club-house-tech-house-electro-hip-hop-egg-london-2027-01-20",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-egg-london-london-2027-02-03",
+  "club": "egg-london-london",
+  "date": "2027-02-03",
+  "time": "ab 23:00",
+  "title": "Wednesday Club: House, Tech House, Electro & Hip Hop",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620136",
+  "url": "https://www.technoairlines.com/event/wednesday-club-house-tech-house-electro-hip-hop-egg-london-2027-02-03",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-egg-london-london-2027-02-10",
+  "club": "egg-london-london",
+  "date": "2027-02-10",
+  "time": "ab 23:00",
+  "title": "Wednesday Club: House, Tech House, Electro & Hip Hop",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620139",
+  "url": "https://www.technoairlines.com/event/wednesday-club-house-tech-house-electro-hip-hop-egg-london-2027-02-10",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-egg-london-london-2027-02-17",
+  "club": "egg-london-london",
+  "date": "2027-02-17",
+  "time": "ab 23:00",
+  "title": "Wednesday Club: House, Tech House, Electro & Hip Hop",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620140",
+  "url": "https://www.technoairlines.com/event/wednesday-club-house-tech-house-electro-hip-hop-egg-london-2027-02-17",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-koko-london-2027-02-19",
+  "club": "koko-london",
+  "date": "2027-02-19",
+  "time": "ab 22:00",
+  "title": "KOKO Electronic: Horse Meat Disco (All Night Long)",
+  "djs": [
+   "Horse Meat Disco"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620397",
+  "url": "https://www.technoairlines.com/event/koko-electronic-horse-meat-disco-all-night-long-koko-2027-02-19",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-egg-london-london-2027-02-24",
+  "club": "egg-london-london",
+  "date": "2027-02-24",
+  "time": "ab 23:00",
+  "title": "Wednesday Club: House, Tech House, Electro & Hip Hop",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620144",
+  "url": "https://www.technoairlines.com/event/wednesday-club-house-tech-house-electro-hip-hop-egg-london-2027-02-24",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-xoyo-london-2027-02-25",
+  "club": "xoyo-london",
+  "date": "2027-02-25",
+  "time": "ab 22:30",
+  "title": "Cherry - House & Disco - XOYO",
+  "djs": [
+   "BTAY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/cherry-house-disco-xoyo-xoyo-2027-02-25",
+  "url": "https://www.technoairlines.com/event/cherry-house-disco-xoyo-xoyo-2027-02-25",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
  }
