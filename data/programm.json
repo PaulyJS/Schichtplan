@@ -50126,5 +50126,21 @@
   "url": "https://www.technoairlines.com/event/core-acable-5crologik-corps-a-core-alpax-smill-dsp-atmoz-mi-le-zoo-2027-01-02",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-sub-club-glasgow-2027-02-25",
+  "club": "sub-club-glasgow",
+  "date": "2027-02-25",
+  "time": "ab 23:00",
+  "title": "LUUK VAN DIJK | ALL NIGHT LONG",
+  "djs": [
+   "Luuk van Dijk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/luuk-van-dijk-all-night-long-glasgow-sub-club-2027-02-25-ChTMc68Xn2t7PqpjrAh9r",
+  "url": "https://www.technoairlines.com/event/luuk-van-dijk-all-night-long-sub-club-2027-02-25",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
