@@ -50852,5 +50852,40 @@
   "url": "https://www.hallpadova.it/trance-italy-xl-2/",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-la-station-gare-des-mines-paris-2027-01-09",
+  "club": "la-station-gare-des-mines-paris",
+  "date": "2027-01-09",
+  "time": "23:59–07:00",
+  "title": "Offshore invite Tsugi Radio",
+  "djs": [
+   "Antoine",
+   "Bab Mnd",
+   "Bragi",
+   "La Louuve",
+   "Mile Dietrich",
+   "Saku Sahara"
+  ],
+  "price": "ab 12 €",
+  "priceMin": 12,
+  "ticketUrl": "https://ra.co/events/2620022",
+  "url": "https://www.technoairlines.com/event/offshore-invite-tsugi-radio-la-station-gare-des-mines-2027-01-09",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-la-station-gare-des-mines-paris-2027-02-05",
+  "club": "la-station-gare-des-mines-paris",
+  "date": "2027-02-05",
+  "time": "23:59–07:00",
+  "title": "AÏE DES MINES",
+  "djs": [],
+  "price": "ausverkauft",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620141",
+  "url": "https://www.technoairlines.com/event/aie-des-mines-la-station-gare-des-mines-2027-02-05",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
