@@ -46721,18 +46721,19 @@
   "club": "basic-club-neapel",
   "date": "2027-01-02",
   "time": "ab 23:30",
-  "title": "ROOTS feat. Kenpotic",
+  "title": "ROOTS feat. Kenpotic • Antonio Grassia b2b DJ Simi + Gianni serra",
   "djs": [
    "Kenpotic",
    "Antonio Grassia",
-   "DJ Simi"
+   "DJ Simi",
+   "Gianni Serra"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618676",
   "url": "https://www.technoairlines.com/event/roots-feat-kenpotic-basic-club-2027-01-02",
   "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-basic-club-neapel-2027-01-22",
