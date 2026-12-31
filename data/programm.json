@@ -50211,5 +50211,39 @@
   "url": "https://www.technoairlines.com/event/9hrs-of-escapism-feat-otta-3h-set-den-anden-side-2027-02-05",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-prozak-2-0-krakau-2027-01-08",
+  "club": "prozak-2-0-krakau",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "HAPPY RAVE - Prozak 2.0",
+  "djs": [
+   "Kuriozum",
+   "Matthaus"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620179",
+  "url": "https://www.technoairlines.com/event/happy-rave-prozak-2-0-prozak-2-0-2027-01-08",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-prozak-2-0-krakau-2027-01-09",
+  "club": "prozak-2-0-krakau",
+  "date": "2027-01-09",
+  "time": "23:59–06:00",
+  "title": "GO GIRLS - Prozak 2.0",
+  "djs": [
+   "Kuriozum",
+   "Laydj"
+  ],
+  "price": "30–60 PLN",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620182",
+  "url": "https://www.technoairlines.com/event/go-girls-prozak-2-0-prozak-2-0-2027-01-09",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
