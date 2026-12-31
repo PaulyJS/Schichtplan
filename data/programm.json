@@ -51055,5 +51055,26 @@
   "url": "https://www.technoairlines.com/event/techno-cowboy-welcome-party-slaktkyrkan-2027-02-03",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-central-sector-tirana-tirana-2027-01-01",
+  "club": "central-sector-tirana-tirana",
+  "date": "2027-01-01",
+  "time": "00:30–09:00",
+  "title": "The Countdown: MMXXVII",
+  "djs": [
+   "Jay Basha",
+   "NYTÓ",
+   "Panda",
+   "SIVINSKI",
+   "Tatu",
+   "Tezz"
+  ],
+  "price": "ab 2.500 ALL",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620083",
+  "url": "https://www.technoairlines.com/event/the-countdown-mmxxvii-central-sector-2027-01-01",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
