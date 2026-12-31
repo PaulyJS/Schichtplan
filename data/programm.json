@@ -49822,5 +49822,23 @@
   "url": "https://www.technoairlines.com/event/carol-nyx-moog-2027-01-31",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-nordstern-basel-2027-02-05",
+  "club": "nordstern-basel",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "Nifra, MARNIK & T78 presented by World Of Euphoria",
+  "djs": [
+   "T78",
+   "Marnik",
+   "Nifra"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619950",
+  "url": "https://www.technoairlines.com/event/nifra-marnik-t78-presented-by-world-of-euphoria-nordstern-2027-02-05",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
