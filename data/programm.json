@@ -50105,5 +50105,26 @@
   "url": "https://www.technoairlines.com/event/kabinett-der-kuriositaten-tanzhaus-west-2027-02-13",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-le-zoo-genf-2027-01-02",
+  "club": "le-zoo-genf",
+  "date": "2027-01-02",
+  "time": "23:00–06:00",
+  "title": "CORE ACABLE: 5crologik & Corps à Core & Alpax • SMiLL dSP • ATMØZ & Mindgames",
+  "djs": [
+   "5crologik",
+   "Corps à Core",
+   "Alpax",
+   "SMiLL dSP",
+   "ATMØZ",
+   "Mindgames"
+  ],
+  "price": "ab 5,90 CHF",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620565",
+  "url": "https://www.technoairlines.com/event/core-acable-5crologik-corps-a-core-alpax-smill-dsp-atmoz-mi-le-zoo-2027-01-02",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
