@@ -50195,5 +50195,21 @@
   "url": "https://www.technoairlines.com/event/rx-clubnight-regal-flux-2027-01-29",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2027-02-05",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2027-02-05",
+  "time": "ab 23:30",
+  "title": "9HRS OF ESCAPISM feat. ØTTA 3H SET",
+  "djs": [
+   "Øtta"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620357",
+  "url": "https://www.technoairlines.com/event/9hrs-of-escapism-feat-otta-3h-set-den-anden-side-2027-02-05",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
