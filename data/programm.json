@@ -50833,5 +50833,24 @@
   "url": "https://www.technoairlines.com/event/skatebard-rulefinn-bla-bla-2027-01-08",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-hall-padova-padua-2027-01-05",
+  "club": "hall-padova-padua",
+  "date": "2027-01-05",
+  "time": "",
+  "title": "Trance Italy XL",
+  "djs": [
+   "NYRA",
+   "DOCTOR MÜCKE",
+   "NINNIDSLVX",
+   "LEONARDO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketsms.it/event/Vaejk4ur",
+  "url": "https://www.hallpadova.it/trance-italy-xl-2/",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
  }
 ]
