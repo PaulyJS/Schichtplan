@@ -44949,13 +44949,17 @@
   "date": "2027-01-23",
   "time": "ab 23:00",
   "title": "WE ARE ONE x HANGOVER",
-  "djs": [],
+  "djs": [
+   "Belgii",
+   "DeGuzman",
+   "Technomaus"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2617109",
   "url": "https://www.technoairlines.com/event/we-are-one-x-hangover-galerie-kurzweil-2027-01-23",
   "addedAt": 1798368628728,
-  "updatedAt": 1798368628728
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-conrad-sohm-dornbirn-2027-02-13",
