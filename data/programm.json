@@ -3164,13 +3164,17 @@
   "date": "2026-12-31",
   "time": "ab 23:00",
   "title": "Last New Years Eve",
-  "djs": [],
+  "djs": [
+   "Phoenix Movement",
+   "Dual Drive",
+   "SkyVibes"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2606446",
   "url": "https://www.technoairlines.com/event/last-new-years-eve-slakthuset-2026-12-31",
   "addedAt": 1797591285911,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-slaktkyrkan-stockholm-2026-12-31",
@@ -36975,17 +36979,18 @@
   "id": "p-under-bron-stockholm-2027-01-22",
   "club": "under-bron-stockholm",
   "date": "2027-01-22",
-  "time": "ab 22:00",
+  "time": "22:00–05:00",
   "title": "Crackhouse Fiesta: Niklopedia & Magnus Larsson",
   "djs": [
+   "Niklopedia",
    "Magnus Larsson"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2614130",
-  "url": "https://www.technoairlines.com/event/crackhouse-fiesta-niklopedia-magnus-larsson-under-bron-2027-01-22",
+  "url": "https://ra.co/events/2614130",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-slaktkyrkan-stockholm-2027-01-29",
@@ -51034,6 +51039,20 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619960",
   "url": "https://www.technoairlines.com/event/lone-romantic-showcase-with-maceo-plex-clwd-2027-02-20",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-slaktkyrkan-stockholm-2027-02-03",
+  "club": "slaktkyrkan-stockholm",
+  "date": "2027-02-03",
+  "time": "ab 22:00",
+  "title": "TECHNO COWBOY WELCOME PARTY",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/techno-cowboy-welcome-party-stockholm-slaktkyrkan-2027-02-03-CiQ7K6wWYxj8m9L8qYnwN",
+  "url": "https://www.technoairlines.com/event/techno-cowboy-welcome-party-slaktkyrkan-2027-02-03",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
  }
