@@ -46447,14 +46447,15 @@
    "Amor Amor",
    "Fran Ayala",
    "Ladrillovitz",
-   "Nögue"
+   "Nögue",
+   "Cinema Paradisco"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618547",
   "url": "https://www.technoairlines.com/event/cinema-paradisco-plinio-amor-amor-fran-ayala-bar-ladrillovitz-oven-club-2027-01-09",
   "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-oven-club-valencia-2027-01-14",
@@ -46482,14 +46483,15 @@
   "djs": [
    "Nacho Marco",
    "DJ Deep",
-   "La Bamba DJ's"
+   "La Bamba DJ's",
+   "BAR"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618541",
   "url": "https://www.technoairlines.com/event/nacho-marco-dj-deep-bar-la-bamba-djs-oven-club-2027-01-15",
   "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-oven-club-valencia-2027-01-16",
@@ -46499,14 +46501,15 @@
   "title": "Saturday at Oven / Bar: MIRACLE - Antono & Acrilique",
   "djs": [
    "Antono",
-   "Acrilique"
+   "Acrilique",
+   "MIRACLE"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618548",
   "url": "https://www.technoairlines.com/event/saturday-at-oven-bar-miracle-antono-acrilique-oven-club-2027-01-16",
   "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
+  "updatedAt": 1798714539001
  },
  {
   "id": "p-oven-club-valencia-2027-01-21",
@@ -51074,6 +51077,42 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2620083",
   "url": "https://www.technoairlines.com/event/the-countdown-mmxxvii-central-sector-2027-01-01",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-spook-club-valencia-2027-02-06",
+  "club": "spook-club-valencia",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Chris Liebing + Paula Cazenave",
+  "djs": [
+   "Chris Liebing",
+   "Paula Cazenave"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/chris-liebing-paula-cazenave-valencia-spook-club-2027-02-06-CiW6D2WrGDtySgbpqKmgT",
+  "url": "https://www.technoairlines.com/event/chris-liebing-paula-cazenave-spook-club-2027-02-06",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-spook-club-valencia-2027-02-13",
+  "club": "spook-club-valencia",
+  "date": "2027-02-13",
+  "time": "ab 16:00",
+  "title": "Carnaval: OGUZ + Lucia Gea / Special-K: Dorisburg Live + Felipe Valenzuela",
+  "djs": [
+   "Dorisburg",
+   "Felipe Valenzuela",
+   "Lucia Gea",
+   "Oguz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/carnaval-oguz-lucia-gea-special-k-dorisburg-live-felipe-valenzuela-valencia-spook-club-2027-02-13-CiW6D6hs4s8yGUFXSYuoA",
+  "url": "https://www.technoairlines.com/event/carnaval-oguz-lucia-gea-special-k-dorisburg-live-felipe-valenz-spook-club-2027-02-13",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
  }
