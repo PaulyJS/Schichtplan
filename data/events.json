@@ -4314,9 +4314,9 @@
   "ticketUrl": "https://www.ticketswap.com/event/onez-weiberfastnacht-w-paracek-more/01a280b0-aadb-7446-84c2-8c009bad2c35?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
   "url": "https://www.technoairlines.com/event/onez-weiberfastnacht-w-paracek-more-schrotty-2027-02-04",
   "saleNote": "",
-  "note": "",
+  "note": "Die Quellseite ist nicht mehr abrufbar (Stand 31.12.); eine Absage ist nicht belegt.",
   "addedAt": 1797574989878,
-  "updatedAt": 1797574989878
+  "updatedAt": 1798698761161
  },
  {
   "id": "2027-02-05-barcelona-boris-club",
@@ -9481,5 +9481,27 @@
   "note": "",
   "addedAt": 1798698475595,
   "updatedAt": 1798698475595
+ },
+ {
+  "id": "2027-01-29-ankara-pixel-gio",
+  "title": "Pixel Presents: GIØ",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "venue": "Pixel",
+  "city": "Ankara",
+  "country": "TR",
+  "djs": [
+   "GIØ"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.technoairlines.com/event/pixel-presents-gio-pixel-ankara-2027-01-29",
+  "saleNote": "",
+  "note": "Preis noch nicht gefunden.",
+  "addedAt": 1798698761161,
+  "updatedAt": 1798698761161
  }
 ]

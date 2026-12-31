@@ -2469,7 +2469,7 @@
   "name": "Warehouse",
   "city": "Erfurt",
   "country": "DE",
-  "note": "Stammdaten folgen über die tägliche Kontrolle",
+  "note": "Stammdaten folgen. Unreal nutzte für „Warehouse Erfurt“ 2025 die Alte Funke Druckerei (Gottstedter Landstraße 6); für 2027 nicht bestätigt.",
   "addedAt": 1797421580444
  },
  {
@@ -10980,8 +10980,10 @@
   "cityAlt": "Antwerp",
   "country": "BE",
   "type": "Bahnhof",
-  "note": "Stammdaten folgen (Adresse, Koordinaten).",
-  "addedAt": 1797575091330
+  "addedAt": 1797575091330,
+  "address": "Koningin Astridplein, 2018 Antwerpen",
+  "lat": 51.21722,
+  "lng": 4.42111
  },
  {
   "id": "cco-la-rayonne-lyon",
@@ -11491,8 +11493,9 @@
   "lat": 52.74768,
   "lng": 8.29851,
   "type": "Open Air",
-  "note": "Festgelände. Stammdaten folgen (Adresse).",
-  "addedAt": 1798007476340
+  "note": "Festgelände.",
+  "addedAt": 1798007476340,
+  "address": "Stoppelmarkt 30, 49377 Vechta"
  },
  {
   "id": "bcm-magaluf",
@@ -11518,8 +11521,8 @@
   "lat": 54.6089,
   "lng": -5.90947,
   "type": "Open Air",
-  "note": "Stammdaten folgen (Adresse).",
-  "addedAt": 1798007476340
+  "addedAt": 1798007476340,
+  "address": "Queen's Road, Titanic Quarter, Belfast BT3 9DT"
  },
  {
   "id": "mint-xl-leeds",
@@ -11867,5 +11870,28 @@
   ],
   "note": "Koordinaten folgen.",
   "addedAt": 1798612201234
+ },
+ {
+  "id": "garagen-koln",
+  "name": "Garagen",
+  "city": "Köln",
+  "cityAlt": "Cologne",
+  "country": "DE",
+  "area": "Ehrenfeld",
+  "address": "Oskar-Jäger-Straße 179, 50825 Köln",
+  "lat": 50.94976,
+  "lng": 6.90736,
+  "website": "https://www.garagenclub.de/",
+  "instagram": "https://www.instagram.com/garagen.club/",
+  "sound": "Elektronisch · gemischt",
+  "opened": 2025,
+  "aliases": [
+   "Garagenclub",
+   "Garagen Club"
+  ],
+  "sources": {
+   "rausgegangen": "https://rausgegangen.de/en/locations/garagen-2/"
+  },
+  "addedAt": 1798698761161
  }
 ]
