@@ -682,7 +682,7 @@
   "id": "p-koko-london-2027-01-01-2",
   "club": "koko-london",
   "date": "2027-01-01",
-  "time": "ab 22:00",
+  "time": "ab 22:30",
   "title": "KOKO Electronic: East End Dubs [SOLD OUT]",
   "djs": [
    "East End Dubs",
@@ -693,7 +693,7 @@
   "ticketUrl": "https://ra.co/events/2536747",
   "url": "https://www.technoairlines.com/event/koko-electronic-east-end-dubs-koko-2027-01-01",
   "addedAt": 1797504554631,
-  "updatedAt": 1798282276846
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-kult-belgrad-2027-01-01",
@@ -1714,7 +1714,7 @@
   "club": "xoyo-london",
   "date": "2027-01-01",
   "time": "ab 15:00",
-  "title": "New Years Day w| Job de Jong & M-High",
+  "title": "NYD w| Job de Jong & M-High [All-Dayer]",
   "djs": [
    "Job de Jong",
    "M-High",
@@ -1730,7 +1730,7 @@
   "ticketUrl": "https://www.skiddle.com/whats-on/London/XOYO/NYD-w-Job-de-Jong-M-High-Fabio-Santos-Paisley-Jensen/43199689/",
   "url": "https://www.technoairlines.com/event/xoyo-presents-new-years-day-xoyo-2027-01-01",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-z-bau-nurnberg-2027-01-01",
@@ -15044,13 +15044,17 @@
   "date": "2027-01-29",
   "time": "ab 23:00",
   "title": "StepTwice: Demuja presents Dubmuja - Will Hofbauer - Special Guest",
-  "djs": [],
+  "djs": [
+   "Benson B",
+   "Demuja",
+   "Will Hofbauer"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2603462",
   "url": "https://www.technoairlines.com/event/steptwice-demuja-presents-dubmuja-club-cheek-2027-01-29",
   "addedAt": 1797504554631,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-club-poema-utrecht-2027-01-29",
@@ -15918,7 +15922,7 @@
   "club": "ormside-projects-london",
   "date": "2027-01-29",
   "time": "ab 22:00",
-  "title": "160 Unity x Moveltraxx 20: The Footwork Weekender",
+  "title": "160 Unity x Moveltraxx 20: DJ Earl, Traxman, Jana Rush, Big Dope P & More",
   "djs": [
    "Traxman",
    "DJ Earl",
@@ -15937,7 +15941,7 @@
   "ticketUrl": "https://ra.co/events/2586190",
   "url": "https://www.technoairlines.com/event/160-unity-x-moveltraxx-20-the-footwork-weekender-ormside-projects-2027-01-29",
   "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-palais-london-2027-01-29",
@@ -18187,13 +18191,26 @@
   "date": "2027-01-30",
   "time": "ab 12:00",
   "title": "Modern Funktion - Birthday (Daytime)",
-  "djs": [],
+  "djs": [
+   "Benji King",
+   "Brennan",
+   "DJ Split",
+   "Grace Sands",
+   "Grant Dell",
+   "HALFPINT",
+   "Inland Knights",
+   "j:me",
+   "J6 (UK)",
+   "Jake Fitz",
+   "James.L",
+   "Jimm"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2570625",
   "url": "https://ra.co/events/2570625",
   "addedAt": 1797504554631,
-  "updatedAt": 1798195769578
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-the-dba-manchester-2027-01-30",
@@ -35619,14 +35636,15 @@
   "time": "ab 23:00",
   "title": "XTD - 014 - Onur Özer",
   "djs": [
-   "Onur Özer"
+   "Onur Özer",
+   "Dora (UK)"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2565272",
   "url": "https://www.technoairlines.com/event/xtd-014-tba-venue-mot-2027-02-19",
   "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-gate-milano-mailand-2027-02-19",
@@ -45281,6 +45299,52 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619324",
   "url": "https://www.technoairlines.com/event/donnerdogge-golden-gate-2027-01-28",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-fire-lightbox-london-2027-01-02",
+  "club": "fire-lightbox-london",
+  "date": "2027-01-02",
+  "time": "ab 03:00",
+  "title": "A:M After Hours - NYD",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/London/FIRE-Nightclub-London/AM-After-Hours---NYD/43417759/",
+  "url": "https://www.technoairlines.com/event/am-after-hours-nyd-fire-lightbox-2027-01-02",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-outernet-live-london-2027-02-26",
+  "club": "outernet-live-london",
+  "date": "2027-02-26",
+  "time": "ab 22:00",
+  "title": "Labyrinth presents: Kevin de Vries (Extended Set)",
+  "djs": [
+   "Kevin de Vries",
+   "Linska",
+   "Carina Lawrence"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578087",
+  "url": "https://www.technoairlines.com/event/labyrinth-presents-kevin-de-vries-extended-set-outernet-live-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-club-cheek-london-2027-02-05",
+  "club": "club-cheek-london",
+  "date": "2027-02-05",
+  "time": "23:00–05:00",
+  "title": "Intercity - Journey",
+  "djs": [],
+  "price": "15 £",
+  "priceMin": 15,
+  "ticketUrl": "https://ra.co/events/2617056",
+  "url": "https://www.technoairlines.com/event/intercity-journey-club-cheek-2027-02-05",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  }
