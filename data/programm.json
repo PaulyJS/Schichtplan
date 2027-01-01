@@ -46532,5 +46532,21 @@
   "url": "https://www.technoairlines.com/event/wednesdance-luzztro-2027-01-02",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-o-der-klub-wien-2027-02-26",
+  "club": "o-der-klub-wien",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "SIGNAL presents HI-LO",
+  "djs": [
+   "HI-LO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610741",
+  "url": "https://www.technoairlines.com/event/signal-presents-hi-lo-o-der-klub-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
