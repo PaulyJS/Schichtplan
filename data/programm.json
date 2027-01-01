@@ -45911,5 +45911,28 @@
   "url": "https://www.technoairlines.com/event/roberta-secret-room-techno-all-night-long-city-hall-2027-01-07",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-elysia-basel-2027-02-26",
+  "club": "elysia-basel",
+  "date": "2027-02-26",
+  "time": "ab 22:00",
+  "title": "3 floors",
+  "djs": [
+   "Tanja Alison",
+   "Erhalder",
+   "999999999",
+   "Megix",
+   "Galopp",
+   "2HOT2PLAY",
+   "Blaqq & Why'd",
+   "Phuture Traxx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617764",
+  "url": "https://www.technoairlines.com/event/3-floors-elysia-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
