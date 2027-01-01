@@ -46056,5 +46056,21 @@
   "url": "https://www.technoairlines.com/event/core-acable-5crologik-vs-corps-a-core-vs-alpax-smill-dsp-atmoz-vs-le-zoo-2027-01-15",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-barrowland-ballroom-glasgow-2027-02-06",
+  "club": "barrowland-ballroom-glasgow",
+  "date": "2027-02-06",
+  "time": "",
+  "title": "Ewan McVicar at Barrowlands",
+  "djs": [
+   "Ewan McVicar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ewanmcvicar.co.uk/",
+  "url": "https://www.technoairlines.com/event/ewan-mcvicar-at-barrowlands-barrowlands-2027-02-06",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
