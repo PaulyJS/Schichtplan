@@ -8629,7 +8629,7 @@
   "club": "climax-institutes-stuttgart",
   "date": "2027-01-16",
   "time": "ab 23:00",
-  "title": "DANSE AVEC MOI",
+  "title": "DANSE AVEC MOI w/Schlepp Geist (Ritter Butzke)",
   "djs": [
    "Chamelio 3000",
    "Schlepp Geist"
@@ -8639,7 +8639,7 @@
   "ticketUrl": "https://ra.co/events/2609483",
   "url": "https://www.technoairlines.com/event/danse-avec-moi-climax-institutes-2027-01-16",
   "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-club-cheek-london-2027-01-16",
@@ -28001,13 +28001,19 @@
   "date": "2027-02-05",
   "time": "ab 22:00",
   "title": "HARDCORE GENERATORS x SUBLAND",
-  "djs": [],
+  "djs": [
+   "Art of Fighters",
+   "Stormtrooper",
+   "Acriter",
+   "Barebone",
+   "Pada"
+  ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2613835",
   "url": "https://www.technoairlines.com/event/hardcore-generators-x-subland-lehmann-club-2027-02-05",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-fridas-pier-stuttgart-2027-02-06",
@@ -33193,14 +33199,17 @@
   "club": "climax-institutes-stuttgart",
   "date": "2027-01-08",
   "time": "ab 23:00",
-  "title": "INTRODUCE X ROTES RAUSCHEN",
-  "djs": [],
+  "title": "COME Together Showcase x Climax Institutes",
+  "djs": [
+   "Martin Mind",
+   "Tyson Rodenfeld"
+  ],
   "price": "",
   "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615036",
-  "url": "https://www.technoairlines.com/event/introduce-x-rotes-rauschen-climax-institutes-2027-01-08",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
+  "ticketUrl": "https://ra.co/events/2620648",
+  "url": "https://www.technoairlines.com/event/come-together-showcase-x-climax-institutes-climax-institutes-2027-01-08",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-millenium-event-center-braunschweig-2027-02-13",
@@ -46467,6 +46476,24 @@
   "ticketUrl": "https://ra.co/events/2596885",
   "url": "https://www.technoairlines.com/event/nuet-indira-paganotto-berns-salonger-2027-02-26",
   "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-climax-institutes-stuttgart-2027-01-09",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-09",
+  "time": "23:00–08:00",
+  "title": "INTRODUCE X ROTES RAUSCHEN",
+  "djs": [
+   "Thorsten Graeber",
+   "Bine Coppola",
+   "Marius Sandrø"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615036",
+  "url": "https://www.technoairlines.com/event/introduce-x-rotes-rauschen-climax-institutes-2027-01-08",
+  "addedAt": 1798109577670,
   "updatedAt": 1798800802213
  }
 ]
