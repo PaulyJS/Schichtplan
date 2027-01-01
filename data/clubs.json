@@ -11893,5 +11893,83 @@
    "rausgegangen": "https://rausgegangen.de/en/locations/garagen-2/"
   },
   "addedAt": 1798698761161
+ },
+ {
+  "id": "barrowland-ballroom-glasgow",
+  "name": "Barrowland Ballroom",
+  "city": "Glasgow",
+  "country": "UK",
+  "area": "Gallowgate",
+  "address": "244 Gallowgate, Glasgow G4 0TT",
+  "website": "https://ballroom.barrowland.co.uk",
+  "type": "Konzerthalle",
+  "aliases": [
+   "Barrowland",
+   "Barrowlands"
+  ],
+  "capacity": 1900,
+  "sources": {},
+  "note": "Kapazität laut gigxchange.app, nicht offiziell geprüft",
+  "addedAt": 1798784997081,
+  "lat": 55.855269,
+  "lng": -4.236675,
+  "opened": "1934"
+ },
+ {
+  "id": "zuiderpark-den-haag",
+  "name": "Zuiderpark",
+  "city": "Den Haag",
+  "cityAlt": "The Hague",
+  "country": "NL",
+  "type": "Open-Air-Gelände",
+  "aliases": [
+   "Zuiderpark Den Haag"
+  ],
+  "sources": {},
+  "note": "Stammdaten folgen: Adresse und Koordinaten",
+  "addedAt": 1798784997081
+ },
+ {
+  "id": "platt-fields-park-manchester",
+  "name": "Platt Fields Park",
+  "city": "Manchester",
+  "country": "UK",
+  "type": "Open-Air-Gelände",
+  "aliases": [
+   "Platt Fields"
+  ],
+  "sources": {},
+  "note": "Stammdaten folgen: Adresse und Koordinaten",
+  "addedAt": 1798784997081
+ },
+ {
+  "id": "cite-internationale-universitaire-paris",
+  "name": "Cité Internationale Universitaire de Paris",
+  "city": "Paris",
+  "country": "FR",
+  "area": "14. Arrondissement",
+  "address": "17 Boulevard Jourdan, 75014 Paris",
+  "type": "Open-Air-Gelände",
+  "aliases": [
+   "Cité Internationale",
+   "Grande Pelouse"
+  ],
+  "sources": {},
+  "note": "Koordinaten folgen",
+  "addedAt": 1798784997081
+ },
+ {
+  "id": "palmerstown-house-estate-naas",
+  "name": "Palmerstown House Estate",
+  "city": "Naas",
+  "country": "IE",
+  "area": "County Kildare",
+  "type": "Open-Air-Gelände",
+  "aliases": [
+   "Palmerstown House"
+  ],
+  "sources": {},
+  "note": "Stammdaten folgen: Adresse und Koordinaten",
+  "addedAt": 1798784997081
  }
 ]
