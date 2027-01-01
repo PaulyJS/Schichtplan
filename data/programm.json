@@ -40415,14 +40415,15 @@
   "djs": [
    "Fachmann",
    "Noah Zahn",
-   "JØNSN"
+   "JØNSN",
+   "JONSN.OFC"
   ],
   "price": "12 €",
   "priceMin": 12,
   "ticketUrl": "https://ra.co/events/2618388",
   "url": "https://www.technoairlines.com/event/fachmann-friends-silbergold-2027-01-02",
   "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-tanzhaus-west-frankfurt-am-main-2027-02-20-2",
@@ -46023,6 +46024,22 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618711",
   "url": "https://www.technoairlines.com/event/new-yeahs-rave-goethebunker-2027-01-01",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-zoom-frankfurt-am-main-2027-02-26",
+  "club": "zoom-frankfurt-am-main",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "Heat with Natte Visstick, A.N.I & Kotorri",
+  "djs": [
+   "Natte Visstick"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2524153",
+  "url": "https://www.technoairlines.com/event/heat-with-natte-visstick-a-n-i-kotorri-zoom-club-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  }
