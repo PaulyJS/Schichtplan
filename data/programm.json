@@ -12406,14 +12406,15 @@
    "a:tok",
    "Barbara Hofmann",
    "Cynthia Matisse",
-   "evah"
+   "evah",
+   "fr. JPLA"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2506458",
   "url": "https://www.technoairlines.com/event/blank-winter-holidays-30-stunden-nonstop-about-blank-2027-01-23",
   "addedAt": 1797504483287,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-amber-s-manchester-2027-01-23",
@@ -15974,9 +15975,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2607129",
-  "url": "https://www.technoairlines.com/event/the-finest-lieder-of-the-pack-paloma-2027-01-29",
+  "url": "https://ra.co/events/2607129",
   "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-panama-amsterdam-2027-01-29",
@@ -23576,14 +23577,15 @@
    "Glotzer",
    "Jennifer Touch",
    "Reverso",
-   "Merlin Cum"
+   "Merlin Cum",
+   "ferrari rot"
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2602296",
   "url": "https://www.technoairlines.com/event/ziber-berlin-%e2%98%86-destiny-w-brooke-candy-oxi-2027-01-30",
   "addedAt": 1797850010407,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-panke-berlin-2027-01-06",
@@ -23636,14 +23638,16 @@
    "Jessica Nightlife",
    "Organza",
    "THEO (DE)",
-   "Travis or Alice"
+   "Travis or Alice",
+   "Anna Schreit",
+   "Bruna N."
   ],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2606936",
   "url": "https://www.technoairlines.com/event/renate-klubnacht-daytime-with-amy-dabbs-mezer-the-architect-renate-2027-01-16",
   "addedAt": 1797850010407,
-  "updatedAt": 1798714539001
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-renate-berlin-2027-01-23",
@@ -24054,7 +24058,7 @@
   "club": "void-club-hall-berlin",
   "date": "2027-01-02",
   "time": "ab 23:00",
-  "title": "Dionys & Glovex: Hardtechno x Trance/Bounce Rave(2 Floors)",
+  "title": "Dionys x Glovex: Hardtechno x Trance/Bounce Rave(2 Floors)",
   "djs": [
    "Brizze",
    "TEZMA",
@@ -24068,7 +24072,7 @@
   "ticketUrl": "https://ra.co/events/2556021",
   "url": "https://www.technoairlines.com/event/dionys-hardtechno-x-trance-bounce-rave2-floors-void-club-hall-2027-01-02",
   "addedAt": 1797850010407,
-  "updatedAt": 1798455163690
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-void-club-hall-berlin-2027-01-29",
@@ -26923,9 +26927,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2606464",
-  "url": "https://www.technoairlines.com/event/ether-sensorium-2027-01-29",
+  "url": "https://ra.co/events/2606464",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-komplex-berlin-berlin-2027-01-30",
@@ -42136,9 +42140,9 @@
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619304",
-  "url": "https://www.technoairlines.com/event/tresor-new-faces-hosted-by-grab-the-groove-tresor-2027-02-24",
+  "url": "https://ra.co/events/2619304",
   "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-lab11-birmingham-2027-01-22",
@@ -45107,5 +45111,177 @@
   "url": "https://www.technoairlines.com/event/kuchenfabrik-kauz-2027-01-22",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-dstrkt-berlin-2027-01-02",
+  "club": "dstrkt-berlin",
+  "date": "2027-01-02",
+  "time": "ab 22:00",
+  "title": "HIVE FREE RAVE / NOTMYTYPE BIRTHDAY BASH",
+  "djs": [
+   "NOTMYTYPE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620688",
+  "url": "https://www.technoairlines.com/event/hive-free-rave-notmytype-birthday-bash-dstrkt-2027-01-02",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-ohm-berlin-2027-01-29",
+  "club": "ohm-berlin",
+  "date": "2027-01-29",
+  "time": "00:00–08:00",
+  "title": "14 YRS Our Society",
+  "djs": [],
+  "price": "15 €",
+  "priceMin": 15,
+  "ticketUrl": "https://ra.co/events/2620291",
+  "url": "https://www.technoairlines.com/event/14-yrs-our-society-ohm-2027-01-29",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-weekend-club-berlin-2027-02-26",
+  "club": "weekend-club-berlin",
+  "date": "2027-02-26",
+  "time": "ab 22:00",
+  "title": "WKND X DON'T TELL ANYONE (BOHO B-DAY BASH)",
+  "djs": [
+   "BOHO",
+   "Bad Wolf",
+   "Malouna"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601943",
+  "url": "https://www.technoairlines.com/event/wknd-x-dont-tell-anyone-boho-b-day-bash-weekend-club-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-sensorium-berlin-2027-01-09",
+  "club": "sensorium-berlin",
+  "date": "2027-01-09",
+  "time": "ab 21:00",
+  "title": "Oriental Nights × LILA Collective: Sun & Moon journey",
+  "djs": [
+   "Andeel",
+   "Slowhouse",
+   "Riyoon",
+   "Ektoplast"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595934",
+  "url": "https://www.technoairlines.com/event/oriental-nights-sensorium-2027-01-09",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-oxi-berlin-2027-02-12",
+  "club": "oxi-berlin",
+  "date": "2027-02-12",
+  "time": "ab 23:00",
+  "title": "TEMPO GALLERY presents: Andre Zimmer & Trent Voyage + Special Guests",
+  "djs": [
+   "Andre Zimmer",
+   "Trent Voyage",
+   "Ian Zunich",
+   "Mambi Dexter",
+   "Darcy Mahady",
+   "Hyperbole",
+   "KINTEL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618817",
+  "url": "https://www.technoairlines.com/event/tempo-gallery-presents-andre-zimmer-trent-voyage-special-guests-oxi-2027-02-12",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-kater-blau-berlin-2027-02-26",
+  "club": "kater-blau-berlin",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "FOREVER 25 with ON! Voyage durch Neustockland & Pocket's Rockets",
+  "djs": [
+   "Mehr is Mehr",
+   "Mona Moore",
+   "Sascha Cawa",
+   "Adri Tüde",
+   "The Bille",
+   "face*",
+   "Naicet",
+   "Notes & Digits",
+   "SILSAN",
+   "Annatron",
+   "Elisa Elisa",
+   "miAs"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612844",
+  "url": "https://www.technoairlines.com/event/forever-25-with-on-voyage-durch-neustockland-pockets-rockets-kater-blau-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-ritter-butzke-berlin-2027-02-05",
+  "club": "ritter-butzke-berlin",
+  "date": "2027-02-05",
+  "time": "ab 22:00",
+  "title": "BZZBZZ TECHNO X Ritter Butzke",
+  "djs": [
+   "The Lerrys",
+   "Jacky Ickx",
+   "DJ VENUSSS",
+   "MJK",
+   "Sasuma",
+   "KLING&KLANG",
+   "Zugzwang",
+   "HENNESY",
+   "Speedo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618573",
+  "url": "https://www.technoairlines.com/event/bzzbzz-techno-x-ritter-butzke-ritter-butzke-2027-02-05",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-m-bia-berlin-2027-02-26",
+  "club": "m-bia-berlin",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "SHØCC Februar Special",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618115",
+  "url": "https://www.technoairlines.com/event/shocc-februar-special-m-bia-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-golden-gate-berlin-2027-01-28",
+  "club": "golden-gate-berlin",
+  "date": "2027-01-28",
+  "time": "ab 23:59",
+  "title": "Donnerdogge",
+  "djs": [
+   "AantiGen",
+   "Bee Lincoln",
+   "RifRaf"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619324",
+  "url": "https://www.technoairlines.com/event/donnerdogge-golden-gate-2027-01-28",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
