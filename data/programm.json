@@ -45082,23 +45082,6 @@
   "updatedAt": 1798714539001
  },
  {
-  "id": "p-club-exil-vosendorf-2027-02-05",
-  "club": "club-exil-vosendorf",
-  "date": "2027-02-05",
-  "time": "23:00–06:00",
-  "title": "VERKNALLT w/ Clara Cuvé & Kander",
-  "djs": [
-   "Clara Cuvé",
-   "Kander"
-  ],
-  "price": "ab 25 €",
-  "priceMin": 25,
-  "ticketUrl": "https://exil.ticket.io/e788B7Bk/",
-  "url": "https://www.club-exil.at/en",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
   "id": "p-kauz-zurich-2027-01-22",
   "club": "kauz-zurich",
   "date": "2027-01-22",
