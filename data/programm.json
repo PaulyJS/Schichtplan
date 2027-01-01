@@ -46189,5 +46189,38 @@
   "url": "https://www.technoairlines.com/event/sekta-selekta-ash-reda-karma-sekta-selekta-2027-01-01",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-mint-xl-leeds-2027-02-26",
+  "club": "mint-xl-leeds",
+  "date": "2027-02-26",
+  "time": "",
+  "title": "History of Rave: Eats Everything, Shy FX",
+  "djs": [
+   "Eats Everything",
+   "Shy FX"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/Mint-Xl/Mint-XL-presents-Soul-Mass-Transit-System--more/43276628/",
+  "url": "https://www.technoairlines.com/event/history-of-rave-eats-everything-shy-fx-mint-xl-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-the-warehouse-leeds-2027-02-26",
+  "club": "the-warehouse-leeds",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "Restricted: Moments Tour Leeds",
+  "djs": [
+   "Restricted"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/restricted-moments-tour-leeds-leeds-the-warehouse-leeds-2027-02-26-ChpHdqHk2umupQzieFoEX",
+  "url": "https://www.technoairlines.com/event/restricted-moments-tour-leeds-the-warehouse-leeds-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
