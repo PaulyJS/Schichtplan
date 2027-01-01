@@ -46648,5 +46648,23 @@
   "url": "https://www.technoairlines.com/event/special-event-avalon-emerson-pres-9000-dreams-akt-open-ground-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-airport-wurzburg-wurzburg-2027-02-26",
+  "club": "airport-wurzburg-wurzburg",
+  "date": "2027-02-26",
+  "time": "ab 22:00",
+  "title": "AIRPORT PRESENTS NEELIX",
+  "djs": [
+   "LILLIVEE",
+   "Mario Angelo",
+   "FAROUT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614967",
+  "url": "https://www.technoairlines.com/event/airport-presents-neelix-airport-wurzburg-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
