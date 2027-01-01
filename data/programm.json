@@ -46352,5 +46352,21 @@
   "url": "https://www.technoairlines.com/event/jayda-g-curates-planete-house-with-ccdisco-helena-star-sacre-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-gare-porto-porto-2027-02-26",
+  "club": "gare-porto-porto",
+  "date": "2027-02-26",
+  "time": "",
+  "title": "Anthony Rother at Gare Porto",
+  "djs": [
+   "Anthony Rother"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.anthony-rother.com/dates.html",
+  "url": "https://www.technoairlines.com/event/anthony-rother-at-gare-porto-gare-porto-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
