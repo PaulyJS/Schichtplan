@@ -46334,5 +46334,23 @@
   "url": "https://www.technoairlines.com/event/ewan-mcvicar-nx-newcastle-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-cabaret-sauvage-paris-2027-02-26",
+  "club": "cabaret-sauvage-paris",
+  "date": "2027-02-26",
+  "time": "ab 23:59",
+  "title": "Jayda G Curates Planète House with CC:DISCO! & Heléna Star",
+  "djs": [
+   "Jayda G",
+   "CC:DISCO!",
+   "Heléna Star"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610949",
+  "url": "https://www.technoairlines.com/event/jayda-g-curates-planete-house-with-ccdisco-helena-star-sacre-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
