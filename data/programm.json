@@ -1486,14 +1486,14 @@
   "club": "the-sound-house-dublin",
   "date": "2027-01-01",
   "time": "ab 22:00",
-  "title": "Dublin's Biggest New Year's Day Party",
+  "title": "LITUATION DUBLIN 2027 | Dublin's Biggest New Year's Day Party",
   "djs": [],
   "price": "",
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2588288",
   "url": "https://www.technoairlines.com/event/dublins-biggest-new-years-day-party-the-sound-house-2027-01-01",
   "addedAt": 1797591324291,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-the-steel-yard-london-2027-01-01",
@@ -30244,22 +30244,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.indexdublin.com/events/index-alarico-b2b-kenji-hina-2027-02-06/",
   "url": "https://www.technoairlines.com/event/alarico-b2b-kenji-hina-all-night-long-index-2027-02-06",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-wigwam-dublin-2027-02-06",
-  "club": "wigwam-dublin",
-  "date": "2027-02-06",
-  "time": "ab 23:00",
-  "title": "FAUL & WAD story*",
-  "djs": [
-   "Faul"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614446",
-  "url": "https://www.technoairlines.com/event/faul-wad-story-wigwam-2027-02-06",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
