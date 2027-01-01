@@ -45977,5 +45977,21 @@
   "url": "https://www.technoairlines.com/event/ravenaissance-happy-bardcore-the-loco-klub-2027-01-09",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-stollen-134-dortmund-2027-01-09",
+  "club": "stollen-134-dortmund",
+  "date": "2027-01-09",
+  "time": "ab 22:30",
+  "title": "Rave Industry",
+  "djs": [
+   "Dana Roosy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620695",
+  "url": "https://www.technoairlines.com/event/rave-industry-stollen-134-2027-01-09",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
