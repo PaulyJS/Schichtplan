@@ -46241,5 +46241,23 @@
   "url": "https://www.technoairlines.com/event/berlin-finest-klub-k4-2027-01-22",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-complex-maastricht-maastricht-2027-02-26",
+  "club": "complex-maastricht-maastricht",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "Drift Theory presents Sem Jacobs",
+  "djs": [
+   "Sem Jacobs",
+   "Kim April",
+   "Similar Clouds"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598012",
+  "url": "https://www.technoairlines.com/event/drift-theory-presents-sem-jacobs-complex-maastricht-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
