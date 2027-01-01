@@ -1577,5 +1577,81 @@
   "djs": [],
   "note": "Preisstufe 2 läuft: Das Festivalticket kostet jetzt 184,99 € (vorher 179,99 €).",
   "url": "https://shop.seayou-festival.de/festivaltickets"
+ },
+ {
+  "id": "2027-01-01-reperkusound-tipp",
+  "at": 1798784949697,
+  "kind": "festival",
+  "festival": "Reperkusound",
+  "festivalId": "reperkusound",
+  "event": "26.–28.03.2027, Villeurbanne (Lyon)",
+  "djs": [
+   "Mika Heggemann"
+  ],
+  "note": "Neuer Festival-Tipp: Reperkusound in Lyon, 2027 mit Mika Heggemann.",
+  "url": "https://www.reperkusound.com/"
+ },
+ {
+  "id": "2027-01-01-nrg-tenerife-tipp",
+  "at": 1798784949697,
+  "kind": "festival",
+  "festival": "NRG Tenerife",
+  "festivalId": "nrg-tenerife",
+  "event": "11.–13.06.2027, Teneriffa",
+  "djs": [
+   "Nikolina"
+  ],
+  "note": "Neuer Festival-Tipp: NRG Tenerife, Hard-Techno-Weekender mit Nikolina.",
+  "url": "https://www.jambase.com/festival/nrg-tenerife-2027"
+ },
+ {
+  "id": "2027-01-01-sziget-tipp",
+  "at": 1798784949697,
+  "kind": "festival",
+  "festival": "Sziget Festival",
+  "festivalId": "sziget-festival",
+  "event": "10.–14.08.2027, Budapest",
+  "djs": [
+   "Chris Stussy"
+  ],
+  "note": "Neuer Festival-Tipp: Sziget in Budapest, 2027 mit Chris Stussy.",
+  "url": "https://edmhousenetwork.com/sziget-festival-reveals-first-artists-for-2027-edition/"
+ },
+ {
+  "id": "2027-01-01-neopop-cloudy",
+  "at": 1798784949697,
+  "kind": "lineup",
+  "festival": "NEOPOP",
+  "festivalId": "neopop",
+  "event": "05.–07.08.2027, Viana do Castelo",
+  "djs": [
+   "Cloudy"
+  ],
+  "note": "Die ersten zwölf Namen für NEOPOP 2027 stehen, darunter Cloudy.",
+  "url": "https://www.noticiasaominuto.com/pais/3103622/richie-hawtin-entre-12-primeiros-nomes-para-festival-neopop-em-viana-do-castelo"
+ },
+ {
+  "id": "2027-01-01-sea-you-nachtwasser",
+  "at": 1798784949697,
+  "kind": "lineup",
+  "festival": "Sea You Festival",
+  "festivalId": "sea-you-festival",
+  "event": "16.–18.07.2027",
+  "djs": [
+   "Nachtwasser"
+  ],
+  "note": "Nachtwasser steht im Line-up des Sea You Festivals 2027.",
+  "url": "https://www.festivalhopper.de/festival/sea-you-festival-2027"
+ },
+ {
+  "id": "2027-01-01-sea-you-nye-aktion",
+  "at": 1798784949697,
+  "kind": "ticket",
+  "festival": "Sea You Festival",
+  "festivalId": "sea-you-festival",
+  "event": "16.–18.07.2027",
+  "djs": [],
+  "note": "NYE-Aktion im Shop: 3-Tages-Ticket 179,99 €, Tagestickets ab 91,99 €; ein Enddatum ist nicht genannt.",
+  "url": "https://shop.seayou-festival.de/festivaltickets"
  }
 ]

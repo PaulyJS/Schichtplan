@@ -9503,5 +9503,162 @@
   "note": "Preis noch nicht gefunden.",
   "addedAt": 1798698761161,
   "updatedAt": 1798698761161
+ },
+ {
+  "id": "2027-01-01-amsterdam-afas-live",
+  "title": "Teletech New Years – New Year’s Day",
+  "date": "2027-01-01",
+  "time": "16:00–01:00",
+  "venue": "Afas Live",
+  "city": "Amsterdam",
+  "country": "NL",
+  "djs": [
+   "Nikolina"
+  ],
+  "labels": [
+   "Teletech"
+  ],
+  "flagship": false,
+  "price": "50,50 € (Phase 2)",
+  "priceMin": 50.5,
+  "ticketUrl": "https://www.afaslive.nl/en/agenda/teletech-new-years",
+  "url": "https://www.afaslive.nl/en/agenda/teletech-new-years",
+  "saleNote": "Ausverkauft laut AFAS Live",
+  "note": "Zweiter Tag von FYM x Teletech. Nikolina nur laut technobeatscloud, volles Line-up nicht gefunden.",
+  "addedAt": 1798784949697,
+  "updatedAt": 1798784949697
+ },
+ {
+  "id": "2027-02-05-glasgow-barrowland-ballroom",
+  "title": "DJ HEARTSTRING (Glasgow)",
+  "date": "2027-02-05",
+  "time": "ab 19:00",
+  "venue": "Barrowland Ballroom",
+  "city": "Glasgow",
+  "country": "UK",
+  "djs": [
+   "DJ Heartstring"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://dice.fm/event/r3236q-dj-heartstring-glasgow-5th-feb-barrowland-ballroom-glasgow-tickets",
+  "url": "https://dice.fm/event/r3236q-dj-heartstring-glasgow-5th-feb-barrowland-ballroom-glasgow-tickets",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798784949697,
+  "updatedAt": 1798784949697
+ },
+ {
+  "id": "2027-02-05-edinburgh-cabaret-voltaire",
+  "title": "FLY: MALUGI (Edinburgh)",
+  "date": "2027-02-05",
+  "time": "",
+  "venue": "Cabaret Voltaire",
+  "city": "Edinburgh",
+  "country": "UK",
+  "djs": [
+   "Malugi"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://dice.fm/event/8v38l2-malugi-edinburgh-5th-feb-cabaret-voltaire-edinburgh-tickets",
+  "url": "https://dice.fm/event/8v38l2-malugi-edinburgh-5th-feb-cabaret-voltaire-edinburgh-tickets",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798784949697,
+  "updatedAt": 1798784949697
+ },
+ {
+  "id": "2027-02-12-dublin-index",
+  "title": "Index: X CLUB.",
+  "date": "2027-02-12",
+  "time": "",
+  "venue": "Index",
+  "city": "Dublin",
+  "country": "IE",
+  "djs": [
+   "X CLUB."
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://dice.fm/event/aavy3v-index-x-club-12th-feb-index-dublin-dublin-tickets",
+  "url": "https://dice.fm/event/aavy3v-index-x-club-12th-feb-index-dublin-dublin-tickets",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798784949697,
+  "updatedAt": 1798784949697
+ },
+ {
+  "id": "2027-05-29-paris-cite-internationale",
+  "title": "Carl Cox & Chris Stussy @ Cité Internationale de Paris",
+  "date": "2027-05-29",
+  "time": "16:00–00:00",
+  "venue": "Cité Internationale Universitaire de Paris",
+  "city": "Paris",
+  "country": "FR",
+  "djs": [
+   "Chris Stussy",
+   "Carl Cox"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "https://shotgun.live/en/events/carl-cox-chris-stassy-cite-internationale-de-paris",
+  "url": "https://shotgun.live/en/events/carl-cox-chris-stassy-cite-internationale-de-paris",
+  "saleNote": "",
+  "note": "Open Air auf der Grande Pelouse, mit B2B-Set. Quelle schreibt „Chris Stassy“.",
+  "addedAt": 1798784949697,
+  "updatedAt": 1798784949697
+ },
+ {
+  "id": "2027-08-07-manchester-platt-fields-park",
+  "title": "Chris Stussy – All Day Long",
+  "date": "2027-08-07",
+  "time": "13:00–23:00",
+  "venue": "Platt Fields Park",
+  "city": "Manchester",
+  "country": "UK",
+  "djs": [
+   "Chris Stussy"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.skiddle.com/news/all/chris-stassy-Manchester-Platt-Fields-Park-tickets/62240/",
+  "saleNote": "Vorverkauf seit 03.12.2026",
+  "note": "Open Air, 10-Stunden-Set, letzter Einlass 17 Uhr. Quelle schreibt „Chris Stassy“.",
+  "addedAt": 1798784949697,
+  "updatedAt": 1798784949697
+ },
+ {
+  "id": "2027-07-24-naas-palmerstown-house-estate",
+  "title": "DJ Heartstring (Palmerstown House)",
+  "date": "2027-07-24",
+  "time": "",
+  "venue": "Palmerstown House Estate",
+  "city": "Naas",
+  "country": "IE",
+  "djs": [
+   "DJ Heartstring"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": null,
+  "priceMin": null,
+  "ticketUrl": "",
+  "url": "https://www.jambase.com/band/dj-heartstring",
+  "saleNote": "",
+  "note": "Bisher nur bei JamBase gelistet, Veranstalter und Line-up noch nicht bestätigt. Nahe Dublin.",
+  "addedAt": 1798784949697,
+  "updatedAt": 1798784949697
  }
 ]
