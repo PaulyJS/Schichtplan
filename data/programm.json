@@ -8101,7 +8101,7 @@
   "club": "smolna-warschau",
   "date": "2027-01-15",
   "time": "ab 21:00",
-  "title": "Vozny B-DAY",
+  "title": "Smolna: Vozny B-DAY",
   "djs": [
    "BEXA",
    "jensky",
@@ -8113,7 +8113,7 @@
   "ticketUrl": "https://ra.co/events/2610280",
   "url": "https://www.technoairlines.com/event/vozny-b-day-smolna-2027-01-15",
   "addedAt": 1797591847206,
-  "updatedAt": 1798023364839
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-sneaky-pete-s-edinburgh-2027-01-15",
@@ -46514,6 +46514,22 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2593521",
   "url": "https://www.technoairlines.com/event/horoom-sat-30-01-2027-bassiani-2027-01-30",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-luzztro-warschau-2027-01-02",
+  "club": "luzztro-warschau",
+  "date": "2027-01-02",
+  "time": "ab 23:59",
+  "title": "WEDNESDANCE",
+  "djs": [
+   "kameleON"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620950",
+  "url": "https://www.technoairlines.com/event/wednesdance-luzztro-2027-01-02",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  }
