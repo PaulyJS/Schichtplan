@@ -45352,5 +45352,263 @@
   "url": "https://www.technoairlines.com/event/locky-presents-never-mind-the-blocks-tour-bret-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-duro-mailand-2027-01-30",
+  "club": "duro-mailand",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Oxygène - Answer Code Request",
+  "djs": [
+   "Answer Code Request",
+   "SOLE DOSI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620645",
+  "url": "https://www.technoairlines.com/event/oxygene-answer-code-request-duro-2027-01-30",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-duro-mailand-2027-01-28",
+  "club": "duro-mailand",
+  "date": "2027-01-28",
+  "time": "ab 23:00",
+  "title": "S-DAY - Simone de Kunovich / Ferrari / Sarah",
+  "djs": [
+   "Simone de Kunovich",
+   "Ferrari"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620642",
+  "url": "https://www.technoairlines.com/event/s-day-simone-de-kunovich-ferrari-sarah-duro-2027-01-28",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-duro-mailand-2027-01-16",
+  "club": "duro-mailand",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Oxygène - Cap",
+  "djs": [
+   "Cap",
+   "DRUMS AND CHANTS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620640",
+  "url": "https://www.technoairlines.com/event/oxygene-cap-duro-2027-01-16",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-duro-mailand-2027-01-15",
+  "club": "duro-mailand",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Echo - The Robinson / Nicola Mazzetti",
+  "djs": [
+   "The Robinson",
+   "Nicola Mazzetti"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620638",
+  "url": "https://www.technoairlines.com/event/echo-the-robinson-nicola-mazzetti-duro-2027-01-15",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-duro-mailand-2027-02-26",
+  "club": "duro-mailand",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "UFeel x DURO fashion week with Edward (Giegling)",
+  "djs": [
+   "Edward",
+   "Vithz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606241",
+  "url": "https://www.technoairlines.com/event/ufeel-x-duro-fashion-week-with-edward-giegling-duro-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-masada-mailand-2027-01-24",
+  "club": "masada-mailand",
+  "date": "2027-01-24",
+  "time": "ab 10:00",
+  "title": "Render with XDB b2b Don Williams",
+  "djs": [
+   "XDB",
+   "Don Williams",
+   "Theorem (IT)",
+   "Outburst Knobs",
+   "Mattia Dambrosio"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617887",
+  "url": "https://www.technoairlines.com/event/render-with-dxb-b2b-don-williams-masada-2027-01-24",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-08",
+  "club": "volt-mailand",
+  "date": "2027-01-08",
+  "time": "23:59–05:30",
+  "title": "OMRI. + MARA BRAVO",
+  "djs": [
+   "OMRI.",
+   "MARA BRAVO"
+  ],
+  "price": "25 € (nur Abendkasse)",
+  "priceMin": 25,
+  "ticketUrl": "https://ra.co/events/2581770",
+  "url": "https://www.technoairlines.com/event/omri-mara-bravo-volt-2027-01-08",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-28",
+  "club": "volt-mailand",
+  "date": "2027-01-28",
+  "time": "ab 23:30",
+  "title": "SEBASTIAN KONRAD + we.amps",
+  "djs": [
+   "Sebastian Konrad",
+   "we.amps"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581785",
+  "url": "https://www.technoairlines.com/event/sebastian-konrad-we-amps-volt-2027-01-28",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-22",
+  "club": "volt-mailand",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "BARON + AWEN",
+  "djs": [
+   "AWEN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581780",
+  "url": "https://www.technoairlines.com/event/baron-awen-volt-2027-01-22",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-21",
+  "club": "volt-mailand",
+  "date": "2027-01-21",
+  "time": "ab 23:30",
+  "title": "SEM JACOBS + Vittilucchi",
+  "djs": [
+   "Sem Jacobs",
+   "Vittilucchi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581775",
+  "url": "https://www.technoairlines.com/event/sem-jacobs-vittilucchi-volt-2027-01-21",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-15",
+  "club": "volt-mailand",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "Emanuel Satie B2B MAGA + Dennis Louvra",
+  "djs": [
+   "Emanuel Satie",
+   "MAGA",
+   "Dennis Louvra"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613592",
+  "url": "https://www.technoairlines.com/event/emanuel-satie-b2b-maga-dennis-louvra-volt-2027-01-15",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-14",
+  "club": "volt-mailand",
+  "date": "2027-01-14",
+  "time": "ab 23:30",
+  "title": "Salomé Le Chat + Dustin Phil",
+  "djs": [
+   "Salomé Le Chat",
+   "Dustin Phil"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613590",
+  "url": "https://www.technoairlines.com/event/salome-le-chat-dustin-phil-volt-2027-01-14",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-09",
+  "club": "volt-mailand",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "WHITESQUARE + Miguel Payda",
+  "djs": [
+   "Whitesquare",
+   "Miguel Payda"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581774",
+  "url": "https://www.technoairlines.com/event/whitesquare-miguel-payda-volt-2027-01-09",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-magazzini-generali-mailand-2027-02-26",
+  "club": "magazzini-generali-mailand",
+  "date": "2027-02-26",
+  "time": "ab 22:00",
+  "title": "VISIONARI · COSMOS",
+  "djs": [
+   "ETNA",
+   "Vice Luna"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607879",
+  "url": "https://www.technoairlines.com/event/visionari-%c2%b7-cosmos-magazzini-generali-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-fabrique-mailand-2027-02-26",
+  "club": "fabrique-mailand",
+  "date": "2027-02-26",
+  "time": "ab 23:30",
+  "title": "VISION with Mau P B2B Seth Troxler",
+  "djs": [
+   "Mau P",
+   "Seth Troxler"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619959",
+  "url": "https://www.technoairlines.com/event/vision-with-mau-p-b2b-seth-troxler-fabrique-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
