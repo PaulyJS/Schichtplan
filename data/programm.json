@@ -46317,5 +46317,21 @@
   "url": "https://www.technoairlines.com/event/playgirl-nyd-01-01-2027-club-magno-2027-01-01",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-nx-newcastle-2027-02-26",
+  "club": "nx-newcastle",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "Ewan McVicar",
+  "djs": [
+   "Ewan McVicar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/NX-Newcastle/Ewan-McVicar/43195246/",
+  "url": "https://www.technoairlines.com/event/ewan-mcvicar-nx-newcastle-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
