@@ -46416,5 +46416,23 @@
   "url": "https://www.technoairlines.com/event/toffler-presents-lois-and-friends-toffler-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-23",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-23",
+  "time": "23:59–06:00",
+  "title": "Aedis + Elena Barker + Hugo",
+  "djs": [
+   "Aedis",
+   "Elena Barker",
+   "Hugo"
+  ],
+  "price": "ab 8 €",
+  "priceMin": 8,
+  "ticketUrl": "https://ra.co/events/2618597",
+  "url": "https://www.technoairlines.com/event/aedis-elena-barker-hugo-dabadaba-2027-01-23",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
