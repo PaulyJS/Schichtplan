@@ -46223,5 +46223,23 @@
   "url": "https://www.technoairlines.com/event/restricted-moments-tour-leeds-the-warehouse-leeds-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-klub-k4-ljubljana-2027-01-22",
+  "club": "klub-k4-ljubljana",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Berlin Finest",
+  "djs": [
+   "BAIRD",
+   "Loraw",
+   "Psychotik"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618830",
+  "url": "https://www.technoairlines.com/event/berlin-finest-klub-k4-2027-01-22",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
