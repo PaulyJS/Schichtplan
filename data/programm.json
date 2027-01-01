@@ -46548,5 +46548,82 @@
   "url": "https://www.technoairlines.com/event/signal-presents-hi-lo-o-der-klub-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-cialo-wroclaw-2027-01-15",
+  "club": "cialo-wroclaw",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Ciało: Babskie Granie × Przester: wstęp",
+  "djs": [
+   "OVTHNK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620900",
+  "url": "https://www.technoairlines.com/event/cialo-babskie-granie-x-przester-wstep-cialo-2027-01-15",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-cialo-wroclaw-2027-01-15-2",
+  "club": "cialo-wroclaw",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Hard Injection: A.N.I. + NOTMYTYPE",
+  "djs": [
+   "A.N.I.",
+   "NOTMYTYPE",
+   "Cancel",
+   "Konrad (Italy)",
+   "Stara"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620894",
+  "url": "https://www.technoairlines.com/event/hard-injection-a-n-i-notmytype-cialo-2027-01-15",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-cialo-wroclaw-2027-01-09",
+  "club": "cialo-wroclaw",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Ciało: Residents Night: wstęp FREE*",
+  "djs": [
+   "Glassz",
+   "kEczuP",
+   "LuLu Malina",
+   "Trans Timmermans",
+   "Vi (PL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620896",
+  "url": "https://www.technoairlines.com/event/cialo-residents-night-wstep-free-cialo-2027-01-09",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-cialo-wroclaw-2027-01-02",
+  "club": "cialo-wroclaw",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Ciało: Początek: wstęp",
+  "djs": [
+   "Char2",
+   "Jon Show",
+   "MAREK",
+   "Matt Rudnicki",
+   "Prince",
+   "szadow"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620898",
+  "url": "https://www.technoairlines.com/event/cialo-poczatek-wstep-cialo-2027-01-02",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
