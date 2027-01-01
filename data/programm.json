@@ -45934,5 +45934,23 @@
   "url": "https://www.technoairlines.com/event/3-floors-elysia-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-karmakoma-belgrad-2027-02-19",
+  "club": "karmakoma-belgrad",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "WWA with JASSS, Aneri, Mamavitae",
+  "djs": [
+   "JASSS",
+   "Aneri",
+   "Mamavitae"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608526",
+  "url": "https://www.technoairlines.com/event/wwa-with-jasss-aneri-mamavitae-karmakoma-2026-12-19",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
