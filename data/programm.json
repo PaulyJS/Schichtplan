@@ -46451,5 +46451,22 @@
   "url": "https://www.technoairlines.com/event/takinliberties-tl00-with-peverelist-gut-level-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-berns-stockholm-2027-02-26",
+  "club": "berns-stockholm",
+  "date": "2027-02-26",
+  "time": "ab 22:00",
+  "title": "NUET - Indira Paganotto",
+  "djs": [
+   "Indira Paganotto",
+   "MERILIN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596885",
+  "url": "https://www.technoairlines.com/event/nuet-indira-paganotto-berns-salonger-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
