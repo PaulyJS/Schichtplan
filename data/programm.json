@@ -30510,20 +30510,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-afas-live-amsterdam-2027-01-01",
-  "club": "afas-live-amsterdam",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "Teletech x FYM",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2582667",
-  "url": "https://www.technoairlines.com/event/teletech-x-fym-afas-live-2027-01-01",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-club-john-doe-amsterdam-2027-01-01",
   "club": "club-john-doe-amsterdam",
   "date": "2027-01-01",
@@ -30803,7 +30789,7 @@
   "club": "sissis-amsterdam",
   "date": "2027-01-30",
   "time": "ab 23:00",
-  "title": "Sissi's Saturday w/ SWEAV, Optimo, Special guest b2b Faedro, Rubse b2b Thym Flies",
+  "title": "Sissi's Saturday by SWEAV with Optimo, Special guest b2b Faedro, Rubse b2b Thym Flies",
   "djs": [
    "Optimo (Espacio)",
    "Thym Flies",
@@ -30814,7 +30800,7 @@
   "ticketUrl": "https://ra.co/events/2614240",
   "url": "https://www.technoairlines.com/event/sissis-saturday-w-sweav-optimo-special-guest-b2b-faedro-rubse-b2b-sissis-amsterdam-2027-01-30",
   "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
+  "updatedAt": 1798800802213
  },
  {
   "id": "p-shelter-amsterdam-2027-02-05",
@@ -33726,22 +33712,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/contrarium-live-av-performance-seated-amsterdam-lofi-2027-02-05-ChEELievnQWkc48wUCrRQ",
   "url": "https://www.technoairlines.com/event/contrarium-live-av-performance-seated-lofi-2027-02-05",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-westweelde-amsterdam-2027-01-29",
-  "club": "westweelde-amsterdam",
-  "date": "2027-01-29",
-  "time": "",
-  "title": "Markus Schulz at WestWeelde",
-  "djs": [
-   "Markus Schulz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.bandsintown.com/t/109284806",
-  "url": "https://www.technoairlines.com/event/markus-schulz-at-westweelde-westweelde-2027-01-29",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  },
@@ -45345,6 +45315,41 @@
   "priceMin": 15,
   "ticketUrl": "https://ra.co/events/2617056",
   "url": "https://www.technoairlines.com/event/intercity-journey-club-cheek-2027-02-05",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-bret-amsterdam-2027-01-31",
+  "club": "bret-amsterdam",
+  "date": "2027-01-31",
+  "time": "20:00–06:00",
+  "title": "TAFKAMP invites Deetron pres. Soulmate, Decka, Lamique",
+  "djs": [
+   "Deetron",
+   "Decka",
+   "Lamique",
+   "TAFKAMP"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614859",
+  "url": "https://www.technoairlines.com/event/tafkamp-invites-deetron-pres-soulmate-decka-lamique-bret-2026-12-31",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-bret-amsterdam-2027-02-26",
+  "club": "bret-amsterdam",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "Locky presents Never Mind The B**locks Tour",
+  "djs": [
+   "Locky"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601265",
+  "url": "https://www.technoairlines.com/event/locky-presents-never-mind-the-blocks-tour-bret-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  }
