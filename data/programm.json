@@ -46140,5 +46140,54 @@
   "url": "https://www.technoairlines.com/event/big-wett-au-rust-rust-2027-02-25",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-sekta-selekta-krakau-2027-01-03",
+  "club": "sekta-selekta-krakau",
+  "date": "2027-01-03",
+  "time": "ab 21:00",
+  "title": "Sekta Selekta: eh hahah(Live), agiszonik, wh tec, lyanadoma",
+  "djs": [
+   "agiszonik"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618947",
+  "url": "https://www.technoairlines.com/event/sekta-selekta-eh-hahahlive-agiszonik-wh-tec-lyanadoma-sekta-selekta-2027-01-03",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-sekta-selekta-krakau-2027-01-02",
+  "club": "sekta-selekta-krakau",
+  "date": "2027-01-02",
+  "time": "ab 21:00",
+  "title": "Sekta Selekta: Kondrat, Meke",
+  "djs": [
+   "Kondrat",
+   "Meke"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618944",
+  "url": "https://www.technoairlines.com/event/sekta-selekta-kondrat-meke-sekta-selekta-2027-01-02",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-sekta-selekta-krakau-2027-01-01",
+  "club": "sekta-selekta-krakau",
+  "date": "2027-01-01",
+  "time": "ab 21:00",
+  "title": "Sekta Selekta: ash, REDA, Karma",
+  "djs": [
+   "REDA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618940",
+  "url": "https://www.technoairlines.com/event/sekta-selekta-ash-reda-karma-sekta-selekta-2027-01-01",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
