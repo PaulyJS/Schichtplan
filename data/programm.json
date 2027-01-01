@@ -46434,5 +46434,22 @@
   "url": "https://www.technoairlines.com/event/aedis-elena-barker-hugo-dabadaba-2027-01-23",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-gut-level-sheffield-2027-02-26",
+  "club": "gut-level-sheffield",
+  "date": "2027-02-26",
+  "time": "ab 21:00",
+  "title": "TAKIN'LIBERTIES TL0016 with Peverelist",
+  "djs": [
+   "Peverelist",
+   "Chris Jackson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2543393",
+  "url": "https://www.technoairlines.com/event/takinliberties-tl00-with-peverelist-gut-level-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
