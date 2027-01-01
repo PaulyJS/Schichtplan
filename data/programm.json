@@ -45610,5 +45610,77 @@
   "url": "https://www.technoairlines.com/event/vision-with-mau-p-b2b-seth-troxler-fabrique-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-odonien-koln-2027-02-26",
+  "club": "odonien-koln",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "Mark Dekoda x Odonien",
+  "djs": [
+   "Mark Dekoda"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608734",
+  "url": "https://www.technoairlines.com/event/mark-dekoda-x-odonien-odonien-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-artheater-koln-2027-02-05",
+  "club": "artheater-koln",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "ADRENALINE Carnival with Danilo Filipe, Jekkamai, Iguana",
+  "djs": [
+   "JEKKAMAÏ",
+   "Danilo Filipe",
+   "Alex Nantaya",
+   "Iguana",
+   "sellycious",
+   "FLACCO",
+   "DJ ASS TITS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618742",
+  "url": "https://www.technoairlines.com/event/adrenaline-carnival-with-danilo-filipe-jekkamai-iguana-artheater-2027-02-05",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-fi-koln-2027-02-20",
+  "club": "fi-koln",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "fi x X CLUB. & WETDREAMS",
+  "djs": [
+   "Mismatch Cologne",
+   "X CLUB.",
+   "Lizzle"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606334",
+  "url": "https://www.technoairlines.com/event/fi-x-x-club-wetdreams-fi-2027-02-20",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-artheater-koln-2027-01-08",
+  "club": "artheater-koln",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "BergWacht Resident Night",
+  "djs": [
+   "Liho"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618697",
+  "url": "https://www.technoairlines.com/event/bergwacht-resident-night-artheater-2027-01-08",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
