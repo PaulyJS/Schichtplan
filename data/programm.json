@@ -45682,5 +45682,73 @@
   "url": "https://www.technoairlines.com/event/bergwacht-resident-night-artheater-2027-01-08",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-baalsaal-hamburg-2027-01-02",
+  "club": "baalsaal-hamburg",
+  "date": "2027-01-02",
+  "time": "23:00–06:00",
+  "title": "2hard4u",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620698",
+  "url": "https://www.technoairlines.com/event/2hard4u-baalsaal-2027-01-02",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-uebel-gefahrlich-hamburg-2027-02-26",
+  "club": "uebel-gefahrlich-hamburg",
+  "date": "2027-02-26",
+  "time": "ab 23:59",
+  "title": "Innberlum with Karla Blum & Space92",
+  "djs": [
+   "Space 92",
+   "Karla Blum",
+   "YOZÉ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612568",
+  "url": "https://www.technoairlines.com/event/innberlum-with-karla-blum-space92-uebel-gefahrlich-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-baalsaal-hamburg-2027-01-30",
+  "club": "baalsaal-hamburg",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "NEBL",
+  "djs": [
+   "AH-N!CE",
+   "KIM AHLF",
+   "TZO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618647",
+  "url": "https://www.technoairlines.com/event/nebl-baalsaal-2027-01-30",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-edelfettwerk-hamburg-2027-02-26",
+  "club": "edelfettwerk-hamburg",
+  "date": "2027-02-26",
+  "time": "ab 22:00",
+  "title": "KINKY RAW HAMBURG · FIRST DANCE",
+  "djs": [
+   "Charlotte Lion",
+   "LISTORIO",
+   "maniaclina"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611694",
+  "url": "https://www.technoairlines.com/event/kinky-raw-hamburg-%c2%b7-first-dance-edelfettwerk-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
