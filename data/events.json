@@ -9700,5 +9700,51 @@
   "note": "Eintägiges Festival am Königstag, 18+. Am Vorabend Koningsnacht mit Marlon Hoffstadt b2b VTSS (extra Ticket).",
   "addedAt": 1798784997081,
   "updatedAt": 1798784997081
+ },
+ {
+  "id": "2027-01-29-gdansk-techno-balkon",
+  "title": "davyboi @ Techno Balkon",
+  "date": "2027-01-29",
+  "time": "23:00",
+  "venue": "Techno Balkon",
+  "city": "Gdańsk",
+  "country": "PL",
+  "djs": [
+   "davyboi"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "ab 73 zł",
+  "priceMin": null,
+  "ticketUrl": "https://biletomat.pl/wydarzenia/davyboi-i-techno-balkon-290127-34988?eventId=365403&allLocations=true",
+  "url": "https://rave.pl/wydarzenie/davyboi-i-techno-balkon-2901-trojmiasto-2027-01-29",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798871324814,
+  "updatedAt": 1798871324814
+ },
+ {
+  "id": "2027-02-13-warschau-oczki",
+  "title": "Pegassi @ OCZKI",
+  "date": "2027-02-13",
+  "time": "23:00",
+  "venue": "OCZKI",
+  "city": "Warschau",
+  "country": "PL",
+  "djs": [
+   "Pegassi",
+   "AEN",
+   "Evius"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "ab 170,40 zł",
+  "priceMin": null,
+  "ticketUrl": "https://stage24.pl/wydarzenia/pegassi-aen-evius-oczki-10017",
+  "url": "https://rave.pl/wydarzenie/pegassi-13-02-warszawa-2027-02-13",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798871324814,
+  "updatedAt": 1798871324814
  }
 ]
