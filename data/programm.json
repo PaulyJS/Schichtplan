@@ -5198,22 +5198,6 @@
   "updatedAt": 1797505000003
  },
  {
-  "id": "p-digital-newcastle-2027-01-29",
-  "club": "digital-newcastle",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "DIGITAL x Containment presents: Alex Farell",
-  "djs": [
-   "Alex Farell"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Digital-Newcastle/DIGITAL-x-Containment-presents-Alex-Farell/43222959/",
-  "url": "https://www.technoairlines.com/event/digital-x-containment-presents-alex-farell-digital-2027-01-29",
-  "addedAt": 1797505030056,
-  "updatedAt": 1797505030056
- },
- {
   "id": "p-distillery-leipzig-2027-01-29",
   "club": "distillery-leipzig",
   "date": "2027-01-29",
@@ -5797,20 +5781,6 @@
   "url": "https://www.technoairlines.com/event/institute-of-acid-1-0-wharf-chambers-2027-01-29",
   "addedAt": 1797504849991,
   "updatedAt": 1797504849991
- },
- {
-  "id": "p-world-headquarters-newcastle-2027-01-29",
-  "club": "world-headquarters-newcastle",
-  "date": "2027-01-29",
-  "time": "ab 22:00",
-  "title": "PropaStompaz - Pink Noise",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/World-Headquarters/PROPASTOMPAZ---Pink-Noise/43197694/",
-  "url": "https://www.technoairlines.com/event/propastompaz-pink-noise-world-headquarters-2027-01-29",
-  "addedAt": 1797505030056,
-  "updatedAt": 1797505030056
  },
  {
   "id": "p-yalta-club-sofia-2027-01-29",
@@ -7022,26 +6992,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-nx-newcastle-2027-02-05",
-  "club": "nx-newcastle",
-  "date": "2027-02-05",
-  "time": "ab 20:30",
-  "title": "Modern Funktion",
-  "djs": [
-   "Dennis Quin",
-   "Hidde van Wee",
-   "Laura De Greef",
-   "Phill de Janeiro",
-   "Benji King"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/NX-Newcastle/Modern-Funktion/43363576/",
-  "url": "https://www.technoairlines.com/event/modern-funkion-nx-newcastle-2027-02-05",
-  "addedAt": 1797590895122,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-rex-club-paris-2027-02-05",
   "club": "rex-club-paris",
   "date": "2027-02-05",
@@ -7438,22 +7388,6 @@
   "ticketUrl": "https://ra.co/events/2591437",
   "url": "https://www.technoairlines.com/event/uptown-indoor-2027-nowwow-2027-02-06",
   "addedAt": 1797504808151,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-nx-newcastle-2027-02-06",
-  "club": "nx-newcastle",
-  "date": "2027-02-06",
-  "time": "ab 23:00",
-  "title": "doof Presents The Rocketman and Will Atkinson",
-  "djs": [
-   "The Rocketman"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/NX-Newcastle/doof-Presents-The-Rocketman-and-Will-Atkinson/43228600/",
-  "url": "https://www.technoairlines.com/event/doof-presents-the-rocketman-and-will-atkinson-nx-newcastle-2027-02-06",
-  "addedAt": 1797590895122,
   "updatedAt": 1798023364839
  },
  {
@@ -11772,54 +11706,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2553035",
   "url": "https://www.technoairlines.com/event/valentines-gay-the-dba-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-world-headquarters-newcastle-2027-01-22",
-  "club": "world-headquarters-newcastle",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "Always Original presents Smokey Bubblin' B, Butters & Ellie Scougall",
-  "djs": [
-   "Smokey Bubblin' B",
-   "Ellie Scougall",
-   "Max Jones"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/World-Headquarters/Always-Original-presents-Smokey-Bubblin-B-Butters--More/43388718/",
-  "url": "https://www.technoairlines.com/event/always-original-presents-smokey-bubblin-b-butters-ellie-scougall-world-headquarters-2027-01-22",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-nx-newcastle-2027-02-12",
-  "club": "nx-newcastle",
-  "date": "2027-02-12",
-  "time": "ab 21:00",
-  "title": "Paul Van Dyk",
-  "djs": [
-   "Paul Van Dyk"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/NX-Newcastle/Paul-Van-Dyk/43195045/",
-  "url": "https://www.technoairlines.com/event/paul-van-dyk-nx-newcastle-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-digital-newcastle-2027-02-13",
-  "club": "digital-newcastle",
-  "date": "2027-02-13",
-  "time": "ab 20:00",
-  "title": "Excite X The New Monkey - Valentines Fiesta",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Digital-Newcastle/Excite-X-The-New-Monkey---Valentines-Fiesta/42739445/",
-  "url": "https://www.technoairlines.com/event/excite-x-the-new-monkey-valentines-fiesta-digital-2027-02-13",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -16929,22 +16815,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2598012",
   "url": "https://www.technoairlines.com/event/drift-theory-presents-sem-jacobs-complex-maastricht-2027-02-26",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-nx-newcastle-2027-02-26",
-  "club": "nx-newcastle",
-  "date": "2027-02-26",
-  "time": "ab 23:00",
-  "title": "Ewan McVicar",
-  "djs": [
-   "Ewan McVicar"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/NX-Newcastle/Ewan-McVicar/43195246/",
-  "url": "https://www.technoairlines.com/event/ewan-mcvicar-nx-newcastle-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
@@ -44949,5 +44819,121 @@
   "url": "https://www.technoairlines.com/event/adunanza-105-ws-26-27-duel-club-2026-12-12",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-digital-newcastle-2027-01-29",
+  "club": "digital-newcastle",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "DIGITAL x Containment presents: Alex Farell",
+  "djs": [
+   "Alex Farell"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Digital-Newcastle/DIGITAL-x-Containment-presents-Alex-Farell/43222959/",
+  "url": "https://www.technoairlines.com/event/digital-x-containment-presents-alex-farell-digital-2027-01-29",
+  "addedAt": 1797505030056,
+  "updatedAt": 1797505030056
+ },
+ {
+  "id": "p-world-headquarters-newcastle-2027-01-29",
+  "club": "world-headquarters-newcastle",
+  "date": "2027-01-29",
+  "time": "ab 22:00",
+  "title": "PropaStompaz - Pink Noise",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/World-Headquarters/PROPASTOMPAZ---Pink-Noise/43197694/",
+  "url": "https://www.technoairlines.com/event/propastompaz-pink-noise-world-headquarters-2027-01-29",
+  "addedAt": 1797505030056,
+  "updatedAt": 1797505030056
+ },
+ {
+  "id": "p-nx-newcastle-2027-02-05",
+  "club": "nx-newcastle",
+  "date": "2027-02-05",
+  "time": "ab 20:30",
+  "title": "Modern Funktion",
+  "djs": [
+   "Dennis Quin",
+   "Hidde van Wee",
+   "Laura De Greef",
+   "Phill de Janeiro",
+   "Benji King"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/NX-Newcastle/Modern-Funktion/43363576/",
+  "url": "https://www.technoairlines.com/event/modern-funkion-nx-newcastle-2027-02-05",
+  "addedAt": 1797590895122,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-nx-newcastle-2027-02-06",
+  "club": "nx-newcastle",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "doof Presents The Rocketman and Will Atkinson",
+  "djs": [
+   "The Rocketman"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/NX-Newcastle/doof-Presents-The-Rocketman-and-Will-Atkinson/43228600/",
+  "url": "https://www.technoairlines.com/event/doof-presents-the-rocketman-and-will-atkinson-nx-newcastle-2027-02-06",
+  "addedAt": 1797590895122,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-world-headquarters-newcastle-2027-01-22",
+  "club": "world-headquarters-newcastle",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Always Original presents Smokey Bubblin' B, Butters & Ellie Scougall",
+  "djs": [
+   "Smokey Bubblin' B",
+   "Ellie Scougall",
+   "Max Jones"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/World-Headquarters/Always-Original-presents-Smokey-Bubblin-B-Butters--More/43388718/",
+  "url": "https://www.technoairlines.com/event/always-original-presents-smokey-bubblin-b-butters-ellie-scougall-world-headquarters-2027-01-22",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-nx-newcastle-2027-02-12",
+  "club": "nx-newcastle",
+  "date": "2027-02-12",
+  "time": "ab 21:00",
+  "title": "Paul Van Dyk",
+  "djs": [
+   "Paul Van Dyk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/NX-Newcastle/Paul-Van-Dyk/43195045/",
+  "url": "https://www.technoairlines.com/event/paul-van-dyk-nx-newcastle-2027-02-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-nx-newcastle-2027-02-26",
+  "club": "nx-newcastle",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "Ewan McVicar",
+  "djs": [
+   "Ewan McVicar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/NX-Newcastle/Ewan-McVicar/43195246/",
+  "url": "https://www.technoairlines.com/event/ewan-mcvicar-nx-newcastle-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
  }
 ]
