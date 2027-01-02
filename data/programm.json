@@ -200,20 +200,6 @@
   "updatedAt": 1797505326336
  },
  {
-  "id": "p-club-vaag-antwerpen-2027-01-02",
-  "club": "club-vaag-antwerpen",
-  "date": "2027-01-02",
-  "time": "ab 23:00",
-  "title": "Club Vaag invites Bobby & Djenko, Jack Rouben B2B Rosso & Naomi Cazier",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608360",
-  "url": "https://www.technoairlines.com/event/club-vaag-invites-bobby-djenko-jack-rouben-b2b-rosso-naomi-cazier-club-vaag-2027-01-02",
-  "addedAt": 1797591518842,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-crack-bellmer-berlin-2027-01-02",
   "club": "crack-bellmer-berlin",
   "date": "2027-01-02",
@@ -825,25 +811,6 @@
   "ticketUrl": "https://ra.co/events/2602752",
   "url": "https://www.technoairlines.com/event/2000s-2010s-club-retroparty-im-the-loft-the-loft-2027-01-02",
   "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-traum-antwerpen-2027-01-02",
-  "club": "traum-antwerpen",
-  "date": "2027-01-02",
-  "time": "ab 23:00",
-  "title": "Klank: Sam Paganini, JUWLZ, Notoir, Bermio",
-  "djs": [
-   "Sam Paganini",
-   "JUWLZ",
-   "Notoir",
-   "Bermio"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2583590",
-  "url": "https://www.technoairlines.com/event/klank-sam-paganini-juwlz-notoir-bermio-traum-2027-01-02",
-  "addedAt": 1797591518842,
   "updatedAt": 1798023364839
  },
  {
@@ -1718,20 +1685,6 @@
   "ticketUrl": "https://www.ticketswap.com/event/kolsch-im-club-fastelovend-club-x-herz-an-herz/019f1f50-fe1a-7eb8-8f2a-dad7a359c06b",
   "url": "https://www.ticketswap.com/event/kolsch-im-club-fastelovend-club-x-herz-an-herz/019f1f50-fe1a-7eb8-8f2a-dad7a359c06b",
   "addedAt": 1797504688159,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-club-vaag-antwerpen-2027-01-08",
-  "club": "club-vaag-antwerpen",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "Dark Frequency x Devison presents DT43 ANL",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/event/dark-frequency-x-devison-presents-dt43-anl/01a251e1-c8ae-71a7-a5cd-d676c676df6f",
-  "url": "https://www.ticketswap.com/event/dark-frequency-x-devison-presents-dt43-anl/01a251e1-c8ae-71a7-a5cd-d676c676df6f",
-  "addedAt": 1797591518842,
   "updatedAt": 1798023364839
  },
  {
@@ -5024,25 +4977,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-club-vaag-antwerpen-2027-01-15",
-  "club": "club-vaag-antwerpen",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "Club Vaag Invites AnD & Stan Christ",
-  "djs": [
-   "AnD",
-   "Stan Christ",
-   "Vecna",
-   "SØNDR"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608478",
-  "url": "https://www.technoairlines.com/event/club-vaag-invites-and-stan-christ-club-vaag-2027-01-15",
-  "addedAt": 1797591518842,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-cross-club-prag-2027-01-15",
   "club": "cross-club-prag",
   "date": "2027-01-15",
@@ -6455,24 +6389,6 @@
   "url": "https://www.technoairlines.com/event/fortress-2nd-birthday-club-cheek-2027-01-16",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
- },
- {
-  "id": "p-club-vaag-antwerpen-2027-01-16",
-  "club": "club-vaag-antwerpen",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "Club Vaag invites Ignez",
-  "djs": [
-   "Ignez",
-   "Amalie",
-   "Phemia"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2586016",
-  "url": "https://www.technoairlines.com/event/club-vaag-invites-ignez-club-vaag-2027-01-16",
-  "addedAt": 1797591518842,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-clwd-sofia-2027-01-16",
@@ -10608,24 +10524,6 @@
   "updatedAt": 1797504483287
  },
  {
-  "id": "p-ikon-antwerp-antwerpen-2027-01-23",
-  "club": "ikon-antwerp-antwerpen",
-  "date": "2027-01-23",
-  "time": "ab 22:00",
-  "title": "High Rollerz XL: Medieval Madness",
-  "djs": [
-   "Logan D",
-   "Tantrum Desire",
-   "Gourski"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608452",
-  "url": "https://www.technoairlines.com/event/high-rollerz-xl-medieval-madness-ikon-antwerp-2027-01-23",
-  "addedAt": 1797591518842,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-23",
   "club": "input-high-fidelity-dance-club-barcelona",
   "date": "2027-01-23",
@@ -11442,24 +11340,6 @@
   "updatedAt": 1797504808151
  },
  {
-  "id": "p-traum-antwerpen-2027-01-23",
-  "club": "traum-antwerpen",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "Traum Nacht: JakoJako, Trish Van Eynde, Phemia",
-  "djs": [
-   "JakoJako",
-   "Trish Van Eynde",
-   "Phemia"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2603055",
-  "url": "https://www.technoairlines.com/event/traum-nacht-jakojako-trish-van-eynde-phemia-traum-2027-01-23",
-  "addedAt": 1797591518842,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-tresor-berlin-2027-01-23",
   "club": "tresor-berlin",
   "date": "2027-01-23",
@@ -11888,22 +11768,6 @@
   "url": "https://www.technoairlines.com/event/marco-shuttle-at-anfang-cadavra-2027-01-28",
   "addedAt": 1797591685020,
   "updatedAt": 1798628018517
- },
- {
-  "id": "p-club-vaag-antwerpen-2027-01-28",
-  "club": "club-vaag-antwerpen",
-  "date": "2027-01-28",
-  "time": "ab 23:00",
-  "title": "Vage Donderdagen with Jef Nice, ARVEE B2B MENODSA & BARBIECUE",
-  "djs": [
-   "Jef Nice"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608362",
-  "url": "https://www.technoairlines.com/event/vage-donderdagen-with-jef-nice-arvee-b2b-menodsa-barbiecue-club-vaag-2027-01-28",
-  "addedAt": 1797591518842,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-el-sotano-madrid-2027-01-28",
@@ -12398,24 +12262,6 @@
   "url": "https://www.technoairlines.com/event/fan-club-poema-2027-01-29",
   "addedAt": 1797504894354,
   "updatedAt": 1797504894354
- },
- {
-  "id": "p-club-vaag-antwerpen-2027-01-29",
-  "club": "club-vaag-antwerpen",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "Club Vaag invites Lolalita & BRENNT (Live) & KIRSTY",
-  "djs": [
-   "Lolalita",
-   "KIRSTY",
-   "Ondulada"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608365",
-  "url": "https://www.technoairlines.com/event/club-vaag-invites-lolalita-brennt-live-kirsty-club-vaag-2027-01-29",
-  "addedAt": 1797591518842,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-colour-factory-london-2027-01-29",
@@ -17061,22 +16907,6 @@
   "updatedAt": 1797504786683
  },
  {
-  "id": "p-antwerp-expo-antwerpen-2027-02-06",
-  "club": "antwerp-expo-antwerpen",
-  "date": "2027-02-06",
-  "time": "ab 22:00",
-  "title": "IPSO & Open Circle present KÖLSCH: 6H set",
-  "djs": [
-   "Nico Morano"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2609912",
-  "url": "https://www.technoairlines.com/event/ipso-open-circle-present-kolsch-6h-set-antwerp-expo-2027-02-06",
-  "addedAt": 1797591518842,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-azimut-turin-2027-02-06",
   "club": "azimut-turin",
   "date": "2027-02-06",
@@ -17215,24 +17045,6 @@
   "url": "https://www.technoairlines.com/event/cups-before-drops-club-paula-2027-02-06",
   "addedAt": 1797504985525,
   "updatedAt": 1797504985525
- },
- {
-  "id": "p-club-vaag-antwerpen-2027-02-06",
-  "club": "club-vaag-antwerpen",
-  "date": "2027-02-06",
-  "time": "ab 23:00",
-  "title": "Club Vaag invites Locky at RTK Tarantino",
-  "djs": [
-   "Locky",
-   "RTK Tarantino",
-   "Arter"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608368",
-  "url": "https://www.technoairlines.com/event/club-vaag-invites-locky-at-rtk-tarantino-club-vaag-2027-02-06",
-  "addedAt": 1797591518842,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-culture-box-kopenhagen-2027-02-06",
@@ -18174,26 +17986,6 @@
   "url": "https://www.technoairlines.com/event/toffler-presents-wheats-toffler-2027-02-06",
   "addedAt": 1797504808151,
   "updatedAt": 1797504808151
- },
- {
-  "id": "p-traum-antwerpen-2027-02-06",
-  "club": "traum-antwerpen",
-  "date": "2027-02-06",
-  "time": "ab 23:00",
-  "title": "HARD ROMANCE 001: SPFDJ, FJUSHA, TINKERHELL, safeboy, BL€EACH",
-  "djs": [
-   "SPFDJ",
-   "FJUSHA",
-   "TINKERHELL",
-   "Safeboy",
-   "BL€EACH"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610591",
-  "url": "https://ra.co/events/2610591",
-  "addedAt": 1797591518842,
-  "updatedAt": 1798541560985
  },
  {
   "id": "p-uebel-gefahrlich-hamburg-2027-02-06",
@@ -22086,55 +21878,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2611734",
   "url": "https://www.technoairlines.com/event/techno-in-der-strasse-with-dlv-misguided-prst-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-antwerp-expo-antwerpen-2027-02-12",
-  "club": "antwerp-expo-antwerpen",
-  "date": "2027-02-12",
-  "time": "ab 22:00",
-  "title": "Balagan World presents Argy - Antwerp Expo - Feb 12",
-  "djs": [
-   "Argy"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/balagan-world-presents-argy-antwerp-antwerp-expo-2027-02-12-Ci9caLECcyuJ8WvYyoLju",
-  "url": "https://www.technoairlines.com/event/balagan-world-presents-argy-antwerp-expo-feb-12-antwerp-expo-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-garage-klub-antwerpen-2027-02-12",
-  "club": "garage-klub-antwerpen",
-  "date": "2027-02-12",
-  "time": "ab 23:00",
-  "title": "WINSON, KLOFAMA & Clara Cuvé at GARAGE",
-  "djs": [
-   "Clara Cuvé",
-   "KLOFAMA",
-   "Winson Ngoh",
-   "FØSS"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611999",
-  "url": "https://www.technoairlines.com/event/winson-klofama-clara-cuve-at-garage-garage-klub-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-club-vaag-antwerpen-2027-02-12",
-  "club": "club-vaag-antwerpen",
-  "date": "2027-02-12",
-  "time": "ab 23:00",
-  "title": "Club Vaag invites EXPROZ & HIGHVOLTAGE",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608353",
-  "url": "https://www.technoairlines.com/event/club-vaag-invites-exproz-highvoltage-club-vaag-2027-02-12",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -30165,22 +29908,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-traum-antwerpen-2027-02-13",
-  "club": "traum-antwerpen",
-  "date": "2027-02-13",
-  "time": "",
-  "title": "Canvas Klub x Traum: DJ Pierre",
-  "djs": [
-   "DJ Pierre"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/canvas-klub-traum-present-dj-pierre-antwerp-club-traum-2027-02-13-Ci8pcPuQqzY9YMZwv6pgz",
-  "url": "https://www.technoairlines.com/event/canvas-klub-x-traum-dj-pierre-traum-2027-02-13",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-control-club-bukarest-2027-01-22",
   "club": "control-club-bukarest",
   "date": "2027-01-22",
@@ -31350,24 +31077,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-traum-antwerpen-2027-02-19",
-  "club": "traum-antwerpen",
-  "date": "2027-02-19",
-  "time": "ab 23:00",
-  "title": "Djrum, Carrier, Erykah",
-  "djs": [
-   "Djrum",
-   "Carrier",
-   "Erykah"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/djrum-carrier-erykah-antwerp-club-traum-2027-02-19-Ci8pcVDtnM7V97HE62f1n",
-  "url": "https://www.ticketswap.com/club-tickets/djrum-carrier-erykah-antwerp-club-traum-2027-02-19-Ci8pcVDtnM7V97HE62f1n",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
   "id": "p-bikini-barcelona-barcelona-2027-02-19",
   "club": "bikini-barcelona-barcelona",
   "date": "2027-02-19",
@@ -32403,28 +32112,6 @@
   "url": "https://www.technoairlines.com/event/hard-night-no-mercy-cialo-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798368628728
- },
- {
-  "id": "p-garage-klub-antwerpen-2027-02-20",
-  "club": "garage-klub-antwerpen",
-  "date": "2027-02-20",
-  "time": "ab 23:00",
-  "title": "Notion & MPH at GARAGE",
-  "djs": [
-   "Notion",
-   "MPH",
-   "DJ Fuckoff",
-   "Arter",
-   "BAVR",
-   "Prinsezy",
-   "Miamor"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/notion-mph-at-garage-antwerp-garage-klub-2027-02-20-ChuZwJYgcdykYa5Nq8F3N?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
-  "url": "https://www.technoairlines.com/event/notion-mph-at-garage-garage-klub-2027-02-20-2612001",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
  },
  {
   "id": "p-macarena-club-barcelona-2027-02-20",
@@ -34659,42 +34346,6 @@
   "updatedAt": 1798368628728
  },
  {
-  "id": "p-club-vaag-antwerpen-2027-01-23",
-  "club": "club-vaag-antwerpen",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "KAS:ST, Bermio & Bocain",
-  "djs": [
-   "KAS:ST",
-   "Bermio",
-   "Bocain"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/kasst-bermio-bocain-antwerp-club-vaag-2027-01-23-Ci7pCt3fZJVYzJHkYhrjb",
-  "url": "https://www.technoairlines.com/event/kasst-bermio-bocain-club-vaag-2027-01-23",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
- },
- {
-  "id": "p-traum-antwerpen-2027-02-20",
-  "club": "traum-antwerpen",
-  "date": "2027-02-20",
-  "time": "ab 23:00",
-  "title": "Lena Willikens, Dimensionless Unity, DJ ASS TITS",
-  "djs": [
-   "Lena Willikens",
-   "Dimensionless Unity",
-   "DJ Ass Tits"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/lena-willikens-dimensionless-unity-dj-ass-tits-antwerp-club-traum-2027-02-20-Ci8pcbPibXRkpbYTWCqov",
-  "url": "https://www.technoairlines.com/event/lena-willikens-dimensionless-unity-dj-ass-tits-club-traum-2027-02-20",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798628018517
- },
- {
   "id": "p-crack-bellmer-berlin-2027-01-07",
   "club": "crack-bellmer-berlin",
   "date": "2027-01-07",
@@ -36646,23 +36297,6 @@
   "url": "https://www.technoairlines.com/event/paradox-tuesday-special-xoyo-2027-02-02",
   "addedAt": 1798541560985,
   "updatedAt": 1798541560985
- },
- {
-  "id": "p-traum-antwerpen-2027-01-29",
-  "club": "traum-antwerpen",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "BAVR B2B DC Noises ALL-NIGHT-LONG",
-  "djs": [
-   "BAVR",
-   "DC Noises"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619194",
-  "url": "https://www.technoairlines.com/event/bavr-b2b-dc-noises-all-night-long-traum-2027-01-29",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
  },
  {
   "id": "p-fomo-baku-2027-01-16",
@@ -43894,6 +43528,390 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2518252",
   "url": "https://www.technoairlines.com/event/sold-out-de-nieuwjaarsborrel-2027-acid-rave-trance-techno-ho-thuishaven-2027-01-09",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-club-vaag-antwerpen-2027-01-02",
+  "club": "club-vaag-antwerpen",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Club Vaag invites Bobby & Djenko, Jack Rouben B2B Rosso & Naomi Cazier",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608360",
+  "url": "https://www.technoairlines.com/event/club-vaag-invites-bobby-djenko-jack-rouben-b2b-rosso-naomi-cazier-club-vaag-2027-01-02",
+  "addedAt": 1797591518842,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-traum-antwerpen-2027-01-02",
+  "club": "traum-antwerpen",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Klank: Sam Paganini, JUWLZ, Notoir, Bermio",
+  "djs": [
+   "Sam Paganini",
+   "JUWLZ",
+   "Notoir",
+   "Bermio"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583590",
+  "url": "https://www.technoairlines.com/event/klank-sam-paganini-juwlz-notoir-bermio-traum-2027-01-02",
+  "addedAt": 1797591518842,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-club-vaag-antwerpen-2027-01-08",
+  "club": "club-vaag-antwerpen",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Dark Frequency x Devison presents DT43 ANL",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/dark-frequency-x-devison-presents-dt43-anl/01a251e1-c8ae-71a7-a5cd-d676c676df6f",
+  "url": "https://www.ticketswap.com/event/dark-frequency-x-devison-presents-dt43-anl/01a251e1-c8ae-71a7-a5cd-d676c676df6f",
+  "addedAt": 1797591518842,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-club-vaag-antwerpen-2027-01-15",
+  "club": "club-vaag-antwerpen",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Club Vaag Invites AnD & Stan Christ",
+  "djs": [
+   "AnD",
+   "Stan Christ",
+   "Vecna",
+   "SØNDR"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608478",
+  "url": "https://www.technoairlines.com/event/club-vaag-invites-and-stan-christ-club-vaag-2027-01-15",
+  "addedAt": 1797591518842,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-club-vaag-antwerpen-2027-01-16",
+  "club": "club-vaag-antwerpen",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Club Vaag invites Ignez",
+  "djs": [
+   "Ignez",
+   "Amalie",
+   "Phemia"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586016",
+  "url": "https://www.technoairlines.com/event/club-vaag-invites-ignez-club-vaag-2027-01-16",
+  "addedAt": 1797591518842,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-ikon-antwerp-antwerpen-2027-01-23",
+  "club": "ikon-antwerp-antwerpen",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "High Rollerz XL: Medieval Madness",
+  "djs": [
+   "Logan D",
+   "Tantrum Desire",
+   "Gourski"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608452",
+  "url": "https://www.technoairlines.com/event/high-rollerz-xl-medieval-madness-ikon-antwerp-2027-01-23",
+  "addedAt": 1797591518842,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-traum-antwerpen-2027-01-23",
+  "club": "traum-antwerpen",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Traum Nacht: JakoJako, Trish Van Eynde, Phemia",
+  "djs": [
+   "JakoJako",
+   "Trish Van Eynde",
+   "Phemia"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603055",
+  "url": "https://www.technoairlines.com/event/traum-nacht-jakojako-trish-van-eynde-phemia-traum-2027-01-23",
+  "addedAt": 1797591518842,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-club-vaag-antwerpen-2027-01-28",
+  "club": "club-vaag-antwerpen",
+  "date": "2027-01-28",
+  "time": "ab 23:00",
+  "title": "Vage Donderdagen with Jef Nice, ARVEE B2B MENODSA & BARBIECUE",
+  "djs": [
+   "Jef Nice"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608362",
+  "url": "https://www.technoairlines.com/event/vage-donderdagen-with-jef-nice-arvee-b2b-menodsa-barbiecue-club-vaag-2027-01-28",
+  "addedAt": 1797591518842,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-club-vaag-antwerpen-2027-01-29",
+  "club": "club-vaag-antwerpen",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Club Vaag invites Lolalita & BRENNT (Live) & KIRSTY",
+  "djs": [
+   "Lolalita",
+   "KIRSTY",
+   "Ondulada"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608365",
+  "url": "https://www.technoairlines.com/event/club-vaag-invites-lolalita-brennt-live-kirsty-club-vaag-2027-01-29",
+  "addedAt": 1797591518842,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-antwerp-expo-antwerpen-2027-02-06",
+  "club": "antwerp-expo-antwerpen",
+  "date": "2027-02-06",
+  "time": "ab 22:00",
+  "title": "IPSO & Open Circle present KÖLSCH: 6H set",
+  "djs": [
+   "Nico Morano"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609912",
+  "url": "https://www.technoairlines.com/event/ipso-open-circle-present-kolsch-6h-set-antwerp-expo-2027-02-06",
+  "addedAt": 1797591518842,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-club-vaag-antwerpen-2027-02-06",
+  "club": "club-vaag-antwerpen",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Club Vaag invites Locky at RTK Tarantino",
+  "djs": [
+   "Locky",
+   "RTK Tarantino",
+   "Arter"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608368",
+  "url": "https://www.technoairlines.com/event/club-vaag-invites-locky-at-rtk-tarantino-club-vaag-2027-02-06",
+  "addedAt": 1797591518842,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-traum-antwerpen-2027-02-06",
+  "club": "traum-antwerpen",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "HARD ROMANCE 001: SPFDJ, FJUSHA, TINKERHELL, safeboy, BL€EACH",
+  "djs": [
+   "SPFDJ",
+   "FJUSHA",
+   "TINKERHELL",
+   "Safeboy",
+   "BL€EACH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610591",
+  "url": "https://ra.co/events/2610591",
+  "addedAt": 1797591518842,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-antwerp-expo-antwerpen-2027-02-12",
+  "club": "antwerp-expo-antwerpen",
+  "date": "2027-02-12",
+  "time": "ab 22:00",
+  "title": "Balagan World presents Argy - Antwerp Expo - Feb 12",
+  "djs": [
+   "Argy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/balagan-world-presents-argy-antwerp-antwerp-expo-2027-02-12-Ci9caLECcyuJ8WvYyoLju",
+  "url": "https://www.technoairlines.com/event/balagan-world-presents-argy-antwerp-expo-feb-12-antwerp-expo-2027-02-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-garage-klub-antwerpen-2027-02-12",
+  "club": "garage-klub-antwerpen",
+  "date": "2027-02-12",
+  "time": "ab 23:00",
+  "title": "WINSON, KLOFAMA & Clara Cuvé at GARAGE",
+  "djs": [
+   "Clara Cuvé",
+   "KLOFAMA",
+   "Winson Ngoh",
+   "FØSS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611999",
+  "url": "https://www.technoairlines.com/event/winson-klofama-clara-cuve-at-garage-garage-klub-2027-02-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-club-vaag-antwerpen-2027-02-12",
+  "club": "club-vaag-antwerpen",
+  "date": "2027-02-12",
+  "time": "ab 23:00",
+  "title": "Club Vaag invites EXPROZ & HIGHVOLTAGE",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608353",
+  "url": "https://www.technoairlines.com/event/club-vaag-invites-exproz-highvoltage-club-vaag-2027-02-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-traum-antwerpen-2027-02-13",
+  "club": "traum-antwerpen",
+  "date": "2027-02-13",
+  "time": "",
+  "title": "Canvas Klub x Traum: DJ Pierre",
+  "djs": [
+   "DJ Pierre"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/canvas-klub-traum-present-dj-pierre-antwerp-club-traum-2027-02-13-Ci8pcPuQqzY9YMZwv6pgz",
+  "url": "https://www.technoairlines.com/event/canvas-klub-x-traum-dj-pierre-traum-2027-02-13",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-traum-antwerpen-2027-02-19",
+  "club": "traum-antwerpen",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Djrum, Carrier, Erykah",
+  "djs": [
+   "Djrum",
+   "Carrier",
+   "Erykah"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/djrum-carrier-erykah-antwerp-club-traum-2027-02-19-Ci8pcVDtnM7V97HE62f1n",
+  "url": "https://www.ticketswap.com/club-tickets/djrum-carrier-erykah-antwerp-club-traum-2027-02-19-Ci8pcVDtnM7V97HE62f1n",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-garage-klub-antwerpen-2027-02-20",
+  "club": "garage-klub-antwerpen",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Notion & MPH at GARAGE",
+  "djs": [
+   "Notion",
+   "MPH",
+   "DJ Fuckoff",
+   "Arter",
+   "BAVR",
+   "Prinsezy",
+   "Miamor"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/notion-mph-at-garage-antwerp-garage-klub-2027-02-20-ChuZwJYgcdykYa5Nq8F3N?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/notion-mph-at-garage-garage-klub-2027-02-20-2612001",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-club-vaag-antwerpen-2027-01-23",
+  "club": "club-vaag-antwerpen",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "KAS:ST, Bermio & Bocain",
+  "djs": [
+   "KAS:ST",
+   "Bermio",
+   "Bocain"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/kasst-bermio-bocain-antwerp-club-vaag-2027-01-23-Ci7pCt3fZJVYzJHkYhrjb",
+  "url": "https://www.technoairlines.com/event/kasst-bermio-bocain-club-vaag-2027-01-23",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-traum-antwerpen-2027-02-20",
+  "club": "traum-antwerpen",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Lena Willikens, Dimensionless Unity, DJ ASS TITS",
+  "djs": [
+   "Lena Willikens",
+   "Dimensionless Unity",
+   "DJ Ass Tits"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/lena-willikens-dimensionless-unity-dj-ass-tits-antwerp-club-traum-2027-02-20-Ci8pcbPibXRkpbYTWCqov",
+  "url": "https://www.technoairlines.com/event/lena-willikens-dimensionless-unity-dj-ass-tits-club-traum-2027-02-20",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-traum-antwerpen-2027-01-29",
+  "club": "traum-antwerpen",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "BAVR B2B DC Noises ALL-NIGHT-LONG",
+  "djs": [
+   "BAVR",
+   "DC Noises"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619194",
+  "url": "https://www.technoairlines.com/event/bavr-b2b-dc-noises-all-night-long-traum-2027-01-29",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-traum-antwerpen-2027-02-27",
+  "club": "traum-antwerpen",
+  "date": "2027-02-27",
+  "time": "",
+  "title": "2 Years Traum: Nastia, Tarkno, Marco Bailey",
+  "djs": [
+   "Nastia",
+   "Tarkno",
+   "Marco Bailey"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://traumclub.com/",
+  "url": "https://www.technoairlines.com/event/2-years-traum-nastia-tarkno-marco-bailey-traum-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
