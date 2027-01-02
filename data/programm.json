@@ -427,37 +427,6 @@
   "updatedAt": 1798628018517
  },
  {
-  "id": "p-karmakoma-belgrad-2027-01-02",
-  "club": "karmakoma-belgrad",
-  "date": "2027-01-02",
-  "time": "ab 20:00",
-  "title": "Proto tip live support Logička greška",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605247",
-  "url": "https://www.technoairlines.com/event/proto-tip-live-support-logicka-greska-karmakoma-2027-01-02",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-karmakoma-belgrad-2027-01-02-2",
-  "club": "karmakoma-belgrad",
-  "date": "2027-01-02",
-  "time": "ab 23:00",
-  "title": "Diamin, Sacha Mambo",
-  "djs": [
-   "Diamin",
-   "Sacha Mambo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591471",
-  "url": "https://www.technoairlines.com/event/diamin-sacha-mambo-karmakoma-2027-01-02",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-klein-phonix-istanbul-2027-01-02",
   "club": "klein-phonix-istanbul",
   "date": "2027-01-02",
@@ -487,23 +456,6 @@
   "ticketUrl": "https://ra.co/events/2609659",
   "url": "https://www.technoairlines.com/event/koko-electronic-kaytranada-koko-2027-01-02",
   "addedAt": 1797504554631,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-kult-belgrad-2027-01-02",
-  "club": "kult-belgrad",
-  "date": "2027-01-02",
-  "time": "ab 23:00",
-  "title": "KULT pres. Mihai Popoviciu",
-  "djs": [
-   "Mihai Popoviciu",
-   "Shoxy"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610077",
-  "url": "https://www.technoairlines.com/event/kult-pres-mihai-popoviciu-kult-2027-01-02",
-  "addedAt": 1797591361844,
   "updatedAt": 1798023364839
  },
  {
@@ -1194,20 +1146,6 @@
   "ticketUrl": "https://ra.co/events/2577596",
   "url": "https://www.technoairlines.com/event/laster-club-presents-vinyl-night-8h-under-the-red-light-the-bassement-2027-01-05",
   "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-kult-belgrad-2027-01-06",
-  "club": "kult-belgrad",
-  "date": "2027-01-06",
-  "time": "ab 21:00",
-  "title": "KULT TALENTS",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2596358",
-  "url": "https://www.technoairlines.com/event/kult-talents-kult-2027-01-06",
-  "addedAt": 1797591361844,
   "updatedAt": 1798023364839
  },
  {
@@ -3294,23 +3232,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-kult-belgrad-2027-01-09",
-  "club": "kult-belgrad",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "KULT pres. Bart Skils",
-  "djs": [
-   "Bart Skils",
-   "Mancha"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610208",
-  "url": "https://www.technoairlines.com/event/kult-pres-bart-skils-kult-2027-01-09",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-la-java-paris-2027-01-09",
   "club": "la-java-paris",
   "date": "2027-01-09",
@@ -4086,20 +4007,6 @@
   "url": "https://www.technoairlines.com/event/conducta-clubbings-not-dead-x-rare-sneaky-petes-2027-01-12",
   "addedAt": 1797504920836,
   "updatedAt": 1797504920836
- },
- {
-  "id": "p-kult-belgrad-2027-01-13",
-  "club": "kult-belgrad",
-  "date": "2027-01-13",
-  "time": "ab 21:00",
-  "title": "KULT TALENTS",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2596359",
-  "url": "https://www.technoairlines.com/event/kult-talents-kult-2027-01-13",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-13",
@@ -5072,22 +4979,6 @@
   "url": "https://www.technoairlines.com/event/koko-electronic-deborah-de-luca-koko-2027-01-15",
   "addedAt": 1797504554631,
   "updatedAt": 1798109577670
- },
- {
-  "id": "p-kult-belgrad-2027-01-15",
-  "club": "kult-belgrad",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "KULT pres. Trent Voyage",
-  "djs": [
-   "Trent Voyage"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610199",
-  "url": "https://www.technoairlines.com/event/kult-pres-trent-voyage-kult-2027-01-15",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-la-java-paris-2027-01-15",
@@ -7492,20 +7383,6 @@
   "url": "https://www.technoairlines.com/event/rare-club-anish-kumar-sneaky-petes-2027-01-19",
   "addedAt": 1797504920836,
   "updatedAt": 1797504920836
- },
- {
-  "id": "p-kult-belgrad-2027-01-20",
-  "club": "kult-belgrad",
-  "date": "2027-01-20",
-  "time": "ab 21:00",
-  "title": "KULT TALENTS",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2596360",
-  "url": "https://www.technoairlines.com/event/kult-talents-kult-2027-01-20",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-lokschuppen-berlin-berlin-2027-01-20",
@@ -10994,20 +10871,6 @@
   "updatedAt": 1798628018517
  },
  {
-  "id": "p-kult-belgrad-2027-01-27",
-  "club": "kult-belgrad",
-  "date": "2027-01-27",
-  "time": "ab 21:00",
-  "title": "KULT TALENTS",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2596362",
-  "url": "https://www.technoairlines.com/event/kult-talents-kult-2027-01-27",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-lokschuppen-berlin-berlin-2027-01-27",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-01-27",
@@ -12082,22 +11945,6 @@
   "ticketUrl": "https://ra.co/events/2603921",
   "url": "https://www.technoairlines.com/event/fraedag-blawan-dj-set-jaeger-2027-01-29",
   "addedAt": 1797591296387,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-karmakoma-belgrad-2027-01-29",
-  "club": "karmakoma-belgrad",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "Kangding Ray",
-  "djs": [
-   "Kangding Ray"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591479",
-  "url": "https://www.technoairlines.com/event/kangding-ray-karmakoma-2027-01-29",
-  "addedAt": 1797591361844,
   "updatedAt": 1798023364839
  },
  {
@@ -15470,22 +15317,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-karmakoma-belgrad-2027-02-05",
-  "club": "karmakoma-belgrad",
-  "date": "2027-02-05",
-  "time": "ab 23:00",
-  "title": "DJ Deep",
-  "djs": [
-   "DJ Deep"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591492",
-  "url": "https://www.technoairlines.com/event/dj-deep-karmakoma-2027-02-05",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-kitkatclub-berlin-2027-02-05",
   "club": "kitkatclub-berlin",
   "date": "2027-02-05",
@@ -16393,22 +16224,6 @@
   "updatedAt": 1797504858901
  },
  {
-  "id": "p-hangar-belgrad-2027-02-06",
-  "club": "hangar-belgrad",
-  "date": "2027-02-06",
-  "time": "ab 20:30",
-  "title": "A Techno Ballet Odyssey",
-  "djs": [
-   "Marko Nastic"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2603722",
-  "url": "https://www.technoairlines.com/event/a-techno-ballet-odyssey-hangar-2027-02-06",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-hidden-manchester-2027-02-06",
   "club": "hidden-manchester",
   "date": "2027-02-06",
@@ -16464,39 +16279,6 @@
   "updatedAt": 1797504786683
  },
  {
-  "id": "p-karmakoma-belgrad-2027-02-06",
-  "club": "karmakoma-belgrad",
-  "date": "2027-02-06",
-  "time": "ab 23:00",
-  "title": "YES with Amor Satyr",
-  "djs": [
-   "Amor Satyr",
-   "Stevie Whisper"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591500",
-  "url": "https://www.technoairlines.com/event/yes-with-amor-satyr-karmakoma-2027-02-06",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-klub-20-44-belgrad-2027-02-06",
-  "club": "klub-20-44-belgrad",
-  "date": "2027-02-06",
-  "time": "ab 19:30",
-  "title": "Laura Krieg (Live / Canada)",
-  "djs": [
-   "Laura Krieg"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2587599",
-  "url": "https://www.technoairlines.com/event/laura-krieg-live-canada-klub-20-44-2027-02-06",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-koko-london-2027-02-06",
   "club": "koko-london",
   "date": "2027-02-06",
@@ -16511,25 +16293,6 @@
   "url": "https://www.technoairlines.com/event/for-all-of-us-technimatic-koko-2027-02-06",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
- },
- {
-  "id": "p-kult-belgrad-2027-02-06",
-  "club": "kult-belgrad",
-  "date": "2027-02-06",
-  "time": "ab 23:00",
-  "title": "KULT pres. TOYTONICS: ITALOMANIA",
-  "djs": [
-   "FIMIANI",
-   "Stump Valley",
-   "Luton",
-   "Scepa"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610181",
-  "url": "https://www.technoairlines.com/event/kult-pres-toytonics-italomania-kult-2027-02-06",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-lakota-bristol-2027-02-06",
@@ -25077,55 +24840,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-kult-belgrad-2027-01-23",
-  "club": "kult-belgrad",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "KULT x Roy Rosenfeld presents ALL THE WAY",
-  "djs": [
-   "Roy Rosenfeld"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2544585",
-  "url": "https://www.technoairlines.com/event/kult-x-roy-rosenfeld-pres-all-the-way-kult-2027-01-23",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-kult-belgrad-2027-02-12",
-  "club": "kult-belgrad",
-  "date": "2027-02-12",
-  "time": "ab 23:00",
-  "title": "KULT pres. Vladimir Ivković",
-  "djs": [
-   "Vladimir Ivkovic",
-   "Runy"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2592606",
-  "url": "https://www.technoairlines.com/event/kult-pres-vladimir-ivkovic-kult-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-karmakoma-belgrad-2027-02-12",
-  "club": "karmakoma-belgrad",
-  "date": "2027-02-12",
-  "time": "ab 23:00",
-  "title": "BOBBY",
-  "djs": [
-   "BOBBY."
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608517",
-  "url": "https://www.technoairlines.com/event/bobby-karmakoma-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-dex-moskau-2027-02-12",
   "club": "dex-moskau",
   "date": "2027-02-12",
@@ -27584,22 +27298,6 @@
   "updatedAt": 1798800802213
  },
  {
-  "id": "p-port-of-belgrade-belgrad-2027-01-15",
-  "club": "port-of-belgrade-belgrad",
-  "date": "2027-01-15",
-  "time": "ab 22:00",
-  "title": "Music Reactions presents Yanamaste All Night Long",
-  "djs": [
-   "Yanamaste"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2593609",
-  "url": "https://www.technoairlines.com/event/music-reactions-presents-yanamaste-all-night-long-tba-port-of-belgrade-2027-01-15",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-rodeo-klub-budapest-2027-01-16",
   "club": "rodeo-klub-budapest",
   "date": "2027-01-16",
@@ -28844,23 +28542,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-kult-belgrad-2027-02-19",
-  "club": "kult-belgrad",
-  "date": "2027-02-19",
-  "time": "ab 23:00",
-  "title": "KULT pres. Pablo Bozzi",
-  "djs": [
-   "Pablo Bozzi",
-   "KACANSKY"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2598868",
-  "url": "https://www.technoairlines.com/event/kult-pres-pablo-bozzi-kult-2027-02-19",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
   "id": "p-durer-kert-budapest-2027-01-29",
   "club": "durer-kert-budapest",
   "date": "2027-01-29",
@@ -29671,23 +29352,6 @@
   "url": "https://www.technoairlines.com/event/hard-night-no-mercy-cialo-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798368628728
- },
- {
-  "id": "p-kult-belgrad-2027-01-16",
-  "club": "kult-belgrad",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "KULT pres. FRANCOIS X",
-  "djs": [
-   "François X",
-   "Umique"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617125",
-  "url": "https://www.technoairlines.com/event/kult-pres-francois-x-kult-2027-01-16",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798714539001
  },
  {
   "id": "p-aeden-berlin-2027-02-20",
@@ -33360,22 +33024,6 @@
   "updatedAt": 1798541560985
  },
  {
-  "id": "p-kult-belgrad-2027-01-29",
-  "club": "kult-belgrad",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "KULT pres. Kollektiv Turmstrasse [live]",
-  "djs": [
-   "Kollektiv Turmstrasse"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618917",
-  "url": "https://www.technoairlines.com/event/kult-pres-kollektiv-turmstrasse-live-kult-2027-01-29",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
   "id": "p-flux-istanbul-2027-01-02",
   "club": "flux-istanbul",
   "date": "2027-01-02",
@@ -33708,22 +33356,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619430",
   "url": "https://www.technoairlines.com/event/argia-fomo-fomo-2027-01-16",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-klub-20-44-belgrad-2027-01-02",
-  "club": "klub-20-44-belgrad",
-  "date": "2027-01-02",
-  "time": "ab 23:00",
-  "title": "Facets / PTŽC",
-  "djs": [
-   "Facets"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619590",
-  "url": "https://www.technoairlines.com/event/facets-ptzc-klub-20-44-2027-01-02",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  },
@@ -36949,24 +36581,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618638",
   "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2027-01-02",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-karmakoma-belgrad-2027-02-19",
-  "club": "karmakoma-belgrad",
-  "date": "2027-02-19",
-  "time": "ab 23:00",
-  "title": "WWA with JASSS, Aneri, Mamavitae",
-  "djs": [
-   "JASSS",
-   "Aneri",
-   "Mamavitae"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608526",
-  "url": "https://www.technoairlines.com/event/wwa-with-jasss-aneri-mamavitae-karmakoma-2026-12-19",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
@@ -43983,6 +43597,409 @@
   "priceMin": 10,
   "ticketUrl": "https://ra.co/events/2621350",
   "url": "https://www.technoairlines.com/event/countercurrents-002-ulster-sports-club-2027-01-29",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-karmakoma-belgrad-2027-01-02",
+  "club": "karmakoma-belgrad",
+  "date": "2027-01-02",
+  "time": "ab 20:00",
+  "title": "Proto tip live support Logička greška",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605247",
+  "url": "https://www.technoairlines.com/event/proto-tip-live-support-logicka-greska-karmakoma-2027-01-02",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-karmakoma-belgrad-2027-01-02-2",
+  "club": "karmakoma-belgrad",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Diamin, Sacha Mambo",
+  "djs": [
+   "Diamin",
+   "Sacha Mambo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591471",
+  "url": "https://www.technoairlines.com/event/diamin-sacha-mambo-karmakoma-2027-01-02",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-02",
+  "club": "kult-belgrad",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "KULT pres. Mihai Popoviciu",
+  "djs": [
+   "Mihai Popoviciu",
+   "Shoxy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610077",
+  "url": "https://www.technoairlines.com/event/kult-pres-mihai-popoviciu-kult-2027-01-02",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-06",
+  "club": "kult-belgrad",
+  "date": "2027-01-06",
+  "time": "ab 21:00",
+  "title": "KULT TALENTS",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596358",
+  "url": "https://www.technoairlines.com/event/kult-talents-kult-2027-01-06",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-09",
+  "club": "kult-belgrad",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "KULT pres. Bart Skils",
+  "djs": [
+   "Bart Skils",
+   "Mancha"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610208",
+  "url": "https://www.technoairlines.com/event/kult-pres-bart-skils-kult-2027-01-09",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-13",
+  "club": "kult-belgrad",
+  "date": "2027-01-13",
+  "time": "ab 21:00",
+  "title": "KULT TALENTS",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596359",
+  "url": "https://www.technoairlines.com/event/kult-talents-kult-2027-01-13",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-15",
+  "club": "kult-belgrad",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "KULT pres. Trent Voyage",
+  "djs": [
+   "Trent Voyage"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610199",
+  "url": "https://www.technoairlines.com/event/kult-pres-trent-voyage-kult-2027-01-15",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-20",
+  "club": "kult-belgrad",
+  "date": "2027-01-20",
+  "time": "ab 21:00",
+  "title": "KULT TALENTS",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596360",
+  "url": "https://www.technoairlines.com/event/kult-talents-kult-2027-01-20",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-27",
+  "club": "kult-belgrad",
+  "date": "2027-01-27",
+  "time": "ab 21:00",
+  "title": "KULT TALENTS",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596362",
+  "url": "https://www.technoairlines.com/event/kult-talents-kult-2027-01-27",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-karmakoma-belgrad-2027-01-29",
+  "club": "karmakoma-belgrad",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Kangding Ray",
+  "djs": [
+   "Kangding Ray"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591479",
+  "url": "https://www.technoairlines.com/event/kangding-ray-karmakoma-2027-01-29",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-karmakoma-belgrad-2027-02-05",
+  "club": "karmakoma-belgrad",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "DJ Deep",
+  "djs": [
+   "DJ Deep"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591492",
+  "url": "https://www.technoairlines.com/event/dj-deep-karmakoma-2027-02-05",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-hangar-belgrad-2027-02-06",
+  "club": "hangar-belgrad",
+  "date": "2027-02-06",
+  "time": "ab 20:30",
+  "title": "A Techno Ballet Odyssey",
+  "djs": [
+   "Marko Nastic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603722",
+  "url": "https://www.technoairlines.com/event/a-techno-ballet-odyssey-hangar-2027-02-06",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-karmakoma-belgrad-2027-02-06",
+  "club": "karmakoma-belgrad",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "YES with Amor Satyr",
+  "djs": [
+   "Amor Satyr",
+   "Stevie Whisper"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591500",
+  "url": "https://www.technoairlines.com/event/yes-with-amor-satyr-karmakoma-2027-02-06",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-klub-20-44-belgrad-2027-02-06",
+  "club": "klub-20-44-belgrad",
+  "date": "2027-02-06",
+  "time": "ab 19:30",
+  "title": "Laura Krieg (Live / Canada)",
+  "djs": [
+   "Laura Krieg"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587599",
+  "url": "https://www.technoairlines.com/event/laura-krieg-live-canada-klub-20-44-2027-02-06",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kult-belgrad-2027-02-06",
+  "club": "kult-belgrad",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "KULT pres. TOYTONICS: ITALOMANIA",
+  "djs": [
+   "FIMIANI",
+   "Stump Valley",
+   "Luton",
+   "Scepa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610181",
+  "url": "https://www.technoairlines.com/event/kult-pres-toytonics-italomania-kult-2027-02-06",
+  "addedAt": 1797591361844,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-23",
+  "club": "kult-belgrad",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "KULT x Roy Rosenfeld presents ALL THE WAY",
+  "djs": [
+   "Roy Rosenfeld"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2544585",
+  "url": "https://www.technoairlines.com/event/kult-x-roy-rosenfeld-pres-all-the-way-kult-2027-01-23",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-kult-belgrad-2027-02-12",
+  "club": "kult-belgrad",
+  "date": "2027-02-12",
+  "time": "ab 23:00",
+  "title": "KULT pres. Vladimir Ivković",
+  "djs": [
+   "Vladimir Ivkovic",
+   "Runy"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592606",
+  "url": "https://www.technoairlines.com/event/kult-pres-vladimir-ivkovic-kult-2027-02-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-karmakoma-belgrad-2027-02-12",
+  "club": "karmakoma-belgrad",
+  "date": "2027-02-12",
+  "time": "ab 23:00",
+  "title": "BOBBY",
+  "djs": [
+   "BOBBY."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608517",
+  "url": "https://www.technoairlines.com/event/bobby-karmakoma-2027-02-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-port-of-belgrade-belgrad-2027-01-15",
+  "club": "port-of-belgrade-belgrad",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "Music Reactions presents Yanamaste All Night Long",
+  "djs": [
+   "Yanamaste"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593609",
+  "url": "https://www.technoairlines.com/event/music-reactions-presents-yanamaste-all-night-long-tba-port-of-belgrade-2027-01-15",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-kult-belgrad-2027-02-19",
+  "club": "kult-belgrad",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "KULT pres. Pablo Bozzi",
+  "djs": [
+   "Pablo Bozzi",
+   "KACANSKY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598868",
+  "url": "https://www.technoairlines.com/event/kult-pres-pablo-bozzi-kult-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-16",
+  "club": "kult-belgrad",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "KULT pres. FRANCOIS X",
+  "djs": [
+   "François X",
+   "Umique"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617125",
+  "url": "https://www.technoairlines.com/event/kult-pres-francois-x-kult-2027-01-16",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-kult-belgrad-2027-01-29",
+  "club": "kult-belgrad",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "KULT pres. Kollektiv Turmstrasse [live]",
+  "djs": [
+   "Kollektiv Turmstrasse"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618917",
+  "url": "https://www.technoairlines.com/event/kult-pres-kollektiv-turmstrasse-live-kult-2027-01-29",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-klub-20-44-belgrad-2027-01-02",
+  "club": "klub-20-44-belgrad",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Facets / PTŽC",
+  "djs": [
+   "Facets"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619590",
+  "url": "https://www.technoairlines.com/event/facets-ptzc-klub-20-44-2027-01-02",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-karmakoma-belgrad-2027-02-19",
+  "club": "karmakoma-belgrad",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "WWA with JASSS, Aneri, Mamavitae",
+  "djs": [
+   "JASSS",
+   "Aneri",
+   "Mamavitae"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608526",
+  "url": "https://www.technoairlines.com/event/wwa-with-jasss-aneri-mamavitae-karmakoma-2026-12-19",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-kult-belgrad-2027-02-27",
+  "club": "kult-belgrad",
+  "date": "2027-02-27",
+  "time": "ab 23:00",
+  "title": "KULT pres. Quest & Marko Nastić",
+  "djs": [
+   "Quest",
+   "Marko Nastic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592611",
+  "url": "https://www.technoairlines.com/event/kult-pres-quest-kult-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
