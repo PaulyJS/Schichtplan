@@ -1653,5 +1653,55 @@
   "djs": [],
   "note": "NYE-Aktion im Shop: 3-Tages-Ticket 179,99 €, Tagestickets ab 91,99 €; ein Enddatum ist nicht genannt.",
   "url": "https://shop.seayou-festival.de/festivaltickets"
+ },
+ {
+  "id": "2027-01-02-rheingruen-termin",
+  "at": 1798871327437,
+  "kind": "date",
+  "festival": "Rheingrün x Teletech",
+  "festivalId": "rheingrun-x-teletech",
+  "event": "07.–08.08.2027, Rheinstetten",
+  "djs": [],
+  "note": "Rheingrün 2027 steht fest: 7. und 8. August auf dem Peter-Gross-Bau Areal in Rheinstetten, also sechs Wochen früher als im Vorjahr.",
+  "url": "https://rheingruenfestival.ticket.io/"
+ },
+ {
+  "id": "2027-01-02-rheingruen-ticket",
+  "at": 1798871327437,
+  "kind": "ticket",
+  "festival": "Rheingrün x Teletech",
+  "festivalId": "rheingrun-x-teletech",
+  "event": "07.–08.08.2027, Rheinstetten",
+  "djs": [],
+  "note": "Early Bird für Wochenende und Samstag ist ausverkauft; Wochenende jetzt 119,90 €, Samstag 69,90 €, Sonntag noch 59,90 € (Early Bird).",
+  "url": "https://rheingruenfestival.ticket.io/"
+ },
+ {
+  "id": "2027-01-02-docklands-festival",
+  "at": 1798871327437,
+  "kind": "festival",
+  "festival": "Docklands Festival",
+  "festivalId": "docklands-festival",
+  "event": "12.06.2027, Münster",
+  "djs": [
+   "Chris Stussy",
+   "Cloudy",
+   "Malugi"
+  ],
+  "note": "Neuer Festival-Tipp: Docklands in Münster mit Chris Stussy, Cloudy und Malugi, Tickets ab 61 €.",
+  "url": "https://www.festivalsunited.com/festivals/docklands-festival"
+ },
+ {
+  "id": "2027-01-02-sachsentrance-abriss-skitour",
+  "at": 1798871327437,
+  "kind": "festival",
+  "festival": "Sachsentrance Abriss Skitour",
+  "festivalId": "sachsentrance-abriss-skitour",
+  "event": "07.–11.04.2027, Zillertal",
+  "djs": [
+   "Paraçek"
+  ],
+  "note": "Neuer Festival-Tipp: Trance-Skireise im Zillertal mit Paraçek, 149 €, Partybus ab Berlin.",
+  "url": "https://sachsentrance.com/events/event/abriss-skitour-2027/"
  }
 ]
