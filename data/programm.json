@@ -3428,24 +3428,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-nordstern-basel-2027-01-09",
-  "club": "nordstern-basel",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "Klangkarussell",
-  "djs": [
-   "Klangkarussell",
-   "THYORA",
-   "Agape Kid"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600296",
-  "url": "https://www.technoairlines.com/event/klangkarussell-nordstern-2027-01-09",
-  "addedAt": 1797591535504,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-open-ground-wuppertal-2027-01-09",
   "club": "open-ground-wuppertal",
   "date": "2027-01-09",
@@ -5283,23 +5265,6 @@
   "ticketUrl": "https://ra.co/events/2602463",
   "url": "https://www.technoairlines.com/event/zoryatek-zorya-project-v-noce-krk-2027-01-15",
   "addedAt": 1797591448289,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-nordstern-basel-2027-01-15",
-  "club": "nordstern-basel",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "Nachtigaller & Kotorri",
-  "djs": [
-   "Nachtigaller",
-   "PENCIL"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2594515",
-  "url": "https://www.technoairlines.com/event/nachtigaller-kotorri-nordstern-2027-01-15",
-  "addedAt": 1797591535504,
   "updatedAt": 1798023364839
  },
  {
@@ -12387,27 +12352,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-nordstern-basel-2027-01-29",
-  "club": "nordstern-basel",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "Cultura40 Clubnacht",
-  "djs": [
-   "Contec",
-   "Lety",
-   "Maeksll",
-   "Sloan",
-   "REA (AL)",
-   "ROW1"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608532",
-  "url": "https://www.technoairlines.com/event/cultura40-clubnacht-nordstern-2027-01-29",
-  "addedAt": 1797591535504,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-o-der-klub-wien-2027-01-29",
   "club": "o-der-klub-wien",
   "date": "2027-01-29",
@@ -13971,22 +13915,6 @@
   "ticketUrl": "https://ra.co/events/2610887",
   "url": "https://www.technoairlines.com/event/paul-woolford-fletch-laura-de-greef-ministry-of-sound-2027-01-30",
   "addedAt": 1797504554631,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-nordstern-basel-2027-01-30",
-  "club": "nordstern-basel",
-  "date": "2027-01-30",
-  "time": "ab 23:00",
-  "title": "Kölsch",
-  "djs": [
-   "Kölsch"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2604879",
-  "url": "https://www.technoairlines.com/event/kolsch-nordstern-2027-01-30",
-  "addedAt": 1797591535504,
   "updatedAt": 1798023364839
  },
  {
@@ -27940,40 +27868,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-nordstern-basel-2027-01-16",
-  "club": "nordstern-basel",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "DJ Hyperdrive, Yasmin Regisford, KTK",
-  "djs": [
-   "DJ Hyperdrive",
-   "Yasmin Regisford",
-   "KTK"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615569",
-  "url": "https://www.technoairlines.com/event/dj-hyperdrive-yasmin-regisford-ktk-nordstern-2027-01-16",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-nordstern-basel-2027-02-06",
-  "club": "nordstern-basel",
-  "date": "2027-02-06",
-  "time": "ab 23:00",
-  "title": "Fritz Kalkbrenner",
-  "djs": [
-   "Fritz Kalkbrenner"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615732",
-  "url": "https://www.technoairlines.com/event/fritz-kalkbrenner-nordstern-2027-02-06",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-boogaloo-zagreb-2027-01-22",
   "club": "boogaloo-zagreb",
   "date": "2027-01-22",
@@ -29045,46 +28939,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-elysia-basel-2027-01-29",
-  "club": "elysia-basel",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "Elysia Freitag 29. Januar",
-  "djs": [
-   "DJ Sun",
-   "Chlär",
-   "GCOD"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616788",
-  "url": "https://www.technoairlines.com/event/elysia-freitag-29-januar-elysia-2027-01-29",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-elysia-basel-2027-01-30",
-  "club": "elysia-basel",
-  "date": "2027-01-30",
-  "time": "ab 22:00",
-  "title": "Elysia 3 floors Samstag 30. Januar",
-  "djs": [
-   "KYLIE",
-   "Inox Traxx",
-   "Lobster",
-   "Freddy K",
-   "Aram",
-   "ophélie",
-   "Dr. Rubinstein"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616805",
-  "url": "https://www.technoairlines.com/event/elysia-3-floors-samstag-30-januar-elysia-2027-01-30",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
   "id": "p-kult-belgrad-2027-02-19",
   "club": "kult-belgrad",
   "date": "2027-02-19",
@@ -29912,22 +29766,6 @@
   "url": "https://www.technoairlines.com/event/hard-night-no-mercy-cialo-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798368628728
- },
- {
-  "id": "p-nordstern-basel-2027-02-20",
-  "club": "nordstern-basel",
-  "date": "2027-02-20",
-  "time": "ab 23:00",
-  "title": "POLTERGST",
-  "djs": [
-   "POLTERGST"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611882",
-  "url": "https://www.technoairlines.com/event/poltergst-nordstern-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
  },
  {
   "id": "p-the-telegraph-building-belfast-2027-02-20",
@@ -33986,20 +33824,6 @@
   "updatedAt": 1798628018517
  },
  {
-  "id": "p-nordstern-basel-2027-01-23",
-  "club": "nordstern-basel",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "Klubnacht",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619418",
-  "url": "https://www.technoairlines.com/event/klubnacht-nordstern-2027-01-23",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
   "id": "p-klub-20-44-belgrad-2027-01-02",
   "club": "klub-20-44-belgrad",
   "date": "2027-01-02",
@@ -35282,24 +35106,6 @@
   "url": "https://www.technoairlines.com/event/aftercare-kauz-2027-01-09",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
- },
- {
-  "id": "p-nordstern-basel-2027-02-05",
-  "club": "nordstern-basel",
-  "date": "2027-02-05",
-  "time": "ab 23:00",
-  "title": "Nifra, MARNIK & T78 presented by World Of Euphoria",
-  "djs": [
-   "T78",
-   "Marnik",
-   "Nifra"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619950",
-  "url": "https://www.technoairlines.com/event/nifra-marnik-t78-presented-by-world-of-euphoria-nordstern-2027-02-05",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
  },
  {
   "id": "p-humboldthain-club-berlin-2027-01-09",
@@ -37255,29 +37061,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618638",
   "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2027-01-02",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-elysia-basel-2027-02-26",
-  "club": "elysia-basel",
-  "date": "2027-02-26",
-  "time": "ab 22:00",
-  "title": "3 floors",
-  "djs": [
-   "Tanja Alison",
-   "Erhalder",
-   "999999999",
-   "Megix",
-   "Galopp",
-   "2HOT2PLAY",
-   "Blaqq & Why'd",
-   "Phuture Traxx"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617764",
-  "url": "https://www.technoairlines.com/event/3-floors-elysia-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
@@ -43928,6 +43711,241 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2621049",
   "url": "https://www.technoairlines.com/event/hard-bounce-ardz-mm-m7-club-2027-01-14",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-nordstern-basel-2027-01-09",
+  "club": "nordstern-basel",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Klangkarussell",
+  "djs": [
+   "Klangkarussell",
+   "THYORA",
+   "Agape Kid"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600296",
+  "url": "https://www.technoairlines.com/event/klangkarussell-nordstern-2027-01-09",
+  "addedAt": 1797591535504,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-nordstern-basel-2027-01-15",
+  "club": "nordstern-basel",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Nachtigaller & Kotorri",
+  "djs": [
+   "Nachtigaller",
+   "PENCIL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594515",
+  "url": "https://www.technoairlines.com/event/nachtigaller-kotorri-nordstern-2027-01-15",
+  "addedAt": 1797591535504,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-nordstern-basel-2027-01-29",
+  "club": "nordstern-basel",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Cultura40 Clubnacht",
+  "djs": [
+   "Contec",
+   "Lety",
+   "Maeksll",
+   "Sloan",
+   "REA (AL)",
+   "ROW1"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608532",
+  "url": "https://www.technoairlines.com/event/cultura40-clubnacht-nordstern-2027-01-29",
+  "addedAt": 1797591535504,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-nordstern-basel-2027-01-30",
+  "club": "nordstern-basel",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Kölsch",
+  "djs": [
+   "Kölsch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604879",
+  "url": "https://www.technoairlines.com/event/kolsch-nordstern-2027-01-30",
+  "addedAt": 1797591535504,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-nordstern-basel-2027-01-16",
+  "club": "nordstern-basel",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "DJ Hyperdrive, Yasmin Regisford, KTK",
+  "djs": [
+   "DJ Hyperdrive",
+   "Yasmin Regisford",
+   "KTK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615569",
+  "url": "https://www.technoairlines.com/event/dj-hyperdrive-yasmin-regisford-ktk-nordstern-2027-01-16",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-nordstern-basel-2027-02-06",
+  "club": "nordstern-basel",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Fritz Kalkbrenner",
+  "djs": [
+   "Fritz Kalkbrenner"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615732",
+  "url": "https://www.technoairlines.com/event/fritz-kalkbrenner-nordstern-2027-02-06",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-elysia-basel-2027-01-29",
+  "club": "elysia-basel",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Elysia Freitag 29. Januar",
+  "djs": [
+   "DJ Sun",
+   "Chlär",
+   "GCOD"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616788",
+  "url": "https://www.technoairlines.com/event/elysia-freitag-29-januar-elysia-2027-01-29",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-elysia-basel-2027-01-30",
+  "club": "elysia-basel",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "Elysia 3 floors Samstag 30. Januar",
+  "djs": [
+   "KYLIE",
+   "Inox Traxx",
+   "Lobster",
+   "Freddy K",
+   "Aram",
+   "ophélie",
+   "Dr. Rubinstein"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616805",
+  "url": "https://www.technoairlines.com/event/elysia-3-floors-samstag-30-januar-elysia-2027-01-30",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-nordstern-basel-2027-02-20",
+  "club": "nordstern-basel",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "POLTERGST",
+  "djs": [
+   "POLTERGST"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611882",
+  "url": "https://www.technoairlines.com/event/poltergst-nordstern-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-nordstern-basel-2027-01-23",
+  "club": "nordstern-basel",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Klubnacht",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619418",
+  "url": "https://www.technoairlines.com/event/klubnacht-nordstern-2027-01-23",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-nordstern-basel-2027-02-05",
+  "club": "nordstern-basel",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "Nifra, MARNIK & T78 presented by World Of Euphoria",
+  "djs": [
+   "T78",
+   "Marnik",
+   "Nifra"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619950",
+  "url": "https://www.technoairlines.com/event/nifra-marnik-t78-presented-by-world-of-euphoria-nordstern-2027-02-05",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-elysia-basel-2027-02-26",
+  "club": "elysia-basel",
+  "date": "2027-02-26",
+  "time": "ab 22:00",
+  "title": "3 floors",
+  "djs": [
+   "Tanja Alison",
+   "Erhalder",
+   "999999999",
+   "Megix",
+   "Galopp",
+   "2HOT2PLAY",
+   "Blaqq & Why'd",
+   "Phuture Traxx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617764",
+  "url": "https://www.technoairlines.com/event/3-floors-elysia-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-nordstern-basel-2027-02-27",
+  "club": "nordstern-basel",
+  "date": "2027-02-27",
+  "time": "ab 23:00",
+  "title": "ÜBERKIKZS presents OKTA",
+  "djs": [
+   "Diana Franco",
+   "ÜBERKIKZ",
+   "Sons Of Hidden"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619857",
+  "url": "https://www.technoairlines.com/event/uberkikzs-presents-okta-nordstern-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
