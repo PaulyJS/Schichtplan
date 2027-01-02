@@ -25640,24 +25640,6 @@
   "updatedAt": 1798368628728
  },
  {
-  "id": "p-galerie-kurzweil-darmstadt-2027-01-23",
-  "club": "galerie-kurzweil-darmstadt",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "WE ARE ONE x HANGOVER - LOCALS OUT LOUD - Galerie Kurzweil",
-  "djs": [
-   "Belgii",
-   "DeGuzman",
-   "Technomaus"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617109",
-  "url": "https://www.technoairlines.com/event/we-are-one-x-hangover-galerie-kurzweil-2027-01-23",
-  "addedAt": 1798368628728,
-  "updatedAt": 1798800802213
- },
- {
   "id": "p-conrad-sohm-dornbirn-2027-02-13",
   "club": "conrad-sohm-dornbirn",
   "date": "2027-02-13",
@@ -44187,6 +44169,43 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2609205",
   "url": "https://www.technoairlines.com/event/pts-%cf%9f-lorenzo-senni-dj-scotch-egg-stargirlmorocco-mad-girl-strange-brew-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-galerie-kurzweil-darmstadt-2027-01-23",
+  "club": "galerie-kurzweil-darmstadt",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "WE ARE ONE x HANGOVER - LOCALS OUT LOUD - Galerie Kurzweil",
+  "djs": [
+   "Belgii",
+   "DeGuzman",
+   "Technomaus"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617109",
+  "url": "https://www.technoairlines.com/event/we-are-one-x-hangover-galerie-kurzweil-2027-01-23",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-galerie-kurzweil-darmstadt-2027-02-27",
+  "club": "galerie-kurzweil-darmstadt",
+  "date": "2027-02-27",
+  "time": "ab 22:00",
+  "title": "ONLY MUSIC CAN SAVE US",
+  "djs": [
+   "Sublee",
+   "Dorian Paic",
+   "mtps",
+   "Bo Mikel"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597130",
+  "url": "https://www.technoairlines.com/event/only-music-can-save-us-galerie-kurzweil-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
