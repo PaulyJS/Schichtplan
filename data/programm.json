@@ -6012,66 +6012,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-dabadaba-san-sebastian-2027-01-02",
-  "club": "dabadaba-san-sebastian",
-  "date": "2027-01-02",
-  "time": "ab 23:59",
-  "title": "Nina Casth + Anuxx + Thomas Totton + Javier Ganuza + Broken Sneakers",
-  "djs": [
-   "Nina Casth"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2604745",
-  "url": "https://www.technoairlines.com/event/nina-casth-anuxx-thomas-totton-javier-ganuza-broken-sneakers-dabadaba-2027-01-02",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-dabadaba-san-sebastian-2027-01-05",
-  "club": "dabadaba-san-sebastian",
-  "date": "2027-01-05",
-  "time": "ab 23:59",
-  "title": "KLIPP",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2604742",
-  "url": "https://www.technoairlines.com/event/klipp-dabadaba-2027-01-05",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-dabadaba-san-sebastian-2027-01-09",
-  "club": "dabadaba-san-sebastian",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "Maria Cue + Zero b2b I.I.I + Bihotza",
-  "djs": [
-   "Maria Cue"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611748",
-  "url": "https://www.technoairlines.com/event/maria-cue-zero-b2b-i-i-i-bihotza-dabadaba-2027-01-09",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-dabadaba-san-sebastian-2027-01-19",
-  "club": "dabadaba-san-sebastian",
-  "date": "2027-01-19",
-  "time": "ab 23:59",
-  "title": "Kroma Klub: Flow 2000",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611751",
-  "url": "https://www.technoairlines.com/event/kroma-klub-flow-2000-dabadaba-2027-01-19",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-pandora-sevilla-sevilla-2027-02-06",
   "club": "pandora-sevilla-sevilla",
   "date": "2027-02-06",
@@ -9946,60 +9886,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-dabadaba-san-sebastian-2027-01-08",
-  "club": "dabadaba-san-sebastian",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "RAK$ Club: Dn.Aire + Perko + Katana",
-  "djs": [
-   "Dn.Aire",
-   "Perko",
-   "Katana"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615721",
-  "url": "https://www.technoairlines.com/event/rak-club-dn-aire-perko-katana-dabadaba-2027-01-08",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-dabadaba-san-sebastian-2027-01-16",
-  "club": "dabadaba-san-sebastian",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "Linapary + LaMia Mari + Euskowboy b2b beroki",
-  "djs": [
-   "Linapary",
-   "LaMia Mari",
-   "Euskowboy",
-   "beroki"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615737",
-  "url": "https://www.technoairlines.com/event/linapary-lamia-mari-euskowboy-b2b-beroki-dabadaba-2027-01-16",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-dabadaba-san-sebastian-2027-01-30",
-  "club": "dabadaba-san-sebastian",
-  "date": "2027-01-30",
-  "time": "ab 23:59",
-  "title": "Holz Und Blech: The Hacker + Øier",
-  "djs": [
-   "The Hacker",
-   "Øier"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615745",
-  "url": "https://www.technoairlines.com/event/holz-und-blech-the-hacker-oier-dabadaba-2027-01-30",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-cabaret-voltaire-edinburgh-2027-02-19",
   "club": "cabaret-voltaire-edinburgh",
   "date": "2027-02-19",
@@ -10412,20 +10298,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2604835",
   "url": "https://www.technoairlines.com/event/2359-boery-doruksen-kalace-kitts-cco-la-rayonne-2027-02-19",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-dabadaba-san-sebastian-2027-01-22",
-  "club": "dabadaba-san-sebastian",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "NoL1mits",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615723",
-  "url": "https://www.technoairlines.com/event/nol1mits-dabadaba-2027-01-22",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  },
@@ -10880,22 +10752,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Dan-Shake-All-Night-Long/43205208/?sktag=15926",
   "url": "https://www.technoairlines.com/event/the-loft-dan-shake-all-night-long-the-loft-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-dabadaba-san-sebastian-2027-02-20",
-  "club": "dabadaba-san-sebastian",
-  "date": "2027-02-20",
-  "time": "ab 23:59",
-  "title": "Nina Yamada + Divorce From New York + Coel (Suziri)",
-  "djs": [
-   "Nina Yamada"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591368",
-  "url": "https://www.technoairlines.com/event/nina-yamada-divorce-from-new-york-coel-suziri-dabadaba-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  },
@@ -13089,24 +12945,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.anthony-rother.com/dates.html",
   "url": "https://www.technoairlines.com/event/anthony-rother-at-gare-porto-gare-porto-2027-02-26",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-dabadaba-san-sebastian-2027-01-23",
-  "club": "dabadaba-san-sebastian",
-  "date": "2027-01-23",
-  "time": "23:59–06:00",
-  "title": "Aedis + Elena Barker + Hugo",
-  "djs": [
-   "Aedis",
-   "Elena Barker",
-   "Hugo"
-  ],
-  "price": "ab 8 €",
-  "priceMin": 8,
-  "ticketUrl": "https://ra.co/events/2618597",
-  "url": "https://www.technoairlines.com/event/aedis-elena-barker-hugo-dabadaba-2027-01-23",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
@@ -45268,6 +45106,186 @@
   "priceMin": 29,
   "ticketUrl": "https://ra.co/events/2593422",
   "url": "https://www.technoairlines.com/event/kink-fest-2-nowwow-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-02",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-02",
+  "time": "ab 23:59",
+  "title": "Nina Casth + Anuxx + Thomas Totton + Javier Ganuza + Broken Sneakers",
+  "djs": [
+   "Nina Casth"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604745",
+  "url": "https://www.technoairlines.com/event/nina-casth-anuxx-thomas-totton-javier-ganuza-broken-sneakers-dabadaba-2027-01-02",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-05",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-05",
+  "time": "ab 23:59",
+  "title": "KLIPP",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604742",
+  "url": "https://www.technoairlines.com/event/klipp-dabadaba-2027-01-05",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-09",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Maria Cue + Zero b2b I.I.I + Bihotza",
+  "djs": [
+   "Maria Cue"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611748",
+  "url": "https://www.technoairlines.com/event/maria-cue-zero-b2b-i-i-i-bihotza-dabadaba-2027-01-09",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-19",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-19",
+  "time": "ab 23:59",
+  "title": "Kroma Klub: Flow 2000",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611751",
+  "url": "https://www.technoairlines.com/event/kroma-klub-flow-2000-dabadaba-2027-01-19",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-08",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "RAK$ Club: Dn.Aire + Perko + Katana",
+  "djs": [
+   "Dn.Aire",
+   "Perko",
+   "Katana"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615721",
+  "url": "https://www.technoairlines.com/event/rak-club-dn-aire-perko-katana-dabadaba-2027-01-08",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-16",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "Linapary + LaMia Mari + Euskowboy b2b beroki",
+  "djs": [
+   "Linapary",
+   "LaMia Mari",
+   "Euskowboy",
+   "beroki"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615737",
+  "url": "https://www.technoairlines.com/event/linapary-lamia-mari-euskowboy-b2b-beroki-dabadaba-2027-01-16",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-30",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "Holz Und Blech: The Hacker + Øier",
+  "djs": [
+   "The Hacker",
+   "Øier"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615745",
+  "url": "https://www.technoairlines.com/event/holz-und-blech-the-hacker-oier-dabadaba-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-22",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "NoL1mits",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615723",
+  "url": "https://www.technoairlines.com/event/nol1mits-dabadaba-2027-01-22",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-02-20",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-02-20",
+  "time": "ab 23:59",
+  "title": "Nina Yamada + Divorce From New York + Coel (Suziri)",
+  "djs": [
+   "Nina Yamada"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591368",
+  "url": "https://www.technoairlines.com/event/nina-yamada-divorce-from-new-york-coel-suziri-dabadaba-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-23",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-23",
+  "time": "23:59–06:00",
+  "title": "Aedis + Elena Barker + Hugo",
+  "djs": [
+   "Aedis",
+   "Elena Barker",
+   "Hugo"
+  ],
+  "price": "ab 8 €",
+  "priceMin": 8,
+  "ticketUrl": "https://ra.co/events/2618597",
+  "url": "https://www.technoairlines.com/event/aedis-elena-barker-hugo-dabadaba-2027-01-23",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-dabadaba-san-sebastian-2027-01-29",
+  "club": "dabadaba-san-sebastian",
+  "date": "2027-01-29",
+  "time": "23:59–06:00",
+  "title": "Unidentified Souls: ⁠2Funk2Furious + Judy + Oke",
+  "djs": [
+   "2Funk2Furious",
+   "Judy",
+   "Oke"
+  ],
+  "price": "11–18 €",
+  "priceMin": 11,
+  "ticketUrl": "https://ra.co/events/2618578",
+  "url": "https://www.technoairlines.com/event/unidentified-souls-%e2%81%a02funk2furious-judy-oke-dabadaba-2027-01-29",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
