@@ -3090,20 +3090,6 @@
   "updatedAt": 1797504731451
  },
  {
-  "id": "p-the-bullingdon-oxford-2027-01-16",
-  "club": "the-bullingdon-oxford",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "SUSPIRIA presents _________",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607081",
-  "url": "https://www.technoairlines.com/event/suspiria-presents-_________-the-bullingdon-2027-01-16",
-  "addedAt": 1797505318704,
-  "updatedAt": 1797505318704
- },
- {
   "id": "p-the-loft-wien-2027-01-16",
   "club": "the-loft-wien",
   "date": "2027-01-16",
@@ -11375,23 +11361,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2553035",
   "url": "https://www.technoairlines.com/event/valentines-gay-the-dba-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-the-bullingdon-oxford-2027-01-30",
-  "club": "the-bullingdon-oxford",
-  "date": "2027-01-30",
-  "time": "ab 23:00",
-  "title": "Simple Prsents OLDBOY & ESC",
-  "djs": [
-   "Oldboy (UK)",
-   "ESC"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612411",
-  "url": "https://www.technoairlines.com/event/simple-prsents-oldboy-esc-the-bullingdon-2027-01-30",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -45003,6 +44972,53 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2617035",
   "url": "https://www.technoairlines.com/event/novelty-waves-with-parris-uk-the-villa-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-the-bullingdon-oxford-2027-01-16",
+  "club": "the-bullingdon-oxford",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "SUSPIRIA presents _________",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607081",
+  "url": "https://www.technoairlines.com/event/suspiria-presents-_________-the-bullingdon-2027-01-16",
+  "addedAt": 1797505318704,
+  "updatedAt": 1797505318704
+ },
+ {
+  "id": "p-the-bullingdon-oxford-2027-01-30",
+  "club": "the-bullingdon-oxford",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Simple Prsents OLDBOY & ESC",
+  "djs": [
+   "Oldboy (UK)",
+   "ESC"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612411",
+  "url": "https://www.technoairlines.com/event/simple-prsents-oldboy-esc-the-bullingdon-2027-01-30",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-the-bullingdon-oxford-2027-02-27",
+  "club": "the-bullingdon-oxford",
+  "date": "2027-02-27",
+  "time": "ab 23:00",
+  "title": "Simple presents Call Super",
+  "djs": [
+   "Call Super"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612421",
+  "url": "https://www.technoairlines.com/event/simple-presents-call-super-the-bullingdon-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
