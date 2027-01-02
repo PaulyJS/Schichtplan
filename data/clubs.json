@@ -10729,8 +10729,10 @@
    "Tour & Taxis Brussels"
   ],
   "sources": {},
-  "note": "Koordinaten folgen.",
-  "addedAt": 1797488797823
+  "note": "",
+  "addedAt": 1797488797823,
+  "lat": 50.86417,
+  "lng": 4.34861
  },
  {
   "id": "aviva-studios-manchester",
@@ -11971,5 +11973,18 @@
   "sources": {},
   "note": "Stammdaten folgen: Adresse und Koordinaten",
   "addedAt": 1798784997081
+ },
+ {
+  "id": "techno-balkon-gdansk",
+  "name": "Techno Balkon",
+  "city": "Gdańsk",
+  "cityAlt": "Danzig",
+  "country": "PL",
+  "address": "Aleja Grunwaldzka 470, Gdańsk",
+  "sound": "Techno",
+  "aliases": [],
+  "sources": {},
+  "note": "Koordinaten folgen.",
+  "addedAt": 1798871325759
  }
 ]
