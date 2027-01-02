@@ -451,23 +451,6 @@
   "updatedAt": 1797504816791
  },
  {
-  "id": "p-basic-club-neapel-2027-01-05",
-  "club": "basic-club-neapel",
-  "date": "2027-01-05",
-  "time": "ab 23:30",
-  "title": "FACCIO CLUB • Sohrab + Aton B2B Luc",
-  "djs": [
-   "sohrab.",
-   "Aton"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2587361",
-  "url": "https://www.technoairlines.com/event/faccio-club-sohrab-aton-b2b-luc-basic-club-2027-01-05",
-  "addedAt": 1797504835547,
-  "updatedAt": 1797504835547
- },
- {
   "id": "p-cocorico-riccione-2027-01-05",
   "club": "cocorico-riccione",
   "date": "2027-01-05",
@@ -1163,22 +1146,6 @@
   "url": "https://www.technoairlines.com/event/your-local-house-club-badaboum-2027-01-09",
   "addedAt": 1797591028811,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-basic-club-neapel-2027-01-09",
-  "club": "basic-club-neapel",
-  "date": "2027-01-09",
-  "time": "ab 23:30",
-  "title": "NEUHM • Jamie 3:26 + Froud",
-  "djs": [
-   "Jamie 3:26"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608806",
-  "url": "https://www.technoairlines.com/event/neuhm-jamie-326-froud-basic-club-2027-01-09",
-  "addedAt": 1797504835547,
-  "updatedAt": 1797504835547
  },
  {
   "id": "p-bassiani-tiflis-2027-01-09",
@@ -2551,22 +2518,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-basic-club-neapel-2027-01-16",
-  "club": "basic-club-neapel",
-  "date": "2027-01-16",
-  "time": "ab 23:30",
-  "title": "SOULEXPRESS • John Talabot",
-  "djs": [
-   "John Talabot"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2560020",
-  "url": "https://www.technoairlines.com/event/soulexpress-john-talabot-thanksmate-basic-club-2027-01-16",
-  "addedAt": 1797504835547,
-  "updatedAt": 1797504835547
- },
- {
   "id": "p-basis-utrecht-2027-01-16",
   "club": "basis-utrecht",
   "date": "2027-01-16",
@@ -2729,20 +2680,6 @@
   "url": "https://www.technoairlines.com/event/timstagram-x-zischko-invites-distillery-2027-01-16",
   "addedAt": 1797504741518,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-duel-club-neapel-2027-01-16",
-  "club": "duel-club-neapel",
-  "date": "2027-01-16",
-  "time": "ab 23:30",
-  "title": "ADUNANZA ~ NO COMPROMISE / In Memory Of Luigi Pontillo and Paco Rinaldi",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2563374",
-  "url": "https://www.technoairlines.com/event/adunanza-no-compromise-in-memory-of-luigi-pontillo-duel-club-2026-12-26",
-  "addedAt": 1797504835547,
-  "updatedAt": 1797504835547
  },
  {
   "id": "p-essaim-paris-2027-01-16",
@@ -7297,22 +7234,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-basic-club-neapel-2027-02-06",
-  "club": "basic-club-neapel",
-  "date": "2027-02-06",
-  "time": "ab 23:30",
-  "title": "BASIC • Jane Fitz open to close",
-  "djs": [
-   "Jane Fitz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2583776",
-  "url": "https://www.technoairlines.com/event/basic-jane-fitz-open-to-close-basic-club-2027-02-06",
-  "addedAt": 1797504835547,
-  "updatedAt": 1797504835547
- },
- {
   "id": "p-beaverworks-leeds-2027-02-06",
   "club": "beaverworks-leeds",
   "date": "2027-02-06",
@@ -8859,58 +8780,6 @@
   "ticketUrl": "https://ra.co/events/2605143",
   "url": "https://www.technoairlines.com/event/genau-claudio-prc-012-warm-up-it-bunker-2027-02-12",
   "addedAt": 1797850250659,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-basic-club-neapel-2027-01-23",
-  "club": "basic-club-neapel",
-  "date": "2027-01-23",
-  "time": "ab 23:30",
-  "title": "TRAXMISSIONI • Teqmun + ciro S, Yayo b2b Metilammina",
-  "djs": [
-   "Teqmun",
-   "ciro S",
-   "Metilammina"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612781",
-  "url": "https://www.technoairlines.com/event/traxmissioni-teqmun-ciro-s-yayo-b2b-metilammina-basic-club-2027-01-23",
-  "addedAt": 1797850262561,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-basic-club-neapel-2027-01-30",
-  "club": "basic-club-neapel",
-  "date": "2027-01-30",
-  "time": "ab 23:30",
-  "title": "ROOF • Giammarco Orsini + Mara",
-  "djs": [
-   "Giammarco Orsini",
-   "Mara"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612726",
-  "url": "https://www.technoairlines.com/event/roof-giammarco-orsini-mara-basic-club-2027-01-30",
-  "addedAt": 1797850262561,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-basic-club-neapel-2027-02-13",
-  "club": "basic-club-neapel",
-  "date": "2027-02-13",
-  "time": "ab 23:30",
-  "title": "NEUHM • Dirty Channels + Alfonso Mauro",
-  "djs": [
-   "Dirty Channels",
-   "Alfonso Mauro"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612784",
-  "url": "https://www.technoairlines.com/event/neuhm-dirty-channels-alfonso-mauro-basic-club-2027-02-13",
-  "addedAt": 1797850262561,
   "updatedAt": 1798023364839
  },
  {
@@ -15450,64 +15319,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.johnsummitmusic.com/ctrl-escape-tour-uk-eu",
   "url": "https://www.technoairlines.com/event/john-summit-at-zenith-zenith-2027-02-23",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-basic-club-neapel-2027-01-02",
-  "club": "basic-club-neapel",
-  "date": "2027-01-02",
-  "time": "ab 23:30",
-  "title": "ROOTS feat. Kenpotic • Antonio Grassia b2b DJ Simi + Gianni serra",
-  "djs": [
-   "Kenpotic",
-   "Antonio Grassia",
-   "DJ Simi",
-   "Gianni Serra"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618676",
-  "url": "https://www.technoairlines.com/event/roots-feat-kenpotic-basic-club-2027-01-02",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-basic-club-neapel-2027-01-22",
-  "club": "basic-club-neapel",
-  "date": "2027-01-22",
-  "time": "ab 23:30",
-  "title": "VESUVIO GROOVE • Bradley Zero + Carlo Giorgetto",
-  "djs": [
-   "Bradley Zero",
-   "Carlo Giorgetto"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618675",
-  "url": "https://www.technoairlines.com/event/vesuvio-groove-bradley-zero-carlo-giorgetto-basic-club-2027-01-22",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-the-wall-club-neapel-2027-01-02",
-  "club": "the-wall-club-neapel",
-  "date": "2027-01-02",
-  "time": "23:00–06:00",
-  "title": "This is not Tendenza - Closing marathon - Free entry",
-  "djs": [
-   "NIKØ",
-   "GALLØ",
-   "FLOUR",
-   "RBX",
-   "MGS",
-   "DONATA",
-   "CERRETO"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618385",
-  "url": "https://www.technoairlines.com/event/this-is-not-tendenza-closing-marathon-free-entry-the-wall-club-2027-01-02",
   "addedAt": 1798541560985,
   "updatedAt": 1798541560985
  },
@@ -44918,5 +44729,225 @@
   "url": "https://shotgun.live/en/events/g-nesis-collectif-g-ometrik-room-2-du-warehouse",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-basic-club-neapel-2027-01-05",
+  "club": "basic-club-neapel",
+  "date": "2027-01-05",
+  "time": "ab 23:30",
+  "title": "FACCIO CLUB • Sohrab + Aton B2B Luc",
+  "djs": [
+   "sohrab.",
+   "Aton"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587361",
+  "url": "https://www.technoairlines.com/event/faccio-club-sohrab-aton-b2b-luc-basic-club-2027-01-05",
+  "addedAt": 1797504835547,
+  "updatedAt": 1797504835547
+ },
+ {
+  "id": "p-basic-club-neapel-2027-01-09",
+  "club": "basic-club-neapel",
+  "date": "2027-01-09",
+  "time": "ab 23:30",
+  "title": "NEUHM • Jamie 3:26 + Froud",
+  "djs": [
+   "Jamie 3:26"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608806",
+  "url": "https://www.technoairlines.com/event/neuhm-jamie-326-froud-basic-club-2027-01-09",
+  "addedAt": 1797504835547,
+  "updatedAt": 1797504835547
+ },
+ {
+  "id": "p-basic-club-neapel-2027-01-16",
+  "club": "basic-club-neapel",
+  "date": "2027-01-16",
+  "time": "ab 23:30",
+  "title": "SOULEXPRESS • John Talabot",
+  "djs": [
+   "John Talabot"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2560020",
+  "url": "https://www.technoairlines.com/event/soulexpress-john-talabot-thanksmate-basic-club-2027-01-16",
+  "addedAt": 1797504835547,
+  "updatedAt": 1797504835547
+ },
+ {
+  "id": "p-duel-club-neapel-2027-01-16",
+  "club": "duel-club-neapel",
+  "date": "2027-01-16",
+  "time": "ab 23:30",
+  "title": "ADUNANZA ~ NO COMPROMISE / In Memory Of Luigi Pontillo and Paco Rinaldi",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2563374",
+  "url": "https://www.technoairlines.com/event/adunanza-no-compromise-in-memory-of-luigi-pontillo-duel-club-2026-12-26",
+  "addedAt": 1797504835547,
+  "updatedAt": 1797504835547
+ },
+ {
+  "id": "p-basic-club-neapel-2027-02-06",
+  "club": "basic-club-neapel",
+  "date": "2027-02-06",
+  "time": "ab 23:30",
+  "title": "BASIC • Jane Fitz open to close",
+  "djs": [
+   "Jane Fitz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583776",
+  "url": "https://www.technoairlines.com/event/basic-jane-fitz-open-to-close-basic-club-2027-02-06",
+  "addedAt": 1797504835547,
+  "updatedAt": 1797504835547
+ },
+ {
+  "id": "p-basic-club-neapel-2027-01-23",
+  "club": "basic-club-neapel",
+  "date": "2027-01-23",
+  "time": "ab 23:30",
+  "title": "TRAXMISSIONI • Teqmun + ciro S, Yayo b2b Metilammina",
+  "djs": [
+   "Teqmun",
+   "ciro S",
+   "Metilammina"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612781",
+  "url": "https://www.technoairlines.com/event/traxmissioni-teqmun-ciro-s-yayo-b2b-metilammina-basic-club-2027-01-23",
+  "addedAt": 1797850262561,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-basic-club-neapel-2027-01-30",
+  "club": "basic-club-neapel",
+  "date": "2027-01-30",
+  "time": "ab 23:30",
+  "title": "ROOF • Giammarco Orsini + Mara",
+  "djs": [
+   "Giammarco Orsini",
+   "Mara"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612726",
+  "url": "https://www.technoairlines.com/event/roof-giammarco-orsini-mara-basic-club-2027-01-30",
+  "addedAt": 1797850262561,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-basic-club-neapel-2027-02-13",
+  "club": "basic-club-neapel",
+  "date": "2027-02-13",
+  "time": "ab 23:30",
+  "title": "NEUHM • Dirty Channels + Alfonso Mauro",
+  "djs": [
+   "Dirty Channels",
+   "Alfonso Mauro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612784",
+  "url": "https://www.technoairlines.com/event/neuhm-dirty-channels-alfonso-mauro-basic-club-2027-02-13",
+  "addedAt": 1797850262561,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-basic-club-neapel-2027-01-02",
+  "club": "basic-club-neapel",
+  "date": "2027-01-02",
+  "time": "ab 23:30",
+  "title": "ROOTS feat. Kenpotic • Antonio Grassia b2b DJ Simi + Gianni serra",
+  "djs": [
+   "Kenpotic",
+   "Antonio Grassia",
+   "DJ Simi",
+   "Gianni Serra"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618676",
+  "url": "https://www.technoairlines.com/event/roots-feat-kenpotic-basic-club-2027-01-02",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-basic-club-neapel-2027-01-22",
+  "club": "basic-club-neapel",
+  "date": "2027-01-22",
+  "time": "ab 23:30",
+  "title": "VESUVIO GROOVE • Bradley Zero + Carlo Giorgetto",
+  "djs": [
+   "Bradley Zero",
+   "Carlo Giorgetto"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618675",
+  "url": "https://www.technoairlines.com/event/vesuvio-groove-bradley-zero-carlo-giorgetto-basic-club-2027-01-22",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-the-wall-club-neapel-2027-01-02",
+  "club": "the-wall-club-neapel",
+  "date": "2027-01-02",
+  "time": "23:00–06:00",
+  "title": "This is not Tendenza - Closing marathon - Free entry",
+  "djs": [
+   "NIKØ",
+   "GALLØ",
+   "FLOUR",
+   "RBX",
+   "MGS",
+   "DONATA",
+   "CERRETO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618385",
+  "url": "https://www.technoairlines.com/event/this-is-not-tendenza-closing-marathon-free-entry-the-wall-club-2027-01-02",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-basic-club-neapel-2027-02-27",
+  "club": "basic-club-neapel",
+  "date": "2027-02-27",
+  "time": "ab 23:30",
+  "title": "BASIC • Helena Hauff + Angelo Perna",
+  "djs": [
+   "Helena Hauff",
+   "Angelo Perna"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612790",
+  "url": "https://www.technoairlines.com/event/basic-helena-hauff-angelo-perna-basic-club-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-duel-club-neapel-2027-02-06",
+  "club": "duel-club-neapel",
+  "date": "2027-02-06",
+  "time": "23:00–05:30",
+  "title": "ADUNANZA X JETLAG •",
+  "djs": [],
+  "price": "10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2563368",
+  "url": "https://www.technoairlines.com/event/adunanza-105-ws-26-27-duel-club-2026-12-12",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
  }
 ]
