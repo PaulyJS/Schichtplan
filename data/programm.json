@@ -8188,177 +8188,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-macadam-nantes-2027-01-02",
-  "club": "macadam-nantes",
-  "date": "2027-01-02",
-  "time": "ab 22:00",
-  "title": "Macadam • Deeplomatie ~ La Plaisir ~ Dj Wagon Bar b2b Léo Man",
-  "djs": [
-   "Léo Man"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2564437",
-  "url": "https://www.technoairlines.com/event/macadam-deeplomatie-la-plaisir-dj-wagon-bar-b2b-leo-man-macadam-2027-01-02",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-macadam-nantes-2027-01-09",
-  "club": "macadam-nantes",
-  "date": "2027-01-09",
-  "time": "ab 22:00",
-  "title": "Macadam • Marie Poppers ~ MÅTH ~ VALISE",
-  "djs": [
-   "VALISE"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2564466",
-  "url": "https://www.technoairlines.com/event/macadam-marie-poppers-math-valise-macadam-2027-01-09",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-macadam-nantes-2027-01-15",
-  "club": "macadam-nantes",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "Macadam • FAAST ~ PA//RA B2B Mariotte",
-  "djs": [
-   "FAAST"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2564564",
-  "url": "https://www.technoairlines.com/event/macadam-faast-pa-ra-b2b-mariotte-macadam-2027-01-15",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-macadam-nantes-2027-01-16",
-  "club": "macadam-nantes",
-  "date": "2027-01-16",
-  "time": "ab 22:00",
-  "title": "Macadam • marino2 (live) ~ SIWAL ~ Antonyme",
-  "djs": [
-   "marino2",
-   "SIWAL"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2564588",
-  "url": "https://www.technoairlines.com/event/macadam-marino2-live-siwal-antonyme-macadam-2027-01-16",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-macadam-nantes-2027-01-17",
-  "club": "macadam-nantes",
-  "date": "2027-01-17",
-  "time": "ab 06:00",
-  "title": "Gloria • Moksha B2B Club Devotion ~ Youl B2B Scott P. ~ Clisco B2B Niol ~ Redluved B2B Kasar",
-  "djs": [
-   "Club Devotion",
-   "Youl",
-   "Scott P",
-   "Redluved",
-   "Kasar",
-   "David David"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2580386",
-  "url": "https://www.technoairlines.com/event/gloria-moksha-b2b-club-devotion-youl-b2b-scott-p-clisco-b2b-nio-macadam-2027-01-17",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-warehouse-nantes-2027-01-16",
-  "club": "warehouse-nantes",
-  "date": "2027-01-16",
-  "time": "ab 19:00",
-  "title": "Club de Jour invite KÖLSCH",
-  "djs": [
-   "Kolsch",
-   "Kölsch"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2518456",
-  "url": "https://www.technoairlines.com/event/club-de-jour-invite-kolsch-warehouse-2027-01-16",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-warehouse-nantes-2027-01-22",
-  "club": "warehouse-nantes",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "Nantes Rave Techno with Anetha, Krl Mx",
-  "djs": [
-   "Anetha",
-   "Krl Mx",
-   "Britney Speed (FR)",
-   "Etienne Nogues"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2589431",
-  "url": "https://www.technoairlines.com/event/nantes-rave-techno-with-anetha-krl-mx-warehouse-2027-01-22",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-warehouse-nantes-2027-01-23",
-  "club": "warehouse-nantes",
-  "date": "2027-01-23",
-  "time": "ab 19:00",
-  "title": "CLUB DE JOUR with Myd, Mayou Picchu & Akalex",
-  "djs": [
-   "Myd",
-   "Akalex"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2556694",
-  "url": "https://www.technoairlines.com/event/club-de-jour-with-myd-mayou-picchu-akalex-warehouse-2027-01-23",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-warehouse-nantes-2027-02-05",
-  "club": "warehouse-nantes",
-  "date": "2027-02-05",
-  "time": "ab 23:59",
-  "title": "Cult Collective x Le Diable Au Corps au Warehouse Nantes",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2551868",
-  "url": "https://www.technoairlines.com/event/cult-collective-x-le-diable-au-corps-au-warehouse-nantes-warehouse-2027-02-05",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-warehouse-nantes-2027-02-06",
-  "club": "warehouse-nantes",
-  "date": "2027-02-06",
-  "time": "ab 19:00",
-  "title": "CLUB DE JOUR with Worakls présente OVERTURE feat. Ekaterina Shelehova & Antonin Winter",
-  "djs": [
-   "Worakls",
-   "Quentin Schneider",
-   "Dan Bono"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2551849",
-  "url": "https://www.technoairlines.com/event/club-de-jour-with-worakls-presente-overture-feat-ekaterina-shelehova-warehouse-2027-02-06",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-kalt-strasbourg-2027-01-16",
   "club": "kalt-strasbourg",
   "date": "2027-01-16",
@@ -10677,129 +10506,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2612747",
   "url": "https://www.technoairlines.com/event/kaiku-presents-matisa-it-kaiku-2027-01-09",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macadam-nantes-2027-01-22",
-  "club": "macadam-nantes",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "Macadam • No Hate Club B2B Yomonara ~ L.I",
-  "djs": [
-   "L.I"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2581358",
-  "url": "https://www.technoairlines.com/event/macadam-no-hate-club-b2b-yomonara-l-i-macadam-2027-01-22",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macadam-nantes-2027-01-24",
-  "club": "macadam-nantes",
-  "date": "2027-01-24",
-  "time": "ab 16:00",
-  "title": "Ethos Records x Teenage Menopause Records",
-  "djs": [
-   "Ossia",
-   "Cwtch",
-   "Speechmaker"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605157",
-  "url": "https://www.technoairlines.com/event/ethos-records-x-teenage-menopause-records-macadam-2027-01-24",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macadam-nantes-2027-01-29",
-  "club": "macadam-nantes",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "Macadam x Station Nuage · C.H.I.C.H.I. ~ Discord (live) ~ Lamoureux ~ Kloby",
-  "djs": [
-   "C.H.I.C.H.I."
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605164",
-  "url": "https://www.technoairlines.com/event/macadam-x-station-nuage-%c2%b7-c-h-i-c-h-i-discord-live-lamoureux-macadam-2027-01-29",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-warehouse-nantes-2027-01-29",
-  "club": "warehouse-nantes",
-  "date": "2027-01-29",
-  "time": "ab 23:59",
-  "title": "THUNDER W/ Flymeon, Samuel Moriero, Schlass & More",
-  "djs": [
-   "Flymeon",
-   "Ghostface",
-   "Miza",
-   "SCHLASS",
-   "Samuel Moriero",
-   "William Luck"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/thunder-w-flymeon-samuel-moriero-schlass-more-nantes-warehouse-nantes-2027-01-29-Cguc5guKjmmhYoMdzV3NF",
-  "url": "https://www.technoairlines.com/event/thunder-w-flymeon-samuel-moriero-schlass-more-warehouse-nantes-2027-01-29",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-macadam-nantes-2027-01-30",
-  "club": "macadam-nantes",
-  "date": "2027-01-30",
-  "time": "ab 22:00",
-  "title": "Macadam • Melou ~ Luz ~ Telephone Kale",
-  "djs": [
-   "Luz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2564641",
-  "url": "https://www.technoairlines.com/event/macadam-melou-luz-telephone-kale-macadam-2027-01-30",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macadam-nantes-2027-02-05",
-  "club": "macadam-nantes",
-  "date": "2027-02-05",
-  "time": "ab 23:00",
-  "title": "Macadam • Bennet ~ Inga Sama ~ Hugo Kov",
-  "djs": [
-   "Bennet (DE)",
-   "Inga Sama",
-   "Hugo Kov"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2586172",
-  "url": "https://www.technoairlines.com/event/macadam-bennet-inga-sama-hugo-kov-macadam-2027-02-05",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macadam-nantes-2027-02-07",
-  "club": "macadam-nantes",
-  "date": "2027-02-07",
-  "time": "ab 06:00",
-  "title": "Gloria • GiGi FM ~ Matthias B2B Richard Gregory (8h extended set) ~ Aasana ~ Moksha",
-  "djs": [
-   "GiGi FM",
-   "Matthias",
-   "Richard Gregory"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2586055",
-  "url": "https://www.technoairlines.com/event/gloria-gigi-fm-house-set-matthias-b2b-richard-gregory-8h-extend-macadam-2027-02-07",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -13149,25 +12855,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-warehouse-nantes-2027-01-08",
-  "club": "warehouse-nantes",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "Tracknight x La Nouvelle prés. ICEBREAKER",
-  "djs": [
-   "Krowdexx",
-   "Drillicit",
-   "Pinotello",
-   "TOZA"
-  ],
-  "price": "ab 26,25 €",
-  "priceMin": 26.25,
-  "ticketUrl": "https://shotgun.live/en/events/tracknight-x-la-nouvelle-pres-icebreaker",
-  "url": "https://shotgun.live/en/events/tracknight-x-la-nouvelle-pres-icebreaker",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798282276846
- },
- {
   "id": "p-dabadaba-san-sebastian-2027-01-08",
   "club": "dabadaba-san-sebastian",
   "date": "2027-01-08",
@@ -13674,39 +13361,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2604835",
   "url": "https://www.technoairlines.com/event/2359-boery-doruksen-kalace-kitts-cco-la-rayonne-2027-02-19",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-macadam-nantes-2027-02-19",
-  "club": "macadam-nantes",
-  "date": "2027-02-19",
-  "time": "ab 23:00",
-  "title": "Macadam • Konduku B2B livwutang - all night long",
-  "djs": [
-   "Konduku",
-   "livwutang"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2597784",
-  "url": "https://www.technoairlines.com/event/macadam-konduku-b2b-livwutang-all-night-long-macadam-2027-02-19",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-warehouse-nantes-2027-02-19",
-  "club": "warehouse-nantes",
-  "date": "2027-02-19",
-  "time": "ab 23:59",
-  "title": "Amor, Piazza, Sowa by SOLEA",
-  "djs": [
-   "AMOR MUSIC"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2568484",
-  "url": "https://www.technoairlines.com/event/amor-piazza-sowa-by-solea-warehouse-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  },
@@ -14415,60 +14069,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Dan-Shake-All-Night-Long/43205208/?sktag=15926",
   "url": "https://www.technoairlines.com/event/the-loft-dan-shake-all-night-long-the-loft-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-warehouse-nantes-2027-01-02",
-  "club": "warehouse-nantes",
-  "date": "2027-01-02",
-  "time": "23:59–05:45",
-  "title": "Darknight – Collectif 4ctrl (Room 2)",
-  "djs": [
-   "Harshan",
-   "ILR",
-   "R3zok"
-  ],
-  "price": "ab 12,99 €",
-  "priceMin": 12.99,
-  "ticketUrl": "https://shotgun.live/en/events/darknight-collectif-4-ctrl-room-2-du-warehouse",
-  "url": "https://shotgun.live/en/events/darknight-collectif-4-ctrl-room-2-du-warehouse",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-warehouse-nantes-2027-01-07",
-  "club": "warehouse-nantes",
-  "date": "2027-01-07",
-  "time": "23:59–05:30",
-  "title": "Fragment (Room 2)",
-  "djs": [
-   "AXLR"
-  ],
-  "price": "ab 12,99 €",
-  "priceMin": 12.99,
-  "ticketUrl": "https://shotgun.live/en/events/fragment-room-2-du-warehouse",
-  "url": "https://shotgun.live/en/events/fragment-room-2-du-warehouse",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-warehouse-nantes-2027-01-09",
-  "club": "warehouse-nantes",
-  "date": "2027-01-09",
-  "time": "23:59–05:45",
-  "title": "G-Nesis – Collectif G-Ometrik (Room 2)",
-  "djs": [
-   "etK etK",
-   "Messy_Me",
-   "5keleton",
-   "HeavyJuice",
-   "NUANCE"
-  ],
-  "price": "ab 17,99 €",
-  "priceMin": 17.99,
-  "ticketUrl": "https://shotgun.live/en/events/g-nesis-collectif-g-ometrik-room-2-du-warehouse",
-  "url": "https://shotgun.live/en/events/g-nesis-collectif-g-ometrik-room-2-du-warehouse",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  },
@@ -44935,5 +44535,388 @@
   "url": "https://www.technoairlines.com/event/endstation-sehnsucht-amp-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-02",
+  "club": "macadam-nantes",
+  "date": "2027-01-02",
+  "time": "ab 22:00",
+  "title": "Macadam • Deeplomatie ~ La Plaisir ~ Dj Wagon Bar b2b Léo Man",
+  "djs": [
+   "Léo Man"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564437",
+  "url": "https://www.technoairlines.com/event/macadam-deeplomatie-la-plaisir-dj-wagon-bar-b2b-leo-man-macadam-2027-01-02",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-09",
+  "club": "macadam-nantes",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "Macadam • Marie Poppers ~ MÅTH ~ VALISE",
+  "djs": [
+   "VALISE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564466",
+  "url": "https://www.technoairlines.com/event/macadam-marie-poppers-math-valise-macadam-2027-01-09",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-15",
+  "club": "macadam-nantes",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Macadam • FAAST ~ PA//RA B2B Mariotte",
+  "djs": [
+   "FAAST"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564564",
+  "url": "https://www.technoairlines.com/event/macadam-faast-pa-ra-b2b-mariotte-macadam-2027-01-15",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-16",
+  "club": "macadam-nantes",
+  "date": "2027-01-16",
+  "time": "ab 22:00",
+  "title": "Macadam • marino2 (live) ~ SIWAL ~ Antonyme",
+  "djs": [
+   "marino2",
+   "SIWAL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564588",
+  "url": "https://www.technoairlines.com/event/macadam-marino2-live-siwal-antonyme-macadam-2027-01-16",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-17",
+  "club": "macadam-nantes",
+  "date": "2027-01-17",
+  "time": "ab 06:00",
+  "title": "Gloria • Moksha B2B Club Devotion ~ Youl B2B Scott P. ~ Clisco B2B Niol ~ Redluved B2B Kasar",
+  "djs": [
+   "Club Devotion",
+   "Youl",
+   "Scott P",
+   "Redluved",
+   "Kasar",
+   "David David"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580386",
+  "url": "https://www.technoairlines.com/event/gloria-moksha-b2b-club-devotion-youl-b2b-scott-p-clisco-b2b-nio-macadam-2027-01-17",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-warehouse-nantes-2027-01-16",
+  "club": "warehouse-nantes",
+  "date": "2027-01-16",
+  "time": "ab 19:00",
+  "title": "Club de Jour invite KÖLSCH",
+  "djs": [
+   "Kolsch",
+   "Kölsch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2518456",
+  "url": "https://www.technoairlines.com/event/club-de-jour-invite-kolsch-warehouse-2027-01-16",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-warehouse-nantes-2027-01-22",
+  "club": "warehouse-nantes",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Nantes Rave Techno with Anetha, Krl Mx",
+  "djs": [
+   "Anetha",
+   "Krl Mx",
+   "Britney Speed (FR)",
+   "Etienne Nogues"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589431",
+  "url": "https://www.technoairlines.com/event/nantes-rave-techno-with-anetha-krl-mx-warehouse-2027-01-22",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-warehouse-nantes-2027-02-05",
+  "club": "warehouse-nantes",
+  "date": "2027-02-05",
+  "time": "ab 23:59",
+  "title": "Cult Collective x Le Diable Au Corps au Warehouse Nantes",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2551868",
+  "url": "https://www.technoairlines.com/event/cult-collective-x-le-diable-au-corps-au-warehouse-nantes-warehouse-2027-02-05",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-warehouse-nantes-2027-02-06",
+  "club": "warehouse-nantes",
+  "date": "2027-02-06",
+  "time": "ab 19:00",
+  "title": "CLUB DE JOUR with Worakls présente OVERTURE feat. Ekaterina Shelehova & Antonin Winter",
+  "djs": [
+   "Worakls",
+   "Quentin Schneider",
+   "Dan Bono"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2551849",
+  "url": "https://www.technoairlines.com/event/club-de-jour-with-worakls-presente-overture-feat-ekaterina-shelehova-warehouse-2027-02-06",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-22",
+  "club": "macadam-nantes",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Macadam • No Hate Club B2B Yomonara ~ L.I",
+  "djs": [
+   "L.I"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581358",
+  "url": "https://www.technoairlines.com/event/macadam-no-hate-club-b2b-yomonara-l-i-macadam-2027-01-22",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-24",
+  "club": "macadam-nantes",
+  "date": "2027-01-24",
+  "time": "ab 16:00",
+  "title": "Ethos Records x Teenage Menopause Records",
+  "djs": [
+   "Ossia",
+   "Cwtch",
+   "Speechmaker"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605157",
+  "url": "https://www.technoairlines.com/event/ethos-records-x-teenage-menopause-records-macadam-2027-01-24",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-29",
+  "club": "macadam-nantes",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Macadam x Station Nuage · C.H.I.C.H.I. ~ Discord (live) ~ Lamoureux ~ Kloby",
+  "djs": [
+   "C.H.I.C.H.I."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605164",
+  "url": "https://www.technoairlines.com/event/macadam-x-station-nuage-%c2%b7-c-h-i-c-h-i-discord-live-lamoureux-macadam-2027-01-29",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-warehouse-nantes-2027-01-29",
+  "club": "warehouse-nantes",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "THUNDER W/ Flymeon, Samuel Moriero, Schlass & More",
+  "djs": [
+   "Flymeon",
+   "Ghostface",
+   "Miza",
+   "SCHLASS",
+   "Samuel Moriero",
+   "William Luck"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/thunder-w-flymeon-samuel-moriero-schlass-more-nantes-warehouse-nantes-2027-01-29-Cguc5guKjmmhYoMdzV3NF",
+  "url": "https://www.technoairlines.com/event/thunder-w-flymeon-samuel-moriero-schlass-more-warehouse-nantes-2027-01-29",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-macadam-nantes-2027-01-30",
+  "club": "macadam-nantes",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "Macadam • Melou ~ Luz ~ Telephone Kale",
+  "djs": [
+   "Luz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2564641",
+  "url": "https://www.technoairlines.com/event/macadam-melou-luz-telephone-kale-macadam-2027-01-30",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macadam-nantes-2027-02-05",
+  "club": "macadam-nantes",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "Macadam • Bennet ~ Inga Sama ~ Hugo Kov",
+  "djs": [
+   "Bennet (DE)",
+   "Inga Sama",
+   "Hugo Kov"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586172",
+  "url": "https://www.technoairlines.com/event/macadam-bennet-inga-sama-hugo-kov-macadam-2027-02-05",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macadam-nantes-2027-02-07",
+  "club": "macadam-nantes",
+  "date": "2027-02-07",
+  "time": "ab 06:00",
+  "title": "Gloria • GiGi FM ~ Matthias B2B Richard Gregory (8h extended set) ~ Aasana ~ Moksha",
+  "djs": [
+   "GiGi FM",
+   "Matthias",
+   "Richard Gregory"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586055",
+  "url": "https://www.technoairlines.com/event/gloria-gigi-fm-house-set-matthias-b2b-richard-gregory-8h-extend-macadam-2027-02-07",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-warehouse-nantes-2027-01-08",
+  "club": "warehouse-nantes",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "Tracknight x La Nouvelle prés. ICEBREAKER",
+  "djs": [
+   "Krowdexx",
+   "Drillicit",
+   "Pinotello",
+   "TOZA"
+  ],
+  "price": "ab 26,25 €",
+  "priceMin": 26.25,
+  "ticketUrl": "https://shotgun.live/en/events/tracknight-x-la-nouvelle-pres-icebreaker",
+  "url": "https://shotgun.live/en/events/tracknight-x-la-nouvelle-pres-icebreaker",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-macadam-nantes-2027-02-19",
+  "club": "macadam-nantes",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Macadam • Konduku B2B livwutang - all night long",
+  "djs": [
+   "Konduku",
+   "livwutang"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597784",
+  "url": "https://www.technoairlines.com/event/macadam-konduku-b2b-livwutang-all-night-long-macadam-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-warehouse-nantes-2027-02-19",
+  "club": "warehouse-nantes",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "Amor, Piazza, Sowa by SOLEA",
+  "djs": [
+   "AMOR MUSIC"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2568484",
+  "url": "https://www.technoairlines.com/event/amor-piazza-sowa-by-solea-warehouse-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-warehouse-nantes-2027-01-02",
+  "club": "warehouse-nantes",
+  "date": "2027-01-02",
+  "time": "23:59–05:45",
+  "title": "Darknight – Collectif 4ctrl (Room 2)",
+  "djs": [
+   "Harshan",
+   "ILR",
+   "R3zok"
+  ],
+  "price": "ab 12,99 €",
+  "priceMin": 12.99,
+  "ticketUrl": "https://shotgun.live/en/events/darknight-collectif-4-ctrl-room-2-du-warehouse",
+  "url": "https://shotgun.live/en/events/darknight-collectif-4-ctrl-room-2-du-warehouse",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-warehouse-nantes-2027-01-07",
+  "club": "warehouse-nantes",
+  "date": "2027-01-07",
+  "time": "23:59–05:30",
+  "title": "Fragment (Room 2)",
+  "djs": [
+   "AXLR"
+  ],
+  "price": "ab 12,99 €",
+  "priceMin": 12.99,
+  "ticketUrl": "https://shotgun.live/en/events/fragment-room-2-du-warehouse",
+  "url": "https://shotgun.live/en/events/fragment-room-2-du-warehouse",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-warehouse-nantes-2027-01-09",
+  "club": "warehouse-nantes",
+  "date": "2027-01-09",
+  "time": "23:59–05:45",
+  "title": "G-Nesis – Collectif G-Ometrik (Room 2)",
+  "djs": [
+   "etK etK",
+   "Messy_Me",
+   "5keleton",
+   "HeavyJuice",
+   "NUANCE"
+  ],
+  "price": "ab 17,99 €",
+  "priceMin": 17.99,
+  "ticketUrl": "https://shotgun.live/en/events/g-nesis-collectif-g-ometrik-room-2-du-warehouse",
+  "url": "https://shotgun.live/en/events/g-nesis-collectif-g-ometrik-room-2-du-warehouse",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
  }
 ]
