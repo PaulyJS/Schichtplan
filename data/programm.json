@@ -8129,22 +8129,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-motel-campo-genf-2027-01-23",
-  "club": "motel-campo-genf",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "Motel ✰ Oscar Mulero",
-  "djs": [
-   "Oscar Mulero"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2594667",
-  "url": "https://www.technoairlines.com/event/motel-%e2%9c%b0-oscar-mulero-motel-campo-2027-01-23",
-  "addedAt": 1797591529374,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-oczki-warschau-2027-01-23",
   "club": "oczki-warschau",
   "date": "2027-01-23",
@@ -16456,20 +16440,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-le-zoo-genf-2027-02-13",
-  "club": "le-zoo-genf",
-  "date": "2027-02-13",
-  "time": "ab 23:59",
-  "title": "OBS'SESSION [CIRCUITOBSCUR SOUND SYSTEM]",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607753",
-  "url": "https://www.technoairlines.com/event/obssession-circuitobscur-sound-system-le-zoo-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-club04-zurich-2027-01-08",
   "club": "club04-zurich",
   "date": "2027-01-08",
@@ -21600,24 +21570,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-le-zoo-genf-2027-01-08",
-  "club": "le-zoo-genf",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "CURATED: Phil Berg • Kameliia • KAEL",
-  "djs": [
-   "Phil Berg",
-   "Kameliia",
-   "KAEL"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615968",
-  "url": "https://www.technoairlines.com/event/curated-phil-berg-kameliia-kael-le-zoo-2027-01-08",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-b2-riga-riga-2027-01-23",
   "club": "b2-riga-riga",
   "date": "2027-01-23",
@@ -25576,137 +25528,6 @@
   "updatedAt": 1798541560985
  },
  {
-  "id": "p-audio-club-genf-2027-01-09",
-  "club": "audio-club-genf",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "Anna Tur · La Forêt · CHLOÉ MARTINEZ · PETZI & RATON",
-  "djs": [
-   "Anna Tur",
-   "La Forêt",
-   "Chloé Martinez",
-   "Petzi & Raton"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618751",
-  "url": "https://www.technoairlines.com/event/anna-tur-%c2%b7-la-foret-%c2%b7-chloe-martinez-%c2%b7-petzi-raton-audio-club-2027-01-09",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-audio-club-genf-2027-01-15",
-  "club": "audio-club-genf",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "Betical · TWOFORALL · ENAH",
-  "djs": [
-   "Betical",
-   "TWOFORALL",
-   "ENAH"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618753",
-  "url": "https://www.technoairlines.com/event/betical-%c2%b7-twoforall-%c2%b7-enah-audio-club-2027-01-15",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-audio-club-genf-2027-01-16",
-  "club": "audio-club-genf",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "Jeremy Underground · Leo Pol · DJ Reas · MILLAD",
-  "djs": [
-   "Jeremy Underground",
-   "Leo Pol",
-   "DJ Reas",
-   "MILLAD"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618754",
-  "url": "https://www.technoairlines.com/event/jeremy-underground-%c2%b7-leo-pol-%c2%b7-dj-reas-%c2%b7-millad-audio-club-2027-01-16",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-audio-club-genf-2027-01-22",
-  "club": "audio-club-genf",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "Sam Paganini · Dachshund · MAORA B2B MAUNALOA",
-  "djs": [
-   "Sam Paganini",
-   "Dachshund",
-   "MAORA",
-   "MAUNALOA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618755",
-  "url": "https://www.technoairlines.com/event/sam-paganini-%c2%b7-dachshund-%c2%b7-maora-b2b-maunaloa-audio-club-2027-01-22",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-audio-club-genf-2027-01-23",
-  "club": "audio-club-genf",
-  "date": "2027-01-23",
-  "time": "23:59–08:00",
-  "title": "SECRETO CLUB",
-  "djs": [
-   "Rooléh",
-   "S2creto",
-   "Vince",
-   "TEM"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618756",
-  "url": "https://www.technoairlines.com/event/secreto-club-audio-club-2027-01-23",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-audio-club-genf-2027-01-29",
-  "club": "audio-club-genf",
-  "date": "2027-01-29",
-  "time": "ab 23:59",
-  "title": "Vladimir Cauchemar · ØBY · CHRISTELLE ANGELA",
-  "djs": [
-   "Vladimir Cauchemar",
-   "ØBY",
-   "Christelle Angela"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618758",
-  "url": "https://www.technoairlines.com/event/vladimir-cauchemar-%c2%b7-oby-%c2%b7-christelle-angela-audio-club-2027-01-29",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-audio-club-genf-2027-01-30",
-  "club": "audio-club-genf",
-  "date": "2027-01-30",
-  "time": "ab 23:59",
-  "title": "Mont Rouge · MELITTAH · La Forêt · BLACK SPACE",
-  "djs": [
-   "Mont Rouge",
-   "MELITTAH",
-   "La Forêt",
-   "BLACK SPACE"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618759",
-  "url": "https://www.technoairlines.com/event/mont-rouge-%c2%b7-melittah-%c2%b7-la-foret-%c2%b7-black-space-audio-club-2027-01-30",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
   "id": "p-club-douala-ravensburg-2027-02-20",
   "club": "club-douala-ravensburg",
   "date": "2027-02-20",
@@ -27912,27 +27733,6 @@
   "updatedAt": 1798714539001
  },
  {
-  "id": "p-le-zoo-genf-2027-01-02",
-  "club": "le-zoo-genf",
-  "date": "2027-01-02",
-  "time": "23:00–06:00",
-  "title": "CORE ACABLE: 5crologik & Corps à Core & Alpax • SMiLL dSP • ATMØZ & Mindgames",
-  "djs": [
-   "5crologik",
-   "Corps à Core",
-   "Alpax",
-   "SMiLL dSP",
-   "ATMØZ",
-   "Mindgames"
-  ],
-  "price": "ab 5,90 CHF",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620565",
-  "url": "https://www.technoairlines.com/event/core-acable-5crologik-corps-a-core-alpax-smill-dsp-atmoz-mi-le-zoo-2027-01-02",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
   "id": "p-sub-club-glasgow-2027-02-25",
   "club": "sub-club-glasgow",
   "date": "2027-02-25",
@@ -29494,20 +29294,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2524153",
   "url": "https://www.technoairlines.com/event/heat-with-natte-visstick-a-n-i-kotorri-zoom-club-2027-02-26",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-le-zoo-genf-2027-01-15",
-  "club": "le-zoo-genf",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "CORE ACABLE: 5crologik vs Corps à Core vs Alpax • SMiLL dSP • ATMØZ vs Mindgames",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620562",
-  "url": "https://www.technoairlines.com/event/core-acable-5crologik-vs-corps-a-core-vs-alpax-smill-dsp-atmoz-vs-le-zoo-2027-01-15",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
@@ -44274,6 +44060,258 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2601109",
   "url": "https://www.technoairlines.com/event/clubnight-with-kris-baha-live-salon-des-amateurs-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-motel-campo-genf-2027-01-23",
+  "club": "motel-campo-genf",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "Motel ✰ Oscar Mulero",
+  "djs": [
+   "Oscar Mulero"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594667",
+  "url": "https://www.technoairlines.com/event/motel-%e2%9c%b0-oscar-mulero-motel-campo-2027-01-23",
+  "addedAt": 1797591529374,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-le-zoo-genf-2027-02-13",
+  "club": "le-zoo-genf",
+  "date": "2027-02-13",
+  "time": "ab 23:59",
+  "title": "OBS'SESSION [CIRCUITOBSCUR SOUND SYSTEM]",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607753",
+  "url": "https://www.technoairlines.com/event/obssession-circuitobscur-sound-system-le-zoo-2027-02-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-le-zoo-genf-2027-01-08",
+  "club": "le-zoo-genf",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "CURATED: Phil Berg • Kameliia • KAEL",
+  "djs": [
+   "Phil Berg",
+   "Kameliia",
+   "KAEL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615968",
+  "url": "https://www.technoairlines.com/event/curated-phil-berg-kameliia-kael-le-zoo-2027-01-08",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-audio-club-genf-2027-01-09",
+  "club": "audio-club-genf",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Anna Tur · La Forêt · CHLOÉ MARTINEZ · PETZI & RATON",
+  "djs": [
+   "Anna Tur",
+   "La Forêt",
+   "Chloé Martinez",
+   "Petzi & Raton"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618751",
+  "url": "https://www.technoairlines.com/event/anna-tur-%c2%b7-la-foret-%c2%b7-chloe-martinez-%c2%b7-petzi-raton-audio-club-2027-01-09",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-audio-club-genf-2027-01-15",
+  "club": "audio-club-genf",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "Betical · TWOFORALL · ENAH",
+  "djs": [
+   "Betical",
+   "TWOFORALL",
+   "ENAH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618753",
+  "url": "https://www.technoairlines.com/event/betical-%c2%b7-twoforall-%c2%b7-enah-audio-club-2027-01-15",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-audio-club-genf-2027-01-16",
+  "club": "audio-club-genf",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "Jeremy Underground · Leo Pol · DJ Reas · MILLAD",
+  "djs": [
+   "Jeremy Underground",
+   "Leo Pol",
+   "DJ Reas",
+   "MILLAD"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618754",
+  "url": "https://www.technoairlines.com/event/jeremy-underground-%c2%b7-leo-pol-%c2%b7-dj-reas-%c2%b7-millad-audio-club-2027-01-16",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-audio-club-genf-2027-01-22",
+  "club": "audio-club-genf",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Sam Paganini · Dachshund · MAORA B2B MAUNALOA",
+  "djs": [
+   "Sam Paganini",
+   "Dachshund",
+   "MAORA",
+   "MAUNALOA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618755",
+  "url": "https://www.technoairlines.com/event/sam-paganini-%c2%b7-dachshund-%c2%b7-maora-b2b-maunaloa-audio-club-2027-01-22",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-audio-club-genf-2027-01-23",
+  "club": "audio-club-genf",
+  "date": "2027-01-23",
+  "time": "23:59–08:00",
+  "title": "SECRETO CLUB",
+  "djs": [
+   "Rooléh",
+   "S2creto",
+   "Vince",
+   "TEM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618756",
+  "url": "https://www.technoairlines.com/event/secreto-club-audio-club-2027-01-23",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-audio-club-genf-2027-01-29",
+  "club": "audio-club-genf",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "Vladimir Cauchemar · ØBY · CHRISTELLE ANGELA",
+  "djs": [
+   "Vladimir Cauchemar",
+   "ØBY",
+   "Christelle Angela"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618758",
+  "url": "https://www.technoairlines.com/event/vladimir-cauchemar-%c2%b7-oby-%c2%b7-christelle-angela-audio-club-2027-01-29",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-audio-club-genf-2027-01-30",
+  "club": "audio-club-genf",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "Mont Rouge · MELITTAH · La Forêt · BLACK SPACE",
+  "djs": [
+   "Mont Rouge",
+   "MELITTAH",
+   "La Forêt",
+   "BLACK SPACE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618759",
+  "url": "https://www.technoairlines.com/event/mont-rouge-%c2%b7-melittah-%c2%b7-la-foret-%c2%b7-black-space-audio-club-2027-01-30",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-le-zoo-genf-2027-01-02",
+  "club": "le-zoo-genf",
+  "date": "2027-01-02",
+  "time": "23:00–06:00",
+  "title": "CORE ACABLE: 5crologik & Corps à Core & Alpax • SMiLL dSP • ATMØZ & Mindgames",
+  "djs": [
+   "5crologik",
+   "Corps à Core",
+   "Alpax",
+   "SMiLL dSP",
+   "ATMØZ",
+   "Mindgames"
+  ],
+  "price": "ab 5,90 CHF",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620565",
+  "url": "https://www.technoairlines.com/event/core-acable-5crologik-corps-a-core-alpax-smill-dsp-atmoz-mi-le-zoo-2027-01-02",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-le-zoo-genf-2027-01-15",
+  "club": "le-zoo-genf",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "CORE ACABLE: 5crologik vs Corps à Core vs Alpax • SMiLL dSP • ATMØZ vs Mindgames",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620562",
+  "url": "https://www.technoairlines.com/event/core-acable-5crologik-vs-corps-a-core-vs-alpax-smill-dsp-atmoz-vs-le-zoo-2027-01-15",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-motel-campo-genf-2027-01-09",
+  "club": "motel-campo-genf",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Motel ✰ Patrao, Lux Ayo, Madame Wu & Gata",
+  "djs": [
+   "Patrao",
+   "Lux Ayo",
+   "Madame Wu",
+   "Gata"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2621325",
+  "url": "https://www.technoairlines.com/event/motel-%e2%9c%b0-patrao-lux-ayo-madame-wu-gata-motel-campo-2027-01-09",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-le-zoo-genf-2027-02-26",
+  "club": "le-zoo-genf",
+  "date": "2027-02-26",
+  "time": "ab 23:59",
+  "title": "VORTEX: Woody92 • Hewan Aman • Firefly • Murmure Noir [VJ Hexos]",
+  "djs": [
+   "Woody92",
+   "Hewan Aman",
+   "Firefly",
+   "Murmure Noir"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620809",
+  "url": "https://www.technoairlines.com/event/vortex-woody92-hewan-aman-firefly-murmure-noir-vj-hexos-le-zoo-2027-02-26",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
