@@ -1964,23 +1964,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-wdm-hannover-2027-01-08",
-  "club": "wdm-hannover",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "Klubnachht with Amy Dabbs, CLAVD & randahlicious",
-  "djs": [
-   "Amy Dabbs",
-   "CLAVD"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2575960",
-  "url": "https://www.technoairlines.com/event/klubnachht-with-amy-dabbs-clavd-randahlicious-wdm-2027-01-08",
-  "addedAt": 1797505039855,
-  "updatedAt": 1797505039855
- },
- {
   "id": "p-astron-club-athen-2027-01-09",
   "club": "astron-club-athen",
   "date": "2027-01-09",
@@ -2531,25 +2514,6 @@
   "url": "https://www.technoairlines.com/event/ascension-with-dj-sodbrennen-dj-rundfunk-patrick-schumm-at-helios37-helios37-2027-01-09",
   "addedAt": 1797504688159,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-indiego-glocksee-hannover-2027-01-09",
-  "club": "indiego-glocksee-hannover",
-  "date": "2027-01-09",
-  "time": "ab 16:30",
-  "title": "EARLY DANCE - Glocke Daytime Rave",
-  "djs": [
-   "SATYS FYRE",
-   "DJ.Egoshooter10000",
-   "Scoozy",
-   "DJ HENNE"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2603826",
-  "url": "https://www.technoairlines.com/event/early-dance-glocke-daytime-rave-indiego-glocksee-2027-01-09",
-  "addedAt": 1797505039855,
-  "updatedAt": 1797505039855
  },
  {
   "id": "p-jasna-1-warschau-2027-01-09",
@@ -5096,27 +5060,6 @@
   "url": "https://www.technoairlines.com/event/tavern-party-with-pda-tam-tam-tia-cousins-free-entry-gut-level-2027-01-16",
   "addedAt": 1797504948880,
   "updatedAt": 1797504948880
- },
- {
-  "id": "p-indiego-glocksee-hannover-2027-01-16",
-  "club": "indiego-glocksee-hannover",
-  "date": "2027-01-16",
-  "time": "ab 22:00",
-  "title": "CLX Turbo v3 (Benski's B-Day Bash)",
-  "djs": [
-   "Benski",
-   "Blooom",
-   "dxrvo",
-   "DJ Eurovox",
-   "Luise",
-   "Session Restore"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600496",
-  "url": "https://www.technoairlines.com/event/clx-turbo-v3-benskis-b-day-bash-indiego-glocksee-2027-01-16",
-  "addedAt": 1797505039855,
-  "updatedAt": 1797505039855
  },
  {
   "id": "p-joshua-brooks-manchester-2027-01-16",
@@ -8385,24 +8328,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-wdm-hannover-2027-01-23",
-  "club": "wdm-hannover",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "Parallelwelten",
-  "djs": [
-   "5euroGoldi",
-   "Dj Kuschelschal",
-   "ISHAPE"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2601158",
-  "url": "https://www.technoairlines.com/event/parallelwelten-wdm-2027-01-23",
-  "addedAt": 1797505039855,
-  "updatedAt": 1798282276846
- },
- {
   "id": "p-zoom-frankfurt-am-main-2027-01-23",
   "club": "zoom-frankfurt-am-main",
   "date": "2027-01-23",
@@ -9355,25 +9280,6 @@
   "updatedAt": 1798541560985
  },
  {
-  "id": "p-indiego-glocksee-hannover-2027-01-29",
-  "club": "indiego-glocksee-hannover",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "ЯOTOR with BAUGRUPPE90, Caniche & bours",
-  "djs": [
-   "BAUGRUPPE90",
-   "Caniche",
-   "Bours?",
-   "dxrvo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608847",
-  "url": "https://www.technoairlines.com/event/%d1%8fotor-with-baugruppe90-caniche-bours-indiego-glocksee-2027-01-29",
-  "addedAt": 1797505039855,
-  "updatedAt": 1797505039855
- },
- {
   "id": "p-jaeger-oslo-2027-01-29",
   "club": "jaeger-oslo",
   "date": "2027-01-29",
@@ -10037,20 +9943,6 @@
   "url": "https://www.technoairlines.com/event/was-palms-trax-extended-set-lyrae-was-2027-01-29",
   "addedAt": 1797504894354,
   "updatedAt": 1797504894354
- },
- {
-  "id": "p-wdm-hannover-2027-01-29",
-  "club": "wdm-hannover",
-  "date": "2027-01-29",
-  "time": "23:00–06:00",
-  "title": "STIGMA",
-  "djs": [],
-  "price": "ab 10 €",
-  "priceMin": 10,
-  "ticketUrl": "https://ra.co/events/2601160",
-  "url": "https://ra.co/events/2601160",
-  "addedAt": 1797505039855,
-  "updatedAt": 1798455163690
  },
  {
   "id": "p-wharf-chambers-leeds-2027-01-29",
@@ -11319,25 +11211,6 @@
   "url": "https://www.technoairlines.com/event/dorisburg-live-yu-su-sam-goku-stella-z-flipped-village-underground-2027-01-30",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
- },
- {
-  "id": "p-wdm-hannover-2027-01-30",
-  "club": "wdm-hannover",
-  "date": "2027-01-30",
-  "time": "ab 22:00",
-  "title": "EXIT with AEREA LIVE x SHDW",
-  "djs": [
-   "AEREA",
-   "SHDW",
-   "Gina Demarchi",
-   "J-DEK"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2567610",
-  "url": "https://www.technoairlines.com/event/exit-with-aerea-live-x-shdw-wdm-2027-01-30",
-  "addedAt": 1797505039855,
-  "updatedAt": 1797505039855
  },
  {
   "id": "p-xoyo-london-2027-01-30",
@@ -16540,25 +16413,6 @@
   "url": "https://www.technoairlines.com/event/free-rave-hans-bunte-areal-2027-01-30",
   "addedAt": 1798023084487,
   "updatedAt": 1798628018517
- },
- {
-  "id": "p-wdm-hannover-2027-01-16",
-  "club": "wdm-hannover",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "OBSESSION with Philippa Pacho & Glaskin",
-  "djs": [
-   "Philippa Pacho",
-   "Glaskin",
-   "co:co",
-   "Worthmann"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611877",
-  "url": "https://www.technoairlines.com/event/obsession-with-philippa-pacho-glaskin-wdm-2027-01-16",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
  },
  {
   "id": "p-kassablanca-jena-2027-02-12",
@@ -24411,58 +24265,6 @@
   "updatedAt": 1798368628728
  },
  {
-  "id": "p-wdm-hannover-2027-01-22",
-  "club": "wdm-hannover",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "Klubnacht with KOWOSLKI ANL",
-  "djs": [
-   "KOWOLSKI"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617824",
-  "url": "https://www.technoairlines.com/event/klubnacht-with-kowoslki-anl-wdm-2027-01-22",
-  "addedAt": 1798368628728,
-  "updatedAt": 1798368628728
- },
- {
-  "id": "p-wdm-hannover-2027-01-15",
-  "club": "wdm-hannover",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "Euphoria Flintanight",
-  "djs": [
-   "filapa",
-   "Cat-J"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617779",
-  "url": "https://www.technoairlines.com/event/euphoria-flintanight-wdm-2027-01-15",
-  "addedAt": 1798368628728,
-  "updatedAt": 1798368628728
- },
- {
-  "id": "p-wdm-hannover-2027-02-20",
-  "club": "wdm-hannover",
-  "date": "2027-02-20",
-  "time": "ab 23:00",
-  "title": "Obsession with Colin Benders & Freddy K",
-  "djs": [
-   "Colin Benders",
-   "Freddy K",
-   "J-DEK",
-   "bauhof"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617742",
-  "url": "https://www.technoairlines.com/event/obsession-with-colin-benders-freddy-k-wdm-2027-02-20",
-  "addedAt": 1798368628728,
-  "updatedAt": 1798368628728
- },
- {
   "id": "p-le-transbordeur-lyon-2027-02-20",
   "club": "le-transbordeur-lyon",
   "date": "2027-02-20",
@@ -24696,60 +24498,6 @@
   "priceMin": 5,
   "ticketUrl": "https://ra.co/events/2617527",
   "url": "https://www.technoairlines.com/event/gdt-everybody-dance-2027-weekly-thursday-launch-14-01-27-cabaret-voltaire-2027-01-14",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
- },
- {
-  "id": "p-wdm-hannover-2027-01-29-2",
-  "club": "wdm-hannover",
-  "date": "2027-01-29",
-  "time": "23:00–06:00",
-  "title": "WDM Klubnacht w/ Lenn Reich, Szunflower, Vektra",
-  "djs": [
-   "Vektra",
-   "Szunflower",
-   "Lenn Reich"
-  ],
-  "price": "ab 10 €",
-  "priceMin": 10,
-  "ticketUrl": "https://ra.co/events/2617826",
-  "url": "https://www.technoairlines.com/event/wdm-klubnacht-w-lenn-reich-szunflower-vektra-wdm-2027-01-29",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
- },
- {
-  "id": "p-wdm-hannover-2027-02-05",
-  "club": "wdm-hannover",
-  "date": "2027-02-05",
-  "time": "23:00–06:00",
-  "title": "WDM Klubnacht with 3,142, Van Kost & VIVUS",
-  "djs": [
-   "vanKost",
-   "VIVUS",
-   "3,142"
-  ],
-  "price": "ab 10 €",
-  "priceMin": 10,
-  "ticketUrl": "https://ra.co/events/2617845",
-  "url": "https://www.technoairlines.com/event/wdm-klubnacht-with-3142-van-kost-vivus-wdm-2027-02-05",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
- },
- {
-  "id": "p-wdm-hannover-2027-02-12",
-  "club": "wdm-hannover",
-  "date": "2027-02-12",
-  "time": "23:00–06:00",
-  "title": "FREMD X WDM",
-  "djs": [
-   "YASS CHÄTTMANN",
-   "Tom F",
-   "S2TF"
-  ],
-  "price": "ab 10 €",
-  "priceMin": 10,
-  "ticketUrl": "https://ra.co/events/2617863",
-  "url": "https://www.technoairlines.com/event/fremd-x-wdm-wdm-2027-02-12",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
  },
@@ -28791,28 +28539,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.ewanmcvicar.co.uk/",
   "url": "https://www.technoairlines.com/event/ewan-mcvicar-at-barrowlands-barrowlands-2027-02-06",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-indiego-glocksee-hannover-2027-02-26",
-  "club": "indiego-glocksee-hannover",
-  "date": "2027-02-26",
-  "time": "ab 23:00",
-  "title": "AOS W/ MCR-T & MANY MORE",
-  "djs": [
-   "MCR-T",
-   "Carluschka",
-   "MATHILDA",
-   "Schwesta P",
-   "DJ SOURCE",
-   "EliaHaze",
-   "SZELEST"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2597002",
-  "url": "https://www.technoairlines.com/event/aos-w-mcr-t-dj-aya-many-more-wdm-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
@@ -44436,6 +44162,299 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2621282",
   "url": "https://www.technoairlines.com/event/bouncebureau-with-andata-sve-shilo-pamadii-fundbureau-2027-01-30",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-wdm-hannover-2027-01-08",
+  "club": "wdm-hannover",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Klubnachht with Amy Dabbs, CLAVD & randahlicious",
+  "djs": [
+   "Amy Dabbs",
+   "CLAVD"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575960",
+  "url": "https://www.technoairlines.com/event/klubnachht-with-amy-dabbs-clavd-randahlicious-wdm-2027-01-08",
+  "addedAt": 1797505039855,
+  "updatedAt": 1797505039855
+ },
+ {
+  "id": "p-indiego-glocksee-hannover-2027-01-09",
+  "club": "indiego-glocksee-hannover",
+  "date": "2027-01-09",
+  "time": "ab 16:30",
+  "title": "EARLY DANCE - Glocke Daytime Rave",
+  "djs": [
+   "SATYS FYRE",
+   "DJ.Egoshooter10000",
+   "Scoozy",
+   "DJ HENNE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603826",
+  "url": "https://www.technoairlines.com/event/early-dance-glocke-daytime-rave-indiego-glocksee-2027-01-09",
+  "addedAt": 1797505039855,
+  "updatedAt": 1797505039855
+ },
+ {
+  "id": "p-indiego-glocksee-hannover-2027-01-16",
+  "club": "indiego-glocksee-hannover",
+  "date": "2027-01-16",
+  "time": "ab 22:00",
+  "title": "CLX Turbo v3 (Benski's B-Day Bash)",
+  "djs": [
+   "Benski",
+   "Blooom",
+   "dxrvo",
+   "DJ Eurovox",
+   "Luise",
+   "Session Restore"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600496",
+  "url": "https://www.technoairlines.com/event/clx-turbo-v3-benskis-b-day-bash-indiego-glocksee-2027-01-16",
+  "addedAt": 1797505039855,
+  "updatedAt": 1797505039855
+ },
+ {
+  "id": "p-wdm-hannover-2027-01-23",
+  "club": "wdm-hannover",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Parallelwelten",
+  "djs": [
+   "5euroGoldi",
+   "Dj Kuschelschal",
+   "ISHAPE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601158",
+  "url": "https://www.technoairlines.com/event/parallelwelten-wdm-2027-01-23",
+  "addedAt": 1797505039855,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-indiego-glocksee-hannover-2027-01-29",
+  "club": "indiego-glocksee-hannover",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "ЯOTOR with BAUGRUPPE90, Caniche & bours",
+  "djs": [
+   "BAUGRUPPE90",
+   "Caniche",
+   "Bours?",
+   "dxrvo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608847",
+  "url": "https://www.technoairlines.com/event/%d1%8fotor-with-baugruppe90-caniche-bours-indiego-glocksee-2027-01-29",
+  "addedAt": 1797505039855,
+  "updatedAt": 1797505039855
+ },
+ {
+  "id": "p-wdm-hannover-2027-01-29",
+  "club": "wdm-hannover",
+  "date": "2027-01-29",
+  "time": "23:00–06:00",
+  "title": "STIGMA",
+  "djs": [],
+  "price": "ab 10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2601160",
+  "url": "https://ra.co/events/2601160",
+  "addedAt": 1797505039855,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-wdm-hannover-2027-01-30",
+  "club": "wdm-hannover",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "EXIT with AEREA LIVE x SHDW",
+  "djs": [
+   "AEREA",
+   "SHDW",
+   "Gina Demarchi",
+   "J-DEK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2567610",
+  "url": "https://www.technoairlines.com/event/exit-with-aerea-live-x-shdw-wdm-2027-01-30",
+  "addedAt": 1797505039855,
+  "updatedAt": 1797505039855
+ },
+ {
+  "id": "p-wdm-hannover-2027-01-16",
+  "club": "wdm-hannover",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "OBSESSION with Philippa Pacho & Glaskin",
+  "djs": [
+   "Philippa Pacho",
+   "Glaskin",
+   "co:co",
+   "Worthmann"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611877",
+  "url": "https://www.technoairlines.com/event/obsession-with-philippa-pacho-glaskin-wdm-2027-01-16",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-wdm-hannover-2027-01-22",
+  "club": "wdm-hannover",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Klubnacht with KOWOSLKI ANL",
+  "djs": [
+   "KOWOLSKI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617824",
+  "url": "https://www.technoairlines.com/event/klubnacht-with-kowoslki-anl-wdm-2027-01-22",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-wdm-hannover-2027-01-15",
+  "club": "wdm-hannover",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Euphoria Flintanight",
+  "djs": [
+   "filapa",
+   "Cat-J"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617779",
+  "url": "https://www.technoairlines.com/event/euphoria-flintanight-wdm-2027-01-15",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-wdm-hannover-2027-02-20",
+  "club": "wdm-hannover",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Obsession with Colin Benders & Freddy K",
+  "djs": [
+   "Colin Benders",
+   "Freddy K",
+   "J-DEK",
+   "bauhof"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617742",
+  "url": "https://www.technoairlines.com/event/obsession-with-colin-benders-freddy-k-wdm-2027-02-20",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-wdm-hannover-2027-01-29-2",
+  "club": "wdm-hannover",
+  "date": "2027-01-29",
+  "time": "23:00–06:00",
+  "title": "WDM Klubnacht w/ Lenn Reich, Szunflower, Vektra",
+  "djs": [
+   "Vektra",
+   "Szunflower",
+   "Lenn Reich"
+  ],
+  "price": "ab 10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2617826",
+  "url": "https://www.technoairlines.com/event/wdm-klubnacht-w-lenn-reich-szunflower-vektra-wdm-2027-01-29",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-wdm-hannover-2027-02-05",
+  "club": "wdm-hannover",
+  "date": "2027-02-05",
+  "time": "23:00–06:00",
+  "title": "WDM Klubnacht with 3,142, Van Kost & VIVUS",
+  "djs": [
+   "vanKost",
+   "VIVUS",
+   "3,142"
+  ],
+  "price": "ab 10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2617845",
+  "url": "https://www.technoairlines.com/event/wdm-klubnacht-with-3142-van-kost-vivus-wdm-2027-02-05",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-wdm-hannover-2027-02-12",
+  "club": "wdm-hannover",
+  "date": "2027-02-12",
+  "time": "23:00–06:00",
+  "title": "FREMD X WDM",
+  "djs": [
+   "YASS CHÄTTMANN",
+   "Tom F",
+   "S2TF"
+  ],
+  "price": "ab 10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2617863",
+  "url": "https://www.technoairlines.com/event/fremd-x-wdm-wdm-2027-02-12",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-indiego-glocksee-hannover-2027-02-26",
+  "club": "indiego-glocksee-hannover",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "AOS W/ MCR-T & MANY MORE",
+  "djs": [
+   "MCR-T",
+   "Carluschka",
+   "MATHILDA",
+   "Schwesta P",
+   "DJ SOURCE",
+   "EliaHaze",
+   "SZELEST"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597002",
+  "url": "https://www.technoairlines.com/event/aos-w-mcr-t-dj-aya-many-more-wdm-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-wdm-hannover-2027-02-27",
+  "club": "wdm-hannover",
+  "date": "2027-02-27",
+  "time": "ab 22:00",
+  "title": "EXIT with Svetec, Nachtigaller, Kotorri",
+  "djs": [
+   "Svetec",
+   "Nachtigaller",
+   "Kotorri",
+   "KLEINBACH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605828",
+  "url": "https://www.technoairlines.com/event/exit-with-svetec-nachtigaller-kotorri-wdm-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
