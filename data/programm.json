@@ -1556,22 +1556,6 @@
   "updatedAt": 1797504816791
  },
  {
-  "id": "p-cieloterra-rom-2027-01-15",
-  "club": "cieloterra-rom",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "15|01|27 RR pres QUEST",
-  "djs": [
-   "Quest (IT)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599275",
-  "url": "https://www.technoairlines.com/event/rr-pres-quest-cieloterra-2027-01-15",
-  "addedAt": 1797504748699,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-das-zimmer-mannheim-2027-01-15",
   "club": "das-zimmer-mannheim",
   "date": "2027-01-15",
@@ -3867,22 +3851,6 @@
   "ticketUrl": "https://ra.co/events/2611897",
   "url": "https://www.technoairlines.com/event/c12-x-furie-c12-2027-01-29",
   "addedAt": 1797591119341,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-cieloterra-rom-2027-01-29",
-  "club": "cieloterra-rom",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "29|0127 Rebel Rebel PRES AEREA LIVE",
-  "djs": [
-   "AEREA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2601521",
-  "url": "https://www.technoairlines.com/event/2901-rebel-rebel-pres-aerea-live-cieloterra-2027-01-29",
-  "addedAt": 1797504748699,
   "updatedAt": 1798023364839
  },
  {
@@ -6925,25 +6893,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-brancaleone-rom-2027-01-09",
-  "club": "brancaleone-rom",
-  "date": "2027-01-09",
-  "time": "ab 22:30",
-  "title": "GATE NACHT",
-  "djs": [
-   "Paula Sanz",
-   "Pug.",
-   "Soffice",
-   "Jacopo Forli"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602967",
-  "url": "https://www.technoairlines.com/event/gate-tba-tba-2027-01-09",
-  "addedAt": 1797850201641,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-amber-s-manchester-2027-02-12",
   "club": "amber-s-manchester",
   "date": "2027-02-12",
@@ -8423,40 +8372,6 @@
   "url": "https://www.technoairlines.com/event/hard-rave-special-artifact-03-kindergarten-2027-01-05",
   "addedAt": 1798023084487,
   "updatedAt": 1798541560985
- },
- {
-  "id": "p-lanificio-159-rom-2027-01-23",
-  "club": "lanificio-159-rom",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "Silencio X Lanificio with Ø Phase, Gabriele Santucci, Fasin",
-  "djs": [
-   "Ø [Phase]",
-   "Gabriele Santucci"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614767",
-  "url": "https://www.technoairlines.com/event/silencio-x-lanificio-with-o-phase-gabriele-santucci-fasin-lanificio-159-2027-01-23",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-cieloterra-rom-2027-02-12",
-  "club": "cieloterra-rom",
-  "date": "2027-02-12",
-  "time": "ab 23:00",
-  "title": "12|02|27 Adiel INVITES DjRUM",
-  "djs": [
-   "Adiel",
-   "DjRUM"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614700",
-  "url": "https://www.technoairlines.com/event/120227-adiel-invites-djrum-cieloterra-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
  },
  {
   "id": "p-teritorija-riga-2027-02-12",
@@ -11909,22 +11824,6 @@
   "updatedAt": 1798455163690
  },
  {
-  "id": "p-cinecitta-world-rom-2027-01-16",
-  "club": "cinecitta-world-rom",
-  "date": "2027-01-16",
-  "time": "23:00–05:00",
-  "title": "NEON pres Fantasm at Terminal 1",
-  "djs": [
-   "Fantasm"
-  ],
-  "price": "30 €",
-  "priceMin": 30,
-  "ticketUrl": "https://ra.co/events/2618100",
-  "url": "https://www.technoairlines.com/event/neon-pres-fantasm-at-terminal-1-cinecitta-world-2027-01-16",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
- },
- {
   "id": "p-romantica-stuttgart-2027-01-08",
   "club": "romantica-stuttgart",
   "date": "2027-01-08",
@@ -13539,22 +13438,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.anthony-rother.com/dates.html",
   "url": "https://www.technoairlines.com/event/anthony-rother-at-gare-porto-gare-porto-2027-02-26",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-cieloterra-rom-2027-02-26",
-  "club": "cieloterra-rom",
-  "date": "2027-02-26",
-  "time": "ab 23:00",
-  "title": "26|02|27 RR pres Chlär",
-  "djs": [
-   "Chlär"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613586",
-  "url": "https://www.technoairlines.com/event/260227-rr-pres-chlar-cieloterra-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
@@ -45141,6 +45024,172 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2610953",
   "url": "https://www.technoairlines.com/event/eerie-4th-anniversary-ankali-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-cieloterra-rom-2027-01-15",
+  "club": "cieloterra-rom",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "15|01|27 RR pres QUEST",
+  "djs": [
+   "Quest (IT)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599275",
+  "url": "https://www.technoairlines.com/event/rr-pres-quest-cieloterra-2027-01-15",
+  "addedAt": 1797504748699,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-cieloterra-rom-2027-01-29",
+  "club": "cieloterra-rom",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "29|0127 Rebel Rebel PRES AEREA LIVE",
+  "djs": [
+   "AEREA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601521",
+  "url": "https://www.technoairlines.com/event/2901-rebel-rebel-pres-aerea-live-cieloterra-2027-01-29",
+  "addedAt": 1797504748699,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-brancaleone-rom-2027-01-09",
+  "club": "brancaleone-rom",
+  "date": "2027-01-09",
+  "time": "ab 22:30",
+  "title": "GATE NACHT",
+  "djs": [
+   "Paula Sanz",
+   "Pug.",
+   "Soffice",
+   "Jacopo Forli"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602967",
+  "url": "https://www.technoairlines.com/event/gate-tba-tba-2027-01-09",
+  "addedAt": 1797850201641,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-lanificio-159-rom-2027-01-23",
+  "club": "lanificio-159-rom",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Silencio X Lanificio with Ø Phase, Gabriele Santucci, Fasin",
+  "djs": [
+   "Ø [Phase]",
+   "Gabriele Santucci"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614767",
+  "url": "https://www.technoairlines.com/event/silencio-x-lanificio-with-o-phase-gabriele-santucci-fasin-lanificio-159-2027-01-23",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-cieloterra-rom-2027-02-12",
+  "club": "cieloterra-rom",
+  "date": "2027-02-12",
+  "time": "ab 23:00",
+  "title": "12|02|27 Adiel INVITES DjRUM",
+  "djs": [
+   "Adiel",
+   "DjRUM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614700",
+  "url": "https://www.technoairlines.com/event/120227-adiel-invites-djrum-cieloterra-2027-02-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-cinecitta-world-rom-2027-01-16",
+  "club": "cinecitta-world-rom",
+  "date": "2027-01-16",
+  "time": "23:00–05:00",
+  "title": "NEON pres Fantasm at Terminal 1",
+  "djs": [
+   "Fantasm"
+  ],
+  "price": "30 €",
+  "priceMin": 30,
+  "ticketUrl": "https://ra.co/events/2618100",
+  "url": "https://www.technoairlines.com/event/neon-pres-fantasm-at-terminal-1-cinecitta-world-2027-01-16",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-cieloterra-rom-2027-02-26",
+  "club": "cieloterra-rom",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "26|02|27 RR pres Chlär",
+  "djs": [
+   "Chlär"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613586",
+  "url": "https://www.technoairlines.com/event/260227-rr-pres-chlar-cieloterra-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-cieloterra-rom-2027-01-22",
+  "club": "cieloterra-rom",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "NEON pres Yoshiko",
+  "djs": [
+   "Yoshiko"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2621486",
+  "url": "https://www.technoairlines.com/event/neon-pres-yoshiko-cieloterra-2027-01-22",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-cieloterra-rom-2027-02-20",
+  "club": "cieloterra-rom",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "NEON pres Airod",
+  "djs": [
+   "AIROD"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2621490",
+  "url": "https://www.technoairlines.com/event/neon-pres-airod-cieloterra-2027-02-20",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-cinecitta-world-rom-2027-02-27",
+  "club": "cinecitta-world-rom",
+  "date": "2027-02-27",
+  "time": "ab 23:00",
+  "title": "NEON pres Vieze Asbak b2b Kruety all night long",
+  "djs": [
+   "Vieze Asbak",
+   "Kruelty"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618284",
+  "url": "https://www.technoairlines.com/event/neon-pres-vieze-asbak-b2b-kruety-all-night-long-cinecitta-world-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
