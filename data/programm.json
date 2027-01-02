@@ -153,23 +153,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-fusion-club-munster-2027-01-02",
-  "club": "fusion-club-munster",
-  "date": "2027-01-02",
-  "time": "ab 23:00",
-  "title": "Wir Kinder vom Hawerkamp - Keller Ediiton",
-  "djs": [
-   "Dennis Siemion",
-   "Ulla"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2589315",
-  "url": "https://www.technoairlines.com/event/wir-kinder-vom-hawerkamp-keller-ediiton-fusion-club-2027-01-02",
-  "addedAt": 1797505056102,
-  "updatedAt": 1797505056102
- },
- {
   "id": "p-jaeger-oslo-2027-01-02",
   "club": "jaeger-oslo",
   "date": "2027-01-02",
@@ -1384,20 +1367,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-fusion-club-munster-2027-01-09",
-  "club": "fusion-club-munster",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "Richtig dick Techno with Tiefundton, Felix Reichelt, Sagezza",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2593568",
-  "url": "https://www.technoairlines.com/event/richtig-dick-techno-with-tiefundton-felix-reichelt-sagezza-fusion-club-2027-01-09",
-  "addedAt": 1797505056102,
-  "updatedAt": 1797505056102
- },
- {
   "id": "p-gare-porto-porto-2027-01-09",
   "club": "gare-porto-porto",
   "date": "2027-01-09",
@@ -2566,23 +2535,6 @@
   "url": "https://www.technoairlines.com/event/hungarian-techno-night-akvarium-klub-2027-01-16",
   "addedAt": 1797591231720,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-amp-munster-2027-01-16",
-  "club": "amp-munster",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "PANORAMA pres. Paqué, Tukawa, Klara K b2b Vinur",
-  "djs": [
-   "Paqué",
-   "Vinur"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2604735",
-  "url": "https://www.technoairlines.com/event/panorama-amp-2027-01-16",
-  "addedAt": 1797505056102,
-  "updatedAt": 1798109577670
  },
  {
   "id": "p-badaboum-paris-2027-01-16",
@@ -4336,20 +4288,6 @@
   "updatedAt": 1797504786683
  },
  {
-  "id": "p-amp-munster-2027-01-23",
-  "club": "amp-munster",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "SHIFT",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2587831",
-  "url": "https://www.technoairlines.com/event/shift-amp-2027-01-23",
-  "addedAt": 1797505056102,
-  "updatedAt": 1797505056102
- },
- {
   "id": "p-azimut-turin-2027-01-23",
   "club": "azimut-turin",
   "date": "2027-01-23",
@@ -5104,20 +5042,6 @@
   "url": "https://www.technoairlines.com/event/ambers-presents-dillinja-kahn-neek-vs-gorgon-sound-mixtress-ambers-2027-01-29",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
- },
- {
-  "id": "p-amp-munster-2027-01-29",
-  "club": "amp-munster",
-  "date": "2027-01-29",
-  "time": "ab 23:59",
-  "title": "ENDSTATION SEHNSUCHT",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2589022",
-  "url": "https://www.technoairlines.com/event/endstation-sehnsucht-amp-2027-01-29",
-  "addedAt": 1797505056102,
-  "updatedAt": 1797505056102
  },
  {
   "id": "p-arzenal-budapest-2027-01-29",
@@ -7468,26 +7392,6 @@
   "url": "https://www.technoairlines.com/event/fuse-presents-uberkikz-b2b-residency-night-fuse-2027-02-06",
   "addedAt": 1797591677111,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-fusion-club-munster-2027-02-06",
-  "club": "fusion-club-munster",
-  "date": "2027-02-06",
-  "time": "ab 23:00",
-  "title": "Techno Rulez! x Bassgeflüster",
-  "djs": [
-   "Klanglos",
-   "Mark Dekoda",
-   "Sylvie Miles",
-   "OLEA",
-   "Tiko"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2586332",
-  "url": "https://www.technoairlines.com/event/techno-rulez-x-bassgefluster-fusion-club-2027-02-06",
-  "addedAt": 1797505056102,
-  "updatedAt": 1797505056102
  },
  {
   "id": "p-hidden-manchester-2027-02-06",
@@ -10369,41 +10273,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-amp-munster-2027-01-15",
-  "club": "amp-munster",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "lumen",
-  "djs": [
-   "AEKO",
-   "PERAMORE",
-   "Bsquared"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613497",
-  "url": "https://www.technoairlines.com/event/lumen-amp-2027-01-15",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-fusion-club-munster-2027-02-13",
-  "club": "fusion-club-munster",
-  "date": "2027-02-13",
-  "time": "ab 23:00",
-  "title": "Pump x Natte Visstick, Kotorri & Nachtigaller",
-  "djs": [
-   "Kotorri",
-   "Natte Visstick"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/pump-x-natte-visstick-kotorri-nachtigaller-munster-fusion-club-2027-02-13-Cfws2CPXcck4HG1kvLPQH",
-  "url": "https://www.technoairlines.com/event/pump-x-natte-visstick-kotorri-nachtigaller-fusion-club-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798628018517
- },
- {
   "id": "p-die-rakete-nurnberg-2027-01-05",
   "club": "die-rakete-nurnberg",
   "date": "2027-01-05",
@@ -12614,25 +12483,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-amp-munster-2027-01-09",
-  "club": "amp-munster",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "SPEKTRUM",
-  "djs": [
-   "Cufme",
-   "ADRENALINA",
-   "Vinur",
-   "dylliboi_91"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615708",
-  "url": "https://www.technoairlines.com/event/spektrum-amp-2027-01-09",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-audiodrome-alive-club-turin-2027-01-29",
   "club": "audiodrome-alive-club-turin",
   "date": "2027-01-29",
@@ -13586,24 +13436,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2581672",
   "url": "https://www.technoairlines.com/event/alisha-supersonic-presents-das-zimmer-2027-02-19",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-amp-munster-2027-02-19",
-  "club": "amp-munster",
-  "date": "2027-02-19",
-  "time": "ab 23:59",
-  "title": "Taktwerk Invites",
-  "djs": [
-   "Toobris",
-   "Vilchezz",
-   "BENZA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2585657",
-  "url": "https://www.technoairlines.com/event/taktwerk-invites-amp-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  },
@@ -14583,23 +14415,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Dan-Shake-All-Night-Long/43205208/?sktag=15926",
   "url": "https://www.technoairlines.com/event/the-loft-dan-shake-all-night-long-the-loft-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-amp-munster-2027-02-20",
-  "club": "amp-munster",
-  "date": "2027-02-20",
-  "time": "ab 23:59",
-  "title": "PANORAMA pres. DARTSKY aka DART b2b Kyle Starkey",
-  "djs": [
-   "DART",
-   "Kyle Starkey"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2584958",
-  "url": "https://www.technoairlines.com/event/panorama-amp-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  },
@@ -44917,6 +44732,207 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2548346",
   "url": "https://www.technoairlines.com/event/fck-fantasm-zenith-die-kulturhalle-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-fusion-club-munster-2027-01-02",
+  "club": "fusion-club-munster",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Wir Kinder vom Hawerkamp - Keller Ediiton",
+  "djs": [
+   "Dennis Siemion",
+   "Ulla"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589315",
+  "url": "https://www.technoairlines.com/event/wir-kinder-vom-hawerkamp-keller-ediiton-fusion-club-2027-01-02",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
+ },
+ {
+  "id": "p-fusion-club-munster-2027-01-09",
+  "club": "fusion-club-munster",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Richtig dick Techno with Tiefundton, Felix Reichelt, Sagezza",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593568",
+  "url": "https://www.technoairlines.com/event/richtig-dick-techno-with-tiefundton-felix-reichelt-sagezza-fusion-club-2027-01-09",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
+ },
+ {
+  "id": "p-amp-munster-2027-01-16",
+  "club": "amp-munster",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "PANORAMA pres. Paqué, Tukawa, Klara K b2b Vinur",
+  "djs": [
+   "Paqué",
+   "Vinur"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604735",
+  "url": "https://www.technoairlines.com/event/panorama-amp-2027-01-16",
+  "addedAt": 1797505056102,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-amp-munster-2027-01-23",
+  "club": "amp-munster",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "SHIFT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587831",
+  "url": "https://www.technoairlines.com/event/shift-amp-2027-01-23",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
+ },
+ {
+  "id": "p-amp-munster-2027-01-29",
+  "club": "amp-munster",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "ENDSTATION SEHNSUCHT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589022",
+  "url": "https://www.technoairlines.com/event/endstation-sehnsucht-amp-2027-01-29",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
+ },
+ {
+  "id": "p-fusion-club-munster-2027-02-06",
+  "club": "fusion-club-munster",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Techno Rulez! x Bassgeflüster",
+  "djs": [
+   "Klanglos",
+   "Mark Dekoda",
+   "Sylvie Miles",
+   "OLEA",
+   "Tiko"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586332",
+  "url": "https://www.technoairlines.com/event/techno-rulez-x-bassgefluster-fusion-club-2027-02-06",
+  "addedAt": 1797505056102,
+  "updatedAt": 1797505056102
+ },
+ {
+  "id": "p-amp-munster-2027-01-15",
+  "club": "amp-munster",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "lumen",
+  "djs": [
+   "AEKO",
+   "PERAMORE",
+   "Bsquared"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613497",
+  "url": "https://www.technoairlines.com/event/lumen-amp-2027-01-15",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-fusion-club-munster-2027-02-13",
+  "club": "fusion-club-munster",
+  "date": "2027-02-13",
+  "time": "ab 23:00",
+  "title": "Pump x Natte Visstick, Kotorri & Nachtigaller",
+  "djs": [
+   "Kotorri",
+   "Natte Visstick"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/pump-x-natte-visstick-kotorri-nachtigaller-munster-fusion-club-2027-02-13-Cfws2CPXcck4HG1kvLPQH",
+  "url": "https://www.technoairlines.com/event/pump-x-natte-visstick-kotorri-nachtigaller-fusion-club-2027-02-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-amp-munster-2027-01-09",
+  "club": "amp-munster",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "SPEKTRUM",
+  "djs": [
+   "Cufme",
+   "ADRENALINA",
+   "Vinur",
+   "dylliboi_91"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615708",
+  "url": "https://www.technoairlines.com/event/spektrum-amp-2027-01-09",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-amp-munster-2027-02-19",
+  "club": "amp-munster",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "Taktwerk Invites",
+  "djs": [
+   "Toobris",
+   "Vilchezz",
+   "BENZA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585657",
+  "url": "https://www.technoairlines.com/event/taktwerk-invites-amp-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-amp-munster-2027-02-20",
+  "club": "amp-munster",
+  "date": "2027-02-20",
+  "time": "ab 23:59",
+  "title": "PANORAMA pres. DARTSKY aka DART b2b Kyle Starkey",
+  "djs": [
+   "DART",
+   "Kyle Starkey"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584958",
+  "url": "https://www.technoairlines.com/event/panorama-amp-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-amp-munster-2027-02-27",
+  "club": "amp-munster",
+  "date": "2027-02-27",
+  "time": "23:59–07:00",
+  "title": "ENDSTATION SEHNSUCHT",
+  "djs": [
+   "nordcorreia.mp3"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588142",
+  "url": "https://www.technoairlines.com/event/endstation-sehnsucht-amp-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
