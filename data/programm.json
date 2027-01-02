@@ -4574,24 +4574,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-ministerium-club-lissabon-2027-01-16",
-  "club": "ministerium-club-lissabon",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "K25 - KALIMODJO 25th Anniversary",
-  "djs": [
-   "Black Sun Empire",
-   "DJ Hybrid",
-   "Ruim"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2609802",
-  "url": "https://www.technoairlines.com/event/k25-kalimodjo-25th-anniversary-tba-2027-01-16",
-  "addedAt": 1797591205861,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-ministry-of-sound-london-2027-01-16",
   "club": "ministry-of-sound-london",
   "date": "2027-01-16",
@@ -17132,25 +17114,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-lux-fragil-lissabon-2027-01-02",
-  "club": "lux-fragil-lissabon",
-  "date": "2027-01-02",
-  "time": "ab 23:00",
-  "title": "Josh Wink, Rui Vargas, Nicolle Velcro, Varela",
-  "djs": [
-   "Rui Vargas",
-   "Josh Wink",
-   "Varela",
-   "Nicolle Velcro"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614194",
-  "url": "https://www.technoairlines.com/event/josh-wink-rui-vargas-nicolle-velcro-varela-lux-fragil-2027-01-02",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-plano-b-porto-2027-01-02",
   "club": "plano-b-porto",
   "date": "2027-01-02",
@@ -19451,54 +19414,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-lx-factory-lissabon-2027-01-09",
-  "club": "lx-factory-lissabon",
-  "date": "2027-01-09",
-  "time": "ab 19:00",
-  "title": "Ritmo fulcral presents: Daniele Baldelli",
-  "djs": [
-   "Daniele Baldelli"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2601645",
-  "url": "https://www.technoairlines.com/event/ritmo-fulcral-presents-daniele-baldelli-collect-lx-factory-2027-01-09",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-lx-factory-lissabon-2027-01-23",
-  "club": "lx-factory-lissabon",
-  "date": "2027-01-23",
-  "time": "ab 19:00",
-  "title": "Collect LX Factory presents... Noizar ( Wicked Bass )",
-  "djs": [
-   "Noizar"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605995",
-  "url": "https://www.technoairlines.com/event/collect-lx-factory-presents-noizar-wicked-bass-collect-lx-factory-2027-01-23",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-lx-factory-lissabon-2027-01-30",
-  "club": "lx-factory-lissabon",
-  "date": "2027-01-30",
-  "time": "ab 19:00",
-  "title": "Collect LX Factory presents...Thomas Melchior ( Perlon )",
-  "djs": [
-   "Thomas Melchior"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605996",
-  "url": "https://www.technoairlines.com/event/collect-lx-factory-presents-thomas-melchior-perlon-collect-lx-factory-2027-01-30",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-boogaloo-zagreb-2027-01-22",
   "club": "boogaloo-zagreb",
   "date": "2027-01-22",
@@ -21164,23 +21079,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2521038",
   "url": "https://www.technoairlines.com/event/kinky-on-tour-leipzig-westhafen-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-lx-factory-lissabon-2027-02-20",
-  "club": "lx-factory-lissabon",
-  "date": "2027-02-20",
-  "time": "ab 19:00",
-  "title": "Collect LX Factory presents...Swayzak (live)",
-  "djs": [
-   "Swayzak",
-   "Nick Craddock"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2609034",
-  "url": "https://www.technoairlines.com/event/collect-lx-factory-presents-swayzak-live-collect-lx-factory-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  },
@@ -24140,26 +24038,6 @@
   "updatedAt": 1798628018517
  },
  {
-  "id": "p-ministerium-club-lissabon-2027-01-09",
-  "club": "ministerium-club-lissabon",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "Riktus - 2027 Open Season with Skryption",
-  "djs": [
-   "Skryption",
-   "GAIVEU",
-   "La Vera Notte",
-   "Madson Carpenter",
-   "Række"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619278",
-  "url": "https://www.technoairlines.com/event/riktus-2027-open-season-with-skryption-ministerium-club-2027-01-09",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
   "id": "p-xoyo-london-2027-02-13",
   "club": "xoyo-london",
   "date": "2027-02-13",
@@ -25014,22 +24892,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2620107",
   "url": "https://www.technoairlines.com/event/pearl-kangding-ray-fr-kaiku-2027-01-15",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-lx-factory-lissabon-2027-02-13",
-  "club": "lx-factory-lissabon",
-  "date": "2027-02-13",
-  "time": "ab 19:00",
-  "title": "Collect LX Factory presents... Sansibar",
-  "djs": [
-   "Sansibar"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620039",
-  "url": "https://www.technoairlines.com/event/collect-lx-factory-presents-sansibar-collect-lx-factory-2027-02-13",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
  },
@@ -44591,6 +44453,176 @@
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/zweiter-akt-our-2nd-rave-of-2027-cologne-by-bloomcast-x-art-of-urban-life-cologne-helios37-2027-01-15-CiZxqrCMQgEuhQx1mWRti",
   "url": "https://www.technoairlines.com/event/zweiter-akt-our-2nd-rave-of-2027-cologne-by-bloomcast-x-art-of-urban-helios37-2027-01-15",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-ministerium-club-lissabon-2027-01-16",
+  "club": "ministerium-club-lissabon",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "K25 - KALIMODJO 25th Anniversary",
+  "djs": [
+   "Black Sun Empire",
+   "DJ Hybrid",
+   "Ruim"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609802",
+  "url": "https://www.technoairlines.com/event/k25-kalimodjo-25th-anniversary-tba-2027-01-16",
+  "addedAt": 1797591205861,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-lux-fragil-lissabon-2027-01-02",
+  "club": "lux-fragil-lissabon",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Josh Wink, Rui Vargas, Nicolle Velcro, Varela",
+  "djs": [
+   "Rui Vargas",
+   "Josh Wink",
+   "Varela",
+   "Nicolle Velcro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614194",
+  "url": "https://www.technoairlines.com/event/josh-wink-rui-vargas-nicolle-velcro-varela-lux-fragil-2027-01-02",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-lx-factory-lissabon-2027-01-09",
+  "club": "lx-factory-lissabon",
+  "date": "2027-01-09",
+  "time": "ab 19:00",
+  "title": "Ritmo fulcral presents: Daniele Baldelli",
+  "djs": [
+   "Daniele Baldelli"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601645",
+  "url": "https://www.technoairlines.com/event/ritmo-fulcral-presents-daniele-baldelli-collect-lx-factory-2027-01-09",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-lx-factory-lissabon-2027-01-23",
+  "club": "lx-factory-lissabon",
+  "date": "2027-01-23",
+  "time": "ab 19:00",
+  "title": "Collect LX Factory presents... Noizar ( Wicked Bass )",
+  "djs": [
+   "Noizar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605995",
+  "url": "https://www.technoairlines.com/event/collect-lx-factory-presents-noizar-wicked-bass-collect-lx-factory-2027-01-23",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-lx-factory-lissabon-2027-01-30",
+  "club": "lx-factory-lissabon",
+  "date": "2027-01-30",
+  "time": "ab 19:00",
+  "title": "Collect LX Factory presents...Thomas Melchior ( Perlon )",
+  "djs": [
+   "Thomas Melchior"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605996",
+  "url": "https://www.technoairlines.com/event/collect-lx-factory-presents-thomas-melchior-perlon-collect-lx-factory-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-lx-factory-lissabon-2027-02-20",
+  "club": "lx-factory-lissabon",
+  "date": "2027-02-20",
+  "time": "ab 19:00",
+  "title": "Collect LX Factory presents...Swayzak (live)",
+  "djs": [
+   "Swayzak",
+   "Nick Craddock"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609034",
+  "url": "https://www.technoairlines.com/event/collect-lx-factory-presents-swayzak-live-collect-lx-factory-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-ministerium-club-lissabon-2027-01-09",
+  "club": "ministerium-club-lissabon",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Riktus - 2027 Open Season with Skryption",
+  "djs": [
+   "Skryption",
+   "GAIVEU",
+   "La Vera Notte",
+   "Madson Carpenter",
+   "Række"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619278",
+  "url": "https://www.technoairlines.com/event/riktus-2027-open-season-with-skryption-ministerium-club-2027-01-09",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-lx-factory-lissabon-2027-02-13",
+  "club": "lx-factory-lissabon",
+  "date": "2027-02-13",
+  "time": "ab 19:00",
+  "title": "Collect LX Factory presents... Sansibar",
+  "djs": [
+   "Sansibar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620039",
+  "url": "https://www.technoairlines.com/event/collect-lx-factory-presents-sansibar-collect-lx-factory-2027-02-13",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-ministerium-club-lissabon-2027-02-27",
+  "club": "ministerium-club-lissabon",
+  "date": "2027-02-27",
+  "time": "23:00–08:00",
+  "title": "Minimalista Club / Lineup + art exhibition TBA",
+  "djs": [],
+  "price": "10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2614296",
+  "url": "https://www.technoairlines.com/event/minimalista-club-lineup-art-exhibition-tba-ministerium-club-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-lx-factory-lissabon-2027-02-07",
+  "club": "lx-factory-lissabon",
+  "date": "2027-02-07",
+  "time": "ab 16:00",
+  "title": "Guava Jamz W/ Giles Smith",
+  "djs": [
+   "Giles Smith",
+   "Conrad Lee",
+   "idaH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612151",
+  "url": "https://www.technoairlines.com/event/guava-jamz-w-giles-smith-radial-2027-02-07",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
