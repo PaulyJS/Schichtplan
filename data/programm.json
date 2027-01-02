@@ -139,22 +139,6 @@
   "updatedAt": 1797505326336
  },
  {
-  "id": "p-culture-box-kopenhagen-2027-01-02",
-  "club": "culture-box-kopenhagen",
-  "date": "2027-01-02",
-  "time": "ab 22:00",
-  "title": "TRANCEX: Sacred Secret / Estefano Haze / Novotech / Flexus / Arya",
-  "djs": [
-   "ARYA (DK)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602957",
-  "url": "https://www.technoairlines.com/event/trancex-sacred-secret-estefano-haze-novotech-flexus-arya-culture-box-2027-01-02",
-  "addedAt": 1797591106742,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-das-werk-wien-2027-01-02",
   "club": "das-werk-wien",
   "date": "2027-01-02",
@@ -1224,26 +1208,6 @@
   "updatedAt": 1797505303220
  },
  {
-  "id": "p-culture-box-kopenhagen-2027-01-08",
-  "club": "culture-box-kopenhagen",
-  "date": "2027-01-08",
-  "time": "ab 22:00",
-  "title": "Roll As One: Johannes Astrup / Aerocell / avoN / HIGHL4ND3R / Ziggy Stardubb",
-  "djs": [
-   "Johannes Astrup",
-   "Aerocell",
-   "avoN",
-   "HIGHL4ND3R",
-   "Ziggy Stardubb"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2572756",
-  "url": "https://www.technoairlines.com/event/roll-as-one-johannes-astrup-aerocell-avon-highl4nd3r-ziggy-st-culture-box-2027-01-08",
-  "addedAt": 1797591106742,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-das-werk-wien-2027-01-08",
   "club": "das-werk-wien",
   "date": "2027-01-08",
@@ -2129,26 +2093,6 @@
   "url": "https://www.technoairlines.com/event/homostash-wet-january-rave-colours-hoxton-2027-01-09",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
- },
- {
-  "id": "p-culture-box-kopenhagen-2027-01-09",
-  "club": "culture-box-kopenhagen",
-  "date": "2027-01-09",
-  "time": "ab 22:00",
-  "title": "Spada [ALBUM TOUR] / FREDE [NO] B2B QAZI / Business Risky / BÏRDIE",
-  "djs": [
-   "Spada",
-   "Frede (NO)",
-   "Qazi",
-   "Business Risky",
-   "BÏRDIE"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2578156",
-  "url": "https://www.technoairlines.com/event/spada-album-tour-frede-no-b2b-qazi-business-risky-birdie-culture-box-2027-01-09",
-  "addedAt": 1797591106742,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-das-zimmer-mannheim-2027-01-09",
@@ -3133,22 +3077,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-rust-kopenhagen-2027-01-13",
-  "club": "rust-kopenhagen",
-  "date": "2027-01-13",
-  "time": "ab 20:00",
-  "title": "Absalon Rieper + support: Kamille Molano // RUST",
-  "djs": [
-   "Absalon Rieper"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591568",
-  "url": "https://www.technoairlines.com/event/absalon-rieper-support-kamille-molano-rust-rust-2027-01-13",
-  "addedAt": 1797591106742,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-sneaky-pete-s-edinburgh-2027-01-13",
   "club": "sneaky-pete-s-edinburgh",
   "date": "2027-01-13",
@@ -3531,25 +3459,6 @@
   "url": "https://www.technoairlines.com/event/global-frequencies-cross-club-2027-01-15",
   "addedAt": 1797591633904,
   "updatedAt": 1798714539001
- },
- {
-  "id": "p-culture-box-kopenhagen-2027-01-15",
-  "club": "culture-box-kopenhagen",
-  "date": "2027-01-15",
-  "time": "ab 22:00",
-  "title": "Ruhn Music: Ramy Hasnawe / Stefan Soare / Tr1bu / Elle / DJ Montana / avoN B2B vazkez",
-  "djs": [
-   "Ramy Hasnawe",
-   "Stefan Soare",
-   "avoN",
-   "vazkez"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2589265",
-  "url": "https://www.technoairlines.com/event/ruhn-music-ramy-hasnawe-stefan-soare-tr1bu-elle-dj-montana-culture-box-2027-01-15",
-  "addedAt": 1797591106742,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-das-zimmer-mannheim-2027-01-15",
@@ -4569,26 +4478,6 @@
   "url": "https://www.technoairlines.com/event/fjaak-de-control-club-2027-01-16",
   "addedAt": 1797591352831,
   "updatedAt": 1798109577670
- },
- {
-  "id": "p-culture-box-kopenhagen-2027-01-16",
-  "club": "culture-box-kopenhagen",
-  "date": "2027-01-16",
-  "time": "ab 22:00",
-  "title": "What Happens: Callecat / Pablo Pegar / Tim Andresen / Marsans / AYELEN / Jakob de Wittig / Pab",
-  "djs": [
-   "Callecat",
-   "Pablo Pegar",
-   "Tim Andresen",
-   "AYELEN",
-   "Jakob de Wittig"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606148",
-  "url": "https://www.technoairlines.com/event/what-happens-callecat-pablo-pegar-tim-andresen-marsans-ayelen-culture-box-2027-01-16",
-  "addedAt": 1797591661030,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-das-zimmer-mannheim-2027-01-16",
@@ -5783,22 +5672,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-rust-kopenhagen-2027-01-20",
-  "club": "rust-kopenhagen",
-  "date": "2027-01-20",
-  "time": "ab 20:00",
-  "title": "Tiffi M (SE) // RUST",
-  "djs": [
-   "Tiffi M"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2572873",
-  "url": "https://www.technoairlines.com/event/tiffi-m-se-rust-rust-2027-01-20",
-  "addedAt": 1797591106742,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-the-bongo-club-edinburgh-2027-01-20",
   "club": "the-bongo-club-edinburgh",
   "date": "2027-01-20",
@@ -6059,26 +5932,6 @@
   "url": "https://www.technoairlines.com/event/worn-out-climax-institutes-2027-01-22",
   "addedAt": 1797504873288,
   "updatedAt": 1797504873288
- },
- {
-  "id": "p-culture-box-kopenhagen-2027-01-22",
-  "club": "culture-box-kopenhagen",
-  "date": "2027-01-22",
-  "time": "ab 22:00",
-  "title": "Deas / Elliott Taguchi / KLENA / AZADÎ / Evvolita",
-  "djs": [
-   "Deas",
-   "Elliott Taguchi",
-   "KLENA",
-   "AZADÎ",
-   "Evvolita"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2593810",
-  "url": "https://www.technoairlines.com/event/deas-elliott-taguchi-klena-azadi-evvolita-culture-box-2027-01-22",
-  "addedAt": 1797591661030,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-das-zimmer-mannheim-2027-01-22",
@@ -7204,25 +7057,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-culture-box-kopenhagen-2027-01-23",
-  "club": "culture-box-kopenhagen",
-  "date": "2027-01-23",
-  "time": "ab 22:00",
-  "title": "Multinotes: Lehar / Radeckt / SCHAARUP / GALATIUS / Toté",
-  "djs": [
-   "Lehar",
-   "Radeckt",
-   "SCHAARUP",
-   "GALATIUS"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2594622",
-  "url": "https://www.technoairlines.com/event/multinotes-lehar-radeckt-schaarup-galatius-tote-culture-box-2027-01-23",
-  "addedAt": 1797591661030,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-depo-klub-zagreb-2027-01-23",
   "club": "depo-klub-zagreb",
   "date": "2027-01-23",
@@ -7768,25 +7602,6 @@
   "url": "https://www.technoairlines.com/event/the-north-quarter-fd-fox-redeyes-steo-styke-total-science-phonox-2027-01-23",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
- },
- {
-  "id": "p-poolen-kopenhagen-2027-01-23",
-  "club": "poolen-kopenhagen",
-  "date": "2027-01-23",
-  "time": "ab 22:00",
-  "title": "The Warehouse Project Copenhagen",
-  "djs": [
-   "Ben UFO",
-   "Main Phase",
-   "Ahadadream",
-   "Lou Nour"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2573330",
-  "url": "https://www.technoairlines.com/event/the-warehouse-project-copenhagen-poolen-2027-01-23",
-  "addedAt": 1797591106742,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-radost-fx-prag-2027-01-23",
@@ -10060,30 +9875,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-culture-box-kopenhagen-2027-01-30",
-  "club": "culture-box-kopenhagen",
-  "date": "2027-01-30",
-  "time": "ab 20:00",
-  "title": "Culture Box 22ND BIRTHDAY RAVE",
-  "djs": [
-   "Anders HP",
-   "Anna Logic",
-   "Kallax",
-   "MiniMalene",
-   "Mousan Corr",
-   "Neumann",
-   "Rexie Lex",
-   "Thiim",
-   "Tim Andresen"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600269",
-  "url": "https://www.technoairlines.com/event/culture-box-22nd-birthday-rave-culture-box-2027-01-30",
-  "addedAt": 1797591661030,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-depot-cardiff-2027-01-30",
   "club": "depot-cardiff",
   "date": "2027-01-30",
@@ -11482,25 +11273,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-culture-box-kopenhagen-2027-02-05",
-  "club": "culture-box-kopenhagen",
-  "date": "2027-02-05",
-  "time": "ab 22:00",
-  "title": "Mihai Popoviciu / Ida Daugaard / Fynutzu / YOON / Trackpad",
-  "djs": [
-   "Mihai Popoviciu",
-   "Ida Daugaard",
-   "Fynutzu",
-   "YOON"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599201",
-  "url": "https://www.technoairlines.com/event/mihai-popoviciu-ida-daugaard-fynutzu-yoon-trackpad-culture-box-2027-02-05",
-  "addedAt": 1797591661030,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-das-zimmer-mannheim-2027-02-05",
   "club": "das-zimmer-mannheim",
   "date": "2027-02-05",
@@ -12352,25 +12124,6 @@
   "ticketUrl": "https://ra.co/events/2572772",
   "url": "https://www.technoairlines.com/event/cdvr-5-years-with-magda-cadavra-2027-02-06",
   "addedAt": 1797591685020,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-culture-box-kopenhagen-2027-02-06",
-  "club": "culture-box-kopenhagen",
-  "date": "2027-02-06",
-  "time": "ab 22:00",
-  "title": "Abstraal / NILU / Maria Fagranes / Sports: Catch A / Chrissies / Basis / Softspot / Mojo",
-  "djs": [
-   "Abstraal",
-   "NILU",
-   "Maria Fagranes",
-   "Catch A"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2604001",
-  "url": "https://www.technoairlines.com/event/abstraal-nilu-maria-fagranes-sports-catch-a-chrissies-basis-culture-box-2027-02-06",
-  "addedAt": 1797591661030,
   "updatedAt": 1798023364839
  },
  {
@@ -16766,108 +16519,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-den-anden-side-kopenhagen-2027-01-09",
-  "club": "den-anden-side-kopenhagen",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "DON VITO'S CORNER",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614049",
-  "url": "https://www.technoairlines.com/event/don-vitos-corner-den-anden-side-2027-01-09",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-den-anden-side-kopenhagen-2027-01-15",
-  "club": "den-anden-side-kopenhagen",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "MYCELIUM: NEW SPAWN",
-  "djs": [
-   "Hadone",
-   "Anastasia Kristensen",
-   "Sylvia (ES)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612835",
-  "url": "https://www.technoairlines.com/event/mycelium-new-spawn-den-anden-side-2027-01-15",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-poolen-kopenhagen-2027-01-29",
-  "club": "poolen-kopenhagen",
-  "date": "2027-01-29",
-  "time": "ab 21:00",
-  "title": "Paul van Dyk",
-  "djs": [
-   "Paul van Dyk"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://poolen.dk/",
-  "url": "https://www.technoairlines.com/event/paul-van-dyk-poolen-2027-01-29",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-poolen-kopenhagen-2027-02-06",
-  "club": "poolen-kopenhagen",
-  "date": "2027-02-06",
-  "time": "ab 22:00",
-  "title": "Steve Angello",
-  "djs": [
-   "Steve Angello"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://poolen.dk/",
-  "url": "https://www.technoairlines.com/event/steve-angello-poolen-2027-02-06",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-culture-box-kopenhagen-2027-02-13",
-  "club": "culture-box-kopenhagen",
-  "date": "2027-02-13",
-  "time": "ab 22:00",
-  "title": "SZG / FA999 / Godski / jamadam / KALINKA / Sandy P",
-  "djs": [
-   "SZG",
-   "FA999",
-   "Godski",
-   "jamadam",
-   "DJ Sandy P"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614004",
-  "url": "https://www.technoairlines.com/event/szg-fa999-godski-jamadam-kalinka-sandy-p-culture-box-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-hangaren-kopenhagen-2027-02-13",
-  "club": "hangaren-kopenhagen",
-  "date": "2027-02-13",
-  "time": "ab 23:00",
-  "title": "Kollektiv Turmstrasse (live), Baime, NILU",
-  "djs": [
-   "Kollektiv Turmstrasse",
-   "Baime",
-   "NILU"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2549291",
-  "url": "https://www.technoairlines.com/event/kollektiv-turmstrasse-live-hangaren-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-the-bassement-madrid-2027-01-07",
   "club": "the-bassement-madrid",
   "date": "2027-01-07",
@@ -20555,43 +20206,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-den-anden-side-kopenhagen-2027-01-08",
-  "club": "den-anden-side-kopenhagen",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "MIAW",
-  "djs": [
-   "Alegrando",
-   "RUI n U",
-   "Eva Claudia",
-   "Britney Speed",
-   "Bonni X",
-   "DJ John Key"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615387",
-  "url": "https://www.technoairlines.com/event/miaw-den-anden-side-2027-01-08",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-poolen-kopenhagen-2027-02-05",
-  "club": "poolen-kopenhagen",
-  "date": "2027-02-05",
-  "time": "",
-  "title": "Fantasm",
-  "djs": [
-   "Fantasm"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://poolen.dk/",
-  "url": "https://www.technoairlines.com/event/fantasm-poolen-2027-02-05",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-jasna-1-warschau-2027-01-15",
   "club": "jasna-1-warschau",
   "date": "2027-01-15",
@@ -21647,114 +21261,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2606786",
   "url": "https://www.technoairlines.com/event/sterling-presents-silva-bumpa-friends-kaiku-2027-02-19",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-culture-box-kopenhagen-2027-02-19",
-  "club": "culture-box-kopenhagen",
-  "date": "2027-02-19",
-  "time": "ab 22:00",
-  "title": "VIVI909 / Milo Makua / LELE / Dream Mode: Martinez / DJ Camov",
-  "djs": [
-   "VIVI909",
-   "Milo Makua",
-   "LELE",
-   "Martinez",
-   "DJ Camov"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610715",
-  "url": "https://www.technoairlines.com/event/vivi909-milo-makua-lele-dream-mode-martinez-dj-camov-culture-box-2027-02-19",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-den-anden-side-kopenhagen-2027-01-22",
-  "club": "den-anden-side-kopenhagen",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "Fleur de Minuit @ Den Anden Ende",
-  "djs": [
-   "DJ 2LATE",
-   "Peachlyfe"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616608",
-  "url": "https://www.technoairlines.com/event/fleur-de-minuit-den-anden-ende-den-anden-side-2027-01-22",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-den-anden-side-kopenhagen-2027-01-22-2",
-  "club": "den-anden-side-kopenhagen",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "Whipped #8",
-  "djs": [
-   "MarcelDune",
-   "Mohajer",
-   "Johannes Astrup",
-   "Shaan"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616599",
-  "url": "https://www.technoairlines.com/event/whipped-8-den-anden-side-2027-01-22",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-module-kopenhagen-2027-01-08",
-  "club": "module-kopenhagen",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "MODULE X HUMAN ERROR",
-  "djs": [
-   "Selderv",
-   "ADAPT",
-   "Godski",
-   "Diesel Jens"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614648",
-  "url": "https://www.technoairlines.com/event/module-x-human-error-module-2027-01-08",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-module-kopenhagen-2027-01-09",
-  "club": "module-kopenhagen",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "DIRTY TRANCING X MODULE",
-  "djs": [
-   "Ingvil",
-   "DJ Macid",
-   "CF682",
-   "SONYDIAM"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614902",
-  "url": "https://www.technoairlines.com/event/dirty-trancing-x-module-module-2027-01-09",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-module-kopenhagen-2027-01-30",
-  "club": "module-kopenhagen",
-  "date": "2027-01-30",
-  "time": "ab 17:00",
-  "title": "MODULE X DAY PEOPLE (FREE ENTRY 17.00-19.00)",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610757",
-  "url": "https://www.technoairlines.com/event/module-x-day-people-free-entry-17-00-19-00-module-2027-01-30",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  },
@@ -24075,27 +23581,6 @@
   "updatedAt": 1798455163690
  },
  {
-  "id": "p-module-kopenhagen-2027-01-16",
-  "club": "module-kopenhagen",
-  "date": "2027-01-16",
-  "time": "23:59–08:00",
-  "title": "IMPULSE X MODULE",
-  "djs": [
-   "CENKK",
-   "Baime",
-   "Erik Lyd",
-   "Mousan Corr",
-   "Zinkernaegel",
-   "Aja Gulris"
-  ],
-  "price": "ab 70 DKK (ca. 9 €)",
-  "priceMin": 9,
-  "ticketUrl": "https://ra.co/events/2617806",
-  "url": "https://www.technoairlines.com/event/impulse-x-module-module-2027-01-16",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
- },
- {
   "id": "p-stk47-warehouse-krakau-2027-01-16",
   "club": "stk47-warehouse-krakau",
   "date": "2027-01-16",
@@ -25538,64 +25023,6 @@
   "updatedAt": 1798628018517
  },
  {
-  "id": "p-den-anden-side-kopenhagen-2027-01-16",
-  "club": "den-anden-side-kopenhagen",
-  "date": "2027-01-16",
-  "time": "ab 21:30",
-  "title": "Disco Fatale with Maruwa b2b Prom Night, I.JORDAN, + more",
-  "djs": [
-   "Maruwa",
-   "Prom Night",
-   "I. JORDAN",
-   "NAT (SK)",
-   "Spinning Class",
-   "Dennis DAFG"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619503",
-  "url": "https://www.technoairlines.com/event/disco-fatale-with-maruwa-b2b-prom-night-i-jordan-more-den-anden-side-2027-01-16",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-den-anden-side-kopenhagen-2027-01-23",
-  "club": "den-anden-side-kopenhagen",
-  "date": "2027-01-23",
-  "time": "23:59–08:00",
-  "title": "Order of Magnitude: the Shadow of the Dark Shaman takeover",
-  "djs": [
-   "Zloj",
-   "Zalabim",
-   "Already Maged",
-   "Filen"
-  ],
-  "price": "ab 110 DKK",
-  "priceMin": 110,
-  "ticketUrl": "https://ra.co/events/2619357",
-  "url": "https://www.technoairlines.com/event/order-of-magnitude-the-shadow-of-the-dark-shaman-takeover-den-anden-side-2027-01-23",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-hangaren-kopenhagen-2027-02-06",
-  "club": "hangaren-kopenhagen",
-  "date": "2027-02-06",
-  "time": "ab 23:00",
-  "title": "Victor Ruiz, AELVA K, AYELEN",
-  "djs": [
-   "Victor Ruiz",
-   "AELVA K",
-   "AYELEN"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619696",
-  "url": "https://www.technoairlines.com/event/victor-ruiz-hangaren-2027-02-06",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798800802213
- },
- {
   "id": "p-prozak-2-0-krakau-2027-01-02",
   "club": "prozak-2-0-krakau",
   "date": "2027-01-02",
@@ -26576,22 +26003,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2620107",
   "url": "https://www.technoairlines.com/event/pearl-kangding-ray-fr-kaiku-2027-01-15",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-den-anden-side-kopenhagen-2027-02-05",
-  "club": "den-anden-side-kopenhagen",
-  "date": "2027-02-05",
-  "time": "ab 23:30",
-  "title": "9HRS OF ESCAPISM feat. ØTTA 3H SET",
-  "djs": [
-   "Øtta"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620357",
-  "url": "https://www.technoairlines.com/event/9hrs-of-escapism-feat-otta-3h-set-den-anden-side-2027-02-05",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
  },
@@ -28020,20 +27431,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.ewanmcvicar.co.uk/",
   "url": "https://www.technoairlines.com/event/ewan-mcvicar-at-barrowlands-barrowlands-2027-02-06",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-rust-kopenhagen-2027-02-25",
-  "club": "rust-kopenhagen",
-  "date": "2027-02-25",
-  "time": "ab 20:00",
-  "title": "BIG WETT (AU) // RUST",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591248",
-  "url": "https://www.technoairlines.com/event/big-wett-au-rust-rust-2027-02-25",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
@@ -44504,6 +43901,645 @@
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/marlon-hoffstadt-and-more-daytime-karlsruhe-gotec-club-2027-02-27-Ci2JZEGNrE8qtXg7YMDeY",
   "url": "https://www.technoairlines.com/event/marlon-hoffstadt-and-more-daytime-gotec-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-01-02",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-01-02",
+  "time": "ab 22:00",
+  "title": "TRANCEX: Sacred Secret / Estefano Haze / Novotech / Flexus / Arya",
+  "djs": [
+   "ARYA (DK)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602957",
+  "url": "https://www.technoairlines.com/event/trancex-sacred-secret-estefano-haze-novotech-flexus-arya-culture-box-2027-01-02",
+  "addedAt": 1797591106742,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-01-08",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "Roll As One: Johannes Astrup / Aerocell / avoN / HIGHL4ND3R / Ziggy Stardubb",
+  "djs": [
+   "Johannes Astrup",
+   "Aerocell",
+   "avoN",
+   "HIGHL4ND3R",
+   "Ziggy Stardubb"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572756",
+  "url": "https://www.technoairlines.com/event/roll-as-one-johannes-astrup-aerocell-avon-highl4nd3r-ziggy-st-culture-box-2027-01-08",
+  "addedAt": 1797591106742,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-01-09",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "Spada [ALBUM TOUR] / FREDE [NO] B2B QAZI / Business Risky / BÏRDIE",
+  "djs": [
+   "Spada",
+   "Frede (NO)",
+   "Qazi",
+   "Business Risky",
+   "BÏRDIE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2578156",
+  "url": "https://www.technoairlines.com/event/spada-album-tour-frede-no-b2b-qazi-business-risky-birdie-culture-box-2027-01-09",
+  "addedAt": 1797591106742,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-rust-kopenhagen-2027-01-13",
+  "club": "rust-kopenhagen",
+  "date": "2027-01-13",
+  "time": "ab 20:00",
+  "title": "Absalon Rieper + support: Kamille Molano // RUST",
+  "djs": [
+   "Absalon Rieper"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591568",
+  "url": "https://www.technoairlines.com/event/absalon-rieper-support-kamille-molano-rust-rust-2027-01-13",
+  "addedAt": 1797591106742,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-01-15",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "Ruhn Music: Ramy Hasnawe / Stefan Soare / Tr1bu / Elle / DJ Montana / avoN B2B vazkez",
+  "djs": [
+   "Ramy Hasnawe",
+   "Stefan Soare",
+   "avoN",
+   "vazkez"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589265",
+  "url": "https://www.technoairlines.com/event/ruhn-music-ramy-hasnawe-stefan-soare-tr1bu-elle-dj-montana-culture-box-2027-01-15",
+  "addedAt": 1797591106742,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-01-16",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-01-16",
+  "time": "ab 22:00",
+  "title": "What Happens: Callecat / Pablo Pegar / Tim Andresen / Marsans / AYELEN / Jakob de Wittig / Pab",
+  "djs": [
+   "Callecat",
+   "Pablo Pegar",
+   "Tim Andresen",
+   "AYELEN",
+   "Jakob de Wittig"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606148",
+  "url": "https://www.technoairlines.com/event/what-happens-callecat-pablo-pegar-tim-andresen-marsans-ayelen-culture-box-2027-01-16",
+  "addedAt": 1797591661030,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-rust-kopenhagen-2027-01-20",
+  "club": "rust-kopenhagen",
+  "date": "2027-01-20",
+  "time": "ab 20:00",
+  "title": "Tiffi M (SE) // RUST",
+  "djs": [
+   "Tiffi M"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572873",
+  "url": "https://www.technoairlines.com/event/tiffi-m-se-rust-rust-2027-01-20",
+  "addedAt": 1797591106742,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-01-22",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "Deas / Elliott Taguchi / KLENA / AZADÎ / Evvolita",
+  "djs": [
+   "Deas",
+   "Elliott Taguchi",
+   "KLENA",
+   "AZADÎ",
+   "Evvolita"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593810",
+  "url": "https://www.technoairlines.com/event/deas-elliott-taguchi-klena-azadi-evvolita-culture-box-2027-01-22",
+  "addedAt": 1797591661030,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-01-23",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "Multinotes: Lehar / Radeckt / SCHAARUP / GALATIUS / Toté",
+  "djs": [
+   "Lehar",
+   "Radeckt",
+   "SCHAARUP",
+   "GALATIUS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2594622",
+  "url": "https://www.technoairlines.com/event/multinotes-lehar-radeckt-schaarup-galatius-tote-culture-box-2027-01-23",
+  "addedAt": 1797591661030,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-poolen-kopenhagen-2027-01-23",
+  "club": "poolen-kopenhagen",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "The Warehouse Project Copenhagen",
+  "djs": [
+   "Ben UFO",
+   "Main Phase",
+   "Ahadadream",
+   "Lou Nour"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2573330",
+  "url": "https://www.technoairlines.com/event/the-warehouse-project-copenhagen-poolen-2027-01-23",
+  "addedAt": 1797591106742,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-01-30",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-01-30",
+  "time": "ab 20:00",
+  "title": "Culture Box 22ND BIRTHDAY RAVE",
+  "djs": [
+   "Anders HP",
+   "Anna Logic",
+   "Kallax",
+   "MiniMalene",
+   "Mousan Corr",
+   "Neumann",
+   "Rexie Lex",
+   "Thiim",
+   "Tim Andresen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600269",
+  "url": "https://www.technoairlines.com/event/culture-box-22nd-birthday-rave-culture-box-2027-01-30",
+  "addedAt": 1797591661030,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-02-05",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-02-05",
+  "time": "ab 22:00",
+  "title": "Mihai Popoviciu / Ida Daugaard / Fynutzu / YOON / Trackpad",
+  "djs": [
+   "Mihai Popoviciu",
+   "Ida Daugaard",
+   "Fynutzu",
+   "YOON"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599201",
+  "url": "https://www.technoairlines.com/event/mihai-popoviciu-ida-daugaard-fynutzu-yoon-trackpad-culture-box-2027-02-05",
+  "addedAt": 1797591661030,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-02-06",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-02-06",
+  "time": "ab 22:00",
+  "title": "Abstraal / NILU / Maria Fagranes / Sports: Catch A / Chrissies / Basis / Softspot / Mojo",
+  "djs": [
+   "Abstraal",
+   "NILU",
+   "Maria Fagranes",
+   "Catch A"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604001",
+  "url": "https://www.technoairlines.com/event/abstraal-nilu-maria-fagranes-sports-catch-a-chrissies-basis-culture-box-2027-02-06",
+  "addedAt": 1797591661030,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2027-01-09",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "DON VITO'S CORNER",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614049",
+  "url": "https://www.technoairlines.com/event/don-vitos-corner-den-anden-side-2027-01-09",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2027-01-15",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "MYCELIUM: NEW SPAWN",
+  "djs": [
+   "Hadone",
+   "Anastasia Kristensen",
+   "Sylvia (ES)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612835",
+  "url": "https://www.technoairlines.com/event/mycelium-new-spawn-den-anden-side-2027-01-15",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-poolen-kopenhagen-2027-01-29",
+  "club": "poolen-kopenhagen",
+  "date": "2027-01-29",
+  "time": "ab 21:00",
+  "title": "Paul van Dyk",
+  "djs": [
+   "Paul van Dyk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://poolen.dk/",
+  "url": "https://www.technoairlines.com/event/paul-van-dyk-poolen-2027-01-29",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-poolen-kopenhagen-2027-02-06",
+  "club": "poolen-kopenhagen",
+  "date": "2027-02-06",
+  "time": "ab 22:00",
+  "title": "Steve Angello",
+  "djs": [
+   "Steve Angello"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://poolen.dk/",
+  "url": "https://www.technoairlines.com/event/steve-angello-poolen-2027-02-06",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-02-13",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-02-13",
+  "time": "ab 22:00",
+  "title": "SZG / FA999 / Godski / jamadam / KALINKA / Sandy P",
+  "djs": [
+   "SZG",
+   "FA999",
+   "Godski",
+   "jamadam",
+   "DJ Sandy P"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614004",
+  "url": "https://www.technoairlines.com/event/szg-fa999-godski-jamadam-kalinka-sandy-p-culture-box-2027-02-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-hangaren-kopenhagen-2027-02-13",
+  "club": "hangaren-kopenhagen",
+  "date": "2027-02-13",
+  "time": "ab 23:00",
+  "title": "Kollektiv Turmstrasse (live), Baime, NILU",
+  "djs": [
+   "Kollektiv Turmstrasse",
+   "Baime",
+   "NILU"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2549291",
+  "url": "https://www.technoairlines.com/event/kollektiv-turmstrasse-live-hangaren-2027-02-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2027-01-08",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "MIAW",
+  "djs": [
+   "Alegrando",
+   "RUI n U",
+   "Eva Claudia",
+   "Britney Speed",
+   "Bonni X",
+   "DJ John Key"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615387",
+  "url": "https://www.technoairlines.com/event/miaw-den-anden-side-2027-01-08",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-poolen-kopenhagen-2027-02-05",
+  "club": "poolen-kopenhagen",
+  "date": "2027-02-05",
+  "time": "",
+  "title": "Fantasm",
+  "djs": [
+   "Fantasm"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://poolen.dk/",
+  "url": "https://www.technoairlines.com/event/fantasm-poolen-2027-02-05",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-culture-box-kopenhagen-2027-02-19",
+  "club": "culture-box-kopenhagen",
+  "date": "2027-02-19",
+  "time": "ab 22:00",
+  "title": "VIVI909 / Milo Makua / LELE / Dream Mode: Martinez / DJ Camov",
+  "djs": [
+   "VIVI909",
+   "Milo Makua",
+   "LELE",
+   "Martinez",
+   "DJ Camov"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610715",
+  "url": "https://www.technoairlines.com/event/vivi909-milo-makua-lele-dream-mode-martinez-dj-camov-culture-box-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2027-01-22",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Fleur de Minuit @ Den Anden Ende",
+  "djs": [
+   "DJ 2LATE",
+   "Peachlyfe"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616608",
+  "url": "https://www.technoairlines.com/event/fleur-de-minuit-den-anden-ende-den-anden-side-2027-01-22",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2027-01-22-2",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Whipped #8",
+  "djs": [
+   "MarcelDune",
+   "Mohajer",
+   "Johannes Astrup",
+   "Shaan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616599",
+  "url": "https://www.technoairlines.com/event/whipped-8-den-anden-side-2027-01-22",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-module-kopenhagen-2027-01-08",
+  "club": "module-kopenhagen",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "MODULE X HUMAN ERROR",
+  "djs": [
+   "Selderv",
+   "ADAPT",
+   "Godski",
+   "Diesel Jens"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614648",
+  "url": "https://www.technoairlines.com/event/module-x-human-error-module-2027-01-08",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-module-kopenhagen-2027-01-09",
+  "club": "module-kopenhagen",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "DIRTY TRANCING X MODULE",
+  "djs": [
+   "Ingvil",
+   "DJ Macid",
+   "CF682",
+   "SONYDIAM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614902",
+  "url": "https://www.technoairlines.com/event/dirty-trancing-x-module-module-2027-01-09",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-module-kopenhagen-2027-01-30",
+  "club": "module-kopenhagen",
+  "date": "2027-01-30",
+  "time": "ab 17:00",
+  "title": "MODULE X DAY PEOPLE (FREE ENTRY 17.00-19.00)",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610757",
+  "url": "https://www.technoairlines.com/event/module-x-day-people-free-entry-17-00-19-00-module-2027-01-30",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-module-kopenhagen-2027-01-16",
+  "club": "module-kopenhagen",
+  "date": "2027-01-16",
+  "time": "23:59–08:00",
+  "title": "IMPULSE X MODULE",
+  "djs": [
+   "CENKK",
+   "Baime",
+   "Erik Lyd",
+   "Mousan Corr",
+   "Zinkernaegel",
+   "Aja Gulris"
+  ],
+  "price": "ab 70 DKK (ca. 9 €)",
+  "priceMin": 9,
+  "ticketUrl": "https://ra.co/events/2617806",
+  "url": "https://www.technoairlines.com/event/impulse-x-module-module-2027-01-16",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2027-01-16",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2027-01-16",
+  "time": "ab 21:30",
+  "title": "Disco Fatale with Maruwa b2b Prom Night, I.JORDAN, + more",
+  "djs": [
+   "Maruwa",
+   "Prom Night",
+   "I. JORDAN",
+   "NAT (SK)",
+   "Spinning Class",
+   "Dennis DAFG"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619503",
+  "url": "https://www.technoairlines.com/event/disco-fatale-with-maruwa-b2b-prom-night-i-jordan-more-den-anden-side-2027-01-16",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2027-01-23",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2027-01-23",
+  "time": "23:59–08:00",
+  "title": "Order of Magnitude: the Shadow of the Dark Shaman takeover",
+  "djs": [
+   "Zloj",
+   "Zalabim",
+   "Already Maged",
+   "Filen"
+  ],
+  "price": "ab 110 DKK",
+  "priceMin": 110,
+  "ticketUrl": "https://ra.co/events/2619357",
+  "url": "https://www.technoairlines.com/event/order-of-magnitude-the-shadow-of-the-dark-shaman-takeover-den-anden-side-2027-01-23",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-hangaren-kopenhagen-2027-02-06",
+  "club": "hangaren-kopenhagen",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Victor Ruiz, AELVA K, AYELEN",
+  "djs": [
+   "Victor Ruiz",
+   "AELVA K",
+   "AYELEN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619696",
+  "url": "https://www.technoairlines.com/event/victor-ruiz-hangaren-2027-02-06",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-den-anden-side-kopenhagen-2027-02-05",
+  "club": "den-anden-side-kopenhagen",
+  "date": "2027-02-05",
+  "time": "ab 23:30",
+  "title": "9HRS OF ESCAPISM feat. ØTTA 3H SET",
+  "djs": [
+   "Øtta"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620357",
+  "url": "https://www.technoairlines.com/event/9hrs-of-escapism-feat-otta-3h-set-den-anden-side-2027-02-05",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-rust-kopenhagen-2027-02-25",
+  "club": "rust-kopenhagen",
+  "date": "2027-02-25",
+  "time": "ab 20:00",
+  "title": "BIG WETT (AU) // RUST",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591248",
+  "url": "https://www.technoairlines.com/event/big-wett-au-rust-rust-2027-02-25",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-poolen-kopenhagen-2027-02-27",
+  "club": "poolen-kopenhagen",
+  "date": "2027-02-27",
+  "time": "ab 22:00",
+  "title": "PHOTON by Ben Klock",
+  "djs": [
+   "Ben Klock",
+   "FJAAK",
+   "HOLTZ",
+   "NEUX"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2572463",
+  "url": "https://www.technoairlines.com/event/photon-by-ben-klock-poolen-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-klub-werkstatt-kopenhagen-2027-02-27",
+  "club": "klub-werkstatt-kopenhagen",
+  "date": "2027-02-27",
+  "time": "ab 21:00",
+  "title": "ESCAPISM presents: Oden & Fatzo Live (MORE TBA)",
+  "djs": [
+   "Oden",
+   "Fatzo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606160",
+  "url": "https://www.technoairlines.com/event/escapism-presents-oden-fatzo-live-more-tba-klub-werkstatt-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
