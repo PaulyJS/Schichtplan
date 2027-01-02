@@ -9746,5 +9746,54 @@
   "note": "",
   "addedAt": 1798871324814,
   "updatedAt": 1798871324814
+ },
+ {
+  "id": "2027-03-05-london-earth",
+  "title": "Pegassi – Extended 360° Set",
+  "date": "2027-03-05",
+  "time": "22:00–04:00",
+  "venue": "EartH",
+  "city": "London",
+  "country": "UK",
+  "djs": [
+   "Pegassi"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "ab 20 £",
+  "priceMin": 20,
+  "ticketUrl": "https://www.skiddle.com/whats-on/London/EartH/Pegassi---Extended-360-Set/43252218/",
+  "url": "https://whatnightout.uk/london/events/pegassi-extended-360-set-4235711",
+  "saleNote": "",
+  "note": "",
+  "addedAt": 1798871326617,
+  "updatedAt": 1798871326617
+ },
+ {
+  "id": "2027-02-13-newcastle-digital",
+  "title": "Excite x The New Monkey – Valentines Fiesta",
+  "date": "2027-02-13",
+  "time": "20:00–04:00",
+  "venue": "Digital",
+  "city": "Newcastle",
+  "country": "UK",
+  "djs": [
+   "Schak",
+   "MC Tazo",
+   "Nanna Makina",
+   "Merki",
+   "Anth Hopper",
+   "Rikki Gray"
+  ],
+  "labels": [],
+  "flagship": false,
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Digital-Newcastle/Excite-X-The-New-Monkey---Valentines-Fiesta/42739445/",
+  "url": "https://clubtheworld.uk/events/event/7668-excite-x-the-new-monkey-valentines-fiesta-saturday-13th-february-2027",
+  "saleNote": "",
+  "note": "Makina, Bounce und Hard Dance, ab 18. Weitere Acts sollen folgen.",
+  "addedAt": 1798871326617,
+  "updatedAt": 1798871326617
  }
 ]
