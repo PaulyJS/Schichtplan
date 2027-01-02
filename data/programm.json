@@ -305,24 +305,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-02",
-  "club": "tempio-del-futuro-perduto-mailand",
-  "date": "2027-01-02",
-  "time": "ab 23:00",
-  "title": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Giorno 3 - Day 3 - 第3天)",
-  "djs": [
-   "DJ Ralf",
-   "Futuro Tropicale",
-   "Naydiaa"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2530369",
-  "url": "https://www.technoairlines.com/event/9-anni-tempio-9-years-tempio-tempio%e4%b9%9d%e5%91%a8%e5%b9%b4-giorno-3-day-3-%e7%ac%ac3%e5%a4%a9-tempio-del-futuro-perduto-2027-01-02",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
- },
- {
   "id": "p-the-bongo-club-edinburgh-2027-01-02",
   "club": "the-bongo-club-edinburgh",
   "date": "2027-01-02",
@@ -470,25 +452,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-alcatraz-milano-mailand-2027-01-05",
-  "club": "alcatraz-milano-mailand",
-  "date": "2027-01-05",
-  "time": "ab 23:00",
-  "title": "Der Techno - MILAN'S FINEST TECHNO",
-  "djs": [
-   "Alessandro Reale",
-   "Cristopher Arcuri",
-   "Pestdokter",
-   "WarinD"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607558",
-  "url": "https://www.technoairlines.com/event/der-techno-milans-finest-techno-alcatraz-milano-2027-01-05",
-  "addedAt": 1797590895122,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-audiodrome-alive-club-turin-2027-01-05",
   "club": "audiodrome-alive-club-turin",
   "date": "2027-01-05",
@@ -557,23 +520,6 @@
   "url": "https://www.technoairlines.com/event/memorabilia-with-westabam-cirillo-saccoman-ricky-montanari-claudio-cocorico-2027-01-05",
   "addedAt": 1797505073621,
   "updatedAt": 1797505073621
- },
- {
-  "id": "p-gate-milano-mailand-2027-01-05",
-  "club": "gate-milano-mailand",
-  "date": "2027-01-05",
-  "time": "ab 23:00",
-  "title": "Nicole Moudaber & Anna Tur",
-  "djs": [
-   "Nicole Moudaber",
-   "Anna Tur"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4290282$22410958",
-  "url": "https://www.technoairlines.com/event/nicole-moudaber-anna-tur-gate-milano-2027-01-05",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
  },
  {
   "id": "p-smolna-warschau-2027-01-05",
@@ -1379,24 +1325,6 @@
   "updatedAt": 1797504719610
  },
  {
-  "id": "p-circolo-amelia-mailand-2027-01-09",
-  "club": "circolo-amelia-mailand",
-  "date": "2027-01-09",
-  "time": "ab 23:30",
-  "title": "Yogg, A. Brehme // Acquario (Amelia saletta)",
-  "djs": [
-   "Yogg",
-   "A. Brehme",
-   "Mattia Dambrosio"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2590112",
-  "url": "https://www.technoairlines.com/event/yogg-a-brehme-acquario-amelia-saletta-circolo-amelia-2027-01-09",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
- },
- {
   "id": "p-clwd-sofia-2027-01-09",
   "club": "clwd-sofia",
   "date": "2027-01-09",
@@ -1715,25 +1643,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-masada-mailand-2027-01-09",
-  "club": "masada-mailand",
-  "date": "2027-01-09",
-  "time": "ab 15:00",
-  "title": "Sonhan, Souleiman // Acquario x Metropolis (Masada)",
-  "djs": [
-   "Sonhan",
-   "Souleiman",
-   "Costanza",
-   "Münch"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2590081",
-  "url": "https://www.technoairlines.com/event/sonhan-souleiman-acquario-x-metropolis-masada-masada-2027-01-09",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
- },
- {
   "id": "p-open-ground-wuppertal-2027-01-09",
   "club": "open-ground-wuppertal",
   "date": "2027-01-09",
@@ -1880,28 +1789,6 @@
   "updatedAt": 1797504786683
  },
  {
-  "id": "p-studionotte-mailand-2027-01-09",
-  "club": "studionotte-mailand",
-  "date": "2027-01-09",
-  "time": "ab 22:00",
-  "title": "CHAPTER #3 - RAUS - DJ Pete b2b Pariah",
-  "djs": [
-   "DJ Pete",
-   "Pariah",
-   "Not Mass",
-   "Burden",
-   "Train To Eltanin",
-   "Gabsphere",
-   "SEIYA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599344",
-  "url": "https://www.technoairlines.com/event/chapter-3-raus-tba-studionotte-2027-01-09",
-  "addedAt": 1797504668679,
-  "updatedAt": 1798195769578
- },
- {
   "id": "p-sub-club-glasgow-2027-01-09",
   "club": "sub-club-glasgow",
   "date": "2027-01-09",
@@ -1937,24 +1824,6 @@
   "url": "https://www.technoairlines.com/event/camouflage-friends-supermarket-2027-01-09",
   "addedAt": 1797591261816,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-09",
-  "club": "tempio-del-futuro-perduto-mailand",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "NOTTE SCHRANZ: Pet Duo, PSYKEDELIA, Industrial Romantico",
-  "djs": [
-   "PETDuo",
-   "PSYKEDELIA",
-   "Industrial Romantico"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591003",
-  "url": "https://www.technoairlines.com/event/notte-schranz-pet-duo-psykedelia-industrial-romantico-tempio-del-futuro-perduto-2027-01-09",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
  },
  {
   "id": "p-the-dba-manchester-2027-01-09",
@@ -2417,23 +2286,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-fabrique-mailand-2027-01-15",
-  "club": "fabrique-mailand",
-  "date": "2027-01-15",
-  "time": "ab 23:30",
-  "title": "VISION with Fantasm, Richey V",
-  "djs": [
-   "Fantasm",
-   "Richey V"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2601507",
-  "url": "https://www.technoairlines.com/event/vision-with-fantasm-richey-v-fabrique-2027-01-15",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
- },
- {
   "id": "p-fuse-brussel-2027-01-15",
   "club": "fuse-brussel",
   "date": "2027-01-15",
@@ -2451,24 +2303,6 @@
   "url": "https://www.technoairlines.com/event/fuse-presents-main-phase-cormac-fuse-2027-01-15",
   "addedAt": 1797591119341,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-gate-milano-mailand-2027-01-15",
-  "club": "gate-milano-mailand",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "VERBIND: FJAAK",
-  "djs": [
-   "FJAAK",
-   "Judy (ES)",
-   "Exergic"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4292602$22425976",
-  "url": "https://www.technoairlines.com/event/verbind-fjaak-gate-milano-2027-01-15",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
  },
  {
   "id": "p-jaeger-oslo-2027-01-15",
@@ -2787,20 +2621,6 @@
   "url": "https://www.technoairlines.com/event/just-jane-skillis-clubbings-not-dead-x-headset-sneaky-petes-2027-01-15",
   "addedAt": 1797504920836,
   "updatedAt": 1797504920836
- },
- {
-  "id": "p-studionotte-mailand-2027-01-15",
-  "club": "studionotte-mailand",
-  "date": "2027-01-15",
-  "time": "ab 22:30",
-  "title": "MOAB at Studionotte - 2 Rooms",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2609842",
-  "url": "https://www.technoairlines.com/event/moab-at-studionotte-2-rooms-studio-notte-2027-01-15",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
  },
  {
   "id": "p-teritorija-riga-2027-01-15",
@@ -3240,25 +3060,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-gate-milano-mailand-2027-01-16",
-  "club": "gate-milano-mailand",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "NOVOCAINE+: LOBSTER",
-  "djs": [
-   "Lobster (NL)",
-   "Dit Zy",
-   "KLËRR",
-   "MISERIA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2588374",
-  "url": "https://www.technoairlines.com/event/novocaine-lobster-gate-milano-2027-01-16",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
- },
- {
   "id": "p-grelle-forelle-wien-2027-01-16",
   "club": "grelle-forelle-wien",
   "date": "2027-01-16",
@@ -3594,26 +3395,6 @@
   "url": "https://www.technoairlines.com/event/colours-14-jahre-klanglos-olea-und-mehr-tanzhaus-west-2027-01-16",
   "addedAt": 1797504731451,
   "updatedAt": 1797504731451
- },
- {
-  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-16",
-  "club": "tempio-del-futuro-perduto-mailand",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "RESISTANCE: Scheibenwischer, Alfa Cornae, Elisa Bee, Marthial, cccre",
-  "djs": [
-   "Scheibenwischer",
-   "Alfa Cornae",
-   "Elisa Bee",
-   "Marthial",
-   "cccre"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591012",
-  "url": "https://www.technoairlines.com/event/resistance-elisa-bee-marthial-kora-lyssa-cccre-tempio-del-futuro-perduto-2027-01-16",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
  },
  {
   "id": "p-the-bullingdon-oxford-2027-01-16",
@@ -4189,23 +3970,6 @@
   "url": "https://www.technoairlines.com/event/fuse-presents-spekki-webu-marius-bo-timnah-fuse-2027-01-22",
   "addedAt": 1797591119341,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-gate-milano-mailand-2027-01-22",
-  "club": "gate-milano-mailand",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "PLASMA: BLK.⁠",
-  "djs": [
-   "blk.",
-   "ANKKH"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2589135",
-  "url": "https://www.technoairlines.com/event/plasma-blk-%e2%81%a0-gate-milano-2027-01-22",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
  },
  {
   "id": "p-gut-level-sheffield-2027-01-22",
@@ -5530,23 +5294,6 @@
   "updatedAt": 1797505056102
  },
  {
-  "id": "p-apollo-club-mailand-2027-01-29",
-  "club": "apollo-club-mailand",
-  "date": "2027-01-29",
-  "time": "ab 22:00",
-  "title": "VISIONARI · Balearic Dreams",
-  "djs": [
-   "Leo Mas",
-   "Lele Sacchi"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607873",
-  "url": "https://www.technoairlines.com/event/visionari-%c2%b7-balearic-dreams-apollo-club-2027-01-29",
-  "addedAt": 1797504668679,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-arzenal-budapest-2027-01-29",
   "club": "arzenal-budapest",
   "date": "2027-01-29",
@@ -5796,23 +5543,6 @@
   "url": "https://www.technoairlines.com/event/s-d-h-q-presents-sonic-dimensions-3-distillery-2027-01-29",
   "addedAt": 1797504741518,
   "updatedAt": 1797504741518
- },
- {
-  "id": "p-duro-mailand-2027-01-29",
-  "club": "duro-mailand",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "SOTTOSUONO x DURO: Call Super",
-  "djs": [
-   "Call Super",
-   "Ti Es"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608361",
-  "url": "https://www.technoairlines.com/event/sottosuono-x-duro-call-super-duro-2027-01-29",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
  },
  {
   "id": "p-elastica-vilnius-2027-01-29",
@@ -6092,23 +5822,6 @@
   "updatedAt": 1797504808151
  },
  {
-  "id": "p-magazzini-generali-mailand-2027-01-29",
-  "club": "magazzini-generali-mailand",
-  "date": "2027-01-29",
-  "time": "ab 23:30",
-  "title": "Kerri Chandler (4h Extended DJ Set)",
-  "djs": [
-   "Kerri Chandler",
-   "Naydiaa"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4299992$22469448",
-  "url": "https://www.technoairlines.com/event/kerri-chandler-4h-extended-dj-set-magazzini-generali-2027-01-29",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
- },
- {
   "id": "p-o-der-klub-wien-2027-01-29",
   "club": "o-der-klub-wien",
   "date": "2027-01-29",
@@ -6366,22 +6079,6 @@
   "url": "https://www.technoairlines.com/event/rootz-x-toldi-toobris-toldi-klub-2027-01-29",
   "addedAt": 1797591231720,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-volt-mailand-2027-01-29",
-  "club": "volt-mailand",
-  "date": "2027-01-29",
-  "time": "ab 23:59",
-  "title": "RAFAEL + La Hara",
-  "djs": [
-   "La Hara"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2581786",
-  "url": "https://www.technoairlines.com/event/rafael-la-hara-volt-2027-01-29",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
  },
  {
   "id": "p-was-utrecht-2027-01-29",
@@ -6716,23 +6413,6 @@
   "url": "https://www.technoairlines.com/event/fuse-presents-heisss-with-phil-berg-disguised-fuse-2027-01-30",
   "addedAt": 1797591119341,
   "updatedAt": 1798714539001
- },
- {
-  "id": "p-gate-milano-mailand-2027-01-30",
-  "club": "gate-milano-mailand",
-  "date": "2027-01-30",
-  "time": "ab 23:00",
-  "title": "SCHRANZ MOVEMENT: Ornella",
-  "djs": [
-   "Ornella",
-   "Dstm"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2580581",
-  "url": "https://www.technoairlines.com/event/schranz-movement-ornella-gate-milano-2027-01-30",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
  },
  {
   "id": "p-gietijzer-utrecht-2027-01-30",
@@ -7143,23 +6823,6 @@
   "updatedAt": 1797504808151
  },
  {
-  "id": "p-tunnel-mailand-2027-01-30",
-  "club": "tunnel-mailand",
-  "date": "2027-01-30",
-  "time": "ab 23:30",
-  "title": "Love Generation with Dr. Motte - Father of Love Parade, Rave The Planet",
-  "djs": [
-   "Dr. Motte",
-   "Y-DAPT"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2586118",
-  "url": "https://www.technoairlines.com/event/love-generation-with-dr-motte-father-of-the-love-parade-rave-the-p-tunnel-2027-01-30",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
- },
- {
   "id": "p-zoom-frankfurt-am-main-2027-01-30",
   "club": "zoom-frankfurt-am-main",
   "date": "2027-01-30",
@@ -7565,24 +7228,6 @@
   "url": "https://www.technoairlines.com/event/gare-weekender-gare-porto-2027-02-05",
   "addedAt": 1797591511558,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-gate-milano-mailand-2027-02-05",
-  "club": "gate-milano-mailand",
-  "date": "2027-02-05",
-  "time": "ab 23:00",
-  "title": "AEREA",
-  "djs": [
-   "AEREA",
-   "GLADJEE",
-   "Pura Solenne"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4300041$22469656",
-  "url": "https://www.technoairlines.com/event/aerea-gate-milano-2027-02-05",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
  },
  {
   "id": "p-grelle-forelle-wien-2027-02-05",
@@ -9531,134 +9176,6 @@
   "ticketUrl": "https://ra.co/events/2610232",
   "url": "https://www.technoairlines.com/event/klubb-konsti-inkonst-2027-02-05",
   "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-circolo-amelia-mailand-2027-01-16",
-  "club": "circolo-amelia-mailand",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "Closer # 122 Amelia /// Luke Slater - SHDW - Anika Kunst - Jeans - DINA",
-  "djs": [
-   "akin.souls",
-   "Anika Kunst",
-   "Luke Slater",
-   "Rorschack",
-   "SHDW",
-   "DINA",
-   "Jeans (NL)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612897",
-  "url": "https://www.technoairlines.com/event/closer-122-amelia-luke-slater-shdw-anika-kunst-jeans-din-circolo-amelia-2027-01-16",
-  "addedAt": 1797850089985,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-duro-mailand-2027-01-22",
-  "club": "duro-mailand",
-  "date": "2027-01-22",
-  "time": "ab 22:00",
-  "title": "UFeel x DURO with Jonny Rock & Automatic Writing",
-  "djs": [
-   "Jonny Rock",
-   "Automatic Writing",
-   "Vithz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2583393",
-  "url": "https://www.technoairlines.com/event/ufeel-x-duro-with-jonny-rock-duro-2027-01-22",
-  "addedAt": 1797850089985,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-gate-milano-mailand-2027-01-08",
-  "club": "gate-milano-mailand",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "ARKÔRE and Techno Saved My Soul: Four Ladies on the Decks",
-  "djs": [
-   "Alis Swing",
-   "Sissi",
-   "YUMA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612135",
-  "url": "https://www.technoairlines.com/event/arkore-and-techno-saved-my-soul-four-ladies-on-the-decks-gate-milano-2027-01-08",
-  "addedAt": 1797850089985,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-magazzini-generali-mailand-2027-01-22",
-  "club": "magazzini-generali-mailand",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "Jan Blomqvist (live)",
-  "djs": [
-   "Jan Blomqvist"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4309744$22520483",
-  "url": "https://www.technoairlines.com/event/jan-blomqvist-live-magazzini-generali-2027-01-22",
-  "addedAt": 1797850089985,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-masada-mailand-2027-01-10",
-  "club": "masada-mailand",
-  "date": "2027-01-10",
-  "time": "ab 10:00",
-  "title": "CasaMatta - Mari.te - Voodoos & Taboos",
-  "djs": [
-   "Mari.te",
-   "Voodoos and Taboos",
-   "Andrea Murru",
-   "Clara Spagnuolo",
-   "FRUSTO"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612102",
-  "url": "https://www.technoairlines.com/event/casamatta-mari-te-voodoos-taboos-masada-2027-01-10",
-  "addedAt": 1797850089985,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-masada-mailand-2027-01-16",
-  "club": "masada-mailand",
-  "date": "2027-01-16",
-  "time": "ab 12:00",
-  "title": "Closer # 122 Masada /// Marcal - Sicion - Procombo",
-  "djs": [
-   "Functional Disorder",
-   "Marcal",
-   "Procombo",
-   "Sicion",
-   "Spad"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612891",
-  "url": "https://www.technoairlines.com/event/closer-122-masada-marcal-sicion-procombo-masada-2027-01-16",
-  "addedAt": 1797850089985,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-30",
-  "club": "tempio-del-futuro-perduto-mailand",
-  "date": "2027-01-30",
-  "time": "ab 23:00",
-  "title": "Educazione Techno Sessuale",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613446",
-  "url": "https://www.technoairlines.com/event/educazione-techno-sessuale-tempio-del-futuro-perduto-2027-01-30",
-  "addedAt": 1797850089985,
   "updatedAt": 1798023364839
  },
  {
@@ -12178,53 +11695,6 @@
   "updatedAt": 1798541560985
  },
  {
-  "id": "p-gate-milano-mailand-2027-01-08-2",
-  "club": "gate-milano-mailand",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "Corevolution: Andy The Core & Lancinhouse & The Sickest Squad",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4290440$22411660",
-  "url": "https://www.technoairlines.com/event/corevolution-andy-the-core-lancinhouse-the-sickest-squad-gate-milano-2027-01-08-2581771",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-amnesia-milano-mailand-2027-01-16",
-  "club": "amnesia-milano-mailand",
-  "date": "2027-01-16",
-  "time": "ab 23:30",
-  "title": "extENDed w. East End Dubs",
-  "djs": [
-   "East End Dubs"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/extended-w-east-end-dubs-milan-amnesia-milano-2027-01-16-CiEsSq8JtyueFd5oNxXTX",
-  "url": "https://www.technoairlines.com/event/extended-w-east-end-dubs-amnesia-milano-2027-01-16",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-gate-milano-mailand-2027-02-12",
-  "club": "gate-milano-mailand",
-  "date": "2027-02-12",
-  "time": "ab 23:00",
-  "title": "Ben Sims & Nastia & Valentino",
-  "djs": [
-   "Ben Sims",
-   "Nastia"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614246",
-  "url": "https://www.technoairlines.com/event/ben-sims-nastia-valentino-gate-milano-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-lanificio-159-rom-2027-01-23",
   "club": "lanificio-159-rom",
   "date": "2027-01-23",
@@ -13563,79 +13033,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-amnesia-milano-mailand-2027-01-09",
-  "club": "amnesia-milano-mailand",
-  "date": "2027-01-09",
-  "time": "ab 23:30",
-  "title": "Marco Faraone, Michele Arcieri b2b CLELIA, Donato Emme",
-  "djs": [
-   "Marco Faraone",
-   "Michele Arcieri",
-   "CLELIA",
-   "Donato Emme"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619945",
-  "url": "https://www.technoairlines.com/event/marco-faraone-michele-arcieri-b2b-clelia-donato-emme-amnesia-milano-2027-01-09",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-circolo-amelia-mailand-2027-01-23",
-  "club": "circolo-amelia-mailand",
-  "date": "2027-01-23",
-  "time": "ab 22:00",
-  "title": "BUKA",
-  "djs": [
-   "GNMR",
-   "Josey Rebelle",
-   "Nosedrip",
-   "Bluemarina"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615117",
-  "url": "https://www.technoairlines.com/event/buka-circolo-amelia-2027-01-23",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-circolo-amelia-mailand-2027-01-30",
-  "club": "circolo-amelia-mailand",
-  "date": "2027-01-30",
-  "time": "ab 23:00",
-  "title": "Neon_Amelia // Onur Özer - Adi - San Pedro",
-  "djs": [
-   "Onur Özer",
-   "Adi",
-   "San Pedro"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615888",
-  "url": "https://www.technoairlines.com/event/neon_amelia-onur-ozer-adi-san-pedro-circolo-amelia-2027-01-30",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-volt-mailand-2027-01-16",
-  "club": "volt-mailand",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "Maceo Plex + Alessio Cristiano",
-  "djs": [
-   "Maceo Plex",
-   "Alessio Cristiano"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613591",
-  "url": "https://www.technoairlines.com/event/maceo-plex-alessio-cristiano-volt-2027-01-16",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-audiodrome-alive-club-turin-2027-01-29",
   "club": "audiodrome-alive-club-turin",
   "date": "2027-01-29",
@@ -14526,61 +13923,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/Mint-Warehouse/Art-Club--MiNT-Warehouse--Friday-19th-February/43264270/?sktag=15926",
   "url": "https://www.technoairlines.com/event/art-club-mint-warehouse-friday-19th-february-mint-warehouse-2027-02-19",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-gate-milano-mailand-2027-02-19",
-  "club": "gate-milano-mailand",
-  "date": "2027-02-19",
-  "time": "ab 23:00",
-  "title": "Colin Benders & Freddy K",
-  "djs": [
-   "Colin Benders",
-   "Freddy K",
-   "Antonio De Angelis"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4282250$22380841&utm_source=IZX&utm_medium=dp&utm_campaign=awin",
-  "url": "https://www.technoairlines.com/event/colin-benders-freddy-k-gate-milano-2027-02-19",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-masada-mailand-2027-01-30",
-  "club": "masada-mailand",
-  "date": "2027-01-30",
-  "time": "ab 15:00",
-  "title": "Neon_Masada // Miki - Alex Picone - Clover - Uabos",
-  "djs": [
-   "Miki",
-   "Alex Picone",
-   "Clover",
-   "Uabos"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615872",
-  "url": "https://www.technoairlines.com/event/neon_masada-miki-alex-picone-clover-uabos-masada-2027-01-30",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-volt-mailand-2027-01-23",
-  "club": "volt-mailand",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "BLESSINGS - YET MORE B3B AUGGIË B3B IVORY",
-  "djs": [
-   "Yet More",
-   "Auggië",
-   "Ivory"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2581781",
-  "url": "https://www.technoairlines.com/event/blessings-yet-more-b3b-auggie-b3b-ivory-volt-2027-01-23",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  },
@@ -15648,92 +14990,6 @@
   "updatedAt": 1798282276846
  },
  {
-  "id": "p-magazzini-generali-mailand-2027-02-20",
-  "club": "magazzini-generali-mailand",
-  "date": "2027-02-20",
-  "time": "ab 23:00",
-  "title": "Steve Angello",
-  "djs": [
-   "Steve Angello"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4289406$22407824&utm_source=IZX&utm_medium=dp&utm_campaign=awin",
-  "url": "https://www.technoairlines.com/event/steve-angello-magazzini-generali-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-08",
-  "club": "tempio-del-futuro-perduto-mailand",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "Oriental Techno Club - 東極玄音寺: To Van Kao, Morva, Shū",
-  "djs": [
-   "To Van Kao",
-   "Morva",
-   "SHŪ"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617057",
-  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-to-van-kao-morva-shu-tempio-del-futuro-perduto-2027-01-08",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-15",
-  "club": "tempio-del-futuro-perduto-mailand",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "Oriental Techno Club - 東極玄音寺: YONG YING, Zenyee, Morva",
-  "djs": [
-   "YONG YING",
-   "Zenyee",
-   "Morva"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617059",
-  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-yong-ying-zenyee-morva-tempio-del-futuro-perduto-2027-01-15",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-22",
-  "club": "tempio-del-futuro-perduto-mailand",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "Oriental Techno Club - 東極玄音寺: YCHAN, DÅwN, Zha Zha Wang",
-  "djs": [
-   "DÅwN",
-   "ZHAZHA WANG"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617060",
-  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-ychan-dawn-zha-zha-wang-tempio-del-futuro-perduto-2027-01-22",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-29",
-  "club": "tempio-del-futuro-perduto-mailand",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "Oriental Techno Club - 東極玄音寺: Ken Ming, Zenyee, DÅwN",
-  "djs": [
-   "DÅwN",
-   "Zenyee"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617062",
-  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-ken-ming-zenyee-dawn-tempio-del-futuro-perduto-2027-01-29",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
   "id": "p-amber-s-manchester-2027-02-20",
   "club": "amber-s-manchester",
   "date": "2027-02-20",
@@ -16398,23 +15654,6 @@
   "url": "https://www.technoairlines.com/event/john-summit-at-halle-622-halle-622-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
- },
- {
-  "id": "p-tunnel-mailand-2027-01-16",
-  "club": "tunnel-mailand",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "OwnSpace",
-  "djs": [
-   "Test_One",
-   "nativo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617525",
-  "url": "https://www.technoairlines.com/event/ownspace-tunnel-2027-01-16",
-  "addedAt": 1798368628728,
-  "updatedAt": 1798368628728
  },
  {
   "id": "p-sneaky-pete-s-edinburgh-2027-01-20",
@@ -17503,23 +16742,6 @@
   "updatedAt": 1798541560985
  },
  {
-  "id": "p-duro-mailand-2027-01-23",
-  "club": "duro-mailand",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "fvtvristica at DURO w/ Hicham",
-  "djs": [
-   "Hicham",
-   "Valerio Della Notte"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619120",
-  "url": "https://www.technoairlines.com/event/fvtvristica-at-duro-w-hicham-duro-2027-01-23",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
   "id": "p-the-wall-club-neapel-2027-01-02",
   "club": "the-wall-club-neapel",
   "date": "2027-01-02",
@@ -18047,27 +17269,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618157",
   "url": "https://www.technoairlines.com/event/garage-disco-club-invite-tereza-bazaar-st-so-2027-01-15",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-studionotte-mailand-2027-01-16",
-  "club": "studionotte-mailand",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "TAKE IT EASY 17 YEARS",
-  "djs": [
-   "Fabio Alampi",
-   "Dirty Channels",
-   "Memoryman aka Uovo",
-   "Bugsy",
-   "Tayga",
-   "Fabrizio Fattore"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619227",
-  "url": "https://www.technoairlines.com/event/take-it-easy-17-years-studionotte-2027-01-16",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  },
@@ -18858,42 +18059,6 @@
   "updatedAt": 1798714539001
  },
  {
-  "id": "p-apophis-club-mailand-2027-01-02",
-  "club": "apophis-club-mailand",
-  "date": "2027-01-02",
-  "time": "ab 23:30",
-  "title": "X Season: SK Showcase",
-  "djs": [
-   "DJ Skizzo",
-   "WHITE OFF"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620225",
-  "url": "https://www.technoairlines.com/event/x-season-sk-showcase-apophis-club-2027-01-02",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-amnesia-milano-mailand-2027-01-23",
-  "club": "amnesia-milano-mailand",
-  "date": "2027-01-23",
-  "time": "ab 23:30",
-  "title": "Marsolo, Sean Afful b2b Garon, Calliope",
-  "djs": [
-   "Marsolo",
-   "Sean Afful",
-   "Garon",
-   "Calliope"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619955",
-  "url": "https://www.technoairlines.com/event/marsolo-sean-afful-b2b-garon-calliope-amnesia-milano-2027-01-23",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
   "id": "p-studio-club-malaga-2027-01-23",
   "club": "studio-club-malaga",
   "date": "2027-01-23",
@@ -19385,264 +18550,6 @@
   "url": "https://www.technoairlines.com/event/kuchenfabrik-kauz-2027-01-22",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
- },
- {
-  "id": "p-duro-mailand-2027-01-30",
-  "club": "duro-mailand",
-  "date": "2027-01-30",
-  "time": "ab 23:00",
-  "title": "Oxygène - Answer Code Request",
-  "djs": [
-   "Answer Code Request",
-   "SOLE DOSI"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620645",
-  "url": "https://www.technoairlines.com/event/oxygene-answer-code-request-duro-2027-01-30",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-duro-mailand-2027-01-28",
-  "club": "duro-mailand",
-  "date": "2027-01-28",
-  "time": "ab 23:00",
-  "title": "S-DAY - Simone de Kunovich / Ferrari / Sarah",
-  "djs": [
-   "Simone de Kunovich",
-   "Ferrari"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620642",
-  "url": "https://www.technoairlines.com/event/s-day-simone-de-kunovich-ferrari-sarah-duro-2027-01-28",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-duro-mailand-2027-01-16",
-  "club": "duro-mailand",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "Oxygène - Cap",
-  "djs": [
-   "Cap",
-   "DRUMS AND CHANTS"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620640",
-  "url": "https://www.technoairlines.com/event/oxygene-cap-duro-2027-01-16",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-duro-mailand-2027-01-15",
-  "club": "duro-mailand",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "Echo - The Robinson / Nicola Mazzetti",
-  "djs": [
-   "The Robinson",
-   "Nicola Mazzetti"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620638",
-  "url": "https://www.technoairlines.com/event/echo-the-robinson-nicola-mazzetti-duro-2027-01-15",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-duro-mailand-2027-02-26",
-  "club": "duro-mailand",
-  "date": "2027-02-26",
-  "time": "ab 23:00",
-  "title": "UFeel x DURO fashion week with Edward (Giegling)",
-  "djs": [
-   "Edward",
-   "Vithz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606241",
-  "url": "https://www.technoairlines.com/event/ufeel-x-duro-fashion-week-with-edward-giegling-duro-2027-02-26",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-masada-mailand-2027-01-24",
-  "club": "masada-mailand",
-  "date": "2027-01-24",
-  "time": "ab 10:00",
-  "title": "Render with XDB b2b Don Williams",
-  "djs": [
-   "XDB",
-   "Don Williams",
-   "Theorem (IT)",
-   "Outburst Knobs",
-   "Mattia Dambrosio"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617887",
-  "url": "https://www.technoairlines.com/event/render-with-dxb-b2b-don-williams-masada-2027-01-24",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-volt-mailand-2027-01-08",
-  "club": "volt-mailand",
-  "date": "2027-01-08",
-  "time": "23:59–05:30",
-  "title": "OMRI. + MARA BRAVO",
-  "djs": [
-   "OMRI.",
-   "MARA BRAVO"
-  ],
-  "price": "25 € (nur Abendkasse)",
-  "priceMin": 25,
-  "ticketUrl": "https://ra.co/events/2581770",
-  "url": "https://www.technoairlines.com/event/omri-mara-bravo-volt-2027-01-08",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-volt-mailand-2027-01-28",
-  "club": "volt-mailand",
-  "date": "2027-01-28",
-  "time": "ab 23:30",
-  "title": "SEBASTIAN KONRAD + we.amps",
-  "djs": [
-   "Sebastian Konrad",
-   "we.amps"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2581785",
-  "url": "https://www.technoairlines.com/event/sebastian-konrad-we-amps-volt-2027-01-28",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-volt-mailand-2027-01-22",
-  "club": "volt-mailand",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "BARON + AWEN",
-  "djs": [
-   "AWEN"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2581780",
-  "url": "https://www.technoairlines.com/event/baron-awen-volt-2027-01-22",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-volt-mailand-2027-01-21",
-  "club": "volt-mailand",
-  "date": "2027-01-21",
-  "time": "ab 23:30",
-  "title": "SEM JACOBS + Vittilucchi",
-  "djs": [
-   "Sem Jacobs",
-   "Vittilucchi"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2581775",
-  "url": "https://www.technoairlines.com/event/sem-jacobs-vittilucchi-volt-2027-01-21",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-volt-mailand-2027-01-15",
-  "club": "volt-mailand",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "Emanuel Satie B2B MAGA + Dennis Louvra",
-  "djs": [
-   "Emanuel Satie",
-   "MAGA",
-   "Dennis Louvra"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613592",
-  "url": "https://www.technoairlines.com/event/emanuel-satie-b2b-maga-dennis-louvra-volt-2027-01-15",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-volt-mailand-2027-01-14",
-  "club": "volt-mailand",
-  "date": "2027-01-14",
-  "time": "ab 23:30",
-  "title": "Salomé Le Chat + Dustin Phil",
-  "djs": [
-   "Salomé Le Chat",
-   "Dustin Phil"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613590",
-  "url": "https://www.technoairlines.com/event/salome-le-chat-dustin-phil-volt-2027-01-14",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-volt-mailand-2027-01-09",
-  "club": "volt-mailand",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "WHITESQUARE + Miguel Payda",
-  "djs": [
-   "Whitesquare",
-   "Miguel Payda"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2581774",
-  "url": "https://www.technoairlines.com/event/whitesquare-miguel-payda-volt-2027-01-09",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-magazzini-generali-mailand-2027-02-26",
-  "club": "magazzini-generali-mailand",
-  "date": "2027-02-26",
-  "time": "ab 22:00",
-  "title": "VISIONARI · COSMOS",
-  "djs": [
-   "ETNA",
-   "Vice Luna"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607879",
-  "url": "https://www.technoairlines.com/event/visionari-%c2%b7-cosmos-magazzini-generali-2027-02-26",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-fabrique-mailand-2027-02-26",
-  "club": "fabrique-mailand",
-  "date": "2027-02-26",
-  "time": "ab 23:30",
-  "title": "VISION with Mau P B2B Seth Troxler",
-  "djs": [
-   "Mau P",
-   "Seth Troxler"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619959",
-  "url": "https://www.technoairlines.com/event/vision-with-mau-p-b2b-seth-troxler-fabrique-2027-02-26",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
  },
  {
   "id": "p-pimpernel-munchen-2027-01-09",
@@ -44814,6 +43721,1116 @@
   "priceMin": null,
   "ticketUrl": "https://feverup.com/m/886629",
   "url": "https://www.technoairlines.com/event/control-by-sara-frick-sala-el-sol-2027-01-08",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-02",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Giorno 3 - Day 3 - 第3天)",
+  "djs": [
+   "DJ Ralf",
+   "Futuro Tropicale",
+   "Naydiaa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2530369",
+  "url": "https://www.technoairlines.com/event/9-anni-tempio-9-years-tempio-tempio%e4%b9%9d%e5%91%a8%e5%b9%b4-giorno-3-day-3-%e7%ac%ac3%e5%a4%a9-tempio-del-futuro-perduto-2027-01-02",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-alcatraz-milano-mailand-2027-01-05",
+  "club": "alcatraz-milano-mailand",
+  "date": "2027-01-05",
+  "time": "ab 23:00",
+  "title": "Der Techno - MILAN'S FINEST TECHNO",
+  "djs": [
+   "Alessandro Reale",
+   "Cristopher Arcuri",
+   "Pestdokter",
+   "WarinD"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607558",
+  "url": "https://www.technoairlines.com/event/der-techno-milans-finest-techno-alcatraz-milano-2027-01-05",
+  "addedAt": 1797590895122,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-01-05",
+  "club": "gate-milano-mailand",
+  "date": "2027-01-05",
+  "time": "ab 23:00",
+  "title": "Nicole Moudaber & Anna Tur",
+  "djs": [
+   "Nicole Moudaber",
+   "Anna Tur"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4290282$22410958",
+  "url": "https://www.technoairlines.com/event/nicole-moudaber-anna-tur-gate-milano-2027-01-05",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-circolo-amelia-mailand-2027-01-09",
+  "club": "circolo-amelia-mailand",
+  "date": "2027-01-09",
+  "time": "ab 23:30",
+  "title": "Yogg, A. Brehme // Acquario (Amelia saletta)",
+  "djs": [
+   "Yogg",
+   "A. Brehme",
+   "Mattia Dambrosio"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590112",
+  "url": "https://www.technoairlines.com/event/yogg-a-brehme-acquario-amelia-saletta-circolo-amelia-2027-01-09",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-masada-mailand-2027-01-09",
+  "club": "masada-mailand",
+  "date": "2027-01-09",
+  "time": "ab 15:00",
+  "title": "Sonhan, Souleiman // Acquario x Metropolis (Masada)",
+  "djs": [
+   "Sonhan",
+   "Souleiman",
+   "Costanza",
+   "Münch"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590081",
+  "url": "https://www.technoairlines.com/event/sonhan-souleiman-acquario-x-metropolis-masada-masada-2027-01-09",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-studionotte-mailand-2027-01-09",
+  "club": "studionotte-mailand",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "CHAPTER #3 - RAUS - DJ Pete b2b Pariah",
+  "djs": [
+   "DJ Pete",
+   "Pariah",
+   "Not Mass",
+   "Burden",
+   "Train To Eltanin",
+   "Gabsphere",
+   "SEIYA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599344",
+  "url": "https://www.technoairlines.com/event/chapter-3-raus-tba-studionotte-2027-01-09",
+  "addedAt": 1797504668679,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-09",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "NOTTE SCHRANZ: Pet Duo, PSYKEDELIA, Industrial Romantico",
+  "djs": [
+   "PETDuo",
+   "PSYKEDELIA",
+   "Industrial Romantico"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591003",
+  "url": "https://www.technoairlines.com/event/notte-schranz-pet-duo-psykedelia-industrial-romantico-tempio-del-futuro-perduto-2027-01-09",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-fabrique-mailand-2027-01-15",
+  "club": "fabrique-mailand",
+  "date": "2027-01-15",
+  "time": "ab 23:30",
+  "title": "VISION with Fantasm, Richey V",
+  "djs": [
+   "Fantasm",
+   "Richey V"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601507",
+  "url": "https://www.technoairlines.com/event/vision-with-fantasm-richey-v-fabrique-2027-01-15",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-01-15",
+  "club": "gate-milano-mailand",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "VERBIND: FJAAK",
+  "djs": [
+   "FJAAK",
+   "Judy (ES)",
+   "Exergic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4292602$22425976",
+  "url": "https://www.technoairlines.com/event/verbind-fjaak-gate-milano-2027-01-15",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-studionotte-mailand-2027-01-15",
+  "club": "studionotte-mailand",
+  "date": "2027-01-15",
+  "time": "ab 22:30",
+  "title": "MOAB at Studionotte - 2 Rooms",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609842",
+  "url": "https://www.technoairlines.com/event/moab-at-studionotte-2-rooms-studio-notte-2027-01-15",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-01-16",
+  "club": "gate-milano-mailand",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "NOVOCAINE+: LOBSTER",
+  "djs": [
+   "Lobster (NL)",
+   "Dit Zy",
+   "KLËRR",
+   "MISERIA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588374",
+  "url": "https://www.technoairlines.com/event/novocaine-lobster-gate-milano-2027-01-16",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-16",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "RESISTANCE: Scheibenwischer, Alfa Cornae, Elisa Bee, Marthial, cccre",
+  "djs": [
+   "Scheibenwischer",
+   "Alfa Cornae",
+   "Elisa Bee",
+   "Marthial",
+   "cccre"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591012",
+  "url": "https://www.technoairlines.com/event/resistance-elisa-bee-marthial-kora-lyssa-cccre-tempio-del-futuro-perduto-2027-01-16",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-01-22",
+  "club": "gate-milano-mailand",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "PLASMA: BLK.⁠",
+  "djs": [
+   "blk.",
+   "ANKKH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589135",
+  "url": "https://www.technoairlines.com/event/plasma-blk-%e2%81%a0-gate-milano-2027-01-22",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-apollo-club-mailand-2027-01-29",
+  "club": "apollo-club-mailand",
+  "date": "2027-01-29",
+  "time": "ab 22:00",
+  "title": "VISIONARI · Balearic Dreams",
+  "djs": [
+   "Leo Mas",
+   "Lele Sacchi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607873",
+  "url": "https://www.technoairlines.com/event/visionari-%c2%b7-balearic-dreams-apollo-club-2027-01-29",
+  "addedAt": 1797504668679,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-duro-mailand-2027-01-29",
+  "club": "duro-mailand",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "SOTTOSUONO x DURO: Call Super",
+  "djs": [
+   "Call Super",
+   "Ti Es"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608361",
+  "url": "https://www.technoairlines.com/event/sottosuono-x-duro-call-super-duro-2027-01-29",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-magazzini-generali-mailand-2027-01-29",
+  "club": "magazzini-generali-mailand",
+  "date": "2027-01-29",
+  "time": "ab 23:30",
+  "title": "Kerri Chandler (4h Extended DJ Set)",
+  "djs": [
+   "Kerri Chandler",
+   "Naydiaa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4299992$22469448",
+  "url": "https://www.technoairlines.com/event/kerri-chandler-4h-extended-dj-set-magazzini-generali-2027-01-29",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-volt-mailand-2027-01-29",
+  "club": "volt-mailand",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "RAFAEL + La Hara",
+  "djs": [
+   "La Hara"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581786",
+  "url": "https://www.technoairlines.com/event/rafael-la-hara-volt-2027-01-29",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-01-30",
+  "club": "gate-milano-mailand",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "SCHRANZ MOVEMENT: Ornella",
+  "djs": [
+   "Ornella",
+   "Dstm"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580581",
+  "url": "https://www.technoairlines.com/event/schranz-movement-ornella-gate-milano-2027-01-30",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-tunnel-mailand-2027-01-30",
+  "club": "tunnel-mailand",
+  "date": "2027-01-30",
+  "time": "ab 23:30",
+  "title": "Love Generation with Dr. Motte - Father of Love Parade, Rave The Planet",
+  "djs": [
+   "Dr. Motte",
+   "Y-DAPT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586118",
+  "url": "https://www.technoairlines.com/event/love-generation-with-dr-motte-father-of-the-love-parade-rave-the-p-tunnel-2027-01-30",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-02-05",
+  "club": "gate-milano-mailand",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "AEREA",
+  "djs": [
+   "AEREA",
+   "GLADJEE",
+   "Pura Solenne"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4300041$22469656",
+  "url": "https://www.technoairlines.com/event/aerea-gate-milano-2027-02-05",
+  "addedAt": 1797504668679,
+  "updatedAt": 1797504668679
+ },
+ {
+  "id": "p-circolo-amelia-mailand-2027-01-16",
+  "club": "circolo-amelia-mailand",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Closer # 122 Amelia /// Luke Slater - SHDW - Anika Kunst - Jeans - DINA",
+  "djs": [
+   "akin.souls",
+   "Anika Kunst",
+   "Luke Slater",
+   "Rorschack",
+   "SHDW",
+   "DINA",
+   "Jeans (NL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612897",
+  "url": "https://www.technoairlines.com/event/closer-122-amelia-luke-slater-shdw-anika-kunst-jeans-din-circolo-amelia-2027-01-16",
+  "addedAt": 1797850089985,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-duro-mailand-2027-01-22",
+  "club": "duro-mailand",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "UFeel x DURO with Jonny Rock & Automatic Writing",
+  "djs": [
+   "Jonny Rock",
+   "Automatic Writing",
+   "Vithz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583393",
+  "url": "https://www.technoairlines.com/event/ufeel-x-duro-with-jonny-rock-duro-2027-01-22",
+  "addedAt": 1797850089985,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-01-08",
+  "club": "gate-milano-mailand",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "ARKÔRE and Techno Saved My Soul: Four Ladies on the Decks",
+  "djs": [
+   "Alis Swing",
+   "Sissi",
+   "YUMA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612135",
+  "url": "https://www.technoairlines.com/event/arkore-and-techno-saved-my-soul-four-ladies-on-the-decks-gate-milano-2027-01-08",
+  "addedAt": 1797850089985,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-magazzini-generali-mailand-2027-01-22",
+  "club": "magazzini-generali-mailand",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Jan Blomqvist (live)",
+  "djs": [
+   "Jan Blomqvist"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4309744$22520483",
+  "url": "https://www.technoairlines.com/event/jan-blomqvist-live-magazzini-generali-2027-01-22",
+  "addedAt": 1797850089985,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-masada-mailand-2027-01-10",
+  "club": "masada-mailand",
+  "date": "2027-01-10",
+  "time": "ab 10:00",
+  "title": "CasaMatta - Mari.te - Voodoos & Taboos",
+  "djs": [
+   "Mari.te",
+   "Voodoos and Taboos",
+   "Andrea Murru",
+   "Clara Spagnuolo",
+   "FRUSTO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612102",
+  "url": "https://www.technoairlines.com/event/casamatta-mari-te-voodoos-taboos-masada-2027-01-10",
+  "addedAt": 1797850089985,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-masada-mailand-2027-01-16",
+  "club": "masada-mailand",
+  "date": "2027-01-16",
+  "time": "ab 12:00",
+  "title": "Closer # 122 Masada /// Marcal - Sicion - Procombo",
+  "djs": [
+   "Functional Disorder",
+   "Marcal",
+   "Procombo",
+   "Sicion",
+   "Spad"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612891",
+  "url": "https://www.technoairlines.com/event/closer-122-masada-marcal-sicion-procombo-masada-2027-01-16",
+  "addedAt": 1797850089985,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-30",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Educazione Techno Sessuale",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613446",
+  "url": "https://www.technoairlines.com/event/educazione-techno-sessuale-tempio-del-futuro-perduto-2027-01-30",
+  "addedAt": 1797850089985,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-01-08-2",
+  "club": "gate-milano-mailand",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Corevolution: Andy The Core & Lancinhouse & The Sickest Squad",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4290440$22411660",
+  "url": "https://www.technoairlines.com/event/corevolution-andy-the-core-lancinhouse-the-sickest-squad-gate-milano-2027-01-08-2581771",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-amnesia-milano-mailand-2027-01-16",
+  "club": "amnesia-milano-mailand",
+  "date": "2027-01-16",
+  "time": "ab 23:30",
+  "title": "extENDed w. East End Dubs",
+  "djs": [
+   "East End Dubs"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/extended-w-east-end-dubs-milan-amnesia-milano-2027-01-16-CiEsSq8JtyueFd5oNxXTX",
+  "url": "https://www.technoairlines.com/event/extended-w-east-end-dubs-amnesia-milano-2027-01-16",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-02-12",
+  "club": "gate-milano-mailand",
+  "date": "2027-02-12",
+  "time": "ab 23:00",
+  "title": "Ben Sims & Nastia & Valentino",
+  "djs": [
+   "Ben Sims",
+   "Nastia"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614246",
+  "url": "https://www.technoairlines.com/event/ben-sims-nastia-valentino-gate-milano-2027-02-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-amnesia-milano-mailand-2027-01-09",
+  "club": "amnesia-milano-mailand",
+  "date": "2027-01-09",
+  "time": "ab 23:30",
+  "title": "Marco Faraone, Michele Arcieri b2b CLELIA, Donato Emme",
+  "djs": [
+   "Marco Faraone",
+   "Michele Arcieri",
+   "CLELIA",
+   "Donato Emme"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619945",
+  "url": "https://www.technoairlines.com/event/marco-faraone-michele-arcieri-b2b-clelia-donato-emme-amnesia-milano-2027-01-09",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-circolo-amelia-mailand-2027-01-23",
+  "club": "circolo-amelia-mailand",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "BUKA",
+  "djs": [
+   "GNMR",
+   "Josey Rebelle",
+   "Nosedrip",
+   "Bluemarina"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615117",
+  "url": "https://www.technoairlines.com/event/buka-circolo-amelia-2027-01-23",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-circolo-amelia-mailand-2027-01-30",
+  "club": "circolo-amelia-mailand",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Neon_Amelia // Onur Özer - Adi - San Pedro",
+  "djs": [
+   "Onur Özer",
+   "Adi",
+   "San Pedro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615888",
+  "url": "https://www.technoairlines.com/event/neon_amelia-onur-ozer-adi-san-pedro-circolo-amelia-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-volt-mailand-2027-01-16",
+  "club": "volt-mailand",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "Maceo Plex + Alessio Cristiano",
+  "djs": [
+   "Maceo Plex",
+   "Alessio Cristiano"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613591",
+  "url": "https://www.technoairlines.com/event/maceo-plex-alessio-cristiano-volt-2027-01-16",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-02-19",
+  "club": "gate-milano-mailand",
+  "date": "2027-02-19",
+  "time": "ab 23:00",
+  "title": "Colin Benders & Freddy K",
+  "djs": [
+   "Colin Benders",
+   "Freddy K",
+   "Antonio De Angelis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4282250$22380841&utm_source=IZX&utm_medium=dp&utm_campaign=awin",
+  "url": "https://www.technoairlines.com/event/colin-benders-freddy-k-gate-milano-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-masada-mailand-2027-01-30",
+  "club": "masada-mailand",
+  "date": "2027-01-30",
+  "time": "ab 15:00",
+  "title": "Neon_Masada // Miki - Alex Picone - Clover - Uabos",
+  "djs": [
+   "Miki",
+   "Alex Picone",
+   "Clover",
+   "Uabos"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615872",
+  "url": "https://www.technoairlines.com/event/neon_masada-miki-alex-picone-clover-uabos-masada-2027-01-30",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-volt-mailand-2027-01-23",
+  "club": "volt-mailand",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "BLESSINGS - YET MORE B3B AUGGIË B3B IVORY",
+  "djs": [
+   "Yet More",
+   "Auggië",
+   "Ivory"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581781",
+  "url": "https://www.technoairlines.com/event/blessings-yet-more-b3b-auggie-b3b-ivory-volt-2027-01-23",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-magazzini-generali-mailand-2027-02-20",
+  "club": "magazzini-generali-mailand",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "Steve Angello",
+  "djs": [
+   "Steve Angello"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketone.it/tickets.html?affiliate=IZX&fun=evdetail&doc=evdetailb&key=4289406$22407824&utm_source=IZX&utm_medium=dp&utm_campaign=awin",
+  "url": "https://www.technoairlines.com/event/steve-angello-magazzini-generali-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-08",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Oriental Techno Club - 東極玄音寺: To Van Kao, Morva, Shū",
+  "djs": [
+   "To Van Kao",
+   "Morva",
+   "SHŪ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617057",
+  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-to-van-kao-morva-shu-tempio-del-futuro-perduto-2027-01-08",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-15",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Oriental Techno Club - 東極玄音寺: YONG YING, Zenyee, Morva",
+  "djs": [
+   "YONG YING",
+   "Zenyee",
+   "Morva"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617059",
+  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-yong-ying-zenyee-morva-tempio-del-futuro-perduto-2027-01-15",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-22",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Oriental Techno Club - 東極玄音寺: YCHAN, DÅwN, Zha Zha Wang",
+  "djs": [
+   "DÅwN",
+   "ZHAZHA WANG"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617060",
+  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-ychan-dawn-zha-zha-wang-tempio-del-futuro-perduto-2027-01-22",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-29",
+  "club": "tempio-del-futuro-perduto-mailand",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "Oriental Techno Club - 東極玄音寺: Ken Ming, Zenyee, DÅwN",
+  "djs": [
+   "DÅwN",
+   "Zenyee"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617062",
+  "url": "https://www.technoairlines.com/event/oriental-techno-club-%e6%9d%b1%e6%a5%b5%e7%8e%84%e9%9f%b3%e5%af%ba-ken-ming-zenyee-dawn-tempio-del-futuro-perduto-2027-01-29",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-tunnel-mailand-2027-01-16",
+  "club": "tunnel-mailand",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "OwnSpace",
+  "djs": [
+   "Test_One",
+   "nativo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617525",
+  "url": "https://www.technoairlines.com/event/ownspace-tunnel-2027-01-16",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-duro-mailand-2027-01-23",
+  "club": "duro-mailand",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "fvtvristica at DURO w/ Hicham",
+  "djs": [
+   "Hicham",
+   "Valerio Della Notte"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619120",
+  "url": "https://www.technoairlines.com/event/fvtvristica-at-duro-w-hicham-duro-2027-01-23",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-studionotte-mailand-2027-01-16",
+  "club": "studionotte-mailand",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "TAKE IT EASY 17 YEARS",
+  "djs": [
+   "Fabio Alampi",
+   "Dirty Channels",
+   "Memoryman aka Uovo",
+   "Bugsy",
+   "Tayga",
+   "Fabrizio Fattore"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619227",
+  "url": "https://www.technoairlines.com/event/take-it-easy-17-years-studionotte-2027-01-16",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-apophis-club-mailand-2027-01-02",
+  "club": "apophis-club-mailand",
+  "date": "2027-01-02",
+  "time": "ab 23:30",
+  "title": "X Season: SK Showcase",
+  "djs": [
+   "DJ Skizzo",
+   "WHITE OFF"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620225",
+  "url": "https://www.technoairlines.com/event/x-season-sk-showcase-apophis-club-2027-01-02",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-amnesia-milano-mailand-2027-01-23",
+  "club": "amnesia-milano-mailand",
+  "date": "2027-01-23",
+  "time": "ab 23:30",
+  "title": "Marsolo, Sean Afful b2b Garon, Calliope",
+  "djs": [
+   "Marsolo",
+   "Sean Afful",
+   "Garon",
+   "Calliope"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619955",
+  "url": "https://www.technoairlines.com/event/marsolo-sean-afful-b2b-garon-calliope-amnesia-milano-2027-01-23",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-duro-mailand-2027-01-30",
+  "club": "duro-mailand",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Oxygène - Answer Code Request",
+  "djs": [
+   "Answer Code Request",
+   "SOLE DOSI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620645",
+  "url": "https://www.technoairlines.com/event/oxygene-answer-code-request-duro-2027-01-30",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-duro-mailand-2027-01-28",
+  "club": "duro-mailand",
+  "date": "2027-01-28",
+  "time": "ab 23:00",
+  "title": "S-DAY - Simone de Kunovich / Ferrari / Sarah",
+  "djs": [
+   "Simone de Kunovich",
+   "Ferrari"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620642",
+  "url": "https://www.technoairlines.com/event/s-day-simone-de-kunovich-ferrari-sarah-duro-2027-01-28",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-duro-mailand-2027-01-16",
+  "club": "duro-mailand",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Oxygène - Cap",
+  "djs": [
+   "Cap",
+   "DRUMS AND CHANTS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620640",
+  "url": "https://www.technoairlines.com/event/oxygene-cap-duro-2027-01-16",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-duro-mailand-2027-01-15",
+  "club": "duro-mailand",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Echo - The Robinson / Nicola Mazzetti",
+  "djs": [
+   "The Robinson",
+   "Nicola Mazzetti"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620638",
+  "url": "https://www.technoairlines.com/event/echo-the-robinson-nicola-mazzetti-duro-2027-01-15",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-duro-mailand-2027-02-26",
+  "club": "duro-mailand",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "UFeel x DURO fashion week with Edward (Giegling)",
+  "djs": [
+   "Edward",
+   "Vithz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606241",
+  "url": "https://www.technoairlines.com/event/ufeel-x-duro-fashion-week-with-edward-giegling-duro-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-masada-mailand-2027-01-24",
+  "club": "masada-mailand",
+  "date": "2027-01-24",
+  "time": "ab 10:00",
+  "title": "Render with XDB b2b Don Williams",
+  "djs": [
+   "XDB",
+   "Don Williams",
+   "Theorem (IT)",
+   "Outburst Knobs",
+   "Mattia Dambrosio"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617887",
+  "url": "https://www.technoairlines.com/event/render-with-dxb-b2b-don-williams-masada-2027-01-24",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-08",
+  "club": "volt-mailand",
+  "date": "2027-01-08",
+  "time": "23:59–05:30",
+  "title": "OMRI. + MARA BRAVO",
+  "djs": [
+   "OMRI.",
+   "MARA BRAVO"
+  ],
+  "price": "25 € (nur Abendkasse)",
+  "priceMin": 25,
+  "ticketUrl": "https://ra.co/events/2581770",
+  "url": "https://www.technoairlines.com/event/omri-mara-bravo-volt-2027-01-08",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-28",
+  "club": "volt-mailand",
+  "date": "2027-01-28",
+  "time": "ab 23:30",
+  "title": "SEBASTIAN KONRAD + we.amps",
+  "djs": [
+   "Sebastian Konrad",
+   "we.amps"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581785",
+  "url": "https://www.technoairlines.com/event/sebastian-konrad-we-amps-volt-2027-01-28",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-22",
+  "club": "volt-mailand",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "BARON + AWEN",
+  "djs": [
+   "AWEN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581780",
+  "url": "https://www.technoairlines.com/event/baron-awen-volt-2027-01-22",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-21",
+  "club": "volt-mailand",
+  "date": "2027-01-21",
+  "time": "ab 23:30",
+  "title": "SEM JACOBS + Vittilucchi",
+  "djs": [
+   "Sem Jacobs",
+   "Vittilucchi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581775",
+  "url": "https://www.technoairlines.com/event/sem-jacobs-vittilucchi-volt-2027-01-21",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-15",
+  "club": "volt-mailand",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "Emanuel Satie B2B MAGA + Dennis Louvra",
+  "djs": [
+   "Emanuel Satie",
+   "MAGA",
+   "Dennis Louvra"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613592",
+  "url": "https://www.technoairlines.com/event/emanuel-satie-b2b-maga-dennis-louvra-volt-2027-01-15",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-14",
+  "club": "volt-mailand",
+  "date": "2027-01-14",
+  "time": "ab 23:30",
+  "title": "Salomé Le Chat + Dustin Phil",
+  "djs": [
+   "Salomé Le Chat",
+   "Dustin Phil"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613590",
+  "url": "https://www.technoairlines.com/event/salome-le-chat-dustin-phil-volt-2027-01-14",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-volt-mailand-2027-01-09",
+  "club": "volt-mailand",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "WHITESQUARE + Miguel Payda",
+  "djs": [
+   "Whitesquare",
+   "Miguel Payda"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2581774",
+  "url": "https://www.technoairlines.com/event/whitesquare-miguel-payda-volt-2027-01-09",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-magazzini-generali-mailand-2027-02-26",
+  "club": "magazzini-generali-mailand",
+  "date": "2027-02-26",
+  "time": "ab 22:00",
+  "title": "VISIONARI · COSMOS",
+  "djs": [
+   "ETNA",
+   "Vice Luna"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607879",
+  "url": "https://www.technoairlines.com/event/visionari-%c2%b7-cosmos-magazzini-generali-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-fabrique-mailand-2027-02-26",
+  "club": "fabrique-mailand",
+  "date": "2027-02-26",
+  "time": "ab 23:30",
+  "title": "VISION with Mau P B2B Seth Troxler",
+  "djs": [
+   "Mau P",
+   "Seth Troxler"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619959",
+  "url": "https://www.technoairlines.com/event/vision-with-mau-p-b2b-seth-troxler-fabrique-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-gate-milano-mailand-2027-02-26",
+  "club": "gate-milano-mailand",
+  "date": "2027-02-26",
+  "time": "ab 23:30",
+  "title": "Chris Liebing",
+  "djs": [
+   "Chris Liebing",
+   "Paula Sanz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596011",
+  "url": "https://www.technoairlines.com/event/chris-liebing-gate-milano-2027-02-26",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
