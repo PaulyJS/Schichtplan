@@ -1,1777 +1,5 @@
 [
  {
-  "id": "p-93-feet-east-london-2027-01-01",
-  "club": "93-feet-east-london",
-  "date": "2027-01-01",
-  "time": "ab 16:00",
-  "title": "4Fizzy Records X 93 Feet East - New Years Day Special",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/93-Feet-East/4-Fizzy-Records-X-93-Feet-East---NYD-Special/43127787/",
-  "url": "https://www.technoairlines.com/event/4fizzy-records-x-93-feet-east-93-feet-east-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-basing-house-london-2027-01-01",
-  "club": "basing-house-london",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "Ravers uk - FIRST RAVE OF THE YEAR",
-  "djs": [
-   "Beezo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2569282",
-  "url": "https://www.technoairlines.com/event/ravers-uk-first-rave-of-the-year-basing-house-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-berghain-berlin-2027-01-01",
-  "club": "berghain-berlin",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "Silvester Klubnacht",
-  "djs": [
-   "ABS8LUTE",
-   "Amanda Mussi",
-   "BLANKA",
-   "Chami",
-   "Fiedel",
-   "Kangding Ray",
-   "Luke Slater",
-   "Marie-Julie",
-   "Norman Nodge",
-   "Ogazón",
-   "Olivia Mendez",
-   "Rosati",
-   "Roulita",
-   "Rødhåd",
-   "André Galluzzi",
-   "BASHKKA",
-   "CRYME",
-   "Edward",
-   "Gabrielle Kwarteng",
-   "Marie Montexier",
-   "Mike Starr",
-   "nd_baumecker",
-   "Oracy",
-   "Pancratio",
-   "Radio Slave",
-   "Sedef Adasï",
-   "Virginia",
-   "Yamour",
-   "Bell Towers",
-   "Boys' Shorts",
-   "Broccoli",
-   "Budino",
-   "Cormac",
-   "Curses",
-   "I-F",
-   "Kittin & The Hacker",
-   "PARAMIDA",
-   "Prom Night",
-   "Soundstream",
-   "Efdemin",
-   "JakoJako",
-   "Tobias.",
-   "BANU",
-   "Christian AB",
-   "Dorisburg",
-   "Jeena",
-   "Nick Höppner",
-   "Thaïs",
-   "Miss Kittin",
-   "The Hacker"
-  ],
-  "price": "Abendkasse",
-  "priceMin": null,
-  "ticketUrl": "https://berghain.berlin/en/event/80808/",
-  "url": "https://berghain.berlin/en/event/80808/",
-  "addedAt": 1797424925451,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-bikini-barcelona-barcelona-2027-01-01",
-  "club": "bikini-barcelona-barcelona",
-  "date": "2027-01-01",
-  "time": "ab 23:59",
-  "title": "Pavel Petrov by STRANGE INFLUENCE",
-  "djs": [
-   "Pavel Petrov",
-   "Fat-P",
-   "Eze k"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610864",
-  "url": "https://www.technoairlines.com/event/pavel-petrov-by-strange-influence-bikini-barcelona-2027-01-01",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-bosc-tancat-diverbosc-barcelona-2027-01-01",
-  "club": "bosc-tancat-diverbosc-barcelona",
-  "date": "2027-01-01",
-  "time": "ab 13:00",
-  "title": "Output pres NYD 2027 with Richie Hawtin",
-  "djs": [
-   "Richie Hawtin",
-   "Adiel",
-   "Flug",
-   "Laia",
-   "Red Axes",
-   "Shonky",
-   "Ivan Smagghe",
-   "Charlotte (FR)",
-   "Sampol",
-   "Raf & Rod"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2524908",
-  "url": "https://www.technoairlines.com/event/output-pres-nyd-2027-with-richie-hawtin-bosc-tancat-diverbosc-2027-01-01",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-bret-amsterdam-2027-01-01",
-  "club": "bret-amsterdam",
-  "date": "2027-01-01",
-  "time": "ab 04:00",
-  "title": "PALET New Years Morning",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605844",
-  "url": "https://www.technoairlines.com/event/palet-new-years-morning-bret-2027-01-01",
-  "addedAt": 1797504644928,
-  "updatedAt": 1797504644928
- },
- {
-  "id": "p-c12-brussel-2027-01-01",
-  "club": "c12-brussel",
-  "date": "2027-01-01",
-  "time": "ab 00:30",
-  "title": "NYE MARATHON 24H",
-  "djs": [
-   "Aroh",
-   "Azo",
-   "Disjoli",
-   "Clara D",
-   "Initial Code",
-   "JEKKAMAÏ",
-   "Miss Kittin",
-   "KŌMA",
-   "Maemm",
-   "MARRØN",
-   "Phemia",
-   "NVST"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2575670",
-  "url": "https://www.technoairlines.com/event/nye-marathon-24h-c12-2027-01-01",
-  "addedAt": 1797591119341,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-climax-institutes-stuttgart-2027-01-01",
-  "club": "climax-institutes-stuttgart",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "This !s & zuurii präsentieren Fernando Pais (The Birthday Celebration)",
-  "djs": [
-   "TRNKA",
-   "NeTHiNG",
-   "E-PUNK"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2552082",
-  "url": "https://www.technoairlines.com/event/this-s-zuurii-prasentieren-fernando-pais-the-birthday-celebration-climax-institutes-2027-01-01",
-  "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
- },
- {
-  "id": "p-club-raum-amsterdam-2027-01-01",
-  "club": "club-raum-amsterdam",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "ONWARD 48H",
-  "djs": [
-   "36framez",
-   "Amanda Mussi",
-   "AMORAL",
-   "Andy Martin",
-   "BASHKKA",
-   "Byron Yeates",
-   "Delano Legito",
-   "Substance",
-   "Doppelgang",
-   "Fafi Abdel Nour",
-   "Faustin",
-   "Human Space Machine"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2578018",
-  "url": "https://www.technoairlines.com/event/onward-48h-club-raum-2027-01-01",
-  "addedAt": 1797504644928,
-  "updatedAt": 1797504644928
- },
- {
-  "id": "p-cocorico-riccione-2027-01-01",
-  "club": "cocorico-riccione",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "SLACKER Cocorico' with Seth Troxler, Marcel Dettmann, Gaiser (live) & More",
-  "djs": [
-   "Seth Troxler",
-   "Marcel Dettmann",
-   "Gaiser",
-   "Marc Houle",
-   "Sindicato Del Baile",
-   "Olive F"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2583954",
-  "url": "https://www.technoairlines.com/event/slacker-cocorico-with-seth-troxler-marcel-dettmann-gaiser-live-cocorico-2027-01-01",
-  "addedAt": 1797505073621,
-  "updatedAt": 1797505073621
- },
- {
-  "id": "p-cocorico-riccione-2027-01-01-2",
-  "club": "cocorico-riccione",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "GALACTICA NYE DAY 3 with ZAPRAVKA, Gianni Di Bernardo, PISAPIA, ANKKH",
-  "djs": [
-   "Gianni Di Bernardo",
-   "PISAPIA (IT)",
-   "ANKKH"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2583938",
-  "url": "https://www.technoairlines.com/event/galactica-nye-day-3-with-zapravka-gianni-di-bernardo-pisapia-ankkh-cocorico-2027-01-01",
-  "addedAt": 1797505073621,
-  "updatedAt": 1797505073621
- },
- {
-  "id": "p-colour-factory-london-2027-01-01",
-  "club": "colour-factory-london",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "Half Baked x Art of Dark - NYD 2027 After Party",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2597825",
-  "url": "https://www.technoairlines.com/event/half-baked-x-art-of-dark-nyd-2027-after-party-colour-factory-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-das-werk-wien-2027-01-01",
-  "club": "das-werk-wien",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "New Years Rave",
-  "djs": [
-   "Arman Shadow",
-   "Trugbild",
-   "Joey",
-   "DJ Wolle",
-   "WO.IZZY",
-   "Kandy",
-   "Feli Nightingale",
-   "KRISTUS",
-   "pinklotion",
-   "Qaoz",
-   "LUZZT"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607632",
-  "url": "https://www.technoairlines.com/event/new-years-rave-das-werk-2027-01-01",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-das-zimmer-mannheim-2027-01-01",
-  "club": "das-zimmer-mannheim",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "Silvester im Zimmer",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2581656",
-  "url": "https://www.technoairlines.com/event/silvester-im-zimmer-das-zimmer-2027-01-01",
-  "addedAt": 1797504968777,
-  "updatedAt": 1797504968777
- },
- {
-  "id": "p-depo-klub-zagreb-2027-01-01",
-  "club": "depo-klub-zagreb",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "NEW YEAR'S REPRISE 2027",
-  "djs": [
-   "Pavle Phial"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2598550",
-  "url": "https://www.technoairlines.com/event/new-years-reprise-2027-depo-klub-2027-01-01",
-  "addedAt": 1797591437030,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-distrikt-leeds-2027-01-01",
-  "club": "distrikt-leeds",
-  "date": "2027-01-01",
-  "time": "ab 14:00",
-  "title": "Distrikt presents x Funky Beats Only: New Years Day",
-  "djs": [
-   "PARAMIDA",
-   "Ste Roberts",
-   "Ron Obvious",
-   "Julian Anthony",
-   "AZAAD",
-   "Facta",
-   "Binyamhn"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2565344",
-  "url": "https://www.technoairlines.com/event/distrikt-presents-x-funky-beats-only-new-years-day-distrikt-2027-01-01",
-  "addedAt": 1797504849991,
-  "updatedAt": 1797504849991
- },
- {
-  "id": "p-doka-amsterdam-2027-01-01",
-  "club": "doka-amsterdam",
-  "date": "2027-01-01",
-  "time": "ab 00:30",
-  "title": "Doka Studio x Handy Records with MADVILLA - Emmz - Bevan - DJ Pointless [NYE]",
-  "djs": [
-   "MADVILLA",
-   "Emmz",
-   "Bevan",
-   "DJ Pointless"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2587010",
-  "url": "https://www.technoairlines.com/event/doka-studio-x-handy-records-with-madvilla-emmz-bevan-dj-pointles-doka-2027-01-01",
-  "addedAt": 1797504644928,
-  "updatedAt": 1797504644928
- },
- {
-  "id": "p-egg-london-london-2027-01-01",
-  "club": "egg-london-london",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "London Rocks - New Years Day Party",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/Egg-London/London-Rocks---New-Years-Day-Party/43121777/",
-  "url": "https://www.technoairlines.com/event/london-rocks-new-years-day-party-egg-london-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-eiger-studios-leeds-2027-01-01",
-  "club": "eiger-studios-leeds",
-  "date": "2027-01-01",
-  "time": "ab 18:00",
-  "title": "R.I.P. N.Y.D",
-  "djs": [
-   "Mr Ripley"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Leeds/Eiger-Studios/rip-NYD/43246746/",
-  "url": "https://www.technoairlines.com/event/r-i-p-n-y-d-eiger-studios-2027-01-01",
-  "addedAt": 1797504849991,
-  "updatedAt": 1797504849991
- },
- {
-  "id": "p-fabric-london-2027-01-01",
-  "club": "fabric-london",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "fabric NYD: Call Super, Quest, PARAMIDA, D. Tiffany, Hamish & Toby, Anna Wall,Mariiin",
-  "djs": [
-   "Call Super",
-   "Quest",
-   "PARAMIDA",
-   "Hamish & Toby",
-   "D. Tiffany",
-   "Anna Wall",
-   "Mariin"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2575025",
-  "url": "https://www.technoairlines.com/event/fabric-nyd-special-guest-paramida-quest-d-tiffany-hamish-toby-fabric-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-fi-koln-2027-01-01",
-  "club": "fi-koln",
-  "date": "2027-01-01",
-  "time": "ab 21:00",
-  "title": "fi x Neues Frohes x Ketoga x 1Kollektiv",
-  "djs": [
-   "Ellen Trenn",
-   "Yonah",
-   "Urem",
-   "Tamer"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2604357",
-  "url": "https://www.technoairlines.com/event/fi-x-neues-frohes-x-ketoga-x-1kollektiv-fi-2027-01-01",
-  "addedAt": 1797504688159,
-  "updatedAt": 1797504688159
- },
- {
-  "id": "p-flucc-wien-2027-01-01",
-  "club": "flucc-wien",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "MIT FORTUNA IM FREUDENTAUMEL NEW YEARS EVE & DAY",
-  "djs": [
-   "Nya Nyx",
-   "David Phoenix",
-   "Kollektiv Sheesh"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607812",
-  "url": "https://www.technoairlines.com/event/mit-fortuna-im-freudentaumel-new-years-eve-day-flucc-2027-01-01",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-fold-london-2027-01-01",
-  "club": "fold-london",
-  "date": "2027-01-01",
-  "time": "ab 14:00",
-  "title": "UNFOLD NYD 48H",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2554680",
-  "url": "https://www.technoairlines.com/event/unfold-nyd-xxl-fold-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-gaffe-london-2027-01-01",
-  "club": "gaffe-london",
-  "date": "2027-01-01",
-  "time": "ab 09:00",
-  "title": "New Year New Day",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2548833",
-  "url": "https://www.technoairlines.com/event/new-year-new-day-gaffe-2027-01-01",
-  "addedAt": 1797590895122,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-gewolbe-koln-2027-01-01",
-  "club": "gewolbe-koln",
-  "date": "2027-01-01",
-  "time": "ab 15:00",
-  "title": "One New Day with Anna & Denis Stockhausen & Ramón, Josiane & Jørdy",
-  "djs": [
-   "Anna Konda",
-   "Ramón Zappa",
-   "Denis Stockhausen",
-   "Josiane",
-   "Jørdy"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2581811",
-  "url": "https://www.technoairlines.com/event/one-new-day-with-anna-denis-stockhausen-ramon-josiane-jordy-gewolbe-2027-01-01",
-  "addedAt": 1797504688159,
-  "updatedAt": 1797504688159
- },
- {
-  "id": "p-glazart-paris-2027-01-01",
-  "club": "glazart-paris",
-  "date": "2027-01-01",
-  "time": "ab 06:00",
-  "title": "AFTER O'CLOCK: NYE 2027",
-  "djs": [
-   "Mana Mind",
-   "OMBRAR"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608818",
-  "url": "https://www.technoairlines.com/event/after-oclock-nye-2027-glazart-2027-01-01",
-  "addedAt": 1797591028811,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-hoppetosse-berlin-2027-01-01",
-  "club": "hoppetosse-berlin",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "Wer kommt der kommt ... (NYE 1AM - 3RD JAN 12PM)",
-  "djs": [
-   "Andreas Rauscher",
-   "Bee Lincoln",
-   "Bonnie Ford",
-   "Bora",
-   "Click | Click",
-   "Coco",
-   "Denise Bauer",
-   "Empro",
-   "Erhardt Schuster",
-   "Hans Hammer",
-   "Ida Scheppert",
-   "Kisling"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2364395",
-  "url": "https://www.technoairlines.com/event/wer-kommt-der-kommt-nye-1am-2nd-jan-9am-hoppetosse-2027-01-01",
-  "addedAt": 1797504483287,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-01",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "Output NYD Carry On",
-  "djs": [
-   "Adiel",
-   "Alexia Glensy",
-   "Alex (ES)",
-   "Francesco Carvetta",
-   "Mark (ES)",
-   "Hitch"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2589406",
-  "url": "https://www.technoairlines.com/event/output-nyd-carry-on-input-high-fidelity-dance-club-2027-01-01",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-kauz-zurich-2027-01-01",
-  "club": "kauz-zurich",
-  "date": "2027-01-01",
-  "time": "ab 15:00",
-  "title": "null ⁰¹ eins",
-  "djs": [
-   "Bufiman",
-   "Bonnie OK",
-   "La Fiba",
-   "DJ Equipment",
-   "Luke Redford",
-   "Rearte",
-   "DAISY"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591296",
-  "url": "https://www.technoairlines.com/event/null-%e2%81%b0%c2%b9-eins-kauz-2027-01-01",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-khidi-tiflis-2027-01-01",
-  "club": "khidi-tiflis",
-  "date": "2027-01-01",
-  "time": "ab 23:59",
-  "title": "KHIDI: Ancient Methods, Downwell, Puritan, Restive Plaggona, Second Tension",
-  "djs": [
-   "Ancient Methods",
-   "Downwell",
-   "Puritan",
-   "Restive Plaggona",
-   "Second Tension",
-   "Sevda",
-   "Mtvare"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599083",
-  "url": "https://www.technoairlines.com/event/khidi-ancient-methods-downwell-puritan-restive-plaggona-second-te-khidi-2027-01-01",
-  "addedAt": 1797591385353,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-kitkatclub-berlin-2027-01-01",
-  "club": "kitkatclub-berlin",
-  "date": "2027-01-01",
-  "time": "ab 08:00",
-  "title": "Nachspiel",
-  "djs": [
-   "MARCEL db"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600445",
-  "url": "https://www.technoairlines.com/event/nachspiel-kitkatclub-2027-01-01",
-  "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
- },
- {
-  "id": "p-kitkatclub-berlin-2027-01-01-2",
-  "club": "kitkatclub-berlin",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "Four Play",
-  "djs": [
-   "Karim Alkhayat",
-   "MEEMA",
-   "vom Feisten",
-   "Annie O",
-   "Jaycap",
-   "Mømentum",
-   "Multifuse",
-   "Kacy",
-   "LISTORIO",
-   "Paula Hilton",
-   "Enzio Etchaberri",
-   "Sven Weisemann"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2595965",
-  "url": "https://www.technoairlines.com/event/four-play-kitkatclub-2027-01-01",
-  "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
- },
- {
-  "id": "p-koko-london-2027-01-01",
-  "club": "koko-london",
-  "date": "2027-01-01",
-  "time": "ab 14:00",
-  "title": "Z Uncut: DJ EZ",
-  "djs": [
-   "DJ EZ"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/KOKO/Z-Uncut-DJ-EZ/43198813/",
-  "url": "https://www.technoairlines.com/event/z-uncut-dj-ez-koko-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-koko-london-2027-01-01-2",
-  "club": "koko-london",
-  "date": "2027-01-01",
-  "time": "ab 22:30",
-  "title": "KOKO Electronic: East End Dubs [SOLD OUT]",
-  "djs": [
-   "East End Dubs",
-   "Ryan Nicholls"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2536747",
-  "url": "https://www.technoairlines.com/event/koko-electronic-east-end-dubs-koko-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-kult-belgrad-2027-01-01",
-  "club": "kult-belgrad",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "KULT NYE2027 REPRISE: Kevin Saunderson",
-  "djs": [
-   "Kevin Saunderson"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2590046",
-  "url": "https://www.technoairlines.com/event/kult-nye2027-reprise-kevin-saunderson-kult-2027-01-01",
-  "addedAt": 1797591361844,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-la-belle-angele-edinburgh-2027-01-01",
-  "club": "la-belle-angele-edinburgh",
-  "date": "2027-01-01",
-  "time": "ab 18:00",
-  "title": "Pulse: NYD. Dax J, Perc, Frazi.er, Darrell Pulse, Sean Laird",
-  "djs": [
-   "DAX J",
-   "Perc",
-   "Frazi.er",
-   "Darrell Pulse",
-   "Sean Laird",
-   "Dax J"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2595470",
-  "url": "https://www.technoairlines.com/event/pulse-nyd-dax-j-perc-frazi-er-darrell-pulse-sean-laird-la-belle-angele-2027-01-01",
-  "addedAt": 1797504920836,
-  "updatedAt": 1797504920836
- },
- {
-  "id": "p-lab-theclub-madrid-2027-01-01",
-  "club": "lab-theclub-madrid",
-  "date": "2027-01-01",
-  "time": "ab 18:00",
-  "title": "AÑO NUEVO SPACE ORIGEN",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2576281",
-  "url": "https://www.technoairlines.com/event/ano-nuevo-space-origen-lab-theclub-2027-01-01",
-  "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-lehmann-club-stuttgart-2027-01-01",
-  "club": "lehmann-club-stuttgart",
-  "date": "2027-01-01",
-  "time": "ab 14:00",
-  "title": "PUMP • Gay - Queer - Open-minded",
-  "djs": [
-   "KVKN",
-   "Alicea",
-   "GROOVESICK",
-   "Ben Hille"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607827",
-  "url": "https://www.technoairlines.com/event/pump-gay-queer-open-minded-lehmann-club-2027-01-01",
-  "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-01",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "Noizer pres. Flug, Laia, Montero (OUTPUT AFTER PARTY)",
-  "djs": [
-   "Laia",
-   "Flug",
-   "Montero"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606864",
-  "url": "https://www.technoairlines.com/event/noizer-pres-flug-laia-montero-output-after-party-les-enfants-brillants-2027-01-01",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-lofi-amsterdam-2027-01-01",
-  "club": "lofi-amsterdam",
-  "date": "2027-01-01",
-  "time": "ab 15:00",
-  "title": "Ratherlost - New Year's Day",
-  "djs": [
-   "Aaron J",
-   "Bambi (FR)",
-   "Buttechno",
-   "Caim",
-   "Cobahn",
-   "Eric Cloutier",
-   "Haruka",
-   "Marie Pravda",
-   "ORBE",
-   "Psyk",
-   "Rene Wise",
-   "Rødhåd"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2574780",
-  "url": "https://www.technoairlines.com/event/ratherlost-new-years-day-lofi-2027-01-01",
-  "addedAt": 1797504644928,
-  "updatedAt": 1797504644928
- },
- {
-  "id": "p-lost-horizon-bristol-2027-01-01",
-  "club": "lost-horizon-bristol",
-  "date": "2027-01-01",
-  "time": "ab 06:00",
-  "title": "AnExperience ~ 2027 official opening party™",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610051",
-  "url": "https://www.technoairlines.com/event/anexperience-2027-official-opening-party-lost-horizon-2027-01-01",
-  "addedAt": 1797504800905,
-  "updatedAt": 1797504800905
- },
- {
-  "id": "p-m-bia-berlin-2027-01-01",
-  "club": "m-bia-berlin",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "NEUJAHR Unterwelt Rave",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2604706",
-  "url": "https://www.technoairlines.com/event/neujahr-unterwelt-rave-m-bia-2027-01-01",
-  "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
- },
- {
-  "id": "p-masada-mailand-2027-01-01",
-  "club": "masada-mailand",
-  "date": "2027-01-01",
-  "time": "ab 08:00",
-  "title": "Closer New Year's Day",
-  "djs": [
-   "akin.souls",
-   "Functional Disorder",
-   "Gianmarco Gazzillo",
-   "Ikaar",
-   "Nastia Reigel",
-   "Rorschack",
-   "Yamila"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2601033",
-  "url": "https://www.technoairlines.com/event/closer-new-years-day-masada-2027-01-01",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
- },
- {
-  "id": "p-mastak-warschau-2027-01-01",
-  "club": "mastak-warschau",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "NEW YEAR - DAY ONE",
-  "djs": [
-   "Adrian Skiba",
-   "Inhaberin",
-   "koktelbel",
-   "Pean",
-   "zeroday",
-   "NOSAL"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600661",
-  "url": "https://www.technoairlines.com/event/new-year-day-one-mastak-2027-01-01",
-  "addedAt": 1797591215725,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-ministry-of-sound-london-2027-01-01",
-  "club": "ministry-of-sound-london",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "DanceOnArrival: NYD W/ Dennis Quin, Ozzie Guven, Rich NXT + MORE",
-  "djs": [
-   "Dennis Quin",
-   "Ozzie Guven",
-   "Rich NXT",
-   "Ryan Resso"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/Ministry-Of-Sound%2CUK/DanceOnArrival-NYD-London/43256590/",
-  "url": "https://www.technoairlines.com/event/danceonarrival-nyd-w-dennis-quin-ozzie-guven-rich-nxt-more-ministry-of-sound-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-mondo-disko-madrid-2027-01-01",
-  "club": "mondo-disko-madrid",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "NYE EXTENDED: LAMMER / Gerardo Niva B2B KIM SWIM / LOVEFOXY",
-  "djs": [
-   "LAMMER",
-   "Gerardo Niva",
-   "KIM SWIM",
-   "LOVEFOXY"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2583684",
-  "url": "https://www.technoairlines.com/event/nye-extended-lammer-kim-swim-b2b-gerardo-niva-tbc-mondo-disko-2026-12-31",
-  "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-motel-campo-genf-2027-01-01",
-  "club": "motel-campo-genf",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "Motel ✰ New Year 2027 ✰",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611862",
-  "url": "https://www.technoairlines.com/event/motel-%e2%9c%b0-new-year-2027-%e2%9c%b0-motel-campo-2027-01-01",
-  "addedAt": 1797591529374,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-mtkvarze-tiflis-2027-01-01",
-  "club": "mtkvarze-tiflis",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "KORDZ (Live) • Alexandra • Sumo • 2ciu • Razhden • Parna • Jasper Johns",
-  "djs": [
-   "KORDZ",
-   "2ciu",
-   "Parna",
-   "jasperjohns"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610748",
-  "url": "https://www.technoairlines.com/event/kordz-live-alexandra-sumo-2ciu-razhden-parna-jasper-john-mtkvarze-2027-01-01",
-  "addedAt": 1797591385353,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-neue-welle-leipzig-2027-01-01",
-  "club": "neue-welle-leipzig",
-  "date": "2027-01-01",
-  "time": "ab 14:00",
-  "title": "Out Of Office",
-  "djs": [
-   "jewelry",
-   "Marie Montexier",
-   "OLIV",
-   "Atomlui",
-   "pokka",
-   "SAM"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2568467",
-  "url": "https://www.technoairlines.com/event/out-of-office-neue-welle-2027-01-01",
-  "addedAt": 1797504741518,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-nitsa-barcelona-2027-01-01",
-  "club": "nitsa-barcelona",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "Nitsa Club New Year's Eve",
-  "djs": [
-   "Dj Kosmos",
-   "Ferdiyei",
-   "Isa Rojas",
-   "Nahoomie",
-   "Andrea Castells",
-   "Marian Ariss",
-   "NUUP",
-   "oddzero"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2588255",
-  "url": "https://www.technoairlines.com/event/nitsa-club-new-years-eve-nitsa-2027-01-01",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-paloma-berlin-2027-01-01",
-  "club": "paloma-berlin",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "Moquette",
-  "djs": [
-   "Full Multi",
-   "System 42",
-   "DJ ZBB",
-   "DJ WETPANTS"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607100",
-  "url": "https://www.technoairlines.com/event/moquette-paloma-2027-01-01",
-  "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
- },
- {
-  "id": "p-patterns-brighton-2027-01-01",
-  "club": "patterns-brighton",
-  "date": "2027-01-01",
-  "time": "ab 17:00",
-  "title": "Horse Meat Disco: New Year's Daytime Disco",
-  "djs": [
-   "Horse Meat Disco"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Brighton/Patterns-Brighton/Horse-Meat-Disco-New-Years-Daytime-Disco/43222160/",
-  "url": "https://www.technoairlines.com/event/horse-meat-disco-new-years-daytime-disco-patterns-2027-01-01",
-  "addedAt": 1797504978714,
-  "updatedAt": 1797504978714
- },
- {
-  "id": "p-phonox-london-2027-01-01",
-  "club": "phonox-london",
-  "date": "2027-01-01",
-  "time": "ab 16:00",
-  "title": "New Years Day Party with Fish56Octagon",
-  "djs": [
-   "Fish56Octagon",
-   "Edele Andaya"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/Phonox/Fish56Octagon-Edele-Andaya/43205006/",
-  "url": "https://www.technoairlines.com/event/fish56octagon-edele-andaya-phonox-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-phonox-london-2027-01-01-2",
-  "club": "phonox-london",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "Phonox: Daniel Avery (New Year's Day)",
-  "djs": [
-   "Daniel Avery",
-   "Richard Fearless"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2561502",
-  "url": "https://www.technoairlines.com/event/phonox-nyd-phonox-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-pimpernel-munchen-2027-01-01",
-  "club": "pimpernel-munchen",
-  "date": "2027-01-01",
-  "time": "ab 00:30",
-  "title": "NEW YEAR'S EVE WITH Pimpernel",
-  "djs": [
-   "JAN RIEG",
-   "Sonson",
-   "Thomas Herb"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2601689",
-  "url": "https://www.technoairlines.com/event/new-years-eve-with-pimpernel-pimpernel-2027-01-01",
-  "addedAt": 1797504719610,
-  "updatedAt": 1797504719610
- },
- {
-  "id": "p-pip-den-haag-den-haag-2027-01-01",
-  "club": "pip-den-haag-den-haag",
-  "date": "2027-01-01",
-  "time": "ab 06:00",
-  "title": "The Final After",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2594921",
-  "url": "https://www.technoairlines.com/event/the-final-after-pip-den-haag-2027-01-01",
-  "addedAt": 1797505277667,
-  "updatedAt": 1797505277667
- },
- {
-  "id": "p-plot-22-sheffield-2027-01-01",
-  "club": "plot-22-sheffield",
-  "date": "2027-01-01",
-  "time": "ab 02:00",
-  "title": "Plot 22 NYE Afters",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599295",
-  "url": "https://www.technoairlines.com/event/plot-22-nye-afters-plot-22-2027-01-01",
-  "addedAt": 1797504948880,
-  "updatedAt": 1797504948880
- },
- {
-  "id": "p-prozak-2-0-krakau-2027-01-01",
-  "club": "prozak-2-0-krakau",
-  "date": "2027-01-01",
-  "time": "ab 02:00",
-  "title": "24-H NEW YEAR'S EVE 2.027 PARTY AFTERHOURS",
-  "djs": [
-   "Meg (PL)",
-   "Matthaus",
-   "Forest (PL)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608041",
-  "url": "https://www.technoairlines.com/event/24-h-new-years-eve-2-027-party-afterhours-prozak-2-0-2027-01-01",
-  "addedAt": 1797591448289,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-radion-amsterdam-2027-01-01",
-  "club": "radion-amsterdam",
-  "date": "2027-01-01",
-  "time": "ab 09:00",
-  "title": "Breakfast Club: The (Final) First Dance",
-  "djs": [
-   "Andy (NL)",
-   "Charmaine",
-   "Dave Huismans",
-   "Delano Legito",
-   "Sandrien",
-   "DjRUM",
-   "Eversines",
-   "Marie K",
-   "Leesmion",
-   "Lil Lawaw",
-   "DTM Funk",
-   "Pieter Jansen"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2578041",
-  "url": "https://www.technoairlines.com/event/breakfast-club-the-final-first-dance-radion-2027-01-01",
-  "addedAt": 1797504644928,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-robert-johnson-offenbach-am-main-2027-01-01",
-  "club": "robert-johnson-offenbach-am-main",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "New Years Eve / Alinka / Bennet b2b Naomi / INKASSO b2b ZSZS",
-  "djs": [
-   "Alinka",
-   "Bennet (DE)",
-   "Naomi (Berlin)",
-   "INKASSO",
-   "ZSZS"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600874",
-  "url": "https://www.technoairlines.com/event/new-years-eve-alinka-bennet-b2b-naomi-inkasso-b2b-zszs-robert-johnson-2027-01-01",
-  "addedAt": 1797505064087,
-  "updatedAt": 1797505064087
- },
- {
-  "id": "p-rodeo-klub-budapest-2027-01-01",
-  "club": "rodeo-klub-budapest",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "2026+1 - 2027.01.02",
-  "djs": [
-   "MoMa",
-   "Riccardo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607536",
-  "url": "https://www.technoairlines.com/event/20261-2027-01-02-rodeo-klub-2027-01-01",
-  "addedAt": 1797591231720,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-roxy-prag-2027-01-01",
-  "club": "roxy-prag",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "THE OPENING PARTY 2027 ∞ ROXY Prague",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2593606",
-  "url": "https://www.technoairlines.com/event/the-opening-party-2027-%e2%88%9e-roxy-prague-roxy-2027-01-01",
-  "addedAt": 1797591089441,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-schrotty-koln-2027-01-01",
-  "club": "schrotty-koln",
-  "date": "2027-01-01",
-  "time": "ab 07:30",
-  "title": "NIBIRII pres. OGUZ - SUNRISE SET",
-  "djs": [
-   "OGUZ"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2559029",
-  "url": "https://www.technoairlines.com/event/nibirii-pres-oguz-sunrise-set-schrotty-2027-01-01",
-  "addedAt": 1797504688159,
-  "updatedAt": 1797504688159
- },
- {
-  "id": "p-seaseaclub-barcelona-2027-01-01",
-  "club": "seaseaclub-barcelona",
-  "date": "2027-01-01",
-  "time": "ab 14:00",
-  "title": "AUDIODISE New Year's Day Festival - 4 stages - 36 artists - 2pm-2am",
-  "djs": [
-   "Amaliah",
-   "Cabanne",
-   "Danielle (UK)",
-   "Deetron",
-   "Fireground",
-   "Giammarco Orsini",
-   "Victor (DE)",
-   "Heels & Souls",
-   "Hugo Martinez",
-   "James Andrew",
-   "Nate S.U",
-   "Reflex Blue"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2539860",
-  "url": "https://www.technoairlines.com/event/audiodise-new-years-day-2027-1400-0200-3-stages-seaseaclub-2027-01-01",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-shelter-amsterdam-2027-01-01",
-  "club": "shelter-amsterdam",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "BiBi: Hunee b2b Ryan Elliott, Tonno Disko",
-  "djs": [
-   "Hunee",
-   "Ryan Elliott",
-   "Tonno Disko",
-   "Eileen (NL)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2586400",
-  "url": "https://www.technoairlines.com/event/bibi-shelter-2027-01-01",
-  "addedAt": 1797504644928,
-  "updatedAt": 1797504644928
- },
- {
-  "id": "p-sissis-amsterdam-2027-01-01",
-  "club": "sissis-amsterdam",
-  "date": "2027-01-01",
-  "time": "ab 00:30",
-  "title": "Sissi's NYE w/ CHUCKIE, Hayley Zalassi, Jesse Maas b2b Renceau, Kaiena",
-  "djs": [
-   "DJ Chuckie",
-   "Hayley Zalassi",
-   "Jesse Maas",
-   "Renceau",
-   "Kaiena",
-   "Jazz Dalia",
-   "Eline",
-   "Ken Spieker"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2578425",
-  "url": "https://www.technoairlines.com/event/sissis-nye-sissis-amsterdam-2027-01-01",
-  "addedAt": 1797504644928,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-smolna-warschau-2027-01-01",
-  "club": "smolna-warschau",
-  "date": "2027-01-01",
-  "time": "ab 08:00",
-  "title": "NYE NON STOP: DAY 1",
-  "djs": [
-   "EARGASM GOD",
-   "vitcat",
-   "Tony Bellotti",
-   "GRAŻYNA",
-   "CZERKVS",
-   "Lukas What?!",
-   "Edvvin",
-   "Viennaus",
-   "Eddy Cooler",
-   "Kasia DVD",
-   "Claude Degas",
-   "long w"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2560035",
-  "url": "https://www.technoairlines.com/event/smolna-non-stop-nye-smolna-2027-01-01",
-  "addedAt": 1797591215725,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-sneaky-pete-s-edinburgh-2027-01-01",
-  "club": "sneaky-pete-s-edinburgh",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "Popular Music - New Year's Day",
-  "djs": [
-   "Nick from Sneaks",
-   "Wrisk"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606921",
-  "url": "https://www.technoairlines.com/event/popular-music-new-years-day-sneaky-petes-2027-01-01",
-  "addedAt": 1797504920836,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-stage-radio-manchester-2027-01-01",
-  "club": "stage-radio-manchester",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "ROLL ON THE NEW YEAR",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606466",
-  "url": "https://www.technoairlines.com/event/roll-on-the-new-year-stage-radio-2027-01-01",
-  "addedAt": 1797504786683,
-  "updatedAt": 1797504786683
- },
- {
-  "id": "p-strange-brew-bristol-2027-01-01",
-  "club": "strange-brew-bristol",
-  "date": "2027-01-01",
-  "time": "ab 19:00",
-  "title": "Strange Brew x New Years Day",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610045",
-  "url": "https://www.technoairlines.com/event/strange-brew-x-new-years-day-strange-brew-2027-01-01",
-  "addedAt": 1797504800905,
-  "updatedAt": 1797504800905
- },
- {
-  "id": "p-sudpol-hamburg-2027-01-01",
-  "club": "sudpol-hamburg",
-  "date": "2027-01-01",
-  "time": "ab 10:00",
-  "title": "Alles auf Null",
-  "djs": [
-   "LAXBERGER",
-   "Anja Schneider",
-   "CHEWCHEW",
-   "A.B.U.",
-   "Antoine Baiser",
-   "Kollektiv Fischmarkt",
-   "Hanna Baertig",
-   "Rey&Kjavik",
-   "Willing Witness",
-   "Anthony Rother",
-   "Judith van Waterkant",
-   "BOBBIE*"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610378",
-  "url": "https://www.technoairlines.com/event/alles-auf-null-sudpol-2027-01-01",
-  "addedAt": 1797504705516,
-  "updatedAt": 1797504705516
- },
- {
-  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-01",
-  "club": "tempio-del-futuro-perduto-mailand",
-  "date": "2027-01-01",
-  "time": "ab 04:00",
-  "title": "Capodanno - Nye - 元旦: Ticket Mattina - Morning Ticket - 早场票",
-  "djs": [
-   "Shaleen",
-   "Nadia Struiwigh",
-   "Elisa Bee",
-   "Berlin Bunny",
-   "Eyesdice",
-   "Younger Than Me",
-   "Tania Kim",
-   "PSYKEDELIA",
-   "Industrial Romantico",
-   "Marthial",
-   "Acidalia",
-   "Alimac"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2530367",
-  "url": "https://www.technoairlines.com/event/capodanno-nye-%e5%85%83%e6%97%a6-ticket-mattina-morning-ticket-%e6%97%a9%e5%9c%ba%e7%a5%a8-tempio-del-futuro-perduto-2027-01-01",
-  "addedAt": 1797504668679,
-  "updatedAt": 1797504668679
- },
- {
-  "id": "p-tempio-del-futuro-perduto-mailand-2027-01-01-2",
-  "club": "tempio-del-futuro-perduto-mailand",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "9 ANNI TEMPIO - 9 YEARS TEMPIO - TEMPIO九周年 (Giorno 2 - Day 2 - 第2天)",
-  "djs": [
-   "DRUM THE SYSTEM live",
-   "MTMA",
-   "Antikorpo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2530368",
-  "url": "https://www.technoairlines.com/event/9-anni-tempio-9-years-tempio-tempio%e4%b9%9d%e5%91%a8%e5%b9%b4-giorno-2-day-2-%e7%ac%ac2%e5%a4%a9-tempio-del-futuro-perduto-2027-01-01",
-  "addedAt": 1797504668679,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-the-bassement-madrid-2027-01-01",
-  "club": "the-bassement-madrid",
-  "date": "2027-01-01",
-  "time": "ab 18:00",
-  "title": "Laster Club presents NEW YEAR'S DAY curated by Oscar Mulero",
-  "djs": [
-   "Oscar Mulero",
-   "Dasha Rush",
-   "Adriana Lopez",
-   "Luigi Tozzi",
-   "Steffi",
-   "Roll Dann"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2577489",
-  "url": "https://www.technoairlines.com/event/laster-club-presents-new-years-day-curated-by-oscar-mulero-the-bassement-2027-01-01",
-  "addedAt": 1797591140542,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-the-dba-manchester-2027-01-01",
-  "club": "the-dba-manchester",
-  "date": "2027-01-01",
-  "time": "ab 14:00",
-  "title": "Meat Free NYD Party 2027",
-  "djs": [
-   "aalice",
-   "AOIFE",
-   "Blasha & Allatt",
-   "Bucko",
-   "Rúadh",
-   "Decka",
-   "Kabay",
-   "R.M.K",
-   "Sanna Mun"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2572519",
-  "url": "https://www.technoairlines.com/event/meat-free-nyd-party-2027-the-dba-2027-01-01",
-  "addedAt": 1797504786683,
-  "updatedAt": 1797504786683
- },
- {
-  "id": "p-the-sound-house-dublin-2027-01-01",
-  "club": "the-sound-house-dublin",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "LITUATION DUBLIN 2027 | Dublin's Biggest New Year's Day Party",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2588288",
-  "url": "https://www.technoairlines.com/event/dublins-biggest-new-years-day-party-the-sound-house-2027-01-01",
-  "addedAt": 1797591324291,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-the-steel-yard-london-2027-01-01",
-  "club": "the-steel-yard-london",
-  "date": "2027-01-01",
-  "time": "ab 14:00",
-  "title": "Trance Sanctuary presents Euphoria NYD 2027",
-  "djs": [
-   "Dave Pearce",
-   "Lange",
-   "Moussa Clarke",
-   "Daniel Skyver",
-   "Mark Landragin",
-   "Aidyscape"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605309",
-  "url": "https://www.technoairlines.com/event/trance-sanctuary-presents-euphoria-nyd-2027-the-steel-yard-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-the-steel-yard-london-2027-01-01-2",
-  "club": "the-steel-yard-london",
-  "date": "2027-01-01",
-  "time": "ab 22:30",
-  "title": "LEGACY New Years Day Special",
-  "djs": [
-   "Wookie",
-   "Atjazz",
-   "Matt Jam Lamont",
-   "Groove Assassin",
-   "Mike ruff cut Lloyd",
-   "DJ Listener",
-   "Gavin Peters",
-   "DJ DEC",
-   "MC Creed",
-   "Neat MC",
-   "DJ GGB",
-   "INTUIT"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/The-Steel-Yard/LEGACY-New-Years-Day/43163447/",
-  "url": "https://www.technoairlines.com/event/legacy-new-years-day-special-the-steel-yard-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1797504554631
- },
- {
-  "id": "p-the-white-hotel-salford-2027-01-01",
-  "club": "the-white-hotel-salford",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "Detroit In Effect {The Journey Ride}",
-  "djs": [
-   "Detroit In Effect"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2585921",
-  "url": "https://www.technoairlines.com/event/detroit-in-effect-the-journey-ride-the-white-hotel-2027-01-01",
-  "addedAt": 1797505341252,
-  "updatedAt": 1797505341252
- },
- {
-  "id": "p-thuishaven-amsterdam-2027-01-01",
-  "club": "thuishaven-amsterdam",
-  "date": "2027-01-01",
-  "time": "ab 14:00",
-  "title": "01 JAN - De Thuishaven Nieuwjaarsdans with Tjade & Friends SOLD OUT",
-  "djs": [
-   "Tjade",
-   "Cromby",
-   "Merel Helderman",
-   "KINETIKS",
-   "DJ Frank",
-   "Jenny Cara",
-   "Kara Okay",
-   "LYLO",
-   "Mathijs Smit",
-   "S3PPA",
-   "Eileen",
-   "Kennedy"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2556918",
-  "url": "https://www.technoairlines.com/event/de-thuishaven-nieuwjaarsdans-with-tjade-friends-thuishaven-2027-01-01",
-  "addedAt": 1797504644928,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-toffler-rotterdam-2027-01-01",
-  "club": "toffler-rotterdam",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "TOFFLER presents NYE",
-  "djs": [
-   "Benny Rodrigues",
-   "Raphaelito",
-   "JAY C",
-   "Miles",
-   "Michel de Hey"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2572697",
-  "url": "https://www.technoairlines.com/event/toffler-presents-toffler-2027-01-01",
-  "addedAt": 1797504808151,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-tokonoma-club-frankfurt-am-main-2027-01-01",
-  "club": "tokonoma-club-frankfurt-am-main",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "(NYE) - CIRCLE: Final Cut",
-  "djs": [
-   "Demuja",
-   "Lacchesi",
-   "Tom Ries",
-   "Cryptofauna",
-   "Eline",
-   "Cristi Cons",
-   "Barbara Preisinger"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599545",
-  "url": "https://www.technoairlines.com/event/nye-circle-final-cut-tokonoma-club-2027-01-01",
-  "addedAt": 1797504731451,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-tresor-berlin-2027-01-01",
-  "club": "tresor-berlin",
-  "date": "2027-01-01",
-  "time": "23:00–05:00",
-  "title": "Tresor: New Year's Day 2027",
-  "djs": [
-   "Justine Perry",
-   "Lemarie",
-   "Paula Koski",
-   "Red Rooms",
-   "SXCL",
-   "Valeria"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://tresorberlin.com/club/tickets/",
-  "url": "https://tresorberlin.com/event/20270101-tresor-new-years-day-2027/",
-  "addedAt": 1797424976674,
-  "updatedAt": 1797850010407
- },
- {
-  "id": "p-umi-brussel-2027-01-01",
-  "club": "umi-brussel",
-  "date": "2027-01-01",
-  "time": "ab 00:30",
-  "title": "31.12 BLUR NYE · 18 hours non-stop",
-  "djs": [
-   "Casper (FIN)",
-   "Anthony Rother",
-   "Audrey Danza",
-   "Exuvie",
-   "Marvin",
-   "Leef",
-   "Innuendo",
-   "DJ Rino",
-   "Alexia Glensy",
-   "SVS",
-   "Poppy (BE)",
-   "Nikita"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2589302",
-  "url": "https://www.technoairlines.com/event/31-12-blur-nye-%c2%b7-18-hours-non-stop-umi-2027-01-01",
-  "addedAt": 1797591119341,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-was-utrecht-2027-01-01",
-  "club": "was-utrecht",
-  "date": "2027-01-01",
-  "time": "ab 00:30",
-  "title": "WAS. // NYE",
-  "djs": [
-   "Merel Helderman",
-   "Moxes",
-   "Partok",
-   "Spray"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2554461",
-  "url": "https://www.technoairlines.com/event/was-nye-was-2027-01-01",
-  "addedAt": 1797504894354,
-  "updatedAt": 1797504894354
- },
- {
-  "id": "p-world-headquarters-newcastle-2027-01-01",
-  "club": "world-headquarters-newcastle",
-  "date": "2027-01-01",
-  "time": "ab 16:00",
-  "title": "Blitz New Years Day Party",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/World-Headquarters/Blitz-New-Years-Day-Party/43257969/",
-  "url": "https://www.technoairlines.com/event/blitz-new-years-day-party-world-headquarters-2027-01-01",
-  "addedAt": 1797505030056,
-  "updatedAt": 1797505030056
- },
- {
-  "id": "p-xoyo-london-2027-01-01",
-  "club": "xoyo-london",
-  "date": "2027-01-01",
-  "time": "ab 15:00",
-  "title": "NYD w| Job de Jong & M-High [All-Dayer]",
-  "djs": [
-   "Job de Jong",
-   "M-High",
-   "Fabio Santos",
-   "Paisley Jensen",
-   "Louis Millne",
-   "Jentzen",
-   "James Nash",
-   "BASTIANO"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/London/XOYO/NYD-w-Job-de-Jong-M-High-Fabio-Santos-Paisley-Jensen/43199689/",
-  "url": "https://www.technoairlines.com/event/xoyo-presents-new-years-day-xoyo-2027-01-01",
-  "addedAt": 1797504554631,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-z-bau-nurnberg-2027-01-01",
-  "club": "z-bau-nurnberg",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "Silvester",
-  "djs": [
-   "CNTRL",
-   "xoxo (DE)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606018",
-  "url": "https://www.technoairlines.com/event/silvester-z-bau-2027-01-01",
-  "addedAt": 1797505000003,
-  "updatedAt": 1797505000003
- },
- {
-  "id": "p-zenner-berlin-2027-01-01",
-  "club": "zenner-berlin",
-  "date": "2027-01-01",
-  "time": "ab 18:00",
-  "title": "ЯETURN",
-  "djs": [
-   "Barbara Preisinger",
-   "Dorian Paic",
-   "Federico Molinari",
-   "Ricardo Villalobos",
-   "Richard Akingbehin",
-   "SOLANA",
-   "Volkan Akin"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2496632",
-  "url": "https://www.technoairlines.com/event/%d1%8feturn-zenner-2027-01-01",
-  "addedAt": 1797504483287,
-  "updatedAt": 1797504483287
- },
- {
   "id": "p-74hall-istanbul-2027-01-02",
   "club": "74hall-istanbul",
   "date": "2027-01-02",
@@ -21930,23 +20158,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-d-club-lausanne-2027-01-01",
-  "club": "d-club-lausanne",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "Alex Nantaya, RŌSE, DEB MCCORMICK, ELINA",
-  "djs": [
-   "Alex Nantaya",
-   "Rōse (CH)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2592609",
-  "url": "https://www.technoairlines.com/event/girl-power-happy-new-year-d-club-2027-01-01",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-d-club-lausanne-2027-01-08",
   "club": "d-club-lausanne",
   "date": "2027-01-08",
@@ -22054,33 +20265,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2610640",
   "url": "https://www.technoairlines.com/event/30-anos-de-techno-horacio-cruz-industrial-copera-2027-02-06",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-studio-club-malaga-2027-01-01",
-  "club": "studio-club-malaga",
-  "date": "2027-01-01",
-  "time": "ab 12:00",
-  "title": "STUDIO CLUB NEW YEAR",
-  "djs": [
-   "Alci",
-   "Auggië",
-   "Bambi-S",
-   "BELLA (NL)",
-   "Bontan",
-   "Chelina Manuhutu",
-   "Cuartero",
-   "Gabrielle Kwarteng",
-   "Felipe Bravo",
-   "Gerd Janson",
-   "Joëlla Jackson",
-   "Jean Pierre"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2577415",
-  "url": "https://www.technoairlines.com/event/studio-club-new-year-studio-club-2027-01-01",
   "addedAt": 1797677312703,
   "updatedAt": 1798023364839
  },
@@ -22197,24 +20381,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-pandora-sevilla-sevilla-2027-01-01",
-  "club": "pandora-sevilla-sevilla",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "Rebels: Day One",
-  "djs": [
-   "Chris Liebing",
-   "Yanamaste",
-   "Anabel Arroyo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2568188",
-  "url": "https://www.technoairlines.com/event/rebels-day-one-pandora-sevilla-2027-01-01",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-pandora-sevilla-sevilla-2027-02-06",
   "club": "pandora-sevilla-sevilla",
   "date": "2027-02-06",
@@ -22247,33 +20413,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2546326",
   "url": "https://www.technoairlines.com/event/carlitos-y-kasty-todo-el-rato-barraca-2027-01-23",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-spook-club-valencia-2027-01-01",
-  "club": "spook-club-valencia",
-  "date": "2027-01-01",
-  "time": "ab 07:00",
-  "title": "Day 1 Special-K Open air",
-  "djs": [
-   "Olga Korol",
-   "Felipe Valenzuela",
-   "Not A Headliner",
-   "Pin",
-   "Sueezo",
-   "Ladrillovitz",
-   "Caballeri",
-   "KATIA (ES)",
-   "Varis",
-   "Blanch",
-   "Pau Pérez",
-   "Koseki"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2594901",
-  "url": "https://www.technoairlines.com/event/day-1-special-k-open-air-spook-club-2027-01-01",
   "addedAt": 1797677312703,
   "updatedAt": 1798023364839
  },
@@ -22316,22 +20455,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2606222",
   "url": "https://www.technoairlines.com/event/tarkno-phil-berg-total-with-emilija-spook-club-2027-01-16",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-macadam-nantes-2027-01-01",
-  "club": "macadam-nantes",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "Macadam • UNIVR.S ~ Katze B2B Doe Grise ~ Vaälha",
-  "djs": [
-   "Vaälha"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2564407",
-  "url": "https://www.technoairlines.com/event/macadam-univr-s-katze-b2b-doe-grise-vaalha-macadam-2027-01-01",
   "addedAt": 1797677312703,
   "updatedAt": 1798023364839
  },
@@ -22769,23 +20892,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-schron-poznan-2027-01-01",
-  "club": "schron-poznan",
-  "date": "2027-01-01",
-  "time": "ab 06:00",
-  "title": "AFTEREK TAMA X schron",
-  "djs": [
-   "Joana",
-   "Oliver Kotiużyński"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611222",
-  "url": "https://www.technoairlines.com/event/afterek-tama-x-schron-schron-2027-01-01",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-tama-poznan-2027-01-15",
   "club": "tama-poznan",
   "date": "2027-01-15",
@@ -22902,24 +21008,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2610749",
   "url": "https://www.technoairlines.com/event/less-is-more-edip-cranz-kysh-cialo-2027-02-05",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-transformator-wroclaw-2027-01-01",
-  "club": "transformator-wroclaw",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "SW VISION × Transformator: AFTERMATH NYE: TAX FREE",
-  "djs": [
-   "M.F.D.A",
-   "tuoredis",
-   "HELLIS"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600510",
-  "url": "https://www.technoairlines.com/event/sw-vision-x-transformator-aftermath-nye-tax-free-transformator-2027-01-01",
   "addedAt": 1797677312703,
   "updatedAt": 1798023364839
  },
@@ -23055,26 +21143,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2592385",
   "url": "https://www.technoairlines.com/event/%e2%96%a5-cage-by-undr-techno-hard-techno-kinky-amt-2027-02-13",
-  "addedAt": 1797850010407,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-crack-bellmer-berlin-2027-01-01",
-  "club": "crack-bellmer-berlin",
-  "date": "2027-01-01",
-  "time": "ab 19:00",
-  "title": "FREE UNTIL 10PM: LaPuta Records | Good Omens",
-  "djs": [
-   "Amnati",
-   "Culo Sucio",
-   "Demin",
-   "Midio",
-   "Sean Gonzalez"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2589190",
-  "url": "https://www.technoairlines.com/event/lpr-nye-first-friday-of-the-year-tba-2027-01-01",
   "addedAt": 1797850010407,
   "updatedAt": 1798023364839
  },
@@ -23241,33 +21309,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-kreuzwerk-berlin-2027-01-01",
-  "club": "kreuzwerk-berlin",
-  "date": "2027-01-01",
-  "time": "ab 14:00",
-  "title": "Power Dance Club NYD 2027",
-  "djs": [
-   "131bpm",
-   "Aaron Blau",
-   "ADAM MUNNINGS",
-   "Aldonna",
-   "Andre Zimmer",
-   "Andrea Armenti",
-   "Byron Yeates",
-   "Carly Zeng",
-   "CEM",
-   "Chico Blanco",
-   "Cromby",
-   "Dirty Daddy Don"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2526997",
-  "url": "https://www.technoairlines.com/event/power-dance-club-nyd-2027-kreuzwerk-2027-01-01",
-  "addedAt": 1797850010407,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-kreuzwerk-berlin-2027-01-15",
   "club": "kreuzwerk-berlin",
   "date": "2027-01-15",
@@ -23372,27 +21413,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2612095",
   "url": "https://www.technoairlines.com/event/crazy-x3-pres-back-2-back-24-artists-m-bia-2027-01-15",
-  "addedAt": 1797850010407,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-ohm-berlin-2027-01-01",
-  "club": "ohm-berlin",
-  "date": "2027-01-01",
-  "time": "ab 10:00",
-  "title": "OHM NYD (Part of Tresor: New Year's Eve 2026/27)",
-  "djs": [
-   "Jay Duncan",
-   "Lowtec",
-   "Kassem Mosse",
-   "Nikita T",
-   "nadia (npc)",
-   "Tina (DE)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611634",
-  "url": "https://www.technoairlines.com/event/ohm-nyd-part-of-tresor-new-years-eve-2026-27-ohm-2027-01-01",
   "addedAt": 1797850010407,
   "updatedAt": 1798023364839
  },
@@ -24008,26 +22028,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-sensorium-berlin-2027-01-01",
-  "club": "sensorium-berlin",
-  "date": "2027-01-01",
-  "time": "ab 21:00",
-  "title": "KLUBNACHT",
-  "djs": [
-   "Daviti",
-   "Grippe",
-   "Viktor Kampf",
-   "NORA (BR)",
-   "Camilla Tarantino"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2590584",
-  "url": "https://www.technoairlines.com/event/kjlubnacht-sensorium-2027-01-01",
-  "addedAt": 1797850010407,
-  "updatedAt": 1798455163690
- },
- {
   "id": "p-sensorium-berlin-2027-01-02",
   "club": "sensorium-berlin",
   "date": "2027-01-02",
@@ -24348,20 +22348,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-garage-noord-amsterdam-2027-01-01",
-  "club": "garage-noord-amsterdam",
-  "date": "2027-01-01",
-  "time": "ab 02:00",
-  "title": "GN NYE",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/event/gn-nye/01a27f5f-d7f1-7092-83d7-0904baf13c1a",
-  "url": "https://www.ticketswap.com/event/gn-nye/01a27f5f-d7f1-7092-83d7-0904baf13c1a",
-  "addedAt": 1797850061151,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-garage-noord-amsterdam-2027-01-08",
   "club": "garage-noord-amsterdam",
   "date": "2027-01-08",
@@ -24553,30 +22539,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2612891",
   "url": "https://www.technoairlines.com/event/closer-122-masada-marcal-sicion-procombo-masada-2027-01-16",
-  "addedAt": 1797850089985,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-studionotte-mailand-2027-01-01",
-  "club": "studionotte-mailand",
-  "date": "2027-01-01",
-  "time": "ab 06:00",
-  "title": "New Year's Eve Extended",
-  "djs": [
-   "Fabio Alampi",
-   "Diamantha",
-   "Dario Lem",
-   "GLADJEE",
-   "Bugsy",
-   "Tayga",
-   "Ortensio",
-   "Paula Sanz",
-   "Gabriele"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612596",
-  "url": "https://www.technoairlines.com/event/new-years-eve-extended-studionotte-2027-01-01",
   "addedAt": 1797850089985,
   "updatedAt": 1798023364839
  },
@@ -24900,25 +22862,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2592531",
   "url": "https://www.technoairlines.com/event/the-valentines-dance-3-lakota-2027-02-13",
-  "addedAt": 1797850229090,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-the-love-inn-bristol-2027-01-01",
-  "club": "the-love-inn-bristol",
-  "date": "2027-01-01",
-  "time": "ab 05:00",
-  "title": "Club Blanco NYD morning",
-  "djs": [
-   "Chez de Milo",
-   "Johnny Aux",
-   "Kyle Toole",
-   "R.E.D"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611294",
-  "url": "https://www.technoairlines.com/event/club-blanco-nyd-morning-the-love-inn-2027-01-01",
   "addedAt": 1797850229090,
   "updatedAt": 1798023364839
  },
@@ -25839,50 +23782,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-hive-zurich-2027-01-01",
-  "club": "hive-zurich",
-  "date": "2027-01-01",
-  "time": "ab 02:00",
-  "title": "Silvester at Hive",
-  "djs": [
-   "Animal Trainer",
-   "Alay",
-   "Manuel Moreno",
-   "Kellerkind",
-   "Reto Ardour"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614711",
-  "url": "https://www.technoairlines.com/event/silvester-at-hive-hive-2027-01-01",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-zentralwascherei-zurich-2027-01-01",
-  "club": "zentralwascherei-zurich",
-  "date": "2027-01-01",
-  "time": "ab 08:00",
-  "title": "ZW-TILT / FIRST DANCE OF THE YEAR",
-  "djs": [
-   "Ashwini",
-   "Benedikt Frey",
-   "Alicia Carrera",
-   "Violently Happy",
-   "Pastram",
-   "Ilya",
-   "Inner Lakes",
-   "Amygdala",
-   "Avsluta"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614139",
-  "url": "https://www.technoairlines.com/event/zw-tilt-new-years-dance-zentralwascherei-2027-01-01",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798800802213
- },
- {
   "id": "p-club04-zurich-2027-01-08",
   "club": "club04-zurich",
   "date": "2027-01-08",
@@ -26046,20 +23945,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/boiler-room-zurich-2027-zurich-max-2027-02-13-ChgQ8GKKkBiLyyzfFNtQY",
   "url": "https://www.technoairlines.com/event/boiler-room-zurich-2027-max-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-cross-club-prag-2027-01-01",
-  "club": "cross-club-prag",
-  "date": "2027-01-01",
-  "time": "ab 20:00",
-  "title": "TECHNO NIGHT & DNB",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2598953",
-  "url": "https://www.technoairlines.com/event/techno-night-dnb-cross-club-2027-01-01",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -26256,23 +24141,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2611952",
   "url": "https://www.technoairlines.com/event/dave-clarke-%e2%88%9e-roxy-prague-roxy-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-der-weisse-hase-berlin-2027-01-01",
-  "club": "der-weisse-hase-berlin",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "R𝝨:LØAD / first Techno in 27",
-  "djs": [
-   "NIKO INCRAVALLE",
-   "Anubix"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613677",
-  "url": "https://www.technoairlines.com/event/r%f0%9d%9d%a8load-first-techno-in-27-der-weise-hase-2027-01-01",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -27602,39 +25470,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-disco-zwei-mannheim-2027-01-01",
-  "club": "disco-zwei-mannheim",
-  "date": "2027-01-01",
-  "time": "ab 00:30",
-  "title": "Ponyclub - New Years Edition",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614075",
-  "url": "https://www.technoairlines.com/event/ponyclub-new-years-edition-disco-zwei-2027-01-01",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-palais-club-bar-munchen-2027-01-01",
-  "club": "palais-club-bar-munchen",
-  "date": "2027-01-01",
-  "time": "ab 02:00",
-  "title": "SLEEPLESS IN PalaisPOLIS",
-  "djs": [
-   "Callherdog",
-   "George Bleicher",
-   "Sandra Gold",
-   "Steffen Lengler"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614365",
-  "url": "https://www.technoairlines.com/event/sleepless-in-palaispolis-palais-club-bar-2027-01-01",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-bahnwarter-thiel-munchen-2027-01-09",
   "club": "bahnwarter-thiel-munchen",
   "date": "2027-01-09",
@@ -27763,31 +25598,6 @@
   "url": "https://www.technoairlines.com/event/pump-x-natte-visstick-kotorri-nachtigaller-fusion-club-2027-02-13",
   "addedAt": 1798023084487,
   "updatedAt": 1798628018517
- },
- {
-  "id": "p-die-rakete-nurnberg-2027-01-01",
-  "club": "die-rakete-nurnberg",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "Silvester am Vogelweiher",
-  "djs": [
-   "Andreas Henneberg",
-   "Bernhard Groeger",
-   "Beth Lydi",
-   "Felix Eul",
-   "Gregor Tresher",
-   "Lena Brysch",
-   "MILAN MILANO",
-   "Teenage Mutants",
-   "The Reason Y",
-   "UNSEEN"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/silvester-am-vogelweiher-nuremberg-die-rakete-2027-01-01-CgdhR7ZChfGKd8URTKtCJ",
-  "url": "https://www.technoairlines.com/event/silvester-am-vogelweiher-die-rakete-2027-01-01",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
  },
  {
   "id": "p-die-rakete-nurnberg-2027-01-05",
@@ -28217,82 +26027,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2549291",
   "url": "https://www.technoairlines.com/event/kollektiv-turmstrasse-live-hangaren-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-razzmatazz-barcelona-2027-01-01",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-01-01",
-  "time": "ab 17:00",
-  "title": "Torax: Altinbas + Baylas Live + GiGi FM + Haruka + Marco Shuttle",
-  "djs": [
-   "Altinbas",
-   "GiGi FM",
-   "Haruka",
-   "Marco Shuttle",
-   "Albal",
-   "Juguete",
-   "Javier Carballo",
-   "ONA (SP)",
-   "SANTANA",
-   "servei"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614769",
-  "url": "https://www.technoairlines.com/event/torax-altinbas-baylas-live-gigi-fm-haruka-marco-shuttle-razzmatazz-2027-01-01",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-nitsa-barcelona-2027-01-01-2",
-  "club": "nitsa-barcelona",
-  "date": "2027-01-01",
-  "time": "ab 23:59",
-  "title": "Astin: Angel Molina All Night Long",
-  "djs": [
-   "Ángel Molina"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613248",
-  "url": "https://www.technoairlines.com/event/nitsa-angel-molina-all-night-long-nitsa-2027-01-01",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-m7-club-barcelona-2027-01-01",
-  "club": "m7-club-barcelona",
-  "date": "2027-01-01",
-  "time": "ab 23:59",
-  "title": "M7 presenta.. Darkcutz, Kimono, Kano, JMarga, Mëss & Vres",
-  "djs": [
-   "Kimono",
-   "Kano (UK)",
-   "JMarga"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614405",
-  "url": "https://www.technoairlines.com/event/m7-presenta-darkcutz-kimono-kano-jmarga-mess-vres-m7-club-2027-01-01",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-01",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-01",
-  "time": "ab 23:59",
-  "title": "Side B",
-  "djs": [
-   "Gustavo Lopez",
-   "Ana de Mendoza"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613838",
-  "url": "https://www.technoairlines.com/event/side-b-macarena-club-2027-01-01",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -29070,38 +26804,6 @@
   "url": "https://www.technoairlines.com/event/reboot-city-hall-2027-02-13",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
- },
- {
-  "id": "p-dc10-ibiza-2027-01-01",
-  "club": "dc10-ibiza",
-  "date": "2027-01-01",
-  "time": "ab 16:00",
-  "title": "Circoloco @ DC10 NYD 2027",
-  "djs": [
-   "Bambounou",
-   "Bradley Zero",
-   "Damian Lazarus",
-   "Dyed Soundorom",
-   "Isaac Carter",
-   "Ivan Smagghe",
-   "John Talabot",
-   "Jonny Rock",
-   "Obskür",
-   "Pancratio",
-   "Petre Inspirescu",
-   "Raresh",
-   "Rhadoo",
-   "Rony Seikaly",
-   "Silva Bumpa",
-   "Tania Vulcano",
-   "Young Marco"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/circoloco-dc10-nyd-2027-ibiza-dc-10-2027-01-01-Ce2WBSDd5MXhGVgKht6dT",
-  "url": "https://www.technoairlines.com/event/circoloco-dc10-nyd-2027-dc-10-2027-01-01",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798800802213
  },
  {
   "id": "p-the-bassement-madrid-2027-01-07",
@@ -30382,33 +28084,6 @@
   "updatedAt": 1798541560985
  },
  {
-  "id": "p-afrobar-catania-2027-01-01",
-  "club": "afrobar-catania",
-  "date": "2027-01-01",
-  "time": "ab 07:00",
-  "title": "WITH LOVE NYD",
-  "djs": [
-   "Di Chiara Brothers",
-   "TWENTY SIX",
-   "Salvo Castelli",
-   "Toti Coco",
-   "Yuri M",
-   "Vendex",
-   "relajadita",
-   "Plus 3",
-   "Amstra",
-   "Maugeri",
-   "Schifano",
-   "Zioner"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/festival-tickets/with-love-winterformat-nyd-2027-catania-afrobar-2027-01-01-CiB8j2y8BHQwrVan7SLTw",
-  "url": "https://www.technoairlines.com/event/with-love-nyd-afrobar-2027-01-01",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-gate-milano-mailand-2027-01-08-2",
   "club": "gate-milano-mailand",
   "date": "2027-01-08",
@@ -30514,22 +28189,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2573449",
   "url": "https://www.technoairlines.com/event/basstek-part-12-malta-carnival-liquid-club-2027-02-05",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-club-john-doe-amsterdam-2027-01-01",
-  "club": "club-john-doe-amsterdam",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "UNDRGRND & Akyse present Trueform · NYE & Akyse Birthday Edition",
-  "djs": [
-   "Alex Sharp"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613435",
-  "url": "https://www.technoairlines.com/event/undrgrnd-akyse-present-trueform-%c2%b7-nye-akyse-birthday-edition-club-john-doe-2027-01-01",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -31125,22 +28784,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-schron-poznan-2027-01-01-2",
-  "club": "schron-poznan",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "INLINE BERLIN",
-  "djs": [
-   "pink-panther"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613837",
-  "url": "https://www.technoairlines.com/event/inline-berlin-schron-2027-01-01",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-jasna-1-warschau-2027-01-16",
   "club": "jasna-1-warschau",
   "date": "2027-01-16",
@@ -31273,22 +28916,6 @@
   "updatedAt": 1798282276846
  },
  {
-  "id": "p-cialo-wroclaw-2027-01-01",
-  "club": "cialo-wroclaw",
-  "date": "2027-01-01",
-  "time": "ab 07:00",
-  "title": "NYE AFTERPARTY by SCHISSMA x Ciało",
-  "djs": [
-   "Józef Keuner"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614216",
-  "url": "https://www.technoairlines.com/event/nye-afterparty-by-schissma-x-cialo-cialo-2027-01-01",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-transformator-wroclaw-2027-01-29",
   "club": "transformator-wroclaw",
   "date": "2027-01-29",
@@ -31388,24 +29015,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2579790",
   "url": "https://www.technoairlines.com/event/m-i-l-k-nether-club-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-karmakoma-belgrad-2027-01-01",
-  "club": "karmakoma-belgrad",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "Luton & Šćepa Live, intro by Knower",
-  "djs": [
-   "Luton",
-   "Scepa",
-   "Knower"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614081",
-  "url": "https://www.technoairlines.com/event/luton-scepa-live-intro-by-knower-karmakoma-2027-01-01",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -33108,55 +30717,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-void-club-hall-berlin-2027-01-01",
-  "club": "void-club-hall-berlin",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "FREE PARTY with Techno and Drum & Bass",
-  "djs": [
-   "Upzet",
-   "Honschu Lee",
-   "Modulatos",
-   "Will Tempo",
-   "Kumatai",
-   "Dino S",
-   "H.U.K",
-   "IHOPEIEXIST"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613648",
-  "url": "https://www.technoairlines.com/event/free-party-with-techno-and-drum-bass-void-club-hall-2027-01-01",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-rote-sonne-munchen-2027-01-01",
-  "club": "rote-sonne-munchen",
-  "date": "2027-01-01",
-  "time": "ab 00:30",
-  "title": "Rote Sonne NYE/NYD Special",
-  "djs": [
-   "Alicea",
-   "Schott",
-   "GLIA",
-   "Mathys Lenne",
-   "Introversion",
-   "Arcann",
-   "131bpm",
-   "Leon Haller",
-   "DJ Yugo",
-   "Alina Viktoria",
-   "SloMo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.technoairlines.com/event/rote-sonne-nye-nyd-special-rote-sonne-2027-01-01",
-  "url": "https://www.technoairlines.com/event/rote-sonne-nye-nyd-special-rote-sonne-2027-01-01",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-elipamanoke-leipzig-2027-01-08",
   "club": "elipamanoke-leipzig",
   "date": "2027-01-08",
@@ -33263,28 +30823,6 @@
   "url": "https://www.technoairlines.com/event/spektrum-amp-2027-01-09",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
- },
- {
-  "id": "p-amnesia-milano-mailand-2027-01-01",
-  "club": "amnesia-milano-mailand",
-  "date": "2027-01-01",
-  "time": "01:00–08:00",
-  "title": "NYE with OBSKÜR, Fiorella, Lolla Fedolfi",
-  "djs": [
-   "Obskür",
-   "Fiorella",
-   "Lolla Fedolfi",
-   "WHITE OFF",
-   "Proudly People",
-   "Michele Arcieri",
-   "Valerie Fox"
-  ],
-  "price": "ab 30 €",
-  "priceMin": 30,
-  "ticketUrl": "https://ra.co/events/2619943",
-  "url": "https://www.technoairlines.com/event/nye-with-obskur-fiorella-lolla-fedolfi-amnesia-milano-2027-01-01",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798714539001
  },
  {
   "id": "p-amnesia-milano-mailand-2027-01-09",
@@ -34081,22 +31619,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2615213",
   "url": "https://www.technoairlines.com/event/move-your-body-macarena-club-2027-01-31",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-moog-barcelona-2027-01-01",
-  "club": "moog-barcelona",
-  "date": "2027-01-01",
-  "time": "ab 23:59",
-  "title": "Rabent",
-  "djs": [
-   "Rabent"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615730",
-  "url": "https://www.technoairlines.com/event/rabent-moog-2027-01-01",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
  },
@@ -35513,25 +33035,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-fire-lightbox-london-2027-01-01",
-  "club": "fire-lightbox-london",
-  "date": "2027-01-01",
-  "time": "ab 04:00",
-  "title": "AFTERPARTY - VANITY NYE afterhours: 4am - Midday",
-  "djs": [
-   "Francesco Poggi",
-   "Enrico Chirchiello",
-   "LOVERDOSE",
-   "erroneous"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614070",
-  "url": "https://www.technoairlines.com/event/vanity-afterhours-nye-afterparty-4am-midday-fire-lightbox-2027-01-01",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
   "id": "p-fold-london-2027-02-19",
   "club": "fold-london",
   "date": "2027-02-19",
@@ -36314,22 +33817,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-suma-han-istanbul-2027-01-01",
-  "club": "suma-han-istanbul",
-  "date": "2027-01-01",
-  "time": "ab 22:30",
-  "title": "NEW YEAR'S WEEKENDER AT SUMA HAN - DAY 2",
-  "djs": [
-   "Murat Uncuoglu"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://bgc.li/liB/YWCvg0hf",
-  "url": "https://www.technoairlines.com/event/new-years-weekender-at-suma-han-day-2-suma-han-2027-01-01",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
   "id": "p-suma-han-istanbul-2027-01-02",
   "club": "suma-han-istanbul",
   "date": "2027-01-02",
@@ -36477,32 +33964,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-module-kopenhagen-2027-01-01",
-  "club": "module-kopenhagen",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "MODULE NYE 2027",
-  "djs": [
-   "D3TRMNT",
-   "Captain Bubblegum",
-   "DJ Spice",
-   "Mëtro",
-   "Holysss",
-   "Kardinal Bertram",
-   "UBER KNAST",
-   "KAMIKAZEM",
-   "Bestrawa",
-   "CERJ",
-   "Anders HP"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2572568",
-  "url": "https://www.technoairlines.com/event/module-nye-2027-module-2027-01-01",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
   "id": "p-module-kopenhagen-2027-01-08",
   "club": "module-kopenhagen",
   "date": "2027-01-08",
@@ -36565,20 +34026,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2616780",
   "url": "https://www.technoairlines.com/event/tekme-to-the-acid-stk47-warehouse-2027-01-09",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-folklor-lausanne-2027-01-01",
-  "club": "folklor-lausanne",
-  "date": "2027-01-01",
-  "time": "ab 23:59",
-  "title": "Disco Fantasy /// Texxwill - Georges & Lucas - Hollôs",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616454",
-  "url": "https://www.technoairlines.com/event/disco-fantasy-texxwill-georges-lucas-hollos-folklor-2027-01-01",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  },
@@ -39327,23 +36774,6 @@
   "updatedAt": 1798368628728
  },
  {
-  "id": "p-frankhan-selectist-istanbul-2027-01-01",
-  "club": "frankhan-selectist-istanbul",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "New Year: Bayram Ozcan, Yazz, Kralice",
-  "djs": [
-   "Bayram Ozcan",
-   "Yaz Yüceil"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617463",
-  "url": "https://www.technoairlines.com/event/new-year-bayram-ozcan-yazz-kralice-frankhan-selectist-2027-01-01",
-  "addedAt": 1798368628728,
-  "updatedAt": 1798368628728
- },
- {
   "id": "p-le-transbordeur-lyon-2027-02-20",
   "club": "le-transbordeur-lyon",
   "date": "2027-02-20",
@@ -39763,20 +37193,6 @@
   "priceMin": 10,
   "ticketUrl": "https://ra.co/events/2617863",
   "url": "https://www.technoairlines.com/event/fremd-x-wdm-wdm-2027-02-12",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
- },
- {
-  "id": "p-kastel-istanbul-2027-01-01",
-  "club": "kastel-istanbul",
-  "date": "2027-01-01",
-  "time": "22:00–05:00",
-  "title": "Kastel RESIDENTS",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618142",
-  "url": "https://www.technoairlines.com/event/kastel-residents-kastel-2027-01-01",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
  },
@@ -40415,26 +37831,6 @@
   "updatedAt": 1798541560985
  },
  {
-  "id": "p-silbergold-frankfurt-am-main-2027-01-01",
-  "club": "silbergold-frankfurt-am-main",
-  "date": "2027-01-01",
-  "time": "00:30–09:00",
-  "title": "AQUARIUM SILVESTER",
-  "djs": [
-   "Jenne",
-   "Gustav",
-   "BenediktMontielMathews",
-   "Schallschutzmauer",
-   "Fred-D2000"
-  ],
-  "price": "12 €",
-  "priceMin": 12,
-  "ticketUrl": "https://ra.co/events/2618383",
-  "url": "https://www.technoairlines.com/event/aquarium-silvester-silbergold-2026-12-31",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
   "id": "p-silbergold-frankfurt-am-main-2027-01-02",
   "club": "silbergold-frankfurt-am-main",
   "date": "2027-01-02",
@@ -40555,25 +37951,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618492",
   "url": "https://www.technoairlines.com/event/katarsis-electronika-4o-aniversario-tucu-tucu-leni-itxaso-trixxi-el-sotano-2027-02-05",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-oven-club-valencia-2027-01-01",
-  "club": "oven-club-valencia",
-  "date": "2027-01-01",
-  "time": "23:59–07:30",
-  "title": "post Spook: Tommaso Pizzelli + Fran.cis + Elena Megi + Lazystep",
-  "djs": [
-   "Tommaso Pizzelli",
-   "Fran.cis",
-   "Elena Megi",
-   "Lazystep"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618539",
-  "url": "https://www.technoairlines.com/event/post-spook-tommaso-pizzelli-fran-cis-elena-megi-lazystep-oven-club-2027-01-01",
   "addedAt": 1798541560985,
   "updatedAt": 1798541560985
  },
@@ -40813,25 +38190,6 @@
   "updatedAt": 1798541560985
  },
  {
-  "id": "p-kaiku-helsinki-2027-01-01",
-  "club": "kaiku-helsinki",
-  "date": "2027-01-01",
-  "time": "22:00–04:30",
-  "title": "ELSE: Anette, aroni, tatu & Idamine, Sundrops",
-  "djs": [
-   "Anette",
-   "aroni",
-   "Tatu & Idamine",
-   "Sundrops"
-  ],
-  "price": "0–15 €",
-  "priceMin": 0,
-  "ticketUrl": "https://ra.co/events/2618520",
-  "url": "https://www.technoairlines.com/event/else-anette-aroni-tatu-idamine-sundrops-kaiku-2027-01-01",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
   "id": "p-la-java-paris-2027-01-23",
   "club": "la-java-paris",
   "date": "2027-01-23",
@@ -40884,24 +38242,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.johnsummitmusic.com/ctrl-escape-tour-uk-eu",
   "url": "https://www.technoairlines.com/event/john-summit-at-zenith-zenith-2027-02-23",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-astron-club-athen-2027-01-01",
-  "club": "astron-club-athen",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "ACN with BMSK // Roentgen // Victor Zala",
-  "djs": [
-   "BMSK",
-   "Roentgen",
-   "Victor Zala"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618716",
-  "url": "https://www.technoairlines.com/event/acn-with-bmsk-roentgen-victor-zala-astron-club-2027-01-01",
   "addedAt": 1798541560985,
   "updatedAt": 1798541560985
  },
@@ -41366,28 +38706,6 @@
   "priceMin": null,
   "ticketUrl": "https://bgc.li/liB/7bVRoWeT",
   "url": "https://www.technoairlines.com/event/voyid-order-oni-blvck-kasta-pixel-ankara-2027-01-23",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-k41-kiew-2027-01-01",
-  "club": "k41-kiew",
-  "date": "2027-01-01",
-  "time": "ab 15:00",
-  "title": "∄ NEW YEAR",
-  "djs": [
-   "Cleric",
-   "Laura van Hal",
-   "Lawrin",
-   "DJ Sotofett",
-   "LNS",
-   "ecce lizard",
-   "Recid"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618627",
-  "url": "https://www.technoairlines.com/event/%e2%88%84-new-year-k41-2027-01-01",
   "addedAt": 1798541560985,
   "updatedAt": 1798541560985
  },
@@ -43066,46 +40384,6 @@
   "updatedAt": 1798628018517
  },
  {
-  "id": "p-hayfilm-cluster-yerevan-2027-01-01",
-  "club": "hayfilm-cluster-yerevan",
-  "date": "2027-01-01",
-  "time": "01:00–11:00",
-  "title": "MOCT x RAMBALKOSHE NY27",
-  "djs": [
-   "Koloah",
-   "TOMO (2)",
-   "Aydinyan",
-   "creepyoldman",
-   "Dave N.A.",
-   "Densel",
-   "Diana Benda",
-   "DJ Strip",
-   "Fluctt",
-   "hessIless",
-   "ICECHAIN",
-   "Karen Shahbazyan",
-   "KARINÉ",
-   "Lychee (AM)",
-   "MEROUJ",
-   "Mixtinct",
-   "mikkkkro",
-   "Nebell",
-   "NO U",
-   "Overtune",
-   "RedPing",
-   "Sexy french movements",
-   "Shhau",
-   "st nuriar",
-   "TaronX"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619439",
-  "url": "https://www.technoairlines.com/event/moct-x-rambalkoshe-ny27-hayfilm-cluster-2027-01-01",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
   "id": "p-kauz-zurich-2027-01-09",
   "club": "kauz-zurich",
   "date": "2027-01-09",
@@ -43844,24 +41122,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619950",
   "url": "https://www.technoairlines.com/event/nifra-marnik-t78-presented-by-world-of-euphoria-nordstern-2027-02-05",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-klub-20-44-belgrad-2027-01-01",
-  "club": "klub-20-44-belgrad",
-  "date": "2027-01-01",
-  "time": "ab 23:00",
-  "title": "20/44 HOUSE 01.01",
-  "djs": [
-   "Kristijan Molnar",
-   "Neutron",
-   "BreLen"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620238",
-  "url": "https://www.technoairlines.com/event/20-44-house-01-01-klub-20-44-2027-01-01",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
  },
@@ -45025,27 +42285,6 @@
   "updatedAt": 1798714539001
  },
  {
-  "id": "p-central-sector-tirana-tirana-2027-01-01",
-  "club": "central-sector-tirana-tirana",
-  "date": "2027-01-01",
-  "time": "00:30–09:00",
-  "title": "The Countdown: MMXXVII",
-  "djs": [
-   "Jay Basha",
-   "NYTÓ",
-   "Panda",
-   "SIVINSKI",
-   "Tatu",
-   "Tezz"
-  ],
-  "price": "ab 2.500 ALL",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620083",
-  "url": "https://www.technoairlines.com/event/the-countdown-mmxxvii-central-sector-2027-01-01",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
   "id": "p-spook-club-valencia-2027-02-06",
   "club": "spook-club-valencia",
   "date": "2027-02-06",
@@ -46025,22 +43264,6 @@
   "updatedAt": 1798800802213
  },
  {
-  "id": "p-goethebunker-essen-2027-01-01",
-  "club": "goethebunker-essen",
-  "date": "2027-01-01",
-  "time": "ab 01:00",
-  "title": "New Yeahs Rave",
-  "djs": [
-   "randal1na"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618711",
-  "url": "https://www.technoairlines.com/event/new-yeahs-rave-goethebunker-2027-01-01",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
   "id": "p-zoom-frankfurt-am-main-2027-02-26",
   "club": "zoom-frankfurt-am-main",
   "date": "2027-02-26",
@@ -46170,22 +43393,6 @@
   "updatedAt": 1798800802213
  },
  {
-  "id": "p-sekta-selekta-krakau-2027-01-01",
-  "club": "sekta-selekta-krakau",
-  "date": "2027-01-01",
-  "time": "ab 21:00",
-  "title": "Sekta Selekta: ash, REDA, Karma",
-  "djs": [
-   "REDA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618940",
-  "url": "https://www.technoairlines.com/event/sekta-selekta-ash-reda-karma-sekta-selekta-2027-01-01",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
   "id": "p-mint-xl-leeds-2027-02-26",
   "club": "mint-xl-leeds",
   "date": "2027-02-26",
@@ -46286,28 +43493,6 @@
   "priceMin": null,
   "ticketUrl": "https://feverup.com/m/886664",
   "url": "https://www.technoairlines.com/event/discoscuro-sala-siroco-2027-01-08",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-teatro-magno-madrid-2027-01-01",
-  "club": "teatro-magno-madrid",
-  "date": "2027-01-01",
-  "time": "ab 22:00",
-  "title": "PLAYGIRL NYD 01/01/2027",
-  "djs": [
-   "Ezekiel",
-   "Nina GGG",
-   "Rubén Secaduras",
-   "FUKCNORMAL",
-   "Katy De Jesus",
-   "MIQUELISSIMO",
-   "DISTORT (ES)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2579041",
-  "url": "https://www.technoairlines.com/event/playgirl-nyd-01-01-2027-club-magno-2027-01-01",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
