@@ -1076,26 +1076,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-open-ground-wuppertal-2027-01-09",
-  "club": "open-ground-wuppertal",
-  "date": "2027-01-09",
-  "time": "ab 22:00",
-  "title": "Clubnight - Agnes Stark, Markus Suckut, FJAAK, Ballett",
-  "djs": [
-   "Markus Suckut",
-   "FJAAK",
-   "Mauzius",
-   "charis",
-   "paaradoxx"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2584554",
-  "url": "https://www.technoairlines.com/event/clubnight-agnes-stark-markus-suckut-fjaak-ballett-open-ground-2027-01-09",
-  "addedAt": 1797505191582,
-  "updatedAt": 1797505191582
- },
- {
   "id": "p-plot-22-sheffield-2027-01-09",
   "club": "plot-22-sheffield",
   "date": "2027-01-09",
@@ -1971,28 +1951,6 @@
   "url": "https://www.technoairlines.com/event/subset-with-wilkinson-zurich-max-2027-01-16",
   "addedAt": 1797591261816,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-open-ground-wuppertal-2027-01-16",
-  "club": "open-ground-wuppertal",
-  "date": "2027-01-16",
-  "time": "ab 20:00",
-  "title": "Extended Clubnight - Hyper Real, Illusion",
-  "djs": [
-   "Space Afrika",
-   "Tim Reaper",
-   "gyrofield",
-   "Opium Hum",
-   "Lee Gamble",
-   "matildnz",
-   "aphasit"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2584555",
-  "url": "https://www.technoairlines.com/event/extended-clubnight-hyper-real-open-ground-2027-01-16",
-  "addedAt": 1797505191582,
-  "updatedAt": 1797505191582
  },
  {
   "id": "p-plot-22-sheffield-2027-01-16",
@@ -3014,22 +2972,6 @@
   "url": "https://www.technoairlines.com/event/platform-2-years-oczki-2027-01-23",
   "addedAt": 1797591215725,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-open-ground-wuppertal-2027-01-23",
-  "club": "open-ground-wuppertal",
-  "date": "2027-01-23",
-  "time": "ab 22:00",
-  "title": "Clubnight - Fadi Mohem, South of North",
-  "djs": [
-   "Fadi Mohem"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2584557",
-  "url": "https://www.technoairlines.com/event/clubnight-fadi-mohem-south-of-north-open-ground-2027-01-23",
-  "addedAt": 1797505191582,
-  "updatedAt": 1797505191582
  },
  {
   "id": "p-safko-klub-bratislava-2027-01-23",
@@ -4199,24 +4141,6 @@
   "updatedAt": 1797504956666
  },
  {
-  "id": "p-open-ground-wuppertal-2027-01-30",
-  "club": "open-ground-wuppertal",
-  "date": "2027-01-30",
-  "time": "ab 22:00",
-  "title": "Clubnight - Schleuse Eins, schick.standort",
-  "djs": [
-   "ATEQ",
-   "DJ Deep",
-   "Pancratio"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2584558",
-  "url": "https://www.technoairlines.com/event/clubnight-schleuse-eins-schick-standort-open-ground-2027-01-30",
-  "addedAt": 1797505191582,
-  "updatedAt": 1797505191582
- },
- {
   "id": "p-stage-radio-manchester-2027-01-30",
   "club": "stage-radio-manchester",
   "date": "2027-01-30",
@@ -5014,26 +4938,6 @@
   "url": "https://www.technoairlines.com/event/we-are-one-x-mtw-titan-xxii-mtw-2027-02-06",
   "addedAt": 1797505064087,
   "updatedAt": 1798714539001
- },
- {
-  "id": "p-open-ground-wuppertal-2027-02-06",
-  "club": "open-ground-wuppertal",
-  "date": "2027-02-06",
-  "time": "ab 20:00",
-  "title": "Extended Clubnight",
-  "djs": [
-   "Calibre",
-   "Shy FX",
-   "Tasha",
-   "Elke",
-   "Appleblim"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2588317",
-  "url": "https://www.technoairlines.com/event/extended-clubnight-open-ground-2027-02-06",
-  "addedAt": 1797505191582,
-  "updatedAt": 1797505191582
  },
  {
   "id": "p-plot-22-sheffield-2027-02-06",
@@ -6928,24 +6832,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2603277",
   "url": "https://www.technoairlines.com/event/electric-friday-gabbs-priku-safa-robert-johnson-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-open-ground-wuppertal-2027-02-13",
-  "club": "open-ground-wuppertal",
-  "date": "2027-02-13",
-  "time": "ab 22:00",
-  "title": "Clubnight - Juliana Huxtable, DVS1, Love is the message",
-  "djs": [
-   "DVS1",
-   "Ana Selina",
-   "Robin Flux"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612592",
-  "url": "https://www.technoairlines.com/event/clubnight-juliana-huxtable-dvs1-love-is-the-message-open-ground-2027-02-13",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -11563,29 +11449,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2620898",
   "url": "https://www.technoairlines.com/event/cialo-poczatek-wstep-cialo-2027-01-02",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-open-ground-wuppertal-2027-02-26",
-  "club": "open-ground-wuppertal",
-  "date": "2027-02-26",
-  "time": "ab 22:00",
-  "title": "Special Event - Avalon Emerson pres. 9000 Dreams, Akt",
-  "djs": [
-   "Nullmeridian",
-   "Brenda (COL)",
-   "Avalon Emerson",
-   "juno.j",
-   "Slaymira",
-   "DJ ASS TITS",
-   "KLARYOKO",
-   "Annemalie"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2603670",
-  "url": "https://www.technoairlines.com/event/special-event-avalon-emerson-pres-9000-dreams-akt-open-ground-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
@@ -45352,6 +45215,159 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2605381",
   "url": "https://www.technoairlines.com/event/zuckerwatt-pres-laurent-garnier-grelle-forelle-grelle-forelle-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-open-ground-wuppertal-2027-01-09",
+  "club": "open-ground-wuppertal",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "Clubnight - Agnes Stark, Markus Suckut, FJAAK, Ballett",
+  "djs": [
+   "Markus Suckut",
+   "FJAAK",
+   "Mauzius",
+   "charis",
+   "paaradoxx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584554",
+  "url": "https://www.technoairlines.com/event/clubnight-agnes-stark-markus-suckut-fjaak-ballett-open-ground-2027-01-09",
+  "addedAt": 1797505191582,
+  "updatedAt": 1797505191582
+ },
+ {
+  "id": "p-open-ground-wuppertal-2027-01-16",
+  "club": "open-ground-wuppertal",
+  "date": "2027-01-16",
+  "time": "ab 20:00",
+  "title": "Extended Clubnight - Hyper Real, Illusion",
+  "djs": [
+   "Space Afrika",
+   "Tim Reaper",
+   "gyrofield",
+   "Opium Hum",
+   "Lee Gamble",
+   "matildnz",
+   "aphasit"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584555",
+  "url": "https://www.technoairlines.com/event/extended-clubnight-hyper-real-open-ground-2027-01-16",
+  "addedAt": 1797505191582,
+  "updatedAt": 1797505191582
+ },
+ {
+  "id": "p-open-ground-wuppertal-2027-01-23",
+  "club": "open-ground-wuppertal",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "Clubnight - Fadi Mohem, South of North",
+  "djs": [
+   "Fadi Mohem"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584557",
+  "url": "https://www.technoairlines.com/event/clubnight-fadi-mohem-south-of-north-open-ground-2027-01-23",
+  "addedAt": 1797505191582,
+  "updatedAt": 1797505191582
+ },
+ {
+  "id": "p-open-ground-wuppertal-2027-01-30",
+  "club": "open-ground-wuppertal",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "Clubnight - Schleuse Eins, schick.standort",
+  "djs": [
+   "ATEQ",
+   "DJ Deep",
+   "Pancratio"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584558",
+  "url": "https://www.technoairlines.com/event/clubnight-schleuse-eins-schick-standort-open-ground-2027-01-30",
+  "addedAt": 1797505191582,
+  "updatedAt": 1797505191582
+ },
+ {
+  "id": "p-open-ground-wuppertal-2027-02-06",
+  "club": "open-ground-wuppertal",
+  "date": "2027-02-06",
+  "time": "ab 20:00",
+  "title": "Extended Clubnight",
+  "djs": [
+   "Calibre",
+   "Shy FX",
+   "Tasha",
+   "Elke",
+   "Appleblim"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2588317",
+  "url": "https://www.technoairlines.com/event/extended-clubnight-open-ground-2027-02-06",
+  "addedAt": 1797505191582,
+  "updatedAt": 1797505191582
+ },
+ {
+  "id": "p-open-ground-wuppertal-2027-02-13",
+  "club": "open-ground-wuppertal",
+  "date": "2027-02-13",
+  "time": "ab 22:00",
+  "title": "Clubnight - Juliana Huxtable, DVS1, Love is the message",
+  "djs": [
+   "DVS1",
+   "Ana Selina",
+   "Robin Flux"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612592",
+  "url": "https://www.technoairlines.com/event/clubnight-juliana-huxtable-dvs1-love-is-the-message-open-ground-2027-02-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-open-ground-wuppertal-2027-02-26",
+  "club": "open-ground-wuppertal",
+  "date": "2027-02-26",
+  "time": "ab 22:00",
+  "title": "Special Event - Avalon Emerson pres. 9000 Dreams, Akt",
+  "djs": [
+   "Nullmeridian",
+   "Brenda (COL)",
+   "Avalon Emerson",
+   "juno.j",
+   "Slaymira",
+   "DJ ASS TITS",
+   "KLARYOKO",
+   "Annemalie"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603670",
+  "url": "https://www.technoairlines.com/event/special-event-avalon-emerson-pres-9000-dreams-akt-open-ground-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-open-ground-wuppertal-2027-02-27",
+  "club": "open-ground-wuppertal",
+  "date": "2027-02-27",
+  "time": "ab 20:00",
+  "title": "Extended Clubnight - Hessle Audio 20, Echidna",
+  "djs": [
+   "TUFI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612691",
+  "url": "https://www.technoairlines.com/event/extended-clubnight-hessle-audio-20-echidna-open-ground-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
