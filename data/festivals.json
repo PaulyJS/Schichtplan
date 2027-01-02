@@ -2026,7 +2026,7 @@
   "typ": "Stadt",
   "sound": "EDM, House, Techno",
   "fit": 1,
-  "note": "Winterfestival in den Bergen über Lecco. An welchem Tag Serafina und DVAID spielen, ist nicht geprüft.",
+  "note": "Winterfestival in den Bergen über Lecco. Serafina spielt laut JamBase am So 14.02.; der Tag von DVAID ist nicht geprüft.",
   "url": "https://www.namelessfestival.it/en/winter-2027/tickets",
   "tba": false,
   "expected": "",
@@ -2058,5 +2058,27 @@
   "priceMin": 169,
   "ticketUrl": "https://snowattack.com",
   "saleNote": "Mit 6-Tage-Skipass 389 € zzgl. 15 € Gebühr"
+ },
+ {
+  "id": "free-your-mind-festival",
+  "name": "Free Your Mind Festival",
+  "start": "2027-06-05",
+  "dateText": "Sa 05. – So 06.06.2027",
+  "days": 2,
+  "loc": "Stadsblokken, Arnhem",
+  "country": "NL",
+  "typ": "Stadt",
+  "sound": "Techno, Hard Techno, Trance",
+  "fit": 2,
+  "note": "13:00–01:00 Uhr, ab 18 Jahren.",
+  "url": "https://festivalfans.nl/event/free-your-mind-festival/",
+  "tba": false,
+  "expected": "",
+  "lineup": "2027 bestätigt: PRADA2000 (So 06.06.) (+ Azyr, DYEN, Kruelty b2b Vieze Asbak, Natte Visstick, Nicolas Julian, Reinier Zonneveld live; Sa: Above & Beyond, Boris Brejcha, Ferry Corsten …)",
+  "changedAt": 1798871377273,
+  "price": "So ab 49,50 € · Sa ab 57,50 € · Wochenende 93 €",
+  "priceMin": 49.5,
+  "ticketUrl": "https://festivalfans.nl/event/free-your-mind-festival/",
+  "saleNote": "Im Verkauf (laut festivalfans.nl, Stand 01.01.)"
  }
 ]
