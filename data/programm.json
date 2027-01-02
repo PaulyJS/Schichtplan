@@ -6000,109 +6000,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-kalt-strasbourg-2027-01-16",
-  "club": "kalt-strasbourg",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "Fadi Mohem & Jessie Granqvist",
-  "djs": [
-   "Fadi Mohem",
-   "Jessie Granqvist"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2598065",
-  "url": "https://www.technoairlines.com/event/fadi-mohem-jessie-granqvist-kalt-2027-01-16",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-kalt-strasbourg-2027-01-22",
-  "club": "kalt-strasbourg",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "RAW presents: ROÜGE All Night Long",
-  "djs": [
-   "ROÜGE"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2593667",
-  "url": "https://www.technoairlines.com/event/raw-presents-rouge-all-night-long-kalt-2027-01-22",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-kalt-strasbourg-2027-01-23",
-  "club": "kalt-strasbourg",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "Felix Kröcher",
-  "djs": [
-   "Felix Kröcher"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2598070",
-  "url": "https://www.technoairlines.com/event/felix-krocher-kalt-2027-01-23",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-kalt-strasbourg-2027-01-30",
-  "club": "kalt-strasbourg",
-  "date": "2027-01-30",
-  "time": "ab 23:00",
-  "title": "Primal Instinct: Chlär & Maōh",
-  "djs": [
-   "Chlär",
-   "Maōh"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2568462",
-  "url": "https://www.technoairlines.com/event/primal-instinct-chlar-maoh-kalt-2027-01-30",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-01-09",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "KLUB CAMINA [Rebecca Delle Piane • Kandelissa • MarcelDune • Ødass • Don't Tell Mum • Barnabé]",
-  "djs": [
-   "Rebecca Delle Piane",
-   "Kandelissa",
-   "MarcelDune",
-   "Don't Tell Mum"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605297",
-  "url": "https://www.technoairlines.com/event/klub-camina-hearthug-tba-karmen-camina-2027-01-09",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-01-16",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "KC [Erna • Paralich • EUROMAX DJ • almarcito • D4nC/R • Trash McQueen • U.Natacha]",
-  "djs": [
-   "Erna (FR)",
-   "Paralich",
-   "EUROMAX DJ"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611840",
-  "url": "https://www.technoairlines.com/event/klub-camina-erna-paralich-euromax-dj-tba-karmen-camina-2027-01-16",
-  "addedAt": 1797677312703,
-  "updatedAt": 1798282276846
- },
- {
   "id": "p-interference-toulouse-2027-01-16",
   "club": "interference-toulouse",
   "date": "2027-01-16",
@@ -10212,84 +10109,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-karmen-camina-strasbourg-2027-01-08",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-01-08",
-  "time": "ab 22:30",
-  "title": "AVANT-MOSH [Alpha Sect • CARDINAL & NUN (live) • Madbès • PASTRAM]",
-  "djs": [
-   "Alpha Sect",
-   "CARDINAL & NUN",
-   "Madbès",
-   "PASTRAM"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616777",
-  "url": "https://www.technoairlines.com/event/avant-mosh-alpha-sect-cardinal-nun-live-madbes-pastram-karmen-camina-2027-01-08",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-01-15",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-01-15",
-  "time": "ab 22:30",
-  "title": "KOLLECTIV • Bitume Floor [Ly (live) • Molly • Passion • Staary • Tathan (live) &+]",
-  "djs": [
-   "Ly",
-   "Molly",
-   "Passion",
-   "Staary",
-   "Tathan"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616598",
-  "url": "https://www.technoairlines.com/event/kollectiv-la-cour-du-bitume-ly-live-molly-passion-staary-karmen-camina-2027-01-15",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-01-23",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "KLUB CAMINA [Bouki • Ødass • Zadig • Lolsnake • LAMALICE]",
-  "djs": [
-   "Zadig",
-   "Lolsnake",
-   "LAMALICE",
-   "BOUKI"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616769",
-  "url": "https://www.technoairlines.com/event/klub-camina-zadig-lolsnake-lamalice-karmen-camina-2027-01-23",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-01-30",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-01-30",
-  "time": "ab 23:00",
-  "title": "KLUB CAMINA [Luke Slater • itako • Justine Maze • user8806 • 252]",
-  "djs": [
-   "Luke Slater",
-   "itako",
-   "Justine Maze",
-   "user8806",
-   "252"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616637",
-  "url": "https://www.technoairlines.com/event/klub-camina-luke-slater-itako-justine-maze-user8806-252-karmen-camina-2027-01-30",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
   "id": "p-elastica-vilnius-2027-02-19",
   "club": "elastica-vilnius",
   "date": "2027-02-19",
@@ -10662,99 +10481,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Manchester/The-Loft-MCR/The-Loft-Dan-Shake-All-Night-Long/43205208/?sktag=15926",
   "url": "https://www.technoairlines.com/event/the-loft-dan-shake-all-night-long-the-loft-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-01-07",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-01-07",
-  "time": "ab 17:00",
-  "title": "COMBO CLUB [Lamia & Zuko]",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616570",
-  "url": "https://www.technoairlines.com/event/combo-club-lamia-zuko-karmen-camina-2027-01-07",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-01-14",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-01-14",
-  "time": "ab 17:00",
-  "title": "COMBO CLUB [Najem Sworb & trzhska]",
-  "djs": [
-   "Najem Sworb",
-   "trzhska"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616575",
-  "url": "https://www.technoairlines.com/event/combo-club-najem-sworb-trzhska-karmen-camina-2027-01-14",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-01-21",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-01-21",
-  "time": "ab 17:00",
-  "title": "COMBO CLUB [Fullpeuf & Pawel]",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616734",
-  "url": "https://www.technoairlines.com/event/combo-club-fullpeuf-pawel-karmen-camina-2027-01-21",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-01-28",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-01-28",
-  "time": "ab 17:00",
-  "title": "COMBO CLUB [Nuschk & Orele]",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616582",
-  "url": "https://www.technoairlines.com/event/combo-club-nuschk-orele-karmen-camina-2027-01-28",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-01-29",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-01-29",
-  "time": "ab 22:30",
-  "title": "SOUND OF KARMEN [Edward • Timeless Rhythms • YUME]",
-  "djs": [
-   "Edward",
-   "Timeless Rhythms"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2617002",
-  "url": "https://www.technoairlines.com/event/sound-of-karmen-tba-karmen-camina-2027-01-29",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-02-20",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-02-20",
-  "time": "ab 23:00",
-  "title": "KLUB CAMINA [Curses DJ • Zaatar +TBA]",
-  "djs": [
-   "Curses",
-   "Zaatar"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605323",
-  "url": "https://www.technoairlines.com/event/klub-camina-curses-zaatar-tba-karmen-camina-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  },
@@ -12213,56 +11939,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2545732",
   "url": "https://www.technoairlines.com/event/the-system-presents-luke-una-nonna-fab-the-system-2027-02-13",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-02-06",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-02-06",
-  "time": "ab 23:00",
-  "title": "KLUB CAMINA [TBA]",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619484",
-  "url": "https://www.technoairlines.com/event/klub-camina-tba-karmen-camina-2027-02-06",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-02-11",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-02-11",
-  "time": "ab 17:00",
-  "title": "COMBO CLUB [Letherique & Post Traumatic]",
-  "djs": [
-   "Letherique",
-   "Post Traumatic"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619466",
-  "url": "https://www.technoairlines.com/event/combo-club-letherique-post-traumatic-karmen-camina-2027-02-11",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-karmen-camina-strasbourg-2027-02-13",
-  "club": "karmen-camina-strasbourg",
-  "date": "2027-02-13",
-  "time": "ab 23:00",
-  "title": "KLUB CAMINA [Elli Acula • Paula Tape • wilt • 1client]",
-  "djs": [
-   "Elli Acula",
-   "Paula Tape",
-   "wilt",
-   "1client"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619444",
-  "url": "https://www.technoairlines.com/event/klub-camina-elli-acula-paula-tape-wilt-1client-karmen-camina-2027-02-13",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  },
@@ -45302,6 +44978,346 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2588653",
   "url": "https://www.technoairlines.com/event/restricted-moments-tour-clwd-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-kalt-strasbourg-2027-01-16",
+  "club": "kalt-strasbourg",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Fadi Mohem & Jessie Granqvist",
+  "djs": [
+   "Fadi Mohem",
+   "Jessie Granqvist"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598065",
+  "url": "https://www.technoairlines.com/event/fadi-mohem-jessie-granqvist-kalt-2027-01-16",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kalt-strasbourg-2027-01-22",
+  "club": "kalt-strasbourg",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "RAW presents: ROÜGE All Night Long",
+  "djs": [
+   "ROÜGE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593667",
+  "url": "https://www.technoairlines.com/event/raw-presents-rouge-all-night-long-kalt-2027-01-22",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kalt-strasbourg-2027-01-23",
+  "club": "kalt-strasbourg",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Felix Kröcher",
+  "djs": [
+   "Felix Kröcher"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598070",
+  "url": "https://www.technoairlines.com/event/felix-krocher-kalt-2027-01-23",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kalt-strasbourg-2027-01-30",
+  "club": "kalt-strasbourg",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Primal Instinct: Chlär & Maōh",
+  "djs": [
+   "Chlär",
+   "Maōh"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2568462",
+  "url": "https://www.technoairlines.com/event/primal-instinct-chlar-maoh-kalt-2027-01-30",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-09",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "KLUB CAMINA [Rebecca Delle Piane • Kandelissa • MarcelDune • Ødass • Don't Tell Mum • Barnabé]",
+  "djs": [
+   "Rebecca Delle Piane",
+   "Kandelissa",
+   "MarcelDune",
+   "Don't Tell Mum"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605297",
+  "url": "https://www.technoairlines.com/event/klub-camina-hearthug-tba-karmen-camina-2027-01-09",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-16",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "KC [Erna • Paralich • EUROMAX DJ • almarcito • D4nC/R • Trash McQueen • U.Natacha]",
+  "djs": [
+   "Erna (FR)",
+   "Paralich",
+   "EUROMAX DJ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611840",
+  "url": "https://www.technoairlines.com/event/klub-camina-erna-paralich-euromax-dj-tba-karmen-camina-2027-01-16",
+  "addedAt": 1797677312703,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-08",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-08",
+  "time": "ab 22:30",
+  "title": "AVANT-MOSH [Alpha Sect • CARDINAL & NUN (live) • Madbès • PASTRAM]",
+  "djs": [
+   "Alpha Sect",
+   "CARDINAL & NUN",
+   "Madbès",
+   "PASTRAM"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616777",
+  "url": "https://www.technoairlines.com/event/avant-mosh-alpha-sect-cardinal-nun-live-madbes-pastram-karmen-camina-2027-01-08",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-15",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-15",
+  "time": "ab 22:30",
+  "title": "KOLLECTIV • Bitume Floor [Ly (live) • Molly • Passion • Staary • Tathan (live) &+]",
+  "djs": [
+   "Ly",
+   "Molly",
+   "Passion",
+   "Staary",
+   "Tathan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616598",
+  "url": "https://www.technoairlines.com/event/kollectiv-la-cour-du-bitume-ly-live-molly-passion-staary-karmen-camina-2027-01-15",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-23",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "KLUB CAMINA [Bouki • Ødass • Zadig • Lolsnake • LAMALICE]",
+  "djs": [
+   "Zadig",
+   "Lolsnake",
+   "LAMALICE",
+   "BOUKI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616769",
+  "url": "https://www.technoairlines.com/event/klub-camina-zadig-lolsnake-lamalice-karmen-camina-2027-01-23",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-30",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "KLUB CAMINA [Luke Slater • itako • Justine Maze • user8806 • 252]",
+  "djs": [
+   "Luke Slater",
+   "itako",
+   "Justine Maze",
+   "user8806",
+   "252"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616637",
+  "url": "https://www.technoairlines.com/event/klub-camina-luke-slater-itako-justine-maze-user8806-252-karmen-camina-2027-01-30",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-07",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-07",
+  "time": "ab 17:00",
+  "title": "COMBO CLUB [Lamia & Zuko]",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616570",
+  "url": "https://www.technoairlines.com/event/combo-club-lamia-zuko-karmen-camina-2027-01-07",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-14",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-14",
+  "time": "ab 17:00",
+  "title": "COMBO CLUB [Najem Sworb & trzhska]",
+  "djs": [
+   "Najem Sworb",
+   "trzhska"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616575",
+  "url": "https://www.technoairlines.com/event/combo-club-najem-sworb-trzhska-karmen-camina-2027-01-14",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-21",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-21",
+  "time": "ab 17:00",
+  "title": "COMBO CLUB [Fullpeuf & Pawel]",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616734",
+  "url": "https://www.technoairlines.com/event/combo-club-fullpeuf-pawel-karmen-camina-2027-01-21",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-28",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-28",
+  "time": "ab 17:00",
+  "title": "COMBO CLUB [Nuschk & Orele]",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616582",
+  "url": "https://www.technoairlines.com/event/combo-club-nuschk-orele-karmen-camina-2027-01-28",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-01-29",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-01-29",
+  "time": "ab 22:30",
+  "title": "SOUND OF KARMEN [Edward • Timeless Rhythms • YUME]",
+  "djs": [
+   "Edward",
+   "Timeless Rhythms"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2617002",
+  "url": "https://www.technoairlines.com/event/sound-of-karmen-tba-karmen-camina-2027-01-29",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-02-20",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "KLUB CAMINA [Curses DJ • Zaatar +TBA]",
+  "djs": [
+   "Curses",
+   "Zaatar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605323",
+  "url": "https://www.technoairlines.com/event/klub-camina-curses-zaatar-tba-karmen-camina-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-02-06",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "KLUB CAMINA [TBA]",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619484",
+  "url": "https://www.technoairlines.com/event/klub-camina-tba-karmen-camina-2027-02-06",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-02-11",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-02-11",
+  "time": "ab 17:00",
+  "title": "COMBO CLUB [Letherique & Post Traumatic]",
+  "djs": [
+   "Letherique",
+   "Post Traumatic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619466",
+  "url": "https://www.technoairlines.com/event/combo-club-letherique-post-traumatic-karmen-camina-2027-02-11",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-02-13",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-02-13",
+  "time": "ab 23:00",
+  "title": "KLUB CAMINA [Elli Acula • Paula Tape • wilt • 1client]",
+  "djs": [
+   "Elli Acula",
+   "Paula Tape",
+   "wilt",
+   "1client"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619444",
+  "url": "https://www.technoairlines.com/event/klub-camina-elli-acula-paula-tape-wilt-1client-karmen-camina-2027-02-13",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-karmen-camina-strasbourg-2027-02-27",
+  "club": "karmen-camina-strasbourg",
+  "date": "2027-02-27",
+  "time": "ab 23:00",
+  "title": "KLUB CAMINA [Dj Schnake (all night long) +TBA]",
+  "djs": [
+   "DJ Schnake"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605333",
+  "url": "https://www.technoairlines.com/event/klub-camina-dj-schnake-all-night-long-tba-karmen-camina-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
