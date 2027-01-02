@@ -1415,25 +1415,6 @@
   "updatedAt": 1797504688159
  },
  {
-  "id": "p-hafenklang-hamburg-2027-01-08",
-  "club": "hafenklang-hamburg",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "Once upon a time",
-  "djs": [
-   "Dirty Disco Divas",
-   "Goatchu",
-   "MARRED",
-   "vibemeister"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602841",
-  "url": "https://www.technoairlines.com/event/once-upon-a-time-hafenklang-2027-01-08",
-  "addedAt": 1797504705516,
-  "updatedAt": 1797504705516
- },
- {
   "id": "p-hive-zurich-2027-01-08",
   "club": "hive-zurich",
   "date": "2027-01-08",
@@ -2036,23 +2017,6 @@
   "updatedAt": 1797504816791
  },
  {
-  "id": "p-baalsaal-hamburg-2027-01-09",
-  "club": "baalsaal-hamburg",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "Groove with Steven Shade, rodmor & Jara - Groove & Techno",
-  "djs": [
-   "Steven Shade",
-   "rodmor"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2556810",
-  "url": "https://www.technoairlines.com/event/groove-baalsaal-2027-01-08",
-  "addedAt": 1797504705516,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-badaboum-paris-2027-01-09",
   "club": "badaboum-paris",
   "date": "2027-01-09",
@@ -2513,23 +2477,6 @@
   "url": "https://www.technoairlines.com/event/systematic-with-marc-romboy-karotte-gewolbe-2027-01-09",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
- },
- {
-  "id": "p-golden-pudel-club-hamburg-2027-01-09",
-  "club": "golden-pudel-club-hamburg",
-  "date": "2027-01-09",
-  "time": "ab 22:00",
-  "title": "SATURNITE",
-  "djs": [
-   "Soundstream",
-   "Snow (DE)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607508",
-  "url": "https://www.technoairlines.com/event/saturnite-golden-pudel-club-2027-01-09",
-  "addedAt": 1797504705516,
-  "updatedAt": 1797504705516
  },
  {
   "id": "p-halle02-heidelberg-2027-01-09",
@@ -3089,25 +3036,6 @@
   "updatedAt": 1798368628728
  },
  {
-  "id": "p-uebel-gefahrlich-hamburg-2027-01-09",
-  "club": "uebel-gefahrlich-hamburg",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "ROTATION with Yanamaste & UNDERSLEPT",
-  "djs": [
-   "TMB",
-   "Linh",
-   "Yanamaste",
-   "Underslept"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2583864",
-  "url": "https://www.technoairlines.com/event/rotation-with-yanamaste-underslept-uebel-gefahrlich-2027-01-09",
-  "addedAt": 1797504705516,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-umi-brussel-2027-01-09",
   "club": "umi-brussel",
   "date": "2027-01-09",
@@ -3559,20 +3487,6 @@
   "url": "https://www.technoairlines.com/event/tek-noire-x-dstr-arts-club-2027-01-15",
   "addedAt": 1797504858901,
   "updatedAt": 1797504858901
- },
- {
-  "id": "p-baalsaal-hamburg-2027-01-15",
-  "club": "baalsaal-hamburg",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "GR:IT",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2586237",
-  "url": "https://www.technoairlines.com/event/grit-baalsaal-2027-01-15",
-  "addedAt": 1797504705516,
-  "updatedAt": 1797504705516
  },
  {
   "id": "p-badaboum-paris-2027-01-15",
@@ -4586,23 +4500,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-baalsaal-hamburg-2027-01-16",
-  "club": "baalsaal-hamburg",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "CALDOR: THE AFTERSHOW PARTY - Mittelalter-Techno",
-  "djs": [
-   "Return Fall",
-   "Mr. Maggio"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611151",
-  "url": "https://www.technoairlines.com/event/caldor-the-aftershow-party-mittelalter-techno-baalsaal-2027-01-16",
-  "addedAt": 1797504705516,
-  "updatedAt": 1797504705516
- },
- {
   "id": "p-badaboum-paris-2027-01-16",
   "club": "badaboum-paris",
   "date": "2027-01-16",
@@ -5090,22 +4987,6 @@
   "ticketUrl": "https://ra.co/events/2586051",
   "url": "https://www.technoairlines.com/event/groove-works-with-krz-friedas-buxe-2027-01-16",
   "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-fundbureau-hamburg-2027-01-16",
-  "club": "fundbureau-hamburg",
-  "date": "2027-01-16",
-  "time": "ab 21:00",
-  "title": "AOTM X Fundbureau with Shawty",
-  "djs": [
-   "shawty"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608242",
-  "url": "https://www.technoairlines.com/event/aotm-x-fundbureau-with-shawty-fundbureau-2027-01-16",
-  "addedAt": 1797504705516,
   "updatedAt": 1798023364839
  },
  {
@@ -5851,22 +5732,6 @@
   "url": "https://www.technoairlines.com/event/toldi-x-back-to-basics-with-budai-toldi-klub-2027-01-16",
   "addedAt": 1797591231720,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-uebel-gefahrlich-hamburg-2027-01-16",
-  "club": "uebel-gefahrlich-hamburg",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "Ely Oaks, Hamburg",
-  "djs": [
-   "Ely Oaks"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610831",
-  "url": "https://www.technoairlines.com/event/ely-oaks-hamburg-ubel-gefahrlich-2027-01-16",
-  "addedAt": 1797504705516,
-  "updatedAt": 1797504705516
  },
  {
   "id": "p-umi-brussel-2027-01-16",
@@ -7164,27 +7029,6 @@
   "updatedAt": 1797504786683
  },
  {
-  "id": "p-sudpol-hamburg-2027-01-22",
-  "club": "sudpol-hamburg",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "unceen with Panteros666 & SATYS FYRE",
-  "djs": [
-   "Panteros666",
-   "SATYS FYRE",
-   "TWOFACEDKIMMY",
-   "Ani con Gas",
-   "dj fako",
-   "Bonzo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599093",
-  "url": "https://www.technoairlines.com/event/unceen-with-panteros666-satys-fyre-sudpol-2027-01-22",
-  "addedAt": 1797504705516,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-switch-porto-2027-01-22",
   "club": "switch-porto",
   "date": "2027-01-22",
@@ -7334,27 +7178,6 @@
   "url": "https://www.technoairlines.com/event/kamafaka-all-night-long-%e2%8b%86%ef%bd%a1%f0%96%a6%b9-turbina-2027-01-22",
   "addedAt": 1797591231720,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-uebel-gefahrlich-hamburg-2027-01-22",
-  "club": "uebel-gefahrlich-hamburg",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "SALTARUS with Alignment & Noise Not War",
-  "djs": [
-   "Alignment",
-   "Noise Not War",
-   "an.judge",
-   "TRYPTAJ",
-   "Staszko",
-   "WRK (PL)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2604873",
-  "url": "https://www.technoairlines.com/event/saltarus-with-alignment-noise-not-war-uebel-gefahrlich-2027-01-22",
-  "addedAt": 1797504705516,
-  "updatedAt": 1797504705516
  },
  {
   "id": "p-venue-mot-london-2027-01-22",
@@ -9487,24 +9310,6 @@
   "url": "https://www.technoairlines.com/event/mahlwerk-supergloss-dj-hyperdrive-grelle-forelle-2027-01-29",
   "addedAt": 1797591055369,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-hafenklang-hamburg-2027-01-29",
-  "club": "hafenklang-hamburg",
-  "date": "2027-01-29",
-  "time": "ab 20:00",
-  "title": "Pack Swap: Decks & Live",
-  "djs": [
-   "TWOFACEDKIMMY",
-   "elva",
-   "eXpressivo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600844",
-  "url": "https://www.technoairlines.com/event/pack-swap-decks-live-hafenklang-2027-01-29",
-  "addedAt": 1797504705516,
-  "updatedAt": 1798282276846
  },
  {
   "id": "p-hidden-manchester-2027-01-29",
@@ -12359,24 +12164,6 @@
   "updatedAt": 1797504948880
  },
  {
-  "id": "p-hafenklang-hamburg-2027-02-05",
-  "club": "hafenklang-hamburg",
-  "date": "2027-02-05",
-  "time": "ab 23:00",
-  "title": "GOOEY Vinyl Edition // Jana Falcon, Johannes Albert, Siggatunez",
-  "djs": [
-   "Jana Falcon",
-   "Johannes Albert",
-   "Siggatunez"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2601462",
-  "url": "https://www.technoairlines.com/event/gooey-vinyl-edition-jana-falcon-johannes-albert-siggatunez-hafenklang-2027-02-05",
-  "addedAt": 1797504705516,
-  "updatedAt": 1797504705516
- },
- {
   "id": "p-hidden-manchester-2027-02-05",
   "club": "hidden-manchester",
   "date": "2027-02-05",
@@ -13302,23 +13089,6 @@
   "updatedAt": 1797504849991
  },
  {
-  "id": "p-ms-stubnitz-hamburg-2027-02-06",
-  "club": "ms-stubnitz-hamburg",
-  "date": "2027-02-06",
-  "time": "ab 22:00",
-  "title": "RootsOfDarkness - ALIEN CHAOS & GIGI",
-  "djs": [
-   "DECO (MX)",
-   "Laser"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2609123",
-  "url": "https://www.technoairlines.com/event/rootsofdarkness-alien-chaos-gigi-ms-stubnitz-2027-02-06",
-  "addedAt": 1797504705516,
-  "updatedAt": 1797504705516
- },
- {
   "id": "p-mtw-offenbach-am-main-2027-02-06",
   "club": "mtw-offenbach-am-main",
   "date": "2027-02-06",
@@ -13683,25 +13453,6 @@
   "url": "https://www.technoairlines.com/event/toffler-presents-wheats-toffler-2027-02-06",
   "addedAt": 1797504808151,
   "updatedAt": 1797504808151
- },
- {
-  "id": "p-uebel-gefahrlich-hamburg-2027-02-06",
-  "club": "uebel-gefahrlich-hamburg",
-  "date": "2027-02-06",
-  "time": "ab 23:59",
-  "title": "NEST with PAN POT, Tommahawk, Justice & Randali",
-  "djs": [
-   "Pan-Pot",
-   "Tommahawk",
-   "Justice",
-   "Randali"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2550701",
-  "url": "https://www.technoairlines.com/event/nest-with-pan-pot-tommahawk-justice-randali-uebel-gefahrlich-2027-02-06",
-  "addedAt": 1797504705516,
-  "updatedAt": 1797504705516
  },
  {
   "id": "p-venue-mot-london-2027-02-06",
@@ -15367,41 +15118,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-golden-pudel-club-hamburg-2027-01-16",
-  "club": "golden-pudel-club-hamburg",
-  "date": "2027-01-16",
-  "time": "ab 22:00",
-  "title": "AOS AT PUDEL",
-  "djs": [
-   "Anton Jonathan",
-   "DJ Babyblade",
-   "EliaHaze",
-   "T.PLAYBOI"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612513",
-  "url": "https://www.technoairlines.com/event/aos-at-pudel-golden-pudel-club-2027-01-16",
-  "addedAt": 1797850118606,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-hafenklang-hamburg-2027-01-29-2",
-  "club": "hafenklang-hamburg",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "SOKO goes ONBOARD",
-  "djs": [
-   "Captain"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611756",
-  "url": "https://www.technoairlines.com/event/soko-goes-onboard-hafenklang-2027-01-29",
-  "addedAt": 1797850118606,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-pacha-munchen-munchen-2027-01-16",
   "club": "pacha-munchen-munchen",
   "date": "2027-01-16",
@@ -16824,23 +16540,6 @@
   "url": "https://www.technoairlines.com/event/free-rave-hans-bunte-areal-2027-01-30",
   "addedAt": 1798023084487,
   "updatedAt": 1798628018517
- },
- {
-  "id": "p-golden-pudel-club-hamburg-2027-01-23",
-  "club": "golden-pudel-club-hamburg",
-  "date": "2027-01-23",
-  "time": "ab 22:00",
-  "title": "GOME + The Gang with Cromby",
-  "djs": [
-   "Cromby",
-   "GOME"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612256",
-  "url": "https://www.technoairlines.com/event/gome-the-gang-with-cromby-golden-pudel-club-2027-01-23",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
  },
  {
   "id": "p-wdm-hannover-2027-01-16",
@@ -21856,20 +21555,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-baalsaal-hamburg-2027-02-19",
-  "club": "baalsaal-hamburg",
-  "date": "2027-02-19",
-  "time": "ab 23:59",
-  "title": "Nonchalant",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2556811",
-  "url": "https://www.technoairlines.com/event/nonchalant-baalsaal-2027-02-12",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
   "id": "p-mint-warehouse-leeds-2027-02-19",
   "club": "mint-warehouse-leeds",
   "date": "2027-02-19",
@@ -23336,22 +23021,6 @@
   "updatedAt": 1798282276846
  },
  {
-  "id": "p-uebel-gefahrlich-hamburg-2027-02-20",
-  "club": "uebel-gefahrlich-hamburg",
-  "date": "2027-02-20",
-  "time": "ab 23:59",
-  "title": "STELLA BOSSI",
-  "djs": [
-   "STELLA BOSSI"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/stella-bossi-hamburg-uebel-und-gefahrlich-2027-02-20-Ci2vgeW2qtGYsJ7Ghhozu?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
-  "url": "https://www.technoairlines.com/event/stella-bossi-uebel-gefahrlich-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
   "id": "p-stk47-warehouse-krakau-2027-02-20",
   "club": "stk47-warehouse-krakau",
   "date": "2027-02-20",
@@ -24596,20 +24265,6 @@
   "updatedAt": 1798368628728
  },
  {
-  "id": "p-golden-pudel-club-hamburg-2027-02-20",
-  "club": "golden-pudel-club-hamburg",
-  "date": "2027-02-20",
-  "time": "22:00–06:00",
-  "title": "EGYM",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2604099",
-  "url": "https://www.technoairlines.com/event/egym-golden-pudel-club-2027-02-20",
-  "addedAt": 1798368628728,
-  "updatedAt": 1798368628728
- },
- {
   "id": "p-sneaky-pete-s-edinburgh-2027-01-20",
   "club": "sneaky-pete-s-edinburgh",
   "date": "2027-01-20",
@@ -25043,47 +24698,6 @@
   "url": "https://www.technoairlines.com/event/gdt-everybody-dance-2027-weekly-thursday-launch-14-01-27-cabaret-voltaire-2027-01-14",
   "addedAt": 1798455163690,
   "updatedAt": 1798455163690
- },
- {
-  "id": "p-golden-pudel-club-hamburg-2027-01-29",
-  "club": "golden-pudel-club-hamburg",
-  "date": "2027-01-29",
-  "time": "22:00–06:00",
-  "title": "4EO - 4 each other",
-  "djs": [
-   "8thouse",
-   "Biiiird",
-   "beccs",
-   "dj fako",
-   "Elle C Ductive"
-  ],
-  "price": "10 €",
-  "priceMin": 10,
-  "ticketUrl": "https://ra.co/events/2617836",
-  "url": "https://www.technoairlines.com/event/4eo-4-each-other-golden-pudel-club-2027-01-29",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
- },
- {
-  "id": "p-golden-pudel-club-hamburg-2027-02-19",
-  "club": "golden-pudel-club-hamburg",
-  "date": "2027-02-19",
-  "time": "22:00–06:00",
-  "title": "fuego",
-  "djs": [
-   "charis",
-   "Ibizer",
-   "LAIDA",
-   "Laundry Service",
-   "Rambozambo",
-   "stunte"
-  ],
-  "price": "10 €",
-  "priceMin": 10,
-  "ticketUrl": "https://ra.co/events/2617839",
-  "url": "https://www.technoairlines.com/event/fuego-golden-pudel-club-2027-02-19",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798541560985
  },
  {
   "id": "p-wdm-hannover-2027-01-29-2",
@@ -25555,25 +25169,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618568",
   "url": "https://www.technoairlines.com/event/between-x-technik-elipamanoke-2027-01-27",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-la-cova-hamburg-2027-01-08",
-  "club": "la-cova-hamburg",
-  "date": "2027-01-08",
-  "time": "22:00–05:00",
-  "title": "GARTEN DER LÜSTE: KNKY: NEW YEAR'S RECEPTION",
-  "djs": [
-   "Oliver Eich",
-   "H3ndrik",
-   "Frank Leder",
-   "Thomas Götter"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618559",
-  "url": "https://www.technoairlines.com/event/garten-der-luste-knky-new-years-reception-la-cova-2027-01-08",
   "addedAt": 1798541560985,
   "updatedAt": 1798541560985
  },
@@ -27722,25 +27317,6 @@
   "updatedAt": 1798714539001
  },
  {
-  "id": "p-hafenklang-hamburg-2027-01-22",
-  "club": "hafenklang-hamburg",
-  "date": "2027-01-22",
-  "time": "23:00–06:00",
-  "title": "nine0nine",
-  "djs": [
-   "DJ SOURCE",
-   "EuroEyez",
-   "SCHWESTA!",
-   "Soundskoud"
-  ],
-  "price": "9 € (VVK)",
-  "priceMin": 9,
-  "ticketUrl": "https://ra.co/events/2619737",
-  "url": "https://www.technoairlines.com/event/nine0nine-hafenklang-2027-01-22",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
   "id": "p-kaiku-helsinki-2027-01-15",
   "club": "kaiku-helsinki",
   "date": "2027-01-15",
@@ -29006,74 +28582,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618697",
   "url": "https://www.technoairlines.com/event/bergwacht-resident-night-artheater-2027-01-08",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-baalsaal-hamburg-2027-01-02",
-  "club": "baalsaal-hamburg",
-  "date": "2027-01-02",
-  "time": "23:00–06:00",
-  "title": "2hard4u",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620698",
-  "url": "https://www.technoairlines.com/event/2hard4u-baalsaal-2027-01-02",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-uebel-gefahrlich-hamburg-2027-02-26",
-  "club": "uebel-gefahrlich-hamburg",
-  "date": "2027-02-26",
-  "time": "ab 23:59",
-  "title": "Innberlum with Karla Blum & Space92",
-  "djs": [
-   "Space 92",
-   "Karla Blum",
-   "YOZÉ"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612568",
-  "url": "https://www.technoairlines.com/event/innberlum-with-karla-blum-space92-uebel-gefahrlich-2027-02-26",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-baalsaal-hamburg-2027-01-30",
-  "club": "baalsaal-hamburg",
-  "date": "2027-01-30",
-  "time": "ab 23:00",
-  "title": "NEBL",
-  "djs": [
-   "AH-N!CE",
-   "KIM AHLF",
-   "TZO"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618647",
-  "url": "https://www.technoairlines.com/event/nebl-baalsaal-2027-01-30",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-edelfettwerk-hamburg-2027-02-26",
-  "club": "edelfettwerk-hamburg",
-  "date": "2027-02-26",
-  "time": "ab 22:00",
-  "title": "KINKY RAW HAMBURG · FIRST DANCE",
-  "djs": [
-   "Charlotte Lion",
-   "LISTORIO",
-   "maniaclina"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611694",
-  "url": "https://www.technoairlines.com/event/kinky-raw-hamburg-%c2%b7-first-dance-edelfettwerk-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
@@ -44339,6 +43847,595 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2565466",
   "url": "https://www.technoairlines.com/event/paradigm-x-zeezout-2027-paradigm-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-hafenklang-hamburg-2027-01-08",
+  "club": "hafenklang-hamburg",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Once upon a time",
+  "djs": [
+   "Dirty Disco Divas",
+   "Goatchu",
+   "MARRED",
+   "vibemeister"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602841",
+  "url": "https://www.technoairlines.com/event/once-upon-a-time-hafenklang-2027-01-08",
+  "addedAt": 1797504705516,
+  "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-baalsaal-hamburg-2027-01-09",
+  "club": "baalsaal-hamburg",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Groove with Steven Shade, rodmor & Jara - Groove & Techno",
+  "djs": [
+   "Steven Shade",
+   "rodmor"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556810",
+  "url": "https://www.technoairlines.com/event/groove-baalsaal-2027-01-08",
+  "addedAt": 1797504705516,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-golden-pudel-club-hamburg-2027-01-09",
+  "club": "golden-pudel-club-hamburg",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "SATURNITE",
+  "djs": [
+   "Soundstream",
+   "Snow (DE)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607508",
+  "url": "https://www.technoairlines.com/event/saturnite-golden-pudel-club-2027-01-09",
+  "addedAt": 1797504705516,
+  "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-uebel-gefahrlich-hamburg-2027-01-09",
+  "club": "uebel-gefahrlich-hamburg",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "ROTATION with Yanamaste & UNDERSLEPT",
+  "djs": [
+   "TMB",
+   "Linh",
+   "Yanamaste",
+   "Underslept"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583864",
+  "url": "https://www.technoairlines.com/event/rotation-with-yanamaste-underslept-uebel-gefahrlich-2027-01-09",
+  "addedAt": 1797504705516,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-baalsaal-hamburg-2027-01-15",
+  "club": "baalsaal-hamburg",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "GR:IT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586237",
+  "url": "https://www.technoairlines.com/event/grit-baalsaal-2027-01-15",
+  "addedAt": 1797504705516,
+  "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-baalsaal-hamburg-2027-01-16",
+  "club": "baalsaal-hamburg",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "CALDOR: THE AFTERSHOW PARTY - Mittelalter-Techno",
+  "djs": [
+   "Return Fall",
+   "Mr. Maggio"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611151",
+  "url": "https://www.technoairlines.com/event/caldor-the-aftershow-party-mittelalter-techno-baalsaal-2027-01-16",
+  "addedAt": 1797504705516,
+  "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-fundbureau-hamburg-2027-01-16",
+  "club": "fundbureau-hamburg",
+  "date": "2027-01-16",
+  "time": "ab 21:00",
+  "title": "AOTM X Fundbureau with Shawty",
+  "djs": [
+   "shawty"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608242",
+  "url": "https://www.technoairlines.com/event/aotm-x-fundbureau-with-shawty-fundbureau-2027-01-16",
+  "addedAt": 1797504705516,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-uebel-gefahrlich-hamburg-2027-01-16",
+  "club": "uebel-gefahrlich-hamburg",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Ely Oaks, Hamburg",
+  "djs": [
+   "Ely Oaks"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610831",
+  "url": "https://www.technoairlines.com/event/ely-oaks-hamburg-ubel-gefahrlich-2027-01-16",
+  "addedAt": 1797504705516,
+  "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-sudpol-hamburg-2027-01-22",
+  "club": "sudpol-hamburg",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "unceen with Panteros666 & SATYS FYRE",
+  "djs": [
+   "Panteros666",
+   "SATYS FYRE",
+   "TWOFACEDKIMMY",
+   "Ani con Gas",
+   "dj fako",
+   "Bonzo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599093",
+  "url": "https://www.technoairlines.com/event/unceen-with-panteros666-satys-fyre-sudpol-2027-01-22",
+  "addedAt": 1797504705516,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-uebel-gefahrlich-hamburg-2027-01-22",
+  "club": "uebel-gefahrlich-hamburg",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "SALTARUS with Alignment & Noise Not War",
+  "djs": [
+   "Alignment",
+   "Noise Not War",
+   "an.judge",
+   "TRYPTAJ",
+   "Staszko",
+   "WRK (PL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604873",
+  "url": "https://www.technoairlines.com/event/saltarus-with-alignment-noise-not-war-uebel-gefahrlich-2027-01-22",
+  "addedAt": 1797504705516,
+  "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-hafenklang-hamburg-2027-01-29",
+  "club": "hafenklang-hamburg",
+  "date": "2027-01-29",
+  "time": "ab 20:00",
+  "title": "Pack Swap: Decks & Live",
+  "djs": [
+   "TWOFACEDKIMMY",
+   "elva",
+   "eXpressivo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600844",
+  "url": "https://www.technoairlines.com/event/pack-swap-decks-live-hafenklang-2027-01-29",
+  "addedAt": 1797504705516,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-hafenklang-hamburg-2027-02-05",
+  "club": "hafenklang-hamburg",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "GOOEY Vinyl Edition // Jana Falcon, Johannes Albert, Siggatunez",
+  "djs": [
+   "Jana Falcon",
+   "Johannes Albert",
+   "Siggatunez"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601462",
+  "url": "https://www.technoairlines.com/event/gooey-vinyl-edition-jana-falcon-johannes-albert-siggatunez-hafenklang-2027-02-05",
+  "addedAt": 1797504705516,
+  "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-ms-stubnitz-hamburg-2027-02-06",
+  "club": "ms-stubnitz-hamburg",
+  "date": "2027-02-06",
+  "time": "ab 22:00",
+  "title": "RootsOfDarkness - ALIEN CHAOS & GIGI",
+  "djs": [
+   "DECO (MX)",
+   "Laser"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609123",
+  "url": "https://www.technoairlines.com/event/rootsofdarkness-alien-chaos-gigi-ms-stubnitz-2027-02-06",
+  "addedAt": 1797504705516,
+  "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-uebel-gefahrlich-hamburg-2027-02-06",
+  "club": "uebel-gefahrlich-hamburg",
+  "date": "2027-02-06",
+  "time": "ab 23:59",
+  "title": "NEST with PAN POT, Tommahawk, Justice & Randali",
+  "djs": [
+   "Pan-Pot",
+   "Tommahawk",
+   "Justice",
+   "Randali"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2550701",
+  "url": "https://www.technoairlines.com/event/nest-with-pan-pot-tommahawk-justice-randali-uebel-gefahrlich-2027-02-06",
+  "addedAt": 1797504705516,
+  "updatedAt": 1797504705516
+ },
+ {
+  "id": "p-golden-pudel-club-hamburg-2027-01-16",
+  "club": "golden-pudel-club-hamburg",
+  "date": "2027-01-16",
+  "time": "ab 22:00",
+  "title": "AOS AT PUDEL",
+  "djs": [
+   "Anton Jonathan",
+   "DJ Babyblade",
+   "EliaHaze",
+   "T.PLAYBOI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612513",
+  "url": "https://www.technoairlines.com/event/aos-at-pudel-golden-pudel-club-2027-01-16",
+  "addedAt": 1797850118606,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-hafenklang-hamburg-2027-01-29-2",
+  "club": "hafenklang-hamburg",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "SOKO goes ONBOARD",
+  "djs": [
+   "Captain"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611756",
+  "url": "https://www.technoairlines.com/event/soko-goes-onboard-hafenklang-2027-01-29",
+  "addedAt": 1797850118606,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-golden-pudel-club-hamburg-2027-01-23",
+  "club": "golden-pudel-club-hamburg",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "GOME + The Gang with Cromby",
+  "djs": [
+   "Cromby",
+   "GOME"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612256",
+  "url": "https://www.technoairlines.com/event/gome-the-gang-with-cromby-golden-pudel-club-2027-01-23",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-baalsaal-hamburg-2027-02-19",
+  "club": "baalsaal-hamburg",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "Nonchalant",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556811",
+  "url": "https://www.technoairlines.com/event/nonchalant-baalsaal-2027-02-12",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-uebel-gefahrlich-hamburg-2027-02-20",
+  "club": "uebel-gefahrlich-hamburg",
+  "date": "2027-02-20",
+  "time": "ab 23:59",
+  "title": "STELLA BOSSI",
+  "djs": [
+   "STELLA BOSSI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/stella-bossi-hamburg-uebel-und-gefahrlich-2027-02-20-Ci2vgeW2qtGYsJ7Ghhozu?utm_source=technoairlines&utm_medium=affiliate&utm_campaign=website",
+  "url": "https://www.technoairlines.com/event/stella-bossi-uebel-gefahrlich-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-golden-pudel-club-hamburg-2027-02-20",
+  "club": "golden-pudel-club-hamburg",
+  "date": "2027-02-20",
+  "time": "22:00–06:00",
+  "title": "EGYM",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604099",
+  "url": "https://www.technoairlines.com/event/egym-golden-pudel-club-2027-02-20",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-golden-pudel-club-hamburg-2027-01-29",
+  "club": "golden-pudel-club-hamburg",
+  "date": "2027-01-29",
+  "time": "22:00–06:00",
+  "title": "4EO - 4 each other",
+  "djs": [
+   "8thouse",
+   "Biiiird",
+   "beccs",
+   "dj fako",
+   "Elle C Ductive"
+  ],
+  "price": "10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2617836",
+  "url": "https://www.technoairlines.com/event/4eo-4-each-other-golden-pudel-club-2027-01-29",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-golden-pudel-club-hamburg-2027-02-19",
+  "club": "golden-pudel-club-hamburg",
+  "date": "2027-02-19",
+  "time": "22:00–06:00",
+  "title": "fuego",
+  "djs": [
+   "charis",
+   "Ibizer",
+   "LAIDA",
+   "Laundry Service",
+   "Rambozambo",
+   "stunte"
+  ],
+  "price": "10 €",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2617839",
+  "url": "https://www.technoairlines.com/event/fuego-golden-pudel-club-2027-02-19",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-la-cova-hamburg-2027-01-08",
+  "club": "la-cova-hamburg",
+  "date": "2027-01-08",
+  "time": "22:00–05:00",
+  "title": "GARTEN DER LÜSTE: KNKY: NEW YEAR'S RECEPTION",
+  "djs": [
+   "Oliver Eich",
+   "H3ndrik",
+   "Frank Leder",
+   "Thomas Götter"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618559",
+  "url": "https://www.technoairlines.com/event/garten-der-luste-knky-new-years-reception-la-cova-2027-01-08",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-hafenklang-hamburg-2027-01-22",
+  "club": "hafenklang-hamburg",
+  "date": "2027-01-22",
+  "time": "23:00–06:00",
+  "title": "nine0nine",
+  "djs": [
+   "DJ SOURCE",
+   "EuroEyez",
+   "SCHWESTA!",
+   "Soundskoud"
+  ],
+  "price": "9 € (VVK)",
+  "priceMin": 9,
+  "ticketUrl": "https://ra.co/events/2619737",
+  "url": "https://www.technoairlines.com/event/nine0nine-hafenklang-2027-01-22",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-baalsaal-hamburg-2027-01-02",
+  "club": "baalsaal-hamburg",
+  "date": "2027-01-02",
+  "time": "23:00–06:00",
+  "title": "2hard4u",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620698",
+  "url": "https://www.technoairlines.com/event/2hard4u-baalsaal-2027-01-02",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-uebel-gefahrlich-hamburg-2027-02-26",
+  "club": "uebel-gefahrlich-hamburg",
+  "date": "2027-02-26",
+  "time": "ab 23:59",
+  "title": "Innberlum with Karla Blum & Space92",
+  "djs": [
+   "Space 92",
+   "Karla Blum",
+   "YOZÉ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612568",
+  "url": "https://www.technoairlines.com/event/innberlum-with-karla-blum-space92-uebel-gefahrlich-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-baalsaal-hamburg-2027-01-30",
+  "club": "baalsaal-hamburg",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "NEBL",
+  "djs": [
+   "AH-N!CE",
+   "KIM AHLF",
+   "TZO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618647",
+  "url": "https://www.technoairlines.com/event/nebl-baalsaal-2027-01-30",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-edelfettwerk-hamburg-2027-02-26",
+  "club": "edelfettwerk-hamburg",
+  "date": "2027-02-26",
+  "time": "ab 22:00",
+  "title": "KINKY RAW HAMBURG · FIRST DANCE",
+  "djs": [
+   "Charlotte Lion",
+   "LISTORIO",
+   "maniaclina"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611694",
+  "url": "https://www.technoairlines.com/event/kinky-raw-hamburg-%c2%b7-first-dance-edelfettwerk-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-fundbureau-hamburg-2027-01-15",
+  "club": "fundbureau-hamburg",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "groovebureau with Danny Wabbit // vicero // rodmor // jara",
+  "djs": [
+   "Danny Wabbit",
+   "VIĆERO",
+   "rodmor",
+   "Eva.nyx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2621281",
+  "url": "https://www.technoairlines.com/event/groovebureau-with-danny-wabbit-vicero-rodmor-jara-fundbureau-2027-01-15",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-fundbureau-hamburg-2027-01-16-2",
+  "club": "fundbureau-hamburg",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "BOUNCEBUREAU with KLING&KLANG // Atomlui // jonne sins",
+  "djs": [
+   "Atomlui",
+   "KLING&KLANG",
+   "langstrympf",
+   "DJ Jonne Sins"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2621289",
+  "url": "https://www.technoairlines.com/event/bouncebureau-with-klingklang-atomlui-jonne-sins-fundbureau-2027-01-16",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-fundbureau-hamburg-2027-01-23",
+  "club": "fundbureau-hamburg",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "TECHNOBUREAU with andré winter // Sophie van Hayden // Roman Adam // caligo & mehr",
+  "djs": [
+   "Andre Winter",
+   "Roman Adam",
+   "Sophie van Hayden",
+   "Randali",
+   "HILDE",
+   "CHICHO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2621280",
+  "url": "https://www.technoairlines.com/event/technobureau-with-andre-winter-sophie-van-hayden-roman-adam-c-fundbureau-2027-01-23",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-fundbureau-hamburg-2027-01-29",
+  "club": "fundbureau-hamburg",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "housebureau with Nina Hepburn // Convinzed // KENZ with friends",
+  "djs": [
+   "Nina Hepburn",
+   "Convinzed",
+   "KENZ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2621286",
+  "url": "https://www.technoairlines.com/event/housebureau-with-nina-hepburn-convinzed-kenz-with-friends-fundbureau-2027-01-29",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-fundbureau-hamburg-2027-01-30",
+  "club": "fundbureau-hamburg",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "BOUNCEBUREAU with ANDATA // SVE // Shilo // Pamadii",
+  "djs": [
+   "SVE",
+   "ANDATA",
+   "Shilo",
+   "Pamadii",
+   "NELØ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2621282",
+  "url": "https://www.technoairlines.com/event/bouncebureau-with-andata-sve-shilo-pamadii-fundbureau-2027-01-30",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
