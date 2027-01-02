@@ -1728,26 +1728,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-stk47-warehouse-krakau-2027-01-08",
-  "club": "stk47-warehouse-krakau",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "UNITY.PL",
-  "djs": [
-   "Forest (PL)",
-   "Francesca (PL)",
-   "SYS.END",
-   "KASPROWI.CZ",
-   "TECHNOVY"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606918",
-  "url": "https://www.technoairlines.com/event/unity-pl-stk47-warehouse-2027-01-08",
-  "addedAt": 1797591448289,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-sub-club-glasgow-2027-01-08",
   "club": "sub-club-glasgow",
   "date": "2027-01-08",
@@ -2690,24 +2670,6 @@
   "url": "https://www.technoairlines.com/event/vieze-asbak-by-artofurbanlife-onlyraves-k-o-r-e-floor-schrotty-2027-01-09",
   "addedAt": 1797504688159,
   "updatedAt": 1798628018517
- },
- {
-  "id": "p-sekta-selekta-krakau-2027-01-09",
-  "club": "sekta-selekta-krakau",
-  "date": "2027-01-09",
-  "time": "ab 21:00",
-  "title": "Electronic Live Sessions",
-  "djs": [
-   "Internal Observer",
-   "Pocket Rave",
-   "Endemiti"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2604393",
-  "url": "https://www.technoairlines.com/event/electronic-live-sessions-sekta-selekta-2027-01-09",
-  "addedAt": 1797591448289,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-sneaky-pete-s-edinburgh-2027-01-09",
@@ -3827,22 +3789,6 @@
   "updatedAt": 1798368628728
  },
  {
-  "id": "p-noce-krk-krakau-2027-01-15",
-  "club": "noce-krk-krakau",
-  "date": "2027-01-15",
-  "time": "ab 22:00",
-  "title": "ZORYATEK: Zorya Project V",
-  "djs": [
-   "Adam Vandal"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602463",
-  "url": "https://www.technoairlines.com/event/zoryatek-zorya-project-v-noce-krk-2027-01-15",
-  "addedAt": 1797591448289,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-o-der-klub-wien-2027-01-15",
   "club": "o-der-klub-wien",
   "date": "2027-01-15",
@@ -4083,20 +4029,6 @@
   "url": "https://www.technoairlines.com/event/en-la-escalera-tardes-de-rap-i-specka-live-specka-2027-01-15",
   "addedAt": 1797591685020,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-stk47-warehouse-krakau-2027-01-15",
-  "club": "stk47-warehouse-krakau",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "HARD NIGHT x INFRRNO x SYNTHIA",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2567923",
-  "url": "https://www.technoairlines.com/event/hard-night-presents-v-o-r-t-a-k-stk47-warehouse-2027-01-15",
-  "addedAt": 1797591448289,
-  "updatedAt": 1798282276846
  },
  {
   "id": "p-studionotte-mailand-2027-01-15",
@@ -12635,23 +12567,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-stk47-warehouse-krakau-2027-02-06",
-  "club": "stk47-warehouse-krakau",
-  "date": "2027-02-06",
-  "time": "ab 23:00",
-  "title": "Citadel invtes:AXEL KARAKASİS (GR,Remain Records)",
-  "djs": [
-   "Axel Karakasis",
-   "Forest (PL)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2577539",
-  "url": "https://www.technoairlines.com/event/citadel-invitesaxel-karakasis-gr-stk47-warehouse-2027-02-06",
-  "addedAt": 1797591448289,
-  "updatedAt": 1798195769578
- },
- {
   "id": "p-sub-club-glasgow-2027-02-06",
   "club": "sub-club-glasgow",
   "date": "2027-02-06",
@@ -17806,24 +17721,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-noce-krk-krakau-2027-01-09",
-  "club": "noce-krk-krakau",
-  "date": "2027-01-09",
-  "time": "ab 22:00",
-  "title": "LIMINAL Powered by WAN",
-  "djs": [
-   "Aetha",
-   "Lepia",
-   "Nightfall"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614831",
-  "url": "https://www.technoairlines.com/event/liminal-powered-by-wan-noce-krk-2027-01-09",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-jasna-1-warschau-2027-01-16",
   "club": "jasna-1-warschau",
   "date": "2027-01-16",
@@ -21265,20 +21162,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-stk47-warehouse-krakau-2027-01-09",
-  "club": "stk47-warehouse-krakau",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "TekME: TO THE ACID",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616780",
-  "url": "https://www.technoairlines.com/event/tekme-to-the-acid-stk47-warehouse-2027-01-09",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
   "id": "p-cco-la-rayonne-lyon-2027-02-19",
   "club": "cco-la-rayonne-lyon",
   "date": "2027-02-19",
@@ -21950,23 +21833,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Glasgow/SWG3/Colours-31-presents-Jon-Mancini/43260838/?sktag=15926",
   "url": "https://www.technoairlines.com/event/colours-31-presents-jon-mancini-swg3-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-stk47-warehouse-krakau-2027-02-20",
-  "club": "stk47-warehouse-krakau",
-  "date": "2027-02-20",
-  "time": "ab 23:00",
-  "title": "mésalliance: MarAxe",
-  "djs": [
-   "MarAxe",
-   "Saint Peter"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614084",
-  "url": "https://www.technoairlines.com/event/mesalliance-maraxe-stk47-warehouse-2027-02-20",
   "addedAt": 1798282276846,
   "updatedAt": 1798282276846
  },
@@ -23581,25 +23447,6 @@
   "updatedAt": 1798455163690
  },
  {
-  "id": "p-stk47-warehouse-krakau-2027-01-16",
-  "club": "stk47-warehouse-krakau",
-  "date": "2027-01-16",
-  "time": "23:00–08:00",
-  "title": "4SOME Invites - Comrade Martin",
-  "djs": [
-   "Comrade Martin",
-   "Poliarnia",
-   "Nicera",
-   "Veysi"
-  ],
-  "price": "ab 50 zł (ca. 12 €)",
-  "priceMin": 12,
-  "ticketUrl": "https://ra.co/events/2617773",
-  "url": "https://www.technoairlines.com/event/4some-invites-comrade-martin-stk47-warehouse-2027-01-16",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
- },
- {
   "id": "p-bootshaus-koln-2027-02-19",
   "club": "bootshaus-koln",
   "date": "2027-02-19",
@@ -25023,23 +24870,6 @@
   "updatedAt": 1798628018517
  },
  {
-  "id": "p-prozak-2-0-krakau-2027-01-02",
-  "club": "prozak-2-0-krakau",
-  "date": "2027-01-02",
-  "time": "ab 23:59",
-  "title": "State of LOVE - Prozak 2.0",
-  "djs": [
-   "Meg (PL)",
-   "Kuriozum"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619552",
-  "url": "https://www.technoairlines.com/event/state-of-love-prozak-2-0-prozak-2-0-2027-01-02",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
   "id": "p-jaki-koln-2027-01-22",
   "club": "jaki-koln",
   "date": "2027-01-22",
@@ -26003,40 +25833,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2620107",
   "url": "https://www.technoairlines.com/event/pearl-kangding-ray-fr-kaiku-2027-01-15",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-prozak-2-0-krakau-2027-01-08",
-  "club": "prozak-2-0-krakau",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "HAPPY RAVE - Prozak 2.0",
-  "djs": [
-   "Kuriozum",
-   "Matthaus"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620179",
-  "url": "https://www.technoairlines.com/event/happy-rave-prozak-2-0-prozak-2-0-2027-01-08",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-prozak-2-0-krakau-2027-01-09",
-  "club": "prozak-2-0-krakau",
-  "date": "2027-01-09",
-  "time": "23:59–06:00",
-  "title": "GO GIRLS - Prozak 2.0",
-  "djs": [
-   "Kuriozum",
-   "Laydj"
-  ],
-  "price": "30–60 PLN",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620182",
-  "url": "https://www.technoairlines.com/event/go-girls-prozak-2-0-prozak-2-0-2027-01-09",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
  },
@@ -27431,39 +27227,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.ewanmcvicar.co.uk/",
   "url": "https://www.technoairlines.com/event/ewan-mcvicar-at-barrowlands-barrowlands-2027-02-06",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-sekta-selekta-krakau-2027-01-03",
-  "club": "sekta-selekta-krakau",
-  "date": "2027-01-03",
-  "time": "ab 21:00",
-  "title": "Sekta Selekta: eh hahah(Live), agiszonik, wh tec, lyanadoma",
-  "djs": [
-   "agiszonik"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618947",
-  "url": "https://www.technoairlines.com/event/sekta-selekta-eh-hahahlive-agiszonik-wh-tec-lyanadoma-sekta-selekta-2027-01-03",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-sekta-selekta-krakau-2027-01-02",
-  "club": "sekta-selekta-krakau",
-  "date": "2027-01-02",
-  "time": "ab 21:00",
-  "title": "Sekta Selekta: Kondrat, Meke",
-  "djs": [
-   "Kondrat",
-   "Meke"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618944",
-  "url": "https://www.technoairlines.com/event/sekta-selekta-kondrat-meke-sekta-selekta-2027-01-02",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
@@ -44540,6 +44303,259 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2606160",
   "url": "https://www.technoairlines.com/event/escapism-presents-oden-fatzo-live-more-tba-klub-werkstatt-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2027-01-08",
+  "club": "stk47-warehouse-krakau",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "UNITY.PL",
+  "djs": [
+   "Forest (PL)",
+   "Francesca (PL)",
+   "SYS.END",
+   "KASPROWI.CZ",
+   "TECHNOVY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606918",
+  "url": "https://www.technoairlines.com/event/unity-pl-stk47-warehouse-2027-01-08",
+  "addedAt": 1797591448289,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-sekta-selekta-krakau-2027-01-09",
+  "club": "sekta-selekta-krakau",
+  "date": "2027-01-09",
+  "time": "ab 21:00",
+  "title": "Electronic Live Sessions",
+  "djs": [
+   "Internal Observer",
+   "Pocket Rave",
+   "Endemiti"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604393",
+  "url": "https://www.technoairlines.com/event/electronic-live-sessions-sekta-selekta-2027-01-09",
+  "addedAt": 1797591448289,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-noce-krk-krakau-2027-01-15",
+  "club": "noce-krk-krakau",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "ZORYATEK: Zorya Project V",
+  "djs": [
+   "Adam Vandal"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602463",
+  "url": "https://www.technoairlines.com/event/zoryatek-zorya-project-v-noce-krk-2027-01-15",
+  "addedAt": 1797591448289,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2027-01-15",
+  "club": "stk47-warehouse-krakau",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "HARD NIGHT x INFRRNO x SYNTHIA",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2567923",
+  "url": "https://www.technoairlines.com/event/hard-night-presents-v-o-r-t-a-k-stk47-warehouse-2027-01-15",
+  "addedAt": 1797591448289,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2027-02-06",
+  "club": "stk47-warehouse-krakau",
+  "date": "2027-02-06",
+  "time": "ab 23:00",
+  "title": "Citadel invtes:AXEL KARAKASİS (GR,Remain Records)",
+  "djs": [
+   "Axel Karakasis",
+   "Forest (PL)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577539",
+  "url": "https://www.technoairlines.com/event/citadel-invitesaxel-karakasis-gr-stk47-warehouse-2027-02-06",
+  "addedAt": 1797591448289,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-noce-krk-krakau-2027-01-09",
+  "club": "noce-krk-krakau",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "LIMINAL Powered by WAN",
+  "djs": [
+   "Aetha",
+   "Lepia",
+   "Nightfall"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614831",
+  "url": "https://www.technoairlines.com/event/liminal-powered-by-wan-noce-krk-2027-01-09",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2027-01-09",
+  "club": "stk47-warehouse-krakau",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "TekME: TO THE ACID",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616780",
+  "url": "https://www.technoairlines.com/event/tekme-to-the-acid-stk47-warehouse-2027-01-09",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2027-02-20",
+  "club": "stk47-warehouse-krakau",
+  "date": "2027-02-20",
+  "time": "ab 23:00",
+  "title": "mésalliance: MarAxe",
+  "djs": [
+   "MarAxe",
+   "Saint Peter"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614084",
+  "url": "https://www.technoairlines.com/event/mesalliance-maraxe-stk47-warehouse-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-stk47-warehouse-krakau-2027-01-16",
+  "club": "stk47-warehouse-krakau",
+  "date": "2027-01-16",
+  "time": "23:00–08:00",
+  "title": "4SOME Invites - Comrade Martin",
+  "djs": [
+   "Comrade Martin",
+   "Poliarnia",
+   "Nicera",
+   "Veysi"
+  ],
+  "price": "ab 50 zł (ca. 12 €)",
+  "priceMin": 12,
+  "ticketUrl": "https://ra.co/events/2617773",
+  "url": "https://www.technoairlines.com/event/4some-invites-comrade-martin-stk47-warehouse-2027-01-16",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-prozak-2-0-krakau-2027-01-02",
+  "club": "prozak-2-0-krakau",
+  "date": "2027-01-02",
+  "time": "ab 23:59",
+  "title": "State of LOVE - Prozak 2.0",
+  "djs": [
+   "Meg (PL)",
+   "Kuriozum"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619552",
+  "url": "https://www.technoairlines.com/event/state-of-love-prozak-2-0-prozak-2-0-2027-01-02",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-prozak-2-0-krakau-2027-01-08",
+  "club": "prozak-2-0-krakau",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "HAPPY RAVE - Prozak 2.0",
+  "djs": [
+   "Kuriozum",
+   "Matthaus"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620179",
+  "url": "https://www.technoairlines.com/event/happy-rave-prozak-2-0-prozak-2-0-2027-01-08",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-prozak-2-0-krakau-2027-01-09",
+  "club": "prozak-2-0-krakau",
+  "date": "2027-01-09",
+  "time": "23:59–06:00",
+  "title": "GO GIRLS - Prozak 2.0",
+  "djs": [
+   "Kuriozum",
+   "Laydj"
+  ],
+  "price": "30–60 PLN",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620182",
+  "url": "https://www.technoairlines.com/event/go-girls-prozak-2-0-prozak-2-0-2027-01-09",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-sekta-selekta-krakau-2027-01-03",
+  "club": "sekta-selekta-krakau",
+  "date": "2027-01-03",
+  "time": "ab 21:00",
+  "title": "Sekta Selekta: eh hahah(Live), agiszonik, wh tec, lyanadoma",
+  "djs": [
+   "agiszonik"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618947",
+  "url": "https://www.technoairlines.com/event/sekta-selekta-eh-hahahlive-agiszonik-wh-tec-lyanadoma-sekta-selekta-2027-01-03",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-sekta-selekta-krakau-2027-01-02",
+  "club": "sekta-selekta-krakau",
+  "date": "2027-01-02",
+  "time": "ab 21:00",
+  "title": "Sekta Selekta: Kondrat, Meke",
+  "djs": [
+   "Kondrat",
+   "Meke"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618944",
+  "url": "https://www.technoairlines.com/event/sekta-selekta-kondrat-meke-sekta-selekta-2027-01-02",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-noce-krk-krakau-2027-02-27",
+  "club": "noce-krk-krakau",
+  "date": "2027-02-27",
+  "time": "ab 22:00",
+  "title": "MOMENTUUM PRES. DKFSK [BG]",
+  "djs": [
+   "DKFSK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591739",
+  "url": "https://www.technoairlines.com/event/momentuum-pres-dkfsk-bg-noce-krk-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
