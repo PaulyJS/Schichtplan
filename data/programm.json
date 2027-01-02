@@ -152,22 +152,6 @@
   "updatedAt": 1797424925451
  },
  {
-  "id": "p-bikini-barcelona-barcelona-2027-01-02",
-  "club": "bikini-barcelona-barcelona",
-  "date": "2027-01-02",
-  "time": "ab 23:59",
-  "title": "NOM presents MAZE28 (Extended Set)",
-  "djs": [
-   "Maze 28"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610901",
-  "url": "https://www.technoairlines.com/event/nom-presents-maze28-extended-set-bikini-barcelona-2027-01-02",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-bootshaus-koln-2027-01-02",
   "club": "bootshaus-koln",
   "date": "2027-01-02",
@@ -537,24 +521,6 @@
   "ticketUrl": "https://ra.co/events/2611747",
   "url": "https://www.technoairlines.com/event/club-le-sucre-2027-01-02",
   "addedAt": 1797591455583,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-02",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-02",
-  "time": "ab 23:59",
-  "title": "Les Enfants pres. Alex Pott b2b Ion Pananides",
-  "djs": [
-   "Alex Pott",
-   "Ion Pananides",
-   "Jean Bressan"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2584603",
-  "url": "https://www.technoairlines.com/event/les-enfants-pres-alex-pott-b2b-ion-pananides-les-enfants-brillants-2027-01-02",
-  "addedAt": 1797591161301,
   "updatedAt": 1798023364839
  },
  {
@@ -1168,41 +1134,6 @@
   "url": "https://www.technoairlines.com/event/nicole-moudaber-anna-tur-gate-milano-2027-01-05",
   "addedAt": 1797504668679,
   "updatedAt": 1797504668679
- },
- {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-05",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-01-05",
-  "time": "ab 00:00",
-  "title": "PRISM pres Oscar Mulero",
-  "djs": [
-   "Oscar Mulero",
-   "Blaark"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2583728",
-  "url": "https://www.technoairlines.com/event/prism-pres-oscar-mulero-input-high-fidelity-dance-club-2027-01-05",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-05",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-05",
-  "time": "ab 23:59",
-  "title": "22Recordings invites Cymatix",
-  "djs": [
-   "C.ru.z",
-   "Dizzy",
-   "Lumiere"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2584796",
-  "url": "https://www.technoairlines.com/event/22recordings-invites-cymatix-les-enfants-brillants-2027-01-05",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-mondo-disko-madrid-2027-01-05",
@@ -2153,23 +2084,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-08",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "Siku pres. Ekkel",
-  "djs": [
-   "Ekkel",
-   "Rufo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605937",
-  "url": "https://www.technoairlines.com/event/siku-pres-ekkel-les-enfants-brillants-2027-01-08",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-m-bia-berlin-2027-01-08",
   "club": "m-bia-berlin",
   "date": "2027-01-08",
@@ -2330,23 +2244,6 @@
   "url": "https://www.technoairlines.com/event/park-it-here-prst-2027-01-08",
   "addedAt": 1797591055369,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-razzmatazz-barcelona-2027-01-08",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "RAZZCLUB: Kompound: Cassie Raptor",
-  "djs": [
-   "Cassie Raptor",
-   "OPHIS [ ATD ]"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608523",
-  "url": "https://www.technoairlines.com/event/razzclub-kompound-cassie-raptor-tba-razzmatazz-2027-01-08",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798800802213
  },
  {
   "id": "p-rex-club-paris-2027-01-08",
@@ -2799,23 +2696,6 @@
   "updatedAt": 1797424925451
  },
  {
-  "id": "p-bikini-barcelona-barcelona-2027-01-09",
-  "club": "bikini-barcelona-barcelona",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "Patrice Bäumel at Red Sessions: The Real Melodic House and Techno",
-  "djs": [
-   "Patrice Bäumel",
-   "TEKKO"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608684",
-  "url": "https://www.technoairlines.com/event/patrice-baumel-at-red-sessions-the-real-melodic-house-and-techno-bikini-barcelona-2027-01-09",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-bootshaus-koln-2027-01-09",
   "club": "bootshaus-koln",
   "date": "2027-01-09",
@@ -2836,25 +2716,6 @@
   "url": "https://www.technoairlines.com/event/camo-krooked-koven-burr-oak-grafix-pres-by-radar-bootshaus-2027-01-09",
   "addedAt": 1797504688159,
   "updatedAt": 1797504688159
- },
- {
-  "id": "p-boris-club-barcelona-2027-01-09",
-  "club": "boris-club-barcelona",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "Meloko (BORIS CLUB x Valhalla)",
-  "djs": [
-   "Meloko",
-   "Andrea Castells",
-   "K:ROL",
-   "Marcel BS"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2604280",
-  "url": "https://www.technoairlines.com/event/meloko-boris-club-x-valhalla-boris-club-2027-01-09",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-cabaret-aleatoire-marseille-2027-01-09",
@@ -3360,24 +3221,6 @@
   "updatedAt": 1797505039855
  },
  {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-09",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "PRISM Hard pres. Alignment",
-  "djs": [
-   "Alignment",
-   "moUnique",
-   "VIVAY"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2589123",
-  "url": "https://www.technoairlines.com/event/prism-hard-pres-alignment-input-high-fidelity-dance-club-2027-01-09",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-jasna-1-warschau-2027-01-09",
   "club": "jasna-1-warschau",
   "date": "2027-01-09",
@@ -3510,23 +3353,6 @@
   "ticketUrl": "https://ra.co/events/2599393",
   "url": "https://www.technoairlines.com/event/club-le-sucre-2027-01-09",
   "addedAt": 1797591455583,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-09",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "Les Enfants pres. Lorenzo Aribone",
-  "djs": [
-   "Lorenzo Aribone",
-   "Alex (ES)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606879",
-  "url": "https://www.technoairlines.com/event/les-enfants-pres-lorenzo-aribone-les-enfants-brillants-2027-01-09",
-  "addedAt": 1797591749644,
   "updatedAt": 1798023364839
  },
  {
@@ -3719,23 +3545,6 @@
   "url": "https://www.technoairlines.com/event/plot-22-presents-visages-2-hr-set-mr-dubz-lunar-rae-plot-22-2027-01-09",
   "addedAt": 1797504948880,
   "updatedAt": 1797504948880
- },
- {
-  "id": "p-razzmatazz-barcelona-2027-01-09",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "FUEGO: La Chismoteka: Pedro LaDroga, Youngrich, ORFIGYAL",
-  "djs": [
-   "ORFIGYAL",
-   "Inga"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608529",
-  "url": "https://www.technoairlines.com/event/razzclub-lizz-presenta-la-chismoteka-pedro-ladroga-dj-set-youngric-razzmatazz-2027-01-09",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798800802213
  },
  {
   "id": "p-rex-club-paris-2027-01-09",
@@ -4260,41 +4069,6 @@
   "ticketUrl": "https://ra.co/events/2609169",
   "url": "https://www.technoairlines.com/event/sunday-ingesz-pean-sporra-mastak-2027-01-10",
   "addedAt": 1797591847206,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-razzmatazz-barcelona-2027-01-10",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-01-10",
-  "time": "ab 17:00",
-  "title": "Fury presents Vieze Asbak, Masia, Pet Duo: Warehouse Indoor Rave",
-  "djs": [
-   "Vieze Asbak",
-   "Revenja",
-   "PETDuo",
-   "Rowsi"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2580951",
-  "url": "https://www.technoairlines.com/event/fury-presents-vieze-asbak-warehouse-indoor-rave-razzmatazz-razzmatazz-2027-01-10",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-sala-apolo-barcelona-2027-01-10",
-  "club": "sala-apolo-barcelona",
-  "date": "2027-01-10",
-  "time": "ab 20:00",
-  "title": "ANTI",
-  "djs": [
-   "Per Qx"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611858",
-  "url": "https://www.technoairlines.com/event/anti-sala-apolo-2027-01-10",
-  "addedAt": 1797591161301,
   "updatedAt": 1798023364839
  },
  {
@@ -4892,23 +4666,6 @@
   "updatedAt": 1797504688159
  },
  {
-  "id": "p-boris-club-barcelona-2027-01-15",
-  "club": "boris-club-barcelona",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "Cinthie (BORIS CLUB x ORBITAL)",
-  "djs": [
-   "Cinthie",
-   "Rele"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600301",
-  "url": "https://www.technoairlines.com/event/cinthie-boris-club-x-orbital-boris-club-2027-01-15",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-bunker-turin-2027-01-15",
   "club": "bunker-turin",
   "date": "2027-01-15",
@@ -5221,23 +4978,6 @@
   "updatedAt": 1797504483287
  },
  {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-15",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "PRISM pres Fadi Mohem",
-  "djs": [
-   "Fadi Mohem",
-   "Ana Alves"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2598138",
-  "url": "https://www.technoairlines.com/event/prism-pres-fadi-mohem-input-high-fidelity-dance-club-2027-01-15",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-jaeger-oslo-2027-01-15",
   "club": "jaeger-oslo",
   "date": "2027-01-15",
@@ -5453,23 +5193,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-15",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "Roots pres. Marsolo",
-  "djs": [
-   "Marsolo",
-   "MostWanted"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2584805",
-  "url": "https://www.technoairlines.com/event/roots-pres-marsolo-les-enfants-brillants-2027-01-15",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-lokschuppen-berlin-berlin-2027-01-15",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-01-15",
@@ -5545,26 +5268,6 @@
   "url": "https://www.technoairlines.com/event/m-i-l-k-nether-club-2027-01-15",
   "addedAt": 1797591352831,
   "updatedAt": 1798368628728
- },
- {
-  "id": "p-nitsa-barcelona-2027-01-15",
-  "club": "nitsa-barcelona",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "Nitsa: Kölsch · MARA BRAVO / Setaoc Mass · Wata Igarashi · Alex Lauks",
-  "djs": [
-   "Kölsch",
-   "MARA BRAVO",
-   "Setaoc Mass",
-   "Wata Igarashi",
-   "Alex Lauks"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605469",
-  "url": "https://www.technoairlines.com/event/kolsch-nitsa-2027-01-15",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798109577670
  },
  {
   "id": "p-noce-krk-krakau-2027-01-15",
@@ -5745,23 +5448,6 @@
   "url": "https://www.technoairlines.com/event/its-mutual-radial-2027-01-15",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
- },
- {
-  "id": "p-razzmatazz-barcelona-2027-01-15",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "FUEGO: Vampirina: Gea + D.BASTO + Lupsi",
-  "djs": [
-   "DJ2D2",
-   "PethbUri"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608535",
-  "url": "https://www.technoairlines.com/event/razzclub-vampirina-gea-d-basto-lupsi-razzmatazz-2027-01-15",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798800802213
  },
  {
   "id": "p-recyclart-brussel-2027-01-15",
@@ -6263,23 +5949,6 @@
   "url": "https://berghain.berlin/en/event/82692/",
   "addedAt": 1797424925451,
   "updatedAt": 1797424925451
- },
- {
-  "id": "p-bikini-barcelona-barcelona-2027-01-16",
-  "club": "bikini-barcelona-barcelona",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "TSOA: Yotto",
-  "djs": [
-   "Yotto",
-   "Agatha Pher"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2589549",
-  "url": "https://www.technoairlines.com/event/tsoa-yotto-bikini-barcelona-2027-01-16",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-bootshaus-koln-2027-01-16",
@@ -6849,22 +6518,6 @@
   "updatedAt": 1797505039855
  },
  {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-16",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "INPUT pres Bart Skils All Night Long",
-  "djs": [
-   "Bart Skils"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2596547",
-  "url": "https://www.technoairlines.com/event/input-pres-bart-skils-all-night-long-input-high-fidelity-dance-club-2027-01-16",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-joshua-brooks-manchester-2027-01-16",
   "club": "joshua-brooks-manchester",
   "date": "2027-01-16",
@@ -7076,27 +6729,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-nitsa-barcelona-2027-01-16",
-  "club": "nitsa-barcelona",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "Nitsa: Anetha · Drazzit / Astin → OVERTONE: Main Phase · Introspekt",
-  "djs": [
-   "Anetha",
-   "Main Phase",
-   "Introspekt",
-   "K A I",
-   "ronni",
-   "Drazzit"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600482",
-  "url": "https://www.technoairlines.com/event/anetha-nitsa-2027-01-16",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-open-ground-wuppertal-2027-01-16",
   "club": "open-ground-wuppertal",
   "date": "2027-01-16",
@@ -7275,26 +6907,6 @@
   "url": "https://www.technoairlines.com/event/soulmates-radial-2027-01-16",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
- },
- {
-  "id": "p-razzmatazz-barcelona-2027-01-16",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "HUMAN: Dj Pepo, NiZ // FUEGO: Sudor: Gldn Hoe [Showcase], $kyhook, Nila",
-  "djs": [
-   "Dj Pepo",
-   "NIZ (SP)",
-   "Nila",
-   "L'Miranda",
-   "CANDADISMO"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2601267",
-  "url": "https://www.technoairlines.com/event/human-dj-pepo-niz-razzmatazz-2027-01-16",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798800802213
  },
  {
   "id": "p-ritter-butzke-berlin-2027-01-16",
@@ -8806,24 +8418,6 @@
   "updatedAt": 1797504483287
  },
  {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-22",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "SWING pres Alarico",
-  "djs": [
-   "Alarico",
-   "BIXBITA",
-   "VOICEX"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2596913",
-  "url": "https://www.technoairlines.com/event/swing-pres-alarico-input-high-fidelity-dance-club-2027-01-22",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-jaeger-oslo-2027-01-22",
   "club": "jaeger-oslo",
   "date": "2027-01-22",
@@ -9246,24 +8840,6 @@
   "url": "https://www.technoairlines.com/event/triple-a-events-presents-access-another-atmosphere-prater-dome-2027-01-22",
   "addedAt": 1797591055369,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-razzmatazz-barcelona-2027-01-22",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "FUEGO: Disobey Sound System: Cybernene vs Roomtrash6 + Virtual Flavour + Johnnyfuu + El WiWi",
-  "djs": [
-   "Adrasha",
-   "YULIE",
-   "sp.ice"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608540",
-  "url": "https://www.technoairlines.com/event/razzclub-disobey-sound-system-cybernene-vs-roomtrash6-virtual-flav-razzmatazz-2027-01-22",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798800802213
  },
  {
   "id": "p-robert-johnson-offenbach-am-main-2027-01-22",
@@ -9984,23 +9560,6 @@
   "updatedAt": 1797424925451
  },
  {
-  "id": "p-bikini-barcelona-barcelona-2027-01-23",
-  "club": "bikini-barcelona-barcelona",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "Nom pres. Lee Burridge",
-  "djs": [
-   "Lee Burridge",
-   "Fran Santos"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608663",
-  "url": "https://www.technoairlines.com/event/nom-pres-lee-burridge-bikini-barcelona-2027-01-23",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-bla-oslo-2027-01-23",
   "club": "bla-oslo",
   "date": "2027-01-23",
@@ -10052,22 +9611,6 @@
   "updatedAt": 1797504688159
  },
  {
-  "id": "p-boris-club-barcelona-2027-01-23",
-  "club": "boris-club-barcelona",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "Kirollus - Extended Set (BORIS CLUB)",
-  "djs": [
-   "Kirollus"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2601687",
-  "url": "https://www.technoairlines.com/event/kirollus-extended-set-boris-club-boris-club-2027-01-23",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-c12-brussel-2027-01-23",
   "club": "c12-brussel",
   "date": "2027-01-23",
@@ -10103,25 +9646,6 @@
   "url": "https://www.technoairlines.com/event/mdc-agency-showcase-with-andrew-james-gustav-malika-cadavra-2027-01-23",
   "addedAt": 1797591685020,
   "updatedAt": 1798368628728
- },
- {
-  "id": "p-city-hall-barcelona-2027-01-23",
-  "club": "city-hall-barcelona",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "HOFT X BÜNKER",
-  "djs": [
-   "Ribé",
-   "Adriano.",
-   "FDZ (ES)",
-   "Dj Traca"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2595575",
-  "url": "https://www.technoairlines.com/event/hoft-x-bunker-city-hall-2027-01-23",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-climax-institutes-stuttgart-2027-01-23",
@@ -10524,22 +10048,6 @@
   "updatedAt": 1797504483287
  },
  {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-23",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "INPUT pres Traumer All Night long",
-  "djs": [
-   "Traumer"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2587286",
-  "url": "https://www.technoairlines.com/event/input-pres-traumer-all-night-long-input-high-fidelity-dance-club-2027-01-23",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-joshua-brooks-manchester-2027-01-23",
   "club": "joshua-brooks-manchester",
   "date": "2027-01-23",
@@ -10694,39 +10202,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-23",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-23",
-  "time": "ab 17:00",
-  "title": "(Day Event) Elektronic Delight presents: Luna City Express",
-  "djs": [
-   "Luna City Express",
-   "Miss Manu"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2567872",
-  "url": "https://www.technoairlines.com/event/day-clubbing-experience-january-les-enfants-brillants-2027-01-23",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-23-2",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "Discopatia pres. TBC",
-  "djs": [
-   "Sindicato Del Baile"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608440",
-  "url": "https://www.technoairlines.com/event/discopatia-pres-tbc-les-enfants-brillants-2027-01-23",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-lieberscholli-munchen-2027-01-23",
   "club": "lieberscholli-munchen",
   "date": "2027-01-23",
@@ -10743,22 +10218,6 @@
   "ticketUrl": "https://ra.co/events/2601037",
   "url": "https://www.technoairlines.com/event/secco-day-club-not-so-dry-january-special-powered-by-daenz-lieberscholli-2027-01-23",
   "addedAt": 1797504719610,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-m7-club-barcelona-2027-01-23",
-  "club": "m7-club-barcelona",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "M7 presenta.. Tony Verdi, Ripley, Rosk1ll & JuanK",
-  "djs": [
-   "JuanK"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2603041",
-  "url": "https://www.technoairlines.com/event/m7-presenta-tony-verdi-ripley-rosk1ll-juank-m7-club-2027-01-23",
-  "addedAt": 1797591161301,
   "updatedAt": 1798023364839
  },
  {
@@ -11000,31 +10459,6 @@
   "url": "https://www.technoairlines.com/event/afrorama-party-the-kick-off-radost-fx-2027-01-23",
   "addedAt": 1797591089441,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-razzmatazz-barcelona-2027-01-23",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "HUMAN: Semantica Veinte:DJ Nobu,Svreca - Higher: AERAE // FUEGO:King Doudou, Sonia Sol, Candela",
-  "djs": [
-   "King Doudou",
-   "Sonia Sol",
-   "Bony Fly",
-   "DJ Nobu",
-   "Svreca",
-   "AERAE",
-   "Imox",
-   "Living Code",
-   "B.bby",
-   "EYRA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608551",
-  "url": "https://www.technoairlines.com/event/king-doudou-sonia-sol-candela-showcase-dj-nobu-svreca-aera-razzmatazz-2027-01-23",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798800802213
  },
  {
   "id": "p-sacre-paris-2027-01-23",
@@ -11658,23 +11092,6 @@
   "updatedAt": 1797504483287
  },
  {
-  "id": "p-macarena-club-barcelona-2027-01-27",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-27",
-  "time": "ab 23:59",
-  "title": "Diskotek presents AFFKT",
-  "djs": [
-   "AFFKT",
-   "Isa Rojas"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2566888",
-  "url": "https://www.technoairlines.com/event/diskotek-presents-affkt-macarena-club-2027-01-27",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-stage-radio-manchester-2027-01-27",
   "club": "stage-radio-manchester",
   "date": "2027-01-27",
@@ -11847,22 +11264,6 @@
   "ticketUrl": "https://ra.co/events/2607123",
   "url": "https://www.technoairlines.com/event/studio-69-paloma-2027-01-28",
   "addedAt": 1797504483287,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-sala-apolo-barcelona-2027-01-28",
-  "club": "sala-apolo-barcelona",
-  "date": "2027-01-28",
-  "time": "ab 20:00",
-  "title": "Jersey",
-  "djs": [
-   "Jersey"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://fever.pxf.io/c/8062654/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F695474",
-  "url": "https://www.technoairlines.com/event/jersey-sala-apolo-2027-01-28",
-  "addedAt": 1797591161301,
   "updatedAt": 1798023364839
  },
  {
@@ -12731,22 +12132,6 @@
   "updatedAt": 1797505039855
  },
  {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-29",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-01-29",
-  "time": "ab 23:59",
-  "title": "INPUT pres Patrick Mason",
-  "djs": [
-   "Patrick Mason"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2591320",
-  "url": "https://www.technoairlines.com/event/input-pres-patrick-mason-input-high-fidelity-dance-club-2027-01-29",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-jaeger-oslo-2027-01-29",
   "club": "jaeger-oslo",
   "date": "2027-01-29",
@@ -12924,41 +12309,6 @@
   "url": "https://www.technoairlines.com/event/patrick-topping-3-hour-extended-set-lab11-2027-01-29",
   "addedAt": 1797505018241,
   "updatedAt": 1798628018517
- },
- {
-  "id": "p-laut-barcelona-2027-01-29",
-  "club": "laut-barcelona",
-  "date": "2027-01-29",
-  "time": "ab 22:00",
-  "title": "10º ANIVERSARIO: Marie Pravda, Lucient, Øbsidiaän (Live)",
-  "djs": [
-   "Marie Pravda",
-   "Lucient",
-   "Øbsidiaän"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2585917",
-  "url": "https://www.technoairlines.com/event/10o-aniversario-marie-pravda-lucient-obsidiaan-live-laut-2027-01-29",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-29",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-29",
-  "time": "ab 23:59",
-  "title": "Pegatina 4th anniversary pres. KUBA 97 + Javier Carballo",
-  "djs": [
-   "Javier Carballo",
-   "Kuba'97"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599293",
-  "url": "https://www.technoairlines.com/event/pegatina-4th-anniversary-pres-kuba-97-javier-carballo-les-enfants-brillants-2027-01-29",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-lost-horizon-bristol-2027-01-29",
@@ -13215,22 +12565,6 @@
   "url": "https://www.technoairlines.com/event/solar-body-w-cooly-g-mjk-otik-radial-2027-01-29",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
- },
- {
-  "id": "p-razzmatazz-barcelona-2027-01-29",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-01-29",
-  "time": "ab 23:59",
-  "title": "FUEGO: La Cangri: Calva Tatuada, Goxhi, Bea Pelea",
-  "djs": [
-   "REPE"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608557",
-  "url": "https://www.technoairlines.com/event/razzclub-la-cangri-calva-tatuada-dj-set-goxhi-bea-pelea-dj-set-razzmatazz-2027-01-29",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798800802213
  },
  {
   "id": "p-romantica-stuttgart-2027-01-29",
@@ -14005,20 +13339,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-city-hall-barcelona-2027-01-30",
-  "club": "city-hall-barcelona",
-  "date": "2027-01-30",
-  "time": "ab 23:59",
-  "title": "City Hall - DJ NAU - MAIN ROOM",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2597077",
-  "url": "https://www.technoairlines.com/event/city-hall-dj-nau-main-room-city-hall-2027-01-30",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-club-bahnhof-ehrenfeld-koln-2027-01-30",
   "club": "club-bahnhof-ehrenfeld-koln",
   "date": "2027-01-30",
@@ -14458,24 +13778,6 @@
   "updatedAt": 1797504483287
  },
  {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-30",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-01-30",
-  "time": "ab 23:59",
-  "title": "INPUT pres Sosa",
-  "djs": [
-   "SOSA (UK)",
-   "BizZa",
-   "Felipe Bravo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2592481",
-  "url": "https://www.technoairlines.com/event/input-pres-sosa-input-high-fidelity-dance-club-2027-01-30",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-la-cheetah-club-glasgow-2027-01-30",
   "club": "la-cheetah-club-glasgow",
   "date": "2027-01-30",
@@ -14524,24 +13826,6 @@
   "url": "https://www.technoairlines.com/event/eminent-dan-ghenacia-lakota-2027-01-30",
   "addedAt": 1797504800905,
   "updatedAt": 1797504800905
- },
- {
-  "id": "p-laut-barcelona-2027-01-30",
-  "club": "laut-barcelona",
-  "date": "2027-01-30",
-  "time": "ab 22:00",
-  "title": "10º ANIVERSARIO: Manfredas, Momasé, SENDA FATAL",
-  "djs": [
-   "Manfredas",
-   "Momasé",
-   "SENDA FATAL"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2586017",
-  "url": "https://www.technoairlines.com/event/10o-aniversario-manfredas-momase-senda-fatal-laut-2027-01-30",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-le-petit-salon-lyon-2027-01-30",
@@ -14593,23 +13877,6 @@
   "ticketUrl": "https://ra.co/events/2608906",
   "url": "https://www.technoairlines.com/event/hidden-club-w-grace-dahl-benza-at-transbo-club-le-transbordeur-2027-01-30",
   "addedAt": 1797591455583,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-30",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-30",
-  "time": "ab 23:59",
-  "title": "Les Enfants pres. acidheaven + Laia",
-  "djs": [
-   "acidheaven",
-   "Laia"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606893",
-  "url": "https://www.technoairlines.com/event/les-enfants-pres-acidheaven-laia-les-enfants-brillants-2027-01-30",
-  "addedAt": 1797591749644,
   "updatedAt": 1798023364839
  },
  {
@@ -14926,24 +14193,6 @@
   "url": "https://www.technoairlines.com/event/signal-photek-special-request-phonox-2027-01-30",
   "addedAt": 1797504554631,
   "updatedAt": 1797504554631
- },
- {
-  "id": "p-razzmatazz-barcelona-2027-01-30",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-01-30",
-  "time": "ab 23:59",
-  "title": "HUMAN: Blasha & Allatt, The Lady Machine // FUEGO: R De Rumba, Divorce From New York",
-  "djs": [
-   "Blasha & Allatt",
-   "The Lady Machine",
-   "Internal Operator"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608573",
-  "url": "https://www.technoairlines.com/event/razzclub-r-de-rumba-divorce-from-new-york-blasha-allatt-the-l-razzmatazz-2027-01-30",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798714539001
  },
  {
   "id": "p-rex-club-paris-2027-01-30",
@@ -16425,23 +15674,6 @@
   "updatedAt": 1798628018517
  },
  {
-  "id": "p-les-enfants-brillants-barcelona-2027-02-05",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-02-05",
-  "time": "ab 23:59",
-  "title": "Les Enfants pres. Enzo Siragusa 4h set",
-  "djs": [
-   "Enzo Siragusa",
-   "Enzo Leep"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606896",
-  "url": "https://www.technoairlines.com/event/les-enfants-pres-enzo-siragusa-4h-set-les-enfants-brillants-2027-02-05",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-lokschuppen-berlin-berlin-2027-02-05",
   "club": "lokschuppen-berlin-berlin",
   "date": "2027-02-05",
@@ -17453,20 +16685,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-m7-club-barcelona-2027-02-06",
-  "club": "m7-club-barcelona",
-  "date": "2027-02-06",
-  "time": "ab 23:59",
-  "title": "Way Of Life",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2592857",
-  "url": "https://www.technoairlines.com/event/way-of-life-m7-club-2027-02-06",
-  "addedAt": 1797591161301,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-maassilo-rotterdam-2027-02-06",
   "club": "maassilo-rotterdam",
   "date": "2027-02-06",
@@ -18246,22 +17464,6 @@
   "url": "https://www.technoairlines.com/event/signals-lokschuppen-berlin-2027-02-10",
   "addedAt": 1797504483287,
   "updatedAt": 1797504483287
- },
- {
-  "id": "p-razzmatazz-barcelona-2027-02-10",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-02-10",
-  "time": "ab 20:00",
-  "title": "Satin Jackets (live) en microdosis - Razzmatazz 2, Barcelona",
-  "djs": [
-   "Satin Jackets"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2575877",
-  "url": "https://www.technoairlines.com/event/satin-jackets-live-en-microdosis-razzmatazz-2-madrid-razzmatazz-2-2027-02-10",
-  "addedAt": 1797591749644,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-strange-brew-bristol-2027-02-10",
@@ -24229,781 +23431,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-m7-club-barcelona-2027-01-02",
-  "club": "m7-club-barcelona",
-  "date": "2027-01-02",
-  "time": "ab 23:59",
-  "title": "M7 presenta.. SuttleK, Atrøzz, Kasta, Felinae & Pollok, Adviro, DelosSantos",
-  "djs": [
-   "SuttleK",
-   "Felinae",
-   "Adviro"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614412",
-  "url": "https://www.technoairlines.com/event/m7-presenta-suttlek-atrozz-kasta-felinae-pollok-adviro-deloss-m7-club-2027-01-02",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-02",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-02",
-  "time": "ab 23:59",
-  "title": "After Last Night",
-  "djs": [
-   "John Schüller"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613839",
-  "url": "https://www.technoairlines.com/event/after-last-night-macarena-club-2027-01-02",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-m7-club-barcelona-2027-01-03",
-  "club": "m7-club-barcelona",
-  "date": "2027-01-03",
-  "time": "ab 18:00",
-  "title": "ONLY BOMBO M&M, Btkm & MISKO",
-  "djs": [
-   "M&M",
-   "MISKO"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614410",
-  "url": "https://www.technoairlines.com/event/only-bombo-mm-btkm-misko-m7-club-2027-01-03",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-03",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-03",
-  "time": "ab 23:59",
-  "title": "Move Your Body",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613840",
-  "url": "https://www.technoairlines.com/event/move-your-body-macarena-club-2027-01-03",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-04",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-04",
-  "time": "ab 23:59",
-  "title": "Memento Xs",
-  "djs": [
-   "Antonio Marrandino",
-   "Lucas Vazz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613842",
-  "url": "https://www.technoairlines.com/event/memento-xs-macarena-club-2027-01-04",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-m7-club-barcelona-2027-01-05",
-  "club": "m7-club-barcelona",
-  "date": "2027-01-05",
-  "time": "ab 23:59",
-  "title": "M7 presenta.. Marc Fx, M&M, Leqsa",
-  "djs": [
-   "M&M"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614420",
-  "url": "https://www.technoairlines.com/event/m7-presenta-marc-fx-mm-leqsa-m7-club-2027-01-05",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-05",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-05",
-  "time": "ab 23:59",
-  "title": "Plastic Night",
-  "djs": [
-   "Kanedo",
-   "Lua Jessen"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613843",
-  "url": "https://www.technoairlines.com/event/plastic-night-macarena-club-2027-01-05",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-06",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-06",
-  "time": "ab 23:59",
-  "title": "Original Silk",
-  "djs": [
-   "Pau Guilera",
-   "Jones May"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613845",
-  "url": "https://www.technoairlines.com/event/original-silk-macarena-club-2027-01-06",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-m7-club-barcelona-2027-01-07",
-  "club": "m7-club-barcelona",
-  "date": "2027-01-07",
-  "time": "ab 23:59",
-  "title": "M7 presenta.. Adviro, M&M",
-  "djs": [
-   "Adviro",
-   "M&M"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614422",
-  "url": "https://ra.co/events/2614422",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-07",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-07",
-  "time": "ab 23:59",
-  "title": "Dissonanza",
-  "djs": [
-   "Ivan Pugliares",
-   "SABALZA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613847",
-  "url": "https://www.technoairlines.com/event/dissonanza-macarena-club-2027-01-07",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-nitsa-barcelona-2027-01-08",
-  "club": "nitsa-barcelona",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "Nitsa → A+A: John Talabot All Night Long",
-  "djs": [
-   "John Talabot"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614383",
-  "url": "https://www.technoairlines.com/event/nitsa-aa-john-talabot-all-night-long-nitsa-2027-01-08",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-m7-club-barcelona-2027-01-08",
-  "club": "m7-club-barcelona",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "M7 presenta.. Hydraxxx, Bitax, KSTX, Xexo & Mëss",
-  "djs": [
-   "KSTX"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614426",
-  "url": "https://www.technoairlines.com/event/m7-presenta-hydraxxx-bitax-kstx-xexo-mess-m7-club-2027-01-08",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-laut-barcelona-2027-01-08",
-  "club": "laut-barcelona",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "Newrhythmic: Joton + Jiakar",
-  "djs": [
-   "Joton",
-   "Jiakar"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611907",
-  "url": "https://www.technoairlines.com/event/newrhythmic-joton-jiaka-laut-2027-01-08",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-08",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "Row Two",
-  "djs": [
-   "Andrea Zarco",
-   "Cesar Martino",
-   "D.O.N",
-   "Lokesh",
-   "Tacchi"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613849",
-  "url": "https://www.technoairlines.com/event/row-two-macarena-club-2027-01-08",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-m7-club-barcelona-2027-01-09",
-  "club": "m7-club-barcelona",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "M7 presenta.. Sickeau, SuttleK, Charlotte Pearl & DJ HOTMAIL, Adviro & GÜTI",
-  "djs": [
-   "SuttleK",
-   "DJ HOTMAIL",
-   "Adviro",
-   "GÜTI"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614429",
-  "url": "https://www.technoairlines.com/event/m7-presenta-sickeau-suttlek-charlotte-pearl-dj-hotmail-adviro-m7-club-2027-01-09",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-09",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "Drifting Echoes",
-  "djs": [
-   "FREDDIESS",
-   "Vanyra"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613852",
-  "url": "https://www.technoairlines.com/event/drifting-echoes-macarena-club-2027-01-09",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-laut-barcelona-2027-01-09",
-  "club": "laut-barcelona",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "Krewe: uroz + Fede Zerdán",
-  "djs": [
-   "uroz",
-   "Fede Zerdan"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611915",
-  "url": "https://www.technoairlines.com/event/krewe-uroz-fede-zerdan-laut-2027-01-09",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-nitsa-barcelona-2027-01-02",
-  "club": "nitsa-barcelona",
-  "date": "2027-01-02",
-  "time": "ab 23:59",
-  "title": "Astin: Acidnena · Doppelganger · ENGALANAN · Kaidara",
-  "djs": [
-   "Acidnena",
-   "Doppelganger",
-   "ENGALANAN",
-   "Kaidara"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615433",
-  "url": "https://www.technoairlines.com/event/astin-acidnena-%c2%b7-doppelganger-%c2%b7-engalanan-%c2%b7-kaidara-nitsa-2027-01-02",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-10",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-10",
-  "time": "ab 23:59",
-  "title": "Move Your Body",
-  "djs": [
-   "Mila Morr",
-   "Milla Campollo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613854",
-  "url": "https://www.technoairlines.com/event/move-your-body-macarena-club-2027-01-10",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-opium-barcelona-barcelona-2027-01-11",
-  "club": "opium-barcelona-barcelona",
-  "date": "2027-01-11",
-  "time": "ab 23:30",
-  "title": "Tchami",
-  "djs": [
-   "Tchami"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614764",
-  "url": "https://www.technoairlines.com/event/tchami-opium-barcelona-2027-01-11",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-11",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-11",
-  "time": "ab 23:59",
-  "title": "Memento Xs",
-  "djs": [
-   "Alessio Collina"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613856",
-  "url": "https://www.technoairlines.com/event/memento-xs-macarena-club-2027-01-11",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-12",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-12",
-  "time": "ab 23:59",
-  "title": "Bridge48",
-  "djs": [
-   "Alex Guinda"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613858",
-  "url": "https://www.technoairlines.com/event/bridge48-macarena-club-2027-01-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-13",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-13",
-  "time": "ab 23:59",
-  "title": "Mise en Place",
-  "djs": [
-   "Brizas"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613860",
-  "url": "https://www.technoairlines.com/event/mise-en-place-macarena-club-2027-01-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-14",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-14",
-  "time": "ab 23:59",
-  "title": "Auténtico",
-  "djs": [
-   "Stefano Noferini",
-   "Sadkiel"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613862",
-  "url": "https://www.technoairlines.com/event/autentico-macarena-club-2027-01-14",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-m7-club-barcelona-2027-01-15",
-  "club": "m7-club-barcelona",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "M7 presenta.. Furious Cris, Nxc, Dario, Ika & Daeda (nott), Eds",
-  "djs": [
-   "EDS (ESP)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614432",
-  "url": "https://www.technoairlines.com/event/m7-presenta-furious-cris-nxc-dario-ika-daeda-nott-eds-m7-club-2027-01-15",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-laut-barcelona-2027-01-15",
-  "club": "laut-barcelona",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "Erik Luebs 5-Hour Live (All Night Long)",
-  "djs": [
-   "Erik Luebs"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611927",
-  "url": "https://www.technoairlines.com/event/erik-luebs-5-hour-live-all-night-long-laut-2027-01-15",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-15",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "Trust Wally",
-  "djs": [
-   "Wally Lopez"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613864",
-  "url": "https://www.technoairlines.com/event/trust-wally-macarena-club-2027-01-15",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-16",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-16",
-  "time": "ab 17:00",
-  "title": "House of Ley (Daytime)",
-  "djs": [
-   "Ley DJ"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613867",
-  "url": "https://www.technoairlines.com/event/house-of-ley-daytime-macarena-club-2027-01-16",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-16",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "Les Enfants pres. Liquid Earth All Night Long",
-  "djs": [
-   "Liquid Earth"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612132",
-  "url": "https://www.technoairlines.com/event/les-enfants-pres-liquid-earth-all-night-long-les-enfants-brillants-2027-01-16",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-laut-barcelona-2027-01-16",
-  "club": "laut-barcelona",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "La Liada: White Solar Dog + SM Forma + Sin Hilo Djs",
-  "djs": [
-   "White Solar Dog",
-   "SMFORMA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611941",
-  "url": "https://www.technoairlines.com/event/la-liada-white-solar-dog-sm-forma-sin-hilo-djs-laut-2027-01-16",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-16-2",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "AndVision Lab",
-  "djs": [
-   "Carlos Lamar",
-   "Justin Harris"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613876",
-  "url": "https://www.technoairlines.com/event/andvision-lab-macarena-club-2027-01-16",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-opium-barcelona-barcelona-2027-01-18",
-  "club": "opium-barcelona-barcelona",
-  "date": "2027-01-18",
-  "time": "ab 23:30",
-  "title": "Morten",
-  "djs": [
-   "Morten"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614779",
-  "url": "https://www.technoairlines.com/event/morten-opium-barcelona-2027-01-18",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-22",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "■ checkpoint pres. Paranoid London live",
-  "djs": [
-   "Paranoid London",
-   "Brieela",
-   "Pizzicatto",
-   "Villaça"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606885",
-  "url": "https://www.technoairlines.com/event/%e2%96%a0-checkpoint-pres-paranoid-london-live-les-enfants-brillants-2027-01-22",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-laut-barcelona-2027-01-22",
-  "club": "laut-barcelona",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "BUIT: Ed Warner b2b Kinetic",
-  "djs": [
-   "Ed Warner",
-   "Kinetic"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611949",
-  "url": "https://www.technoairlines.com/event/buit-ed-warner-b2b-kinetic-laut-2027-01-22",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-laut-barcelona-2027-01-23",
-  "club": "laut-barcelona",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "Flo Massé + Heels & Souls",
-  "djs": [
-   "Flo Massé",
-   "Heels & Souls"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611955",
-  "url": "https://www.technoairlines.com/event/flo-masse-heels-souls-laut-2027-01-23",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-nitsa-barcelona-2027-01-23",
-  "club": "nitsa-barcelona",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "Nitsa → Somoslas: TSHA · Jay Jackson (fka.m4a) / Astin → ExtraMostra: .VRIL · Mareena · Dj Fra",
-  "djs": [
-   ".VRIL",
-   "Jay Jackson",
-   "TSHA",
-   "KASI",
-   "Mareena",
-   "Dj Fra"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615452",
-  "url": "https://www.technoairlines.com/event/astin-somoslas-jay-jackson-fka-m4a-%c2%b7-tsha-astin-extramostra-nitsa-2027-01-23",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-bikini-barcelona-barcelona-2027-01-29",
-  "club": "bikini-barcelona-barcelona",
-  "date": "2027-01-29",
-  "time": "ab 23:59",
-  "title": "AMORES pres. E.LINA b2b Cap",
-  "djs": [
-   "E.LINA",
-   "Cap",
-   "Pacome",
-   "Liana"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614945",
-  "url": "https://www.technoairlines.com/event/amores-pres-e-lina-b2b-cap-bikini-barcelona-2027-01-29",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-02-06",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-02-06",
-  "time": "ab 23:59",
-  "title": "PRISM pres SYMBOLISM by Ben Sims",
-  "djs": [
-   "Ben Sims",
-   "Insolate",
-   "Dynamic Forces"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/prism-pres-symbolism-by-ben-sims-barcelona-input-high-fidelity-dance-club-2027-02-06-Ci97EX3eCecCEsuQ6mRYE",
-  "url": "https://www.technoairlines.com/event/prism-pres-symbolism-by-ben-sims-input-high-fidelity-dance-club-2027-02-06",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-bikini-barcelona-barcelona-2027-02-06",
-  "club": "bikini-barcelona-barcelona",
-  "date": "2027-02-06",
-  "time": "ab 23:59",
-  "title": "TSOA w Henry Saiz & Rampue Live",
-  "djs": [
-   "Henry Saiz",
-   "Rampue",
-   "Agatha Pher",
-   "Brenda Cast"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615161",
-  "url": "https://www.technoairlines.com/event/tsoa-w-henry-saiz-rampue-live-bikini-barcelona-2027-02-06",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-02-12",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-02-12",
-  "time": "ab 23:59",
-  "title": "PRISM pres Ignez",
-  "djs": [
-   "Ignez",
-   "Hitch",
-   "Sylvia (ES)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/prism-pres-ignez-barcelona-input-high-fidelity-dance-club-2027-02-12-Ci97GrL4uS97U6k7kGnxB",
-  "url": "https://www.technoairlines.com/event/prism-pres-ignez-input-high-fidelity-dance-club-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-02-12",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-02-12",
-  "time": "ab 23:59",
-  "title": "Enrenou pres. Konduku + Raphael Carrau",
-  "djs": [
-   "Konduku",
-   "Raphael Carrau"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610692",
-  "url": "https://www.technoairlines.com/event/enrenou-pres-koduku-raphael-carrau-les-enfants-brillants-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-razzmatazz-barcelona-2027-02-13",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-02-13",
-  "time": "ab 21:00",
-  "title": "Human 5Y: Adriana Lopez pres. Suut, Andy Martin, DJ MARIA., Phara, Polar Inertia",
-  "djs": [
-   "Adriana Lopez",
-   "Andy Martin",
-   "DJ MARIA.",
-   "Katatonic Silentio",
-   "Phara",
-   "Polar Inertia",
-   "R-010",
-   "Froid Dub",
-   "Melina Serser"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599305",
-  "url": "https://www.technoairlines.com/event/human-5y-adriana-lopez-pres-suutandy-martindj-mariakatatonic-sile-razzmatazz-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-02-13",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-02-13",
-  "time": "ab 23:59",
-  "title": "Onirica pres. Kevin de Vries",
-  "djs": [
-   "Kevin de Vries",
-   "Marian Ariss",
-   "MARA BRAVO"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/onirica-pres-kevin-de-vries-barcelona-input-high-fidelity-dance-club-2027-02-13-ChurnTQxThtGL5sK3JHSi",
-  "url": "https://www.technoairlines.com/event/onirica-pres-kevin-de-vries-input-high-fidelity-dance-club-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-02-13",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-02-13",
-  "time": "ab 23:59",
-  "title": "STERLING presents: Silva Bumpa + friends",
-  "djs": [
-   "Silva Bumpa"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605239",
-  "url": "https://www.technoairlines.com/event/les-enfants-pres-sterling-trax-by-silva-bumpa-les-enfants-brillants-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-city-hall-barcelona-2027-02-13",
-  "club": "city-hall-barcelona",
-  "date": "2027-02-13",
-  "time": "ab 23:59",
-  "title": "REBOOT",
-  "djs": [
-   "Revenja",
-   "Art of Fighters"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608840",
-  "url": "https://www.technoairlines.com/event/reboot-city-hall-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-the-bassement-madrid-2027-01-07",
   "club": "the-bassement-madrid",
   "date": "2027-01-07",
@@ -29071,465 +27498,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-02-05",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-02-05",
-  "time": "ab 23:59",
-  "title": "INPUT pres Denis Sulta",
-  "djs": [
-   "Denis Sulta",
-   "Isa Rojas",
-   "Jones May"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615604",
-  "url": "https://www.technoairlines.com/event/input-pres-denis-sulta-input-high-fidelity-dance-club-2027-02-05",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798368628728
- },
- {
-  "id": "p-m7-club-barcelona-2027-01-16",
-  "club": "m7-club-barcelona",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "M7 presenta.. Vido, SuttleK, Jan Krøw, Heresys, Ngø, Guirao, Huesø",
-  "djs": [
-   "VIDO",
-   "SuttleK",
-   "Ngø",
-   "Guirao",
-   "Huesø",
-   "Jan Krøw"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615330",
-  "url": "https://www.technoairlines.com/event/m7-presenta-vido-suttlek-jam-krow-ngo-guirao-hueso-m7-club-2027-01-16",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-m7-club-barcelona-2027-01-23-2",
-  "club": "m7-club-barcelona",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "M7 presenta.. Azhar Sistorms, Adviro, M&M",
-  "djs": [
-   "Azhar Sistorms",
-   "Adviro",
-   "M&M"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615336",
-  "url": "https://www.technoairlines.com/event/m7-presenta-azhar-sistorms-adviro-mm-m7-club-2027-01-23",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-17",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-17",
-  "time": "ab 23:59",
-  "title": "Move Your Body",
-  "djs": [
-   "Civic Grief"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615174",
-  "url": "https://www.technoairlines.com/event/move-your-body-macarena-club-2027-01-17",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-18",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-18",
-  "time": "ab 23:59",
-  "title": "Memento Xs",
-  "djs": [
-   "C.MØ",
-   "Rele"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615176",
-  "url": "https://www.technoairlines.com/event/memento-xs-macarena-club-2027-01-18",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-19",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-19",
-  "time": "ab 23:59",
-  "title": "Plastic Night",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615179",
-  "url": "https://www.technoairlines.com/event/plastic-night-macarena-club-2027-01-19",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-20",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-20",
-  "time": "ab 23:59",
-  "title": "Saulo Pisa B-Day Bash",
-  "djs": [
-   "Saulo Pisa"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615181",
-  "url": "https://www.technoairlines.com/event/saulo-pisa-b-day-bash-macarena-club-2027-01-20",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-21",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-21",
-  "time": "ab 23:59",
-  "title": "Planet Venus",
-  "djs": [
-   "ONA",
-   "Ale Hope"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615182",
-  "url": "https://www.technoairlines.com/event/planet-venus-macarena-club-2027-01-21",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-22",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "Bla Bla Music Night",
-  "djs": [
-   "Daniel Sanchez",
-   "Cetratelli",
-   "MNZR",
-   "DISARLI"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615189",
-  "url": "https://www.technoairlines.com/event/bla-bla-music-night-macarena-club-2027-01-22",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-23",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "NMNL Showcase",
-  "djs": [
-   "Mattia Scolaro"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615190",
-  "url": "https://www.technoairlines.com/event/nmnl-showcase-macarena-club-2027-01-23",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-24",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-24",
-  "time": "ab 23:59",
-  "title": "Move Your Body",
-  "djs": [
-   "Civic Grief"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615192",
-  "url": "https://www.technoairlines.com/event/move-your-body-macarena-club-2027-01-24",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-25",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-25",
-  "time": "ab 23:59",
-  "title": "Memento Xs",
-  "djs": [
-   "Lavandonia",
-   "Gabba"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615197",
-  "url": "https://www.technoairlines.com/event/memento-xs-macarena-club-2027-01-25",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-26",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-26",
-  "time": "ab 23:59",
-  "title": "Bridge48",
-  "djs": [
-   "XOANA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615200",
-  "url": "https://www.technoairlines.com/event/bridge48-macarena-club-2027-01-26",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-28",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-28",
-  "time": "ab 23:59",
-  "title": "Mad Radio Night",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615206",
-  "url": "https://www.technoairlines.com/event/mad-radio-night-macarena-club-2027-01-28",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-29",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-29",
-  "time": "ab 23:59",
-  "title": "Macarena presents Pau Guilera",
-  "djs": [
-   "Pau Guilera"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615211",
-  "url": "https://www.technoairlines.com/event/macarena-presents-pau-guilera-macarena-club-2027-01-29",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-30",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-30",
-  "time": "ab 23:59",
-  "title": "RAW",
-  "djs": [
-   "Mona Lee",
-   "Klara Missyle",
-   "Davide Del Vecchio"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615212",
-  "url": "https://www.technoairlines.com/event/raw-macarena-club-2027-01-30",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-macarena-club-barcelona-2027-01-31",
-  "club": "macarena-club-barcelona",
-  "date": "2027-01-31",
-  "time": "ab 23:59",
-  "title": "Move Your Body",
-  "djs": [
-   "Wilowm",
-   "Lyonel",
-   "Nicolas Amaro"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615213",
-  "url": "https://www.technoairlines.com/event/move-your-body-macarena-club-2027-01-31",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-moog-barcelona-2027-01-02",
-  "club": "moog-barcelona",
-  "date": "2027-01-02",
-  "time": "ab 23:59",
-  "title": "Javi gOn",
-  "djs": [
-   "Javi gOn"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615738",
-  "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-02",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-moog-barcelona-2027-01-03",
-  "club": "moog-barcelona",
-  "date": "2027-01-03",
-  "time": "ab 23:59",
-  "title": "Carol Nyx",
-  "djs": [
-   "Carol Nyx"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615743",
-  "url": "https://www.technoairlines.com/event/carol-nyx-moog-2027-01-03",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-moog-barcelona-2027-01-04",
-  "club": "moog-barcelona",
-  "date": "2027-01-04",
-  "time": "ab 23:59",
-  "title": "uroz",
-  "djs": [
-   "uroz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615752",
-  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-04",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-moog-barcelona-2027-01-05",
-  "club": "moog-barcelona",
-  "date": "2027-01-05",
-  "time": "ab 23:59",
-  "title": "Men (L-Men-T)",
-  "djs": [
-   "DJ MEN"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615930",
-  "url": "https://www.technoairlines.com/event/men-l-men-t-moog-2027-01-05",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-moog-barcelona-2027-01-06",
-  "club": "moog-barcelona",
-  "date": "2027-01-06",
-  "time": "ab 23:59",
-  "title": "Rubén Seoane",
-  "djs": [
-   "Rubén Seoane"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616547",
-  "url": "https://www.technoairlines.com/event/ruben-seoane-moog-2027-01-06",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-nitsa-barcelona-2027-01-22",
-  "club": "nitsa-barcelona",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "Mosimann DJ Set · Miley Serious / Astin → ESCANDALO: D. Tiffany · RONI · VOID/DIVO b2b servei",
-  "djs": [
-   "Mosimann",
-   "Miley Serious",
-   "Pau Guilera",
-   "D. Tiffany",
-   "RONI",
-   "VOID/DIVO",
-   "servei"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615449",
-  "url": "https://www.technoairlines.com/event/mosimann-dj-set-%c2%b7-miley-serious-astin-%e2%86%92-escandalo-d-tiffany-%c2%b7-roni-nitsa-2027-01-22",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-nitsa-barcelona-2027-01-30",
-  "club": "nitsa-barcelona",
-  "date": "2027-01-30",
-  "time": "ab 20:00",
-  "title": "Astin → Apologia Total: MUSA invites tracey",
-  "djs": [
-   "Alada",
-   "Albal",
-   "DJ Petite",
-   "ADAM MUNNINGS",
-   "SANTANA",
-   "source:link"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615457",
-  "url": "https://www.technoairlines.com/event/astin-%e2%86%92-apologia-total-musa-invites-tracey-nitsa-2027-01-30",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-nitsa-barcelona-2027-01-30-2",
-  "club": "nitsa-barcelona",
-  "date": "2027-01-30",
-  "time": "ab 23:59",
-  "title": "Nitsa: Alan Fitzpatrick · Hayden F",
-  "djs": [
-   "Alan Fitzpatrick",
-   "Hayden F"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615736",
-  "url": "https://www.technoairlines.com/event/nitsa-alan-fitzpatrick-%c2%b7-hayden-f-nitsa-2027-01-30",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-opium-barcelona-barcelona-2027-02-01",
-  "club": "opium-barcelona-barcelona",
-  "date": "2027-02-01",
-  "time": "ab 23:30",
-  "title": "MALAA",
-  "djs": [
-   "Malaa"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615685",
-  "url": "https://www.technoairlines.com/event/malaa-opium-barcelona-2027-02-01",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-opium-barcelona-barcelona-2027-02-08",
-  "club": "opium-barcelona-barcelona",
-  "date": "2027-02-08",
-  "time": "ab 23:30",
-  "title": "Wax Motif",
-  "djs": [
-   "Wax Motif"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615702",
-  "url": "https://www.technoairlines.com/event/wax-motif-opium-barcelona-2027-02-08",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-exil-zurich-2027-01-22",
   "club": "exil-zurich",
   "date": "2027-01-22",
@@ -31077,174 +29045,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-bikini-barcelona-barcelona-2027-02-19",
-  "club": "bikini-barcelona-barcelona",
-  "date": "2027-02-19",
-  "time": "ab 23:59",
-  "title": "Sala Bikini pres. Kevin Saunderson, Mathew Jonson live",
-  "djs": [
-   "Kevin Saunderson",
-   "Mathew Jonson",
-   "Laia"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608677",
-  "url": "https://www.technoairlines.com/event/sala-bikini-pres-kevin-saunderson-mathew-jonson-live-bikini-barcelona-2027-02-19",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-02-14",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-02-14",
-  "time": "ab 19:00",
-  "title": "ALTER pres. DVS1",
-  "djs": [
-   "DVS1",
-   "Anabel Arroyo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615909",
-  "url": "https://www.technoairlines.com/event/alter-pres-dvs1-input-high-fidelity-dance-club-2027-02-14",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-input-high-fidelity-dance-club-barcelona-2027-02-19",
-  "club": "input-high-fidelity-dance-club-barcelona",
-  "date": "2027-02-19",
-  "time": "ab 23:59",
-  "title": "INPUT pres Ryan Elliott & BASHKKA",
-  "djs": [
-   "Ryan Elliott",
-   "BASHKKA",
-   "MALENA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614699",
-  "url": "https://www.technoairlines.com/event/input-pres-ryan-elliott-bashkka-input-high-fidelity-dance-club-2027-02-19",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-07",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-07",
-  "time": "ab 23:30",
-  "title": "Noizer pres. P.E.A.R.L. + Mod.1",
-  "djs": [
-   "P.E.A.R.L.",
-   "Mod.1"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616603",
-  "url": "https://www.technoairlines.com/event/noizer-pres-p-e-a-r-l-mod-1-les-enfants-brillants-2027-01-07",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-14",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-14",
-  "time": "ab 23:30",
-  "title": "Noizer pres. Franzizca + Carlota",
-  "djs": [
-   "Franzizca",
-   "carlota"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616605",
-  "url": "https://www.technoairlines.com/event/noizer-pres-franzizca-carlota-les-enfants-brillants-2027-01-14",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-21",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-21",
-  "time": "ab 23:30",
-  "title": "Noizer pres. D-Leria + NAUAL",
-  "djs": [
-   "D-Leria",
-   "NAUAL"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616607",
-  "url": "https://www.technoairlines.com/event/noizer-pres-d-leria-naual-les-enfants-brillants-2027-01-21",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-les-enfants-brillants-barcelona-2027-01-28",
-  "club": "les-enfants-brillants-barcelona",
-  "date": "2027-01-28",
-  "time": "ab 23:30",
-  "title": "Noizer pres. Ronze (All Night Long)",
-  "djs": [
-   "Ronze"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616609",
-  "url": "https://www.technoairlines.com/event/noizer-pres-ronze-all-night-long-les-enfants-brillants-2027-01-28",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-moog-barcelona-2027-01-07",
-  "club": "moog-barcelona",
-  "date": "2027-01-07",
-  "time": "ab 23:59",
-  "title": "Luzzatto",
-  "djs": [
-   "Lzztto"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616580",
-  "url": "https://www.technoairlines.com/event/luzzatto-moog-2027-01-07",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-moog-barcelona-2027-01-08",
-  "club": "moog-barcelona",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "Bambi",
-  "djs": [
-   "BAMBI"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616581",
-  "url": "https://www.technoairlines.com/event/bambi-moog-2027-01-08",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-moog-barcelona-2027-01-09",
-  "club": "moog-barcelona",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "Javi gOn",
-  "djs": [
-   "Javi gOn"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616583",
-  "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-09",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
   "id": "p-elysia-basel-2027-01-29",
   "club": "elysia-basel",
   "date": "2027-01-29",
@@ -32112,55 +29912,6 @@
   "url": "https://www.technoairlines.com/event/hard-night-no-mercy-cialo-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798368628728
- },
- {
-  "id": "p-macarena-club-barcelona-2027-02-20",
-  "club": "macarena-club-barcelona",
-  "date": "2027-02-20",
-  "time": "ab 17:00",
-  "title": "House of Ley (Daytime)",
-  "djs": [
-   "Ley DJ"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613880",
-  "url": "https://www.technoairlines.com/event/house-of-ley-daytime-macarena-club-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-nitsa-barcelona-2027-02-20",
-  "club": "nitsa-barcelona",
-  "date": "2027-02-20",
-  "time": "ab 23:59",
-  "title": "Nitsa: Pastis & Buenri All Night Long",
-  "djs": [
-   "Pastis & Buenri"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612848",
-  "url": "https://www.technoairlines.com/event/nitsa-pastis-buenri-all-night-long-nitsa-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
-  "id": "p-razzmatazz-barcelona-2027-02-20",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-02-20",
-  "time": "ab 23:59",
-  "title": "BAHN· [/\\·] TBA",
-  "djs": [
-   "Cyklos",
-   "stndrd"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613450",
-  "url": "https://www.technoairlines.com/event/bahn%c2%b7-%c2%b7-tba-razzmatazz-3-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
  },
  {
   "id": "p-nordstern-basel-2027-02-20",
@@ -34060,22 +31811,6 @@
   "updatedAt": 1798368628728
  },
  {
-  "id": "p-razzmatazz-barcelona-2027-02-19",
-  "club": "razzmatazz-barcelona",
-  "date": "2027-02-19",
-  "time": "ab 20:00",
-  "title": "NTO",
-  "djs": [
-   "NTO"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2474084",
-  "url": "https://www.technoairlines.com/event/nto-razzmatazz-2027-02-19",
-  "addedAt": 1798368628728,
-  "updatedAt": 1798368628728
- },
- {
   "id": "p-bolgia-bergamo-2027-01-09",
   "club": "bolgia-bergamo",
   "date": "2027-01-09",
@@ -35255,70 +32990,6 @@
   "updatedAt": 1798541560985
  },
  {
-  "id": "p-bikini-barcelona-barcelona-2027-01-22",
-  "club": "bikini-barcelona-barcelona",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "La Aso pres. Janeret",
-  "djs": [
-   "Janeret"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618397",
-  "url": "https://www.technoairlines.com/event/la-aso-pres-janeret-bikini-barcelona-2027-01-22",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-boris-club-barcelona-2027-01-29",
-  "club": "boris-club-barcelona",
-  "date": "2027-01-29",
-  "time": "ab 23:59",
-  "title": "Marten Lou (BORIS CLUB)",
-  "djs": [
-   "Marten Lou"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618404",
-  "url": "https://www.technoairlines.com/event/marten-lou-boris-club-boris-2027-01-29",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-city-hall-barcelona-2027-01-04",
-  "club": "city-hall-barcelona",
-  "date": "2027-01-04",
-  "time": "ab 23:59",
-  "title": "MAJO ALARCÓN | SECRET ROOM | INDIE DANCE / MELODIC TECHNO ALL NIGHT LONG",
-  "djs": [
-   "Majo Alarcon"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618414",
-  "url": "https://www.technoairlines.com/event/majo-alarco-secret-room-all-night-long-city-hall-2027-01-04",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-city-hall-barcelona-2027-01-06",
-  "club": "city-hall-barcelona",
-  "date": "2027-01-06",
-  "time": "ab 00:00",
-  "title": "ALESSA INVITES - MAIN ROOM - City Hall BARCELONA",
-  "djs": [
-   "Eline"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618424",
-  "url": "https://www.technoairlines.com/event/alessa-invites-main-room-city-hall-barcelona-city-hall-2027-01-06",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
   "id": "p-el-sotano-madrid-2027-02-05",
   "club": "el-sotano-madrid",
   "date": "2027-02-05",
@@ -36311,22 +33982,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619430",
   "url": "https://www.technoairlines.com/event/argia-fomo-fomo-2027-01-16",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-moog-barcelona-2027-01-10",
-  "club": "moog-barcelona",
-  "date": "2027-01-10",
-  "time": "ab 23:59",
-  "title": "Carol Nyx",
-  "djs": [
-   "Carol Nyx"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619377",
-  "url": "https://www.technoairlines.com/event/carol-nyx-moog-2027-01-10",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  },
@@ -37627,475 +35282,6 @@
   "url": "https://www.technoairlines.com/event/aftercare-kauz-2027-01-09",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
- },
- {
-  "id": "p-city-hall-barcelona-2027-01-03",
-  "club": "city-hall-barcelona",
-  "date": "2027-01-03",
-  "time": "23:59–05:00",
-  "title": "STEPBY RAVE X STEPBY RADAR - SECRET ROOM - TECHNO",
-  "djs": [
-   "Neres",
-   "Riøri",
-   "3LETTERS",
-   "Mørtek"
-  ],
-  "price": "ab 10 € (bis 01:00 frei)",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620014",
-  "url": "https://www.technoairlines.com/event/stepby-rave-x-stepby-radar-secret-room-techno-city-hall-2027-01-03",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-city-hall-barcelona-2027-01-06-2",
-  "club": "city-hall-barcelona",
-  "date": "2027-01-06",
-  "time": "23:59–05:00",
-  "title": "ELI ERCOLANI - SECRET ROOM - HOUSE / TECH HOUSE ALL NIGHT LONG",
-  "djs": [
-   "Eli Ercolani"
-  ],
-  "price": "frei",
-  "priceMin": 0,
-  "ticketUrl": "https://ra.co/events/2619995",
-  "url": "https://www.technoairlines.com/event/eli-ercolani-secret-room-house-tech-house-all-night-long-city-hall-2027-01-06",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-city-hall-barcelona-2027-01-09",
-  "club": "city-hall-barcelona",
-  "date": "2027-01-09",
-  "time": "23:59–06:00",
-  "title": "TECHNO CULTURE - GANG'S OF TECH - SECRET ROOM",
-  "djs": [
-   "MEDINA",
-   "D.LORITEK",
-   "CARLOS RUIZ",
-   "BEN POLO"
-  ],
-  "price": "frei",
-  "priceMin": 0,
-  "ticketUrl": "https://ra.co/events/2620001",
-  "url": "https://www.technoairlines.com/event/techno-culture-gangs-of-tech-secret-room-city-hall-2027-01-09",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-city-hall-barcelona-2027-01-11",
-  "club": "city-hall-barcelona",
-  "date": "2027-01-11",
-  "time": "23:59–05:00",
-  "title": "KHALI - SECRET ROOM - TECHNO / HARD TECHNO ALL NIGHT LONG",
-  "djs": [
-   "KHALI"
-  ],
-  "price": "frei",
-  "priceMin": 0,
-  "ticketUrl": "https://ra.co/events/2620003",
-  "url": "https://www.technoairlines.com/event/khali-secret-room-techno-hard-techno-all-night-long-city-hall-2027-01-11",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-11",
-  "club": "moog-barcelona",
-  "date": "2027-01-11",
-  "time": "ab 23:59",
-  "title": "uroz",
-  "djs": [
-   "uroz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619915",
-  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-11",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-12",
-  "club": "moog-barcelona",
-  "date": "2027-01-12",
-  "time": "ab 23:00",
-  "title": "Rubén Seoane",
-  "djs": [
-   "Rubén Seoane"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619920",
-  "url": "https://www.technoairlines.com/event/ruben-seoane-moog-2027-01-12",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-13",
-  "club": "moog-barcelona",
-  "date": "2027-01-13",
-  "time": "ab 23:59",
-  "title": "Aiken + Serkin",
-  "djs": [
-   "Serkin",
-   "Aiken"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619927",
-  "url": "https://www.technoairlines.com/event/aiken-serkin-moog-2027-01-13",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-city-hall-barcelona-2027-01-14",
-  "club": "city-hall-barcelona",
-  "date": "2027-01-14",
-  "time": "23:59–05:00",
-  "title": "FIEBRE - LULU OBETKO ALL NIGHT LONG - MAIN ROOM",
-  "djs": [
-   "Lulu Obetko",
-   "SRG",
-   "Cami",
-   "Kor",
-   "Erko"
-  ],
-  "price": "bis 15 €",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620008",
-  "url": "https://www.technoairlines.com/event/fiebre-lulu-obetko-all-night-long-main-room-city-hall-2027-01-14",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-city-hall-barcelona-2027-01-14-2",
-  "club": "city-hall-barcelona",
-  "date": "2027-01-14",
-  "time": "23:59–05:00",
-  "title": "MACHANGO - SECRET ROOM - HOUSE / UK GARAGE / TECH HOUSE",
-  "djs": [
-   "Dadi Merydlemus",
-   "Mr. Tugs"
-  ],
-  "price": "frei",
-  "priceMin": 0,
-  "ticketUrl": "https://ra.co/events/2620007",
-  "url": "https://www.technoairlines.com/event/machango-secret-room-house-uk-garage-tech-house-city-hall-2027-01-14",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-14",
-  "club": "moog-barcelona",
-  "date": "2027-01-14",
-  "time": "ab 23:00",
-  "title": "uroz",
-  "djs": [
-   "uroz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620128",
-  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-14",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-15",
-  "club": "moog-barcelona",
-  "date": "2027-01-15",
-  "time": "ab 23:59",
-  "title": "DAVE.IT + Ramiro López + Luzzatto",
-  "djs": [
-   "Ramiro Lopez",
-   "Lzztto",
-   "DAVE.IT"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620130",
-  "url": "https://www.technoairlines.com/event/dave-it-ramiro-lopez-luzzatto-moog-2027-01-15",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-16",
-  "club": "moog-barcelona",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "Javi gOn",
-  "djs": [
-   "Javi gOn"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620131",
-  "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-16",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-17",
-  "club": "moog-barcelona",
-  "date": "2027-01-17",
-  "time": "ab 23:59",
-  "title": "Ronze + Carol Nyx",
-  "djs": [
-   "Ronze",
-   "Carol Nyx"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620133",
-  "url": "https://www.technoairlines.com/event/ronze-carol-nyx-moog-2027-01-17",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-18",
-  "club": "moog-barcelona",
-  "date": "2027-01-18",
-  "time": "ab 23:59",
-  "title": "uroz",
-  "djs": [
-   "uroz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620161",
-  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-18",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-city-hall-barcelona-2027-01-19",
-  "club": "city-hall-barcelona",
-  "date": "2027-01-19",
-  "time": "23:59–05:00",
-  "title": "TINY RAVE - RESIDENTS NIGHT - MAIN ROOM",
-  "djs": [
-   "KASTA",
-   "NEKROHARD",
-   "TWOSET"
-  ],
-  "price": "bis 15 €",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620018",
-  "url": "https://www.technoairlines.com/event/tiny-rave-residents-night-main-room-city-hall-2027-01-19",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-19",
-  "club": "moog-barcelona",
-  "date": "2027-01-19",
-  "time": "ab 23:59",
-  "title": "Men (L-Men-t)",
-  "djs": [
-   "DJ MEN"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620165",
-  "url": "https://www.technoairlines.com/event/men-l-men-t-moog-2027-01-19",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-20",
-  "club": "moog-barcelona",
-  "date": "2027-01-20",
-  "time": "ab 23:59",
-  "title": "Kike Pravda + Rubén Seoane",
-  "djs": [
-   "Kike Pravda",
-   "Rubén Seoane"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620171",
-  "url": "https://www.technoairlines.com/event/kike-pravda-ruben-seoane-moog-2027-01-20",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-21",
-  "club": "moog-barcelona",
-  "date": "2027-01-21",
-  "time": "ab 23:59",
-  "title": "Bambi",
-  "djs": [
-   "BAMBI"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620176",
-  "url": "https://www.technoairlines.com/event/bambi-moog-2027-01-21",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-22",
-  "club": "moog-barcelona",
-  "date": "2027-01-22",
-  "time": "ab 23:59",
-  "title": "Carlota",
-  "djs": [
-   "carlota."
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620177",
-  "url": "https://www.technoairlines.com/event/carlota-moog-2027-01-22",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-23",
-  "club": "moog-barcelona",
-  "date": "2027-01-23",
-  "time": "ab 23:59",
-  "title": "Javi gOn",
-  "djs": [
-   "Javi gOn"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620181",
-  "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-23",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-24",
-  "club": "moog-barcelona",
-  "date": "2027-01-24",
-  "time": "ab 23:59",
-  "title": "Carol Nyx",
-  "djs": [
-   "Carol Nyx"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620183",
-  "url": "https://www.technoairlines.com/event/carol-nyx-moog-2027-01-24",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-25",
-  "club": "moog-barcelona",
-  "date": "2027-01-25",
-  "time": "ab 23:59",
-  "title": "uroz",
-  "djs": [
-   "uroz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620186",
-  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-25",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-26",
-  "club": "moog-barcelona",
-  "date": "2027-01-26",
-  "time": "ab 23:59",
-  "title": "Rubén Seoane",
-  "djs": [
-   "Rubén Seoane"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620189",
-  "url": "https://www.technoairlines.com/event/ruben-seoane-moog-2027-01-26",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-27",
-  "club": "moog-barcelona",
-  "date": "2027-01-27",
-  "time": "ab 23:59",
-  "title": "Next Up: RHITA + SanguzJ + Møvak + Carlota",
-  "djs": [
-   "RHITA",
-   "Sanguz J",
-   "carlota.",
-   "Møvak"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620194",
-  "url": "https://www.technoairlines.com/event/next-up-rhita-sanguzj-movak-carlota-moog-2027-01-27",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-28",
-  "club": "moog-barcelona",
-  "date": "2027-01-28",
-  "time": "ab 23:59",
-  "title": "uroz",
-  "djs": [
-   "uroz"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620196",
-  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-28",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-29",
-  "club": "moog-barcelona",
-  "date": "2027-01-29",
-  "time": "ab 23:59",
-  "title": "Men (L-Men-T)",
-  "djs": [
-   "DJ MEN"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620197",
-  "url": "https://www.technoairlines.com/event/men-l-men-t-moog-2027-01-29",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-30",
-  "club": "moog-barcelona",
-  "date": "2027-01-30",
-  "time": "ab 23:59",
-  "title": "Javi gOn",
-  "djs": [
-   "Javi gOn"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620200",
-  "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-30",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-moog-barcelona-2027-01-31",
-  "club": "moog-barcelona",
-  "date": "2027-01-31",
-  "time": "ab 23:59",
-  "title": "Carol Nyx",
-  "djs": [
-   "Carol Nyx"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620202",
-  "url": "https://www.technoairlines.com/event/carol-nyx-moog-2027-01-31",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
  },
  {
   "id": "p-nordstern-basel-2027-02-05",
@@ -40069,38 +37255,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618638",
   "url": "https://www.technoairlines.com/event/pimpernel-all-night-long-pimpernel-2027-01-02",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-city-hall-barcelona-2027-01-02",
-  "club": "city-hall-barcelona",
-  "date": "2027-01-02",
-  "time": "ab 23:59",
-  "title": "City Hall PRES. NEW CHAPTER - RESIDENTS TAKE OVER - MAIN ROOM",
-  "djs": [
-   "ANDY SUPRE",
-   "SZABØ",
-   "Nekrohard"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618770",
-  "url": "https://www.technoairlines.com/event/city-hall-pres-new-chapter-residents-take-over-main-room-city-hall-2027-01-02",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-city-hall-barcelona-2027-01-07",
-  "club": "city-hall-barcelona",
-  "date": "2027-01-07",
-  "time": "ab 23:59",
-  "title": "ROBERTA - SECRET ROOM - TECHNO ALL NIGHT LONG",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618775",
-  "url": "https://www.technoairlines.com/event/roberta-secret-room-techno-all-night-long-city-hall-2027-01-07",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
@@ -43912,6 +41066,2868 @@
   "priceMin": null,
   "ticketUrl": "https://traumclub.com/",
   "url": "https://www.technoairlines.com/event/2-years-traum-nastia-tarkno-marco-bailey-traum-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-bikini-barcelona-barcelona-2027-01-02",
+  "club": "bikini-barcelona-barcelona",
+  "date": "2027-01-02",
+  "time": "ab 23:59",
+  "title": "NOM presents MAZE28 (Extended Set)",
+  "djs": [
+   "Maze 28"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610901",
+  "url": "https://www.technoairlines.com/event/nom-presents-maze28-extended-set-bikini-barcelona-2027-01-02",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-02",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-02",
+  "time": "ab 23:59",
+  "title": "Les Enfants pres. Alex Pott b2b Ion Pananides",
+  "djs": [
+   "Alex Pott",
+   "Ion Pananides",
+   "Jean Bressan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584603",
+  "url": "https://www.technoairlines.com/event/les-enfants-pres-alex-pott-b2b-ion-pananides-les-enfants-brillants-2027-01-02",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-05",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-01-05",
+  "time": "ab 00:00",
+  "title": "PRISM pres Oscar Mulero",
+  "djs": [
+   "Oscar Mulero",
+   "Blaark"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2583728",
+  "url": "https://www.technoairlines.com/event/prism-pres-oscar-mulero-input-high-fidelity-dance-club-2027-01-05",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-05",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-05",
+  "time": "ab 23:59",
+  "title": "22Recordings invites Cymatix",
+  "djs": [
+   "C.ru.z",
+   "Dizzy",
+   "Lumiere"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584796",
+  "url": "https://www.technoairlines.com/event/22recordings-invites-cymatix-les-enfants-brillants-2027-01-05",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-08",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "Siku pres. Ekkel",
+  "djs": [
+   "Ekkel",
+   "Rufo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605937",
+  "url": "https://www.technoairlines.com/event/siku-pres-ekkel-les-enfants-brillants-2027-01-08",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-01-08",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "RAZZCLUB: Kompound: Cassie Raptor",
+  "djs": [
+   "Cassie Raptor",
+   "OPHIS [ ATD ]"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608523",
+  "url": "https://www.technoairlines.com/event/razzclub-kompound-cassie-raptor-tba-razzmatazz-2027-01-08",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-bikini-barcelona-barcelona-2027-01-09",
+  "club": "bikini-barcelona-barcelona",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Patrice Bäumel at Red Sessions: The Real Melodic House and Techno",
+  "djs": [
+   "Patrice Bäumel",
+   "TEKKO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608684",
+  "url": "https://www.technoairlines.com/event/patrice-baumel-at-red-sessions-the-real-melodic-house-and-techno-bikini-barcelona-2027-01-09",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-boris-club-barcelona-2027-01-09",
+  "club": "boris-club-barcelona",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Meloko (BORIS CLUB x Valhalla)",
+  "djs": [
+   "Meloko",
+   "Andrea Castells",
+   "K:ROL",
+   "Marcel BS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604280",
+  "url": "https://www.technoairlines.com/event/meloko-boris-club-x-valhalla-boris-club-2027-01-09",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-09",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "PRISM Hard pres. Alignment",
+  "djs": [
+   "Alignment",
+   "moUnique",
+   "VIVAY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589123",
+  "url": "https://www.technoairlines.com/event/prism-hard-pres-alignment-input-high-fidelity-dance-club-2027-01-09",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-09",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Les Enfants pres. Lorenzo Aribone",
+  "djs": [
+   "Lorenzo Aribone",
+   "Alex (ES)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606879",
+  "url": "https://www.technoairlines.com/event/les-enfants-pres-lorenzo-aribone-les-enfants-brillants-2027-01-09",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-01-09",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "FUEGO: La Chismoteka: Pedro LaDroga, Youngrich, ORFIGYAL",
+  "djs": [
+   "ORFIGYAL",
+   "Inga"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608529",
+  "url": "https://www.technoairlines.com/event/razzclub-lizz-presenta-la-chismoteka-pedro-ladroga-dj-set-youngric-razzmatazz-2027-01-09",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-01-10",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-01-10",
+  "time": "ab 17:00",
+  "title": "Fury presents Vieze Asbak, Masia, Pet Duo: Warehouse Indoor Rave",
+  "djs": [
+   "Vieze Asbak",
+   "Revenja",
+   "PETDuo",
+   "Rowsi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2580951",
+  "url": "https://www.technoairlines.com/event/fury-presents-vieze-asbak-warehouse-indoor-rave-razzmatazz-razzmatazz-2027-01-10",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-sala-apolo-barcelona-2027-01-10",
+  "club": "sala-apolo-barcelona",
+  "date": "2027-01-10",
+  "time": "ab 20:00",
+  "title": "ANTI",
+  "djs": [
+   "Per Qx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611858",
+  "url": "https://www.technoairlines.com/event/anti-sala-apolo-2027-01-10",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-boris-club-barcelona-2027-01-15",
+  "club": "boris-club-barcelona",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "Cinthie (BORIS CLUB x ORBITAL)",
+  "djs": [
+   "Cinthie",
+   "Rele"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600301",
+  "url": "https://www.technoairlines.com/event/cinthie-boris-club-x-orbital-boris-club-2027-01-15",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-15",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "PRISM pres Fadi Mohem",
+  "djs": [
+   "Fadi Mohem",
+   "Ana Alves"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598138",
+  "url": "https://www.technoairlines.com/event/prism-pres-fadi-mohem-input-high-fidelity-dance-club-2027-01-15",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-15",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "Roots pres. Marsolo",
+  "djs": [
+   "Marsolo",
+   "MostWanted"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2584805",
+  "url": "https://www.technoairlines.com/event/roots-pres-marsolo-les-enfants-brillants-2027-01-15",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-nitsa-barcelona-2027-01-15",
+  "club": "nitsa-barcelona",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "Nitsa: Kölsch · MARA BRAVO / Setaoc Mass · Wata Igarashi · Alex Lauks",
+  "djs": [
+   "Kölsch",
+   "MARA BRAVO",
+   "Setaoc Mass",
+   "Wata Igarashi",
+   "Alex Lauks"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605469",
+  "url": "https://www.technoairlines.com/event/kolsch-nitsa-2027-01-15",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-01-15",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "FUEGO: Vampirina: Gea + D.BASTO + Lupsi",
+  "djs": [
+   "DJ2D2",
+   "PethbUri"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608535",
+  "url": "https://www.technoairlines.com/event/razzclub-vampirina-gea-d-basto-lupsi-razzmatazz-2027-01-15",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-bikini-barcelona-barcelona-2027-01-16",
+  "club": "bikini-barcelona-barcelona",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "TSOA: Yotto",
+  "djs": [
+   "Yotto",
+   "Agatha Pher"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2589549",
+  "url": "https://www.technoairlines.com/event/tsoa-yotto-bikini-barcelona-2027-01-16",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-16",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "INPUT pres Bart Skils All Night Long",
+  "djs": [
+   "Bart Skils"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596547",
+  "url": "https://www.technoairlines.com/event/input-pres-bart-skils-all-night-long-input-high-fidelity-dance-club-2027-01-16",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-nitsa-barcelona-2027-01-16",
+  "club": "nitsa-barcelona",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "Nitsa: Anetha · Drazzit / Astin → OVERTONE: Main Phase · Introspekt",
+  "djs": [
+   "Anetha",
+   "Main Phase",
+   "Introspekt",
+   "K A I",
+   "ronni",
+   "Drazzit"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600482",
+  "url": "https://www.technoairlines.com/event/anetha-nitsa-2027-01-16",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-01-16",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "HUMAN: Dj Pepo, NiZ // FUEGO: Sudor: Gldn Hoe [Showcase], $kyhook, Nila",
+  "djs": [
+   "Dj Pepo",
+   "NIZ (SP)",
+   "Nila",
+   "L'Miranda",
+   "CANDADISMO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601267",
+  "url": "https://www.technoairlines.com/event/human-dj-pepo-niz-razzmatazz-2027-01-16",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-22",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "SWING pres Alarico",
+  "djs": [
+   "Alarico",
+   "BIXBITA",
+   "VOICEX"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2596913",
+  "url": "https://www.technoairlines.com/event/swing-pres-alarico-input-high-fidelity-dance-club-2027-01-22",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-01-22",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "FUEGO: Disobey Sound System: Cybernene vs Roomtrash6 + Virtual Flavour + Johnnyfuu + El WiWi",
+  "djs": [
+   "Adrasha",
+   "YULIE",
+   "sp.ice"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608540",
+  "url": "https://www.technoairlines.com/event/razzclub-disobey-sound-system-cybernene-vs-roomtrash6-virtual-flav-razzmatazz-2027-01-22",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-bikini-barcelona-barcelona-2027-01-23",
+  "club": "bikini-barcelona-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "Nom pres. Lee Burridge",
+  "djs": [
+   "Lee Burridge",
+   "Fran Santos"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608663",
+  "url": "https://www.technoairlines.com/event/nom-pres-lee-burridge-bikini-barcelona-2027-01-23",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-boris-club-barcelona-2027-01-23",
+  "club": "boris-club-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "Kirollus - Extended Set (BORIS CLUB)",
+  "djs": [
+   "Kirollus"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601687",
+  "url": "https://www.technoairlines.com/event/kirollus-extended-set-boris-club-boris-club-2027-01-23",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-23",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "HOFT X BÜNKER",
+  "djs": [
+   "Ribé",
+   "Adriano.",
+   "FDZ (ES)",
+   "Dj Traca"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595575",
+  "url": "https://www.technoairlines.com/event/hoft-x-bunker-city-hall-2027-01-23",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-23",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "INPUT pres Traumer All Night long",
+  "djs": [
+   "Traumer"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587286",
+  "url": "https://www.technoairlines.com/event/input-pres-traumer-all-night-long-input-high-fidelity-dance-club-2027-01-23",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-23",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 17:00",
+  "title": "(Day Event) Elektronic Delight presents: Luna City Express",
+  "djs": [
+   "Luna City Express",
+   "Miss Manu"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2567872",
+  "url": "https://www.technoairlines.com/event/day-clubbing-experience-january-les-enfants-brillants-2027-01-23",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-23-2",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "Discopatia pres. TBC",
+  "djs": [
+   "Sindicato Del Baile"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608440",
+  "url": "https://www.technoairlines.com/event/discopatia-pres-tbc-les-enfants-brillants-2027-01-23",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-m7-club-barcelona-2027-01-23",
+  "club": "m7-club-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "M7 presenta.. Tony Verdi, Ripley, Rosk1ll & JuanK",
+  "djs": [
+   "JuanK"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603041",
+  "url": "https://www.technoairlines.com/event/m7-presenta-tony-verdi-ripley-rosk1ll-juank-m7-club-2027-01-23",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-01-23",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "HUMAN: Semantica Veinte:DJ Nobu,Svreca - Higher: AERAE // FUEGO:King Doudou, Sonia Sol, Candela",
+  "djs": [
+   "King Doudou",
+   "Sonia Sol",
+   "Bony Fly",
+   "DJ Nobu",
+   "Svreca",
+   "AERAE",
+   "Imox",
+   "Living Code",
+   "B.bby",
+   "EYRA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608551",
+  "url": "https://www.technoairlines.com/event/king-doudou-sonia-sol-candela-showcase-dj-nobu-svreca-aera-razzmatazz-2027-01-23",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-27",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-27",
+  "time": "ab 23:59",
+  "title": "Diskotek presents AFFKT",
+  "djs": [
+   "AFFKT",
+   "Isa Rojas"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2566888",
+  "url": "https://www.technoairlines.com/event/diskotek-presents-affkt-macarena-club-2027-01-27",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-sala-apolo-barcelona-2027-01-28",
+  "club": "sala-apolo-barcelona",
+  "date": "2027-01-28",
+  "time": "ab 20:00",
+  "title": "Jersey",
+  "djs": [
+   "Jersey"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://fever.pxf.io/c/8062654/1356939/16345?u=https%3A%2F%2Ffeverup.com%2Fm%2F695474",
+  "url": "https://www.technoairlines.com/event/jersey-sala-apolo-2027-01-28",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-29",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "INPUT pres Patrick Mason",
+  "djs": [
+   "Patrick Mason"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2591320",
+  "url": "https://www.technoairlines.com/event/input-pres-patrick-mason-input-high-fidelity-dance-club-2027-01-29",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-laut-barcelona-2027-01-29",
+  "club": "laut-barcelona",
+  "date": "2027-01-29",
+  "time": "ab 22:00",
+  "title": "10º ANIVERSARIO: Marie Pravda, Lucient, Øbsidiaän (Live)",
+  "djs": [
+   "Marie Pravda",
+   "Lucient",
+   "Øbsidiaän"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585917",
+  "url": "https://www.technoairlines.com/event/10o-aniversario-marie-pravda-lucient-obsidiaan-live-laut-2027-01-29",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-29",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "Pegatina 4th anniversary pres. KUBA 97 + Javier Carballo",
+  "djs": [
+   "Javier Carballo",
+   "Kuba'97"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599293",
+  "url": "https://www.technoairlines.com/event/pegatina-4th-anniversary-pres-kuba-97-javier-carballo-les-enfants-brillants-2027-01-29",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-01-29",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "FUEGO: La Cangri: Calva Tatuada, Goxhi, Bea Pelea",
+  "djs": [
+   "REPE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608557",
+  "url": "https://www.technoairlines.com/event/razzclub-la-cangri-calva-tatuada-dj-set-goxhi-bea-pelea-dj-set-razzmatazz-2027-01-29",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-30",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "City Hall - DJ NAU - MAIN ROOM",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597077",
+  "url": "https://www.technoairlines.com/event/city-hall-dj-nau-main-room-city-hall-2027-01-30",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-01-30",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "INPUT pres Sosa",
+  "djs": [
+   "SOSA (UK)",
+   "BizZa",
+   "Felipe Bravo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592481",
+  "url": "https://www.technoairlines.com/event/input-pres-sosa-input-high-fidelity-dance-club-2027-01-30",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-laut-barcelona-2027-01-30",
+  "club": "laut-barcelona",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "10º ANIVERSARIO: Manfredas, Momasé, SENDA FATAL",
+  "djs": [
+   "Manfredas",
+   "Momasé",
+   "SENDA FATAL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586017",
+  "url": "https://www.technoairlines.com/event/10o-aniversario-manfredas-momase-senda-fatal-laut-2027-01-30",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-30",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "Les Enfants pres. acidheaven + Laia",
+  "djs": [
+   "acidheaven",
+   "Laia"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606893",
+  "url": "https://www.technoairlines.com/event/les-enfants-pres-acidheaven-laia-les-enfants-brillants-2027-01-30",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-01-30",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "HUMAN: Blasha & Allatt, The Lady Machine // FUEGO: R De Rumba, Divorce From New York",
+  "djs": [
+   "Blasha & Allatt",
+   "The Lady Machine",
+   "Internal Operator"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608573",
+  "url": "https://www.technoairlines.com/event/razzclub-r-de-rumba-divorce-from-new-york-blasha-allatt-the-l-razzmatazz-2027-01-30",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-02-05",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-02-05",
+  "time": "ab 23:59",
+  "title": "Les Enfants pres. Enzo Siragusa 4h set",
+  "djs": [
+   "Enzo Siragusa",
+   "Enzo Leep"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606896",
+  "url": "https://www.technoairlines.com/event/les-enfants-pres-enzo-siragusa-4h-set-les-enfants-brillants-2027-02-05",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-m7-club-barcelona-2027-02-06",
+  "club": "m7-club-barcelona",
+  "date": "2027-02-06",
+  "time": "ab 23:59",
+  "title": "Way Of Life",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2592857",
+  "url": "https://www.technoairlines.com/event/way-of-life-m7-club-2027-02-06",
+  "addedAt": 1797591161301,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-02-10",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-02-10",
+  "time": "ab 20:00",
+  "title": "Satin Jackets (live) en microdosis - Razzmatazz 2, Barcelona",
+  "djs": [
+   "Satin Jackets"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2575877",
+  "url": "https://www.technoairlines.com/event/satin-jackets-live-en-microdosis-razzmatazz-2-madrid-razzmatazz-2-2027-02-10",
+  "addedAt": 1797591749644,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-m7-club-barcelona-2027-01-02",
+  "club": "m7-club-barcelona",
+  "date": "2027-01-02",
+  "time": "ab 23:59",
+  "title": "M7 presenta.. SuttleK, Atrøzz, Kasta, Felinae & Pollok, Adviro, DelosSantos",
+  "djs": [
+   "SuttleK",
+   "Felinae",
+   "Adviro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614412",
+  "url": "https://www.technoairlines.com/event/m7-presenta-suttlek-atrozz-kasta-felinae-pollok-adviro-deloss-m7-club-2027-01-02",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-02",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-02",
+  "time": "ab 23:59",
+  "title": "After Last Night",
+  "djs": [
+   "John Schüller"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613839",
+  "url": "https://www.technoairlines.com/event/after-last-night-macarena-club-2027-01-02",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-m7-club-barcelona-2027-01-03",
+  "club": "m7-club-barcelona",
+  "date": "2027-01-03",
+  "time": "ab 18:00",
+  "title": "ONLY BOMBO M&M, Btkm & MISKO",
+  "djs": [
+   "M&M",
+   "MISKO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614410",
+  "url": "https://www.technoairlines.com/event/only-bombo-mm-btkm-misko-m7-club-2027-01-03",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-03",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-03",
+  "time": "ab 23:59",
+  "title": "Move Your Body",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613840",
+  "url": "https://www.technoairlines.com/event/move-your-body-macarena-club-2027-01-03",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-04",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-04",
+  "time": "ab 23:59",
+  "title": "Memento Xs",
+  "djs": [
+   "Antonio Marrandino",
+   "Lucas Vazz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613842",
+  "url": "https://www.technoairlines.com/event/memento-xs-macarena-club-2027-01-04",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-m7-club-barcelona-2027-01-05",
+  "club": "m7-club-barcelona",
+  "date": "2027-01-05",
+  "time": "ab 23:59",
+  "title": "M7 presenta.. Marc Fx, M&M, Leqsa",
+  "djs": [
+   "M&M"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614420",
+  "url": "https://www.technoairlines.com/event/m7-presenta-marc-fx-mm-leqsa-m7-club-2027-01-05",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-05",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-05",
+  "time": "ab 23:59",
+  "title": "Plastic Night",
+  "djs": [
+   "Kanedo",
+   "Lua Jessen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613843",
+  "url": "https://www.technoairlines.com/event/plastic-night-macarena-club-2027-01-05",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-06",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-06",
+  "time": "ab 23:59",
+  "title": "Original Silk",
+  "djs": [
+   "Pau Guilera",
+   "Jones May"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613845",
+  "url": "https://www.technoairlines.com/event/original-silk-macarena-club-2027-01-06",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-m7-club-barcelona-2027-01-07",
+  "club": "m7-club-barcelona",
+  "date": "2027-01-07",
+  "time": "ab 23:59",
+  "title": "M7 presenta.. Adviro, M&M",
+  "djs": [
+   "Adviro",
+   "M&M"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614422",
+  "url": "https://ra.co/events/2614422",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-07",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-07",
+  "time": "ab 23:59",
+  "title": "Dissonanza",
+  "djs": [
+   "Ivan Pugliares",
+   "SABALZA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613847",
+  "url": "https://www.technoairlines.com/event/dissonanza-macarena-club-2027-01-07",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-nitsa-barcelona-2027-01-08",
+  "club": "nitsa-barcelona",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "Nitsa → A+A: John Talabot All Night Long",
+  "djs": [
+   "John Talabot"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614383",
+  "url": "https://www.technoairlines.com/event/nitsa-aa-john-talabot-all-night-long-nitsa-2027-01-08",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-m7-club-barcelona-2027-01-08",
+  "club": "m7-club-barcelona",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "M7 presenta.. Hydraxxx, Bitax, KSTX, Xexo & Mëss",
+  "djs": [
+   "KSTX"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614426",
+  "url": "https://www.technoairlines.com/event/m7-presenta-hydraxxx-bitax-kstx-xexo-mess-m7-club-2027-01-08",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-laut-barcelona-2027-01-08",
+  "club": "laut-barcelona",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "Newrhythmic: Joton + Jiakar",
+  "djs": [
+   "Joton",
+   "Jiakar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611907",
+  "url": "https://www.technoairlines.com/event/newrhythmic-joton-jiaka-laut-2027-01-08",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-08",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "Row Two",
+  "djs": [
+   "Andrea Zarco",
+   "Cesar Martino",
+   "D.O.N",
+   "Lokesh",
+   "Tacchi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613849",
+  "url": "https://www.technoairlines.com/event/row-two-macarena-club-2027-01-08",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-m7-club-barcelona-2027-01-09",
+  "club": "m7-club-barcelona",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "M7 presenta.. Sickeau, SuttleK, Charlotte Pearl & DJ HOTMAIL, Adviro & GÜTI",
+  "djs": [
+   "SuttleK",
+   "DJ HOTMAIL",
+   "Adviro",
+   "GÜTI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614429",
+  "url": "https://www.technoairlines.com/event/m7-presenta-sickeau-suttlek-charlotte-pearl-dj-hotmail-adviro-m7-club-2027-01-09",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-09",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Drifting Echoes",
+  "djs": [
+   "FREDDIESS",
+   "Vanyra"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613852",
+  "url": "https://www.technoairlines.com/event/drifting-echoes-macarena-club-2027-01-09",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-laut-barcelona-2027-01-09",
+  "club": "laut-barcelona",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Krewe: uroz + Fede Zerdán",
+  "djs": [
+   "uroz",
+   "Fede Zerdan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611915",
+  "url": "https://www.technoairlines.com/event/krewe-uroz-fede-zerdan-laut-2027-01-09",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-nitsa-barcelona-2027-01-02",
+  "club": "nitsa-barcelona",
+  "date": "2027-01-02",
+  "time": "ab 23:59",
+  "title": "Astin: Acidnena · Doppelganger · ENGALANAN · Kaidara",
+  "djs": [
+   "Acidnena",
+   "Doppelganger",
+   "ENGALANAN",
+   "Kaidara"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615433",
+  "url": "https://www.technoairlines.com/event/astin-acidnena-%c2%b7-doppelganger-%c2%b7-engalanan-%c2%b7-kaidara-nitsa-2027-01-02",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-10",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-10",
+  "time": "ab 23:59",
+  "title": "Move Your Body",
+  "djs": [
+   "Mila Morr",
+   "Milla Campollo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613854",
+  "url": "https://www.technoairlines.com/event/move-your-body-macarena-club-2027-01-10",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-opium-barcelona-barcelona-2027-01-11",
+  "club": "opium-barcelona-barcelona",
+  "date": "2027-01-11",
+  "time": "ab 23:30",
+  "title": "Tchami",
+  "djs": [
+   "Tchami"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614764",
+  "url": "https://www.technoairlines.com/event/tchami-opium-barcelona-2027-01-11",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-11",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-11",
+  "time": "ab 23:59",
+  "title": "Memento Xs",
+  "djs": [
+   "Alessio Collina"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613856",
+  "url": "https://www.technoairlines.com/event/memento-xs-macarena-club-2027-01-11",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-12",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-12",
+  "time": "ab 23:59",
+  "title": "Bridge48",
+  "djs": [
+   "Alex Guinda"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613858",
+  "url": "https://www.technoairlines.com/event/bridge48-macarena-club-2027-01-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-13",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-13",
+  "time": "ab 23:59",
+  "title": "Mise en Place",
+  "djs": [
+   "Brizas"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613860",
+  "url": "https://www.technoairlines.com/event/mise-en-place-macarena-club-2027-01-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-14",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-14",
+  "time": "ab 23:59",
+  "title": "Auténtico",
+  "djs": [
+   "Stefano Noferini",
+   "Sadkiel"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613862",
+  "url": "https://www.technoairlines.com/event/autentico-macarena-club-2027-01-14",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-m7-club-barcelona-2027-01-15",
+  "club": "m7-club-barcelona",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "M7 presenta.. Furious Cris, Nxc, Dario, Ika & Daeda (nott), Eds",
+  "djs": [
+   "EDS (ESP)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614432",
+  "url": "https://www.technoairlines.com/event/m7-presenta-furious-cris-nxc-dario-ika-daeda-nott-eds-m7-club-2027-01-15",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-laut-barcelona-2027-01-15",
+  "club": "laut-barcelona",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "Erik Luebs 5-Hour Live (All Night Long)",
+  "djs": [
+   "Erik Luebs"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611927",
+  "url": "https://www.technoairlines.com/event/erik-luebs-5-hour-live-all-night-long-laut-2027-01-15",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-15",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "Trust Wally",
+  "djs": [
+   "Wally Lopez"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613864",
+  "url": "https://www.technoairlines.com/event/trust-wally-macarena-club-2027-01-15",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-16",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-16",
+  "time": "ab 17:00",
+  "title": "House of Ley (Daytime)",
+  "djs": [
+   "Ley DJ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613867",
+  "url": "https://www.technoairlines.com/event/house-of-ley-daytime-macarena-club-2027-01-16",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-16",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "Les Enfants pres. Liquid Earth All Night Long",
+  "djs": [
+   "Liquid Earth"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612132",
+  "url": "https://www.technoairlines.com/event/les-enfants-pres-liquid-earth-all-night-long-les-enfants-brillants-2027-01-16",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-laut-barcelona-2027-01-16",
+  "club": "laut-barcelona",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "La Liada: White Solar Dog + SM Forma + Sin Hilo Djs",
+  "djs": [
+   "White Solar Dog",
+   "SMFORMA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611941",
+  "url": "https://www.technoairlines.com/event/la-liada-white-solar-dog-sm-forma-sin-hilo-djs-laut-2027-01-16",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-16-2",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "AndVision Lab",
+  "djs": [
+   "Carlos Lamar",
+   "Justin Harris"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613876",
+  "url": "https://www.technoairlines.com/event/andvision-lab-macarena-club-2027-01-16",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-opium-barcelona-barcelona-2027-01-18",
+  "club": "opium-barcelona-barcelona",
+  "date": "2027-01-18",
+  "time": "ab 23:30",
+  "title": "Morten",
+  "djs": [
+   "Morten"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614779",
+  "url": "https://www.technoairlines.com/event/morten-opium-barcelona-2027-01-18",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-22",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "■ checkpoint pres. Paranoid London live",
+  "djs": [
+   "Paranoid London",
+   "Brieela",
+   "Pizzicatto",
+   "Villaça"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606885",
+  "url": "https://www.technoairlines.com/event/%e2%96%a0-checkpoint-pres-paranoid-london-live-les-enfants-brillants-2027-01-22",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-laut-barcelona-2027-01-22",
+  "club": "laut-barcelona",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "BUIT: Ed Warner b2b Kinetic",
+  "djs": [
+   "Ed Warner",
+   "Kinetic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611949",
+  "url": "https://www.technoairlines.com/event/buit-ed-warner-b2b-kinetic-laut-2027-01-22",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-laut-barcelona-2027-01-23",
+  "club": "laut-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "Flo Massé + Heels & Souls",
+  "djs": [
+   "Flo Massé",
+   "Heels & Souls"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611955",
+  "url": "https://www.technoairlines.com/event/flo-masse-heels-souls-laut-2027-01-23",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-nitsa-barcelona-2027-01-23",
+  "club": "nitsa-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "Nitsa → Somoslas: TSHA · Jay Jackson (fka.m4a) / Astin → ExtraMostra: .VRIL · Mareena · Dj Fra",
+  "djs": [
+   ".VRIL",
+   "Jay Jackson",
+   "TSHA",
+   "KASI",
+   "Mareena",
+   "Dj Fra"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615452",
+  "url": "https://www.technoairlines.com/event/astin-somoslas-jay-jackson-fka-m4a-%c2%b7-tsha-astin-extramostra-nitsa-2027-01-23",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-bikini-barcelona-barcelona-2027-01-29",
+  "club": "bikini-barcelona-barcelona",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "AMORES pres. E.LINA b2b Cap",
+  "djs": [
+   "E.LINA",
+   "Cap",
+   "Pacome",
+   "Liana"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614945",
+  "url": "https://www.technoairlines.com/event/amores-pres-e-lina-b2b-cap-bikini-barcelona-2027-01-29",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-02-06",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-02-06",
+  "time": "ab 23:59",
+  "title": "PRISM pres SYMBOLISM by Ben Sims",
+  "djs": [
+   "Ben Sims",
+   "Insolate",
+   "Dynamic Forces"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/prism-pres-symbolism-by-ben-sims-barcelona-input-high-fidelity-dance-club-2027-02-06-Ci97EX3eCecCEsuQ6mRYE",
+  "url": "https://www.technoairlines.com/event/prism-pres-symbolism-by-ben-sims-input-high-fidelity-dance-club-2027-02-06",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-bikini-barcelona-barcelona-2027-02-06",
+  "club": "bikini-barcelona-barcelona",
+  "date": "2027-02-06",
+  "time": "ab 23:59",
+  "title": "TSOA w Henry Saiz & Rampue Live",
+  "djs": [
+   "Henry Saiz",
+   "Rampue",
+   "Agatha Pher",
+   "Brenda Cast"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615161",
+  "url": "https://www.technoairlines.com/event/tsoa-w-henry-saiz-rampue-live-bikini-barcelona-2027-02-06",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-02-12",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-02-12",
+  "time": "ab 23:59",
+  "title": "PRISM pres Ignez",
+  "djs": [
+   "Ignez",
+   "Hitch",
+   "Sylvia (ES)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/prism-pres-ignez-barcelona-input-high-fidelity-dance-club-2027-02-12-Ci97GrL4uS97U6k7kGnxB",
+  "url": "https://www.technoairlines.com/event/prism-pres-ignez-input-high-fidelity-dance-club-2027-02-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-02-12",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-02-12",
+  "time": "ab 23:59",
+  "title": "Enrenou pres. Konduku + Raphael Carrau",
+  "djs": [
+   "Konduku",
+   "Raphael Carrau"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610692",
+  "url": "https://www.technoairlines.com/event/enrenou-pres-koduku-raphael-carrau-les-enfants-brillants-2027-02-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-02-13",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-02-13",
+  "time": "ab 21:00",
+  "title": "Human 5Y: Adriana Lopez pres. Suut, Andy Martin, DJ MARIA., Phara, Polar Inertia",
+  "djs": [
+   "Adriana Lopez",
+   "Andy Martin",
+   "DJ MARIA.",
+   "Katatonic Silentio",
+   "Phara",
+   "Polar Inertia",
+   "R-010",
+   "Froid Dub",
+   "Melina Serser"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599305",
+  "url": "https://www.technoairlines.com/event/human-5y-adriana-lopez-pres-suutandy-martindj-mariakatatonic-sile-razzmatazz-2027-02-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-02-13",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-02-13",
+  "time": "ab 23:59",
+  "title": "Onirica pres. Kevin de Vries",
+  "djs": [
+   "Kevin de Vries",
+   "Marian Ariss",
+   "MARA BRAVO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/onirica-pres-kevin-de-vries-barcelona-input-high-fidelity-dance-club-2027-02-13-ChurnTQxThtGL5sK3JHSi",
+  "url": "https://www.technoairlines.com/event/onirica-pres-kevin-de-vries-input-high-fidelity-dance-club-2027-02-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-02-13",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-02-13",
+  "time": "ab 23:59",
+  "title": "STERLING presents: Silva Bumpa + friends",
+  "djs": [
+   "Silva Bumpa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605239",
+  "url": "https://www.technoairlines.com/event/les-enfants-pres-sterling-trax-by-silva-bumpa-les-enfants-brillants-2027-02-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-02-13",
+  "club": "city-hall-barcelona",
+  "date": "2027-02-13",
+  "time": "ab 23:59",
+  "title": "REBOOT",
+  "djs": [
+   "Revenja",
+   "Art of Fighters"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608840",
+  "url": "https://www.technoairlines.com/event/reboot-city-hall-2027-02-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-02-05",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-02-05",
+  "time": "ab 23:59",
+  "title": "INPUT pres Denis Sulta",
+  "djs": [
+   "Denis Sulta",
+   "Isa Rojas",
+   "Jones May"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615604",
+  "url": "https://www.technoairlines.com/event/input-pres-denis-sulta-input-high-fidelity-dance-club-2027-02-05",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-m7-club-barcelona-2027-01-16",
+  "club": "m7-club-barcelona",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "M7 presenta.. Vido, SuttleK, Jan Krøw, Heresys, Ngø, Guirao, Huesø",
+  "djs": [
+   "VIDO",
+   "SuttleK",
+   "Ngø",
+   "Guirao",
+   "Huesø",
+   "Jan Krøw"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615330",
+  "url": "https://www.technoairlines.com/event/m7-presenta-vido-suttlek-jam-krow-ngo-guirao-hueso-m7-club-2027-01-16",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-m7-club-barcelona-2027-01-23-2",
+  "club": "m7-club-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "M7 presenta.. Azhar Sistorms, Adviro, M&M",
+  "djs": [
+   "Azhar Sistorms",
+   "Adviro",
+   "M&M"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615336",
+  "url": "https://www.technoairlines.com/event/m7-presenta-azhar-sistorms-adviro-mm-m7-club-2027-01-23",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-17",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-17",
+  "time": "ab 23:59",
+  "title": "Move Your Body",
+  "djs": [
+   "Civic Grief"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615174",
+  "url": "https://www.technoairlines.com/event/move-your-body-macarena-club-2027-01-17",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-18",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-18",
+  "time": "ab 23:59",
+  "title": "Memento Xs",
+  "djs": [
+   "C.MØ",
+   "Rele"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615176",
+  "url": "https://www.technoairlines.com/event/memento-xs-macarena-club-2027-01-18",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-19",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-19",
+  "time": "ab 23:59",
+  "title": "Plastic Night",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615179",
+  "url": "https://www.technoairlines.com/event/plastic-night-macarena-club-2027-01-19",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-20",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-20",
+  "time": "ab 23:59",
+  "title": "Saulo Pisa B-Day Bash",
+  "djs": [
+   "Saulo Pisa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615181",
+  "url": "https://www.technoairlines.com/event/saulo-pisa-b-day-bash-macarena-club-2027-01-20",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-21",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-21",
+  "time": "ab 23:59",
+  "title": "Planet Venus",
+  "djs": [
+   "ONA",
+   "Ale Hope"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615182",
+  "url": "https://www.technoairlines.com/event/planet-venus-macarena-club-2027-01-21",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-22",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Bla Bla Music Night",
+  "djs": [
+   "Daniel Sanchez",
+   "Cetratelli",
+   "MNZR",
+   "DISARLI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615189",
+  "url": "https://www.technoairlines.com/event/bla-bla-music-night-macarena-club-2027-01-22",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-23",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "NMNL Showcase",
+  "djs": [
+   "Mattia Scolaro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615190",
+  "url": "https://www.technoairlines.com/event/nmnl-showcase-macarena-club-2027-01-23",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-24",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-24",
+  "time": "ab 23:59",
+  "title": "Move Your Body",
+  "djs": [
+   "Civic Grief"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615192",
+  "url": "https://www.technoairlines.com/event/move-your-body-macarena-club-2027-01-24",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-25",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-25",
+  "time": "ab 23:59",
+  "title": "Memento Xs",
+  "djs": [
+   "Lavandonia",
+   "Gabba"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615197",
+  "url": "https://www.technoairlines.com/event/memento-xs-macarena-club-2027-01-25",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-26",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-26",
+  "time": "ab 23:59",
+  "title": "Bridge48",
+  "djs": [
+   "XOANA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615200",
+  "url": "https://www.technoairlines.com/event/bridge48-macarena-club-2027-01-26",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-28",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-28",
+  "time": "ab 23:59",
+  "title": "Mad Radio Night",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615206",
+  "url": "https://www.technoairlines.com/event/mad-radio-night-macarena-club-2027-01-28",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-29",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "Macarena presents Pau Guilera",
+  "djs": [
+   "Pau Guilera"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615211",
+  "url": "https://www.technoairlines.com/event/macarena-presents-pau-guilera-macarena-club-2027-01-29",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-30",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "RAW",
+  "djs": [
+   "Mona Lee",
+   "Klara Missyle",
+   "Davide Del Vecchio"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615212",
+  "url": "https://www.technoairlines.com/event/raw-macarena-club-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-01-31",
+  "club": "macarena-club-barcelona",
+  "date": "2027-01-31",
+  "time": "ab 23:59",
+  "title": "Move Your Body",
+  "djs": [
+   "Wilowm",
+   "Lyonel",
+   "Nicolas Amaro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615213",
+  "url": "https://www.technoairlines.com/event/move-your-body-macarena-club-2027-01-31",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-02",
+  "club": "moog-barcelona",
+  "date": "2027-01-02",
+  "time": "ab 23:59",
+  "title": "Javi gOn",
+  "djs": [
+   "Javi gOn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615738",
+  "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-02",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-03",
+  "club": "moog-barcelona",
+  "date": "2027-01-03",
+  "time": "ab 23:59",
+  "title": "Carol Nyx",
+  "djs": [
+   "Carol Nyx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615743",
+  "url": "https://www.technoairlines.com/event/carol-nyx-moog-2027-01-03",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-04",
+  "club": "moog-barcelona",
+  "date": "2027-01-04",
+  "time": "ab 23:59",
+  "title": "uroz",
+  "djs": [
+   "uroz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615752",
+  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-04",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-05",
+  "club": "moog-barcelona",
+  "date": "2027-01-05",
+  "time": "ab 23:59",
+  "title": "Men (L-Men-T)",
+  "djs": [
+   "DJ MEN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615930",
+  "url": "https://www.technoairlines.com/event/men-l-men-t-moog-2027-01-05",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-06",
+  "club": "moog-barcelona",
+  "date": "2027-01-06",
+  "time": "ab 23:59",
+  "title": "Rubén Seoane",
+  "djs": [
+   "Rubén Seoane"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616547",
+  "url": "https://www.technoairlines.com/event/ruben-seoane-moog-2027-01-06",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-nitsa-barcelona-2027-01-22",
+  "club": "nitsa-barcelona",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Mosimann DJ Set · Miley Serious / Astin → ESCANDALO: D. Tiffany · RONI · VOID/DIVO b2b servei",
+  "djs": [
+   "Mosimann",
+   "Miley Serious",
+   "Pau Guilera",
+   "D. Tiffany",
+   "RONI",
+   "VOID/DIVO",
+   "servei"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615449",
+  "url": "https://www.technoairlines.com/event/mosimann-dj-set-%c2%b7-miley-serious-astin-%e2%86%92-escandalo-d-tiffany-%c2%b7-roni-nitsa-2027-01-22",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-nitsa-barcelona-2027-01-30",
+  "club": "nitsa-barcelona",
+  "date": "2027-01-30",
+  "time": "ab 20:00",
+  "title": "Astin → Apologia Total: MUSA invites tracey",
+  "djs": [
+   "Alada",
+   "Albal",
+   "DJ Petite",
+   "ADAM MUNNINGS",
+   "SANTANA",
+   "source:link"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615457",
+  "url": "https://www.technoairlines.com/event/astin-%e2%86%92-apologia-total-musa-invites-tracey-nitsa-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-nitsa-barcelona-2027-01-30-2",
+  "club": "nitsa-barcelona",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "Nitsa: Alan Fitzpatrick · Hayden F",
+  "djs": [
+   "Alan Fitzpatrick",
+   "Hayden F"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615736",
+  "url": "https://www.technoairlines.com/event/nitsa-alan-fitzpatrick-%c2%b7-hayden-f-nitsa-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-opium-barcelona-barcelona-2027-02-01",
+  "club": "opium-barcelona-barcelona",
+  "date": "2027-02-01",
+  "time": "ab 23:30",
+  "title": "MALAA",
+  "djs": [
+   "Malaa"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615685",
+  "url": "https://www.technoairlines.com/event/malaa-opium-barcelona-2027-02-01",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-opium-barcelona-barcelona-2027-02-08",
+  "club": "opium-barcelona-barcelona",
+  "date": "2027-02-08",
+  "time": "ab 23:30",
+  "title": "Wax Motif",
+  "djs": [
+   "Wax Motif"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615702",
+  "url": "https://www.technoairlines.com/event/wax-motif-opium-barcelona-2027-02-08",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-bikini-barcelona-barcelona-2027-02-19",
+  "club": "bikini-barcelona-barcelona",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "Sala Bikini pres. Kevin Saunderson, Mathew Jonson live",
+  "djs": [
+   "Kevin Saunderson",
+   "Mathew Jonson",
+   "Laia"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608677",
+  "url": "https://www.technoairlines.com/event/sala-bikini-pres-kevin-saunderson-mathew-jonson-live-bikini-barcelona-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-02-14",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-02-14",
+  "time": "ab 19:00",
+  "title": "ALTER pres. DVS1",
+  "djs": [
+   "DVS1",
+   "Anabel Arroyo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615909",
+  "url": "https://www.technoairlines.com/event/alter-pres-dvs1-input-high-fidelity-dance-club-2027-02-14",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-input-high-fidelity-dance-club-barcelona-2027-02-19",
+  "club": "input-high-fidelity-dance-club-barcelona",
+  "date": "2027-02-19",
+  "time": "ab 23:59",
+  "title": "INPUT pres Ryan Elliott & BASHKKA",
+  "djs": [
+   "Ryan Elliott",
+   "BASHKKA",
+   "MALENA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614699",
+  "url": "https://www.technoairlines.com/event/input-pres-ryan-elliott-bashkka-input-high-fidelity-dance-club-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-07",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-07",
+  "time": "ab 23:30",
+  "title": "Noizer pres. P.E.A.R.L. + Mod.1",
+  "djs": [
+   "P.E.A.R.L.",
+   "Mod.1"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616603",
+  "url": "https://www.technoairlines.com/event/noizer-pres-p-e-a-r-l-mod-1-les-enfants-brillants-2027-01-07",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-14",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-14",
+  "time": "ab 23:30",
+  "title": "Noizer pres. Franzizca + Carlota",
+  "djs": [
+   "Franzizca",
+   "carlota"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616605",
+  "url": "https://www.technoairlines.com/event/noizer-pres-franzizca-carlota-les-enfants-brillants-2027-01-14",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-21",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-21",
+  "time": "ab 23:30",
+  "title": "Noizer pres. D-Leria + NAUAL",
+  "djs": [
+   "D-Leria",
+   "NAUAL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616607",
+  "url": "https://www.technoairlines.com/event/noizer-pres-d-leria-naual-les-enfants-brillants-2027-01-21",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-les-enfants-brillants-barcelona-2027-01-28",
+  "club": "les-enfants-brillants-barcelona",
+  "date": "2027-01-28",
+  "time": "ab 23:30",
+  "title": "Noizer pres. Ronze (All Night Long)",
+  "djs": [
+   "Ronze"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616609",
+  "url": "https://www.technoairlines.com/event/noizer-pres-ronze-all-night-long-les-enfants-brillants-2027-01-28",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-07",
+  "club": "moog-barcelona",
+  "date": "2027-01-07",
+  "time": "ab 23:59",
+  "title": "Luzzatto",
+  "djs": [
+   "Lzztto"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616580",
+  "url": "https://www.technoairlines.com/event/luzzatto-moog-2027-01-07",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-08",
+  "club": "moog-barcelona",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "Bambi",
+  "djs": [
+   "BAMBI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616581",
+  "url": "https://www.technoairlines.com/event/bambi-moog-2027-01-08",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-09",
+  "club": "moog-barcelona",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Javi gOn",
+  "djs": [
+   "Javi gOn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616583",
+  "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-09",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-macarena-club-barcelona-2027-02-20",
+  "club": "macarena-club-barcelona",
+  "date": "2027-02-20",
+  "time": "ab 17:00",
+  "title": "House of Ley (Daytime)",
+  "djs": [
+   "Ley DJ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613880",
+  "url": "https://www.technoairlines.com/event/house-of-ley-daytime-macarena-club-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-nitsa-barcelona-2027-02-20",
+  "club": "nitsa-barcelona",
+  "date": "2027-02-20",
+  "time": "ab 23:59",
+  "title": "Nitsa: Pastis & Buenri All Night Long",
+  "djs": [
+   "Pastis & Buenri"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612848",
+  "url": "https://www.technoairlines.com/event/nitsa-pastis-buenri-all-night-long-nitsa-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-02-20",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-02-20",
+  "time": "ab 23:59",
+  "title": "BAHN· [/\\·] TBA",
+  "djs": [
+   "Cyklos",
+   "stndrd"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613450",
+  "url": "https://www.technoairlines.com/event/bahn%c2%b7-%c2%b7-tba-razzmatazz-3-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-razzmatazz-barcelona-2027-02-19",
+  "club": "razzmatazz-barcelona",
+  "date": "2027-02-19",
+  "time": "ab 20:00",
+  "title": "NTO",
+  "djs": [
+   "NTO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2474084",
+  "url": "https://www.technoairlines.com/event/nto-razzmatazz-2027-02-19",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-bikini-barcelona-barcelona-2027-01-22",
+  "club": "bikini-barcelona-barcelona",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "La Aso pres. Janeret",
+  "djs": [
+   "Janeret"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618397",
+  "url": "https://www.technoairlines.com/event/la-aso-pres-janeret-bikini-barcelona-2027-01-22",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-boris-club-barcelona-2027-01-29",
+  "club": "boris-club-barcelona",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "Marten Lou (BORIS CLUB)",
+  "djs": [
+   "Marten Lou"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618404",
+  "url": "https://www.technoairlines.com/event/marten-lou-boris-club-boris-2027-01-29",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-04",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-04",
+  "time": "ab 23:59",
+  "title": "MAJO ALARCÓN | SECRET ROOM | INDIE DANCE / MELODIC TECHNO ALL NIGHT LONG",
+  "djs": [
+   "Majo Alarcon"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618414",
+  "url": "https://www.technoairlines.com/event/majo-alarco-secret-room-all-night-long-city-hall-2027-01-04",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-06",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-06",
+  "time": "ab 00:00",
+  "title": "ALESSA INVITES - MAIN ROOM - City Hall BARCELONA",
+  "djs": [
+   "Eline"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618424",
+  "url": "https://www.technoairlines.com/event/alessa-invites-main-room-city-hall-barcelona-city-hall-2027-01-06",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-10",
+  "club": "moog-barcelona",
+  "date": "2027-01-10",
+  "time": "ab 23:59",
+  "title": "Carol Nyx",
+  "djs": [
+   "Carol Nyx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619377",
+  "url": "https://www.technoairlines.com/event/carol-nyx-moog-2027-01-10",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-03",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-03",
+  "time": "23:59–05:00",
+  "title": "STEPBY RAVE X STEPBY RADAR - SECRET ROOM - TECHNO",
+  "djs": [
+   "Neres",
+   "Riøri",
+   "3LETTERS",
+   "Mørtek"
+  ],
+  "price": "ab 10 € (bis 01:00 frei)",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620014",
+  "url": "https://www.technoairlines.com/event/stepby-rave-x-stepby-radar-secret-room-techno-city-hall-2027-01-03",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-06-2",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-06",
+  "time": "23:59–05:00",
+  "title": "ELI ERCOLANI - SECRET ROOM - HOUSE / TECH HOUSE ALL NIGHT LONG",
+  "djs": [
+   "Eli Ercolani"
+  ],
+  "price": "frei",
+  "priceMin": 0,
+  "ticketUrl": "https://ra.co/events/2619995",
+  "url": "https://www.technoairlines.com/event/eli-ercolani-secret-room-house-tech-house-all-night-long-city-hall-2027-01-06",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-09",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-09",
+  "time": "23:59–06:00",
+  "title": "TECHNO CULTURE - GANG'S OF TECH - SECRET ROOM",
+  "djs": [
+   "MEDINA",
+   "D.LORITEK",
+   "CARLOS RUIZ",
+   "BEN POLO"
+  ],
+  "price": "frei",
+  "priceMin": 0,
+  "ticketUrl": "https://ra.co/events/2620001",
+  "url": "https://www.technoairlines.com/event/techno-culture-gangs-of-tech-secret-room-city-hall-2027-01-09",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-11",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-11",
+  "time": "23:59–05:00",
+  "title": "KHALI - SECRET ROOM - TECHNO / HARD TECHNO ALL NIGHT LONG",
+  "djs": [
+   "KHALI"
+  ],
+  "price": "frei",
+  "priceMin": 0,
+  "ticketUrl": "https://ra.co/events/2620003",
+  "url": "https://www.technoairlines.com/event/khali-secret-room-techno-hard-techno-all-night-long-city-hall-2027-01-11",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-11",
+  "club": "moog-barcelona",
+  "date": "2027-01-11",
+  "time": "ab 23:59",
+  "title": "uroz",
+  "djs": [
+   "uroz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619915",
+  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-11",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-12",
+  "club": "moog-barcelona",
+  "date": "2027-01-12",
+  "time": "ab 23:00",
+  "title": "Rubén Seoane",
+  "djs": [
+   "Rubén Seoane"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619920",
+  "url": "https://www.technoairlines.com/event/ruben-seoane-moog-2027-01-12",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-13",
+  "club": "moog-barcelona",
+  "date": "2027-01-13",
+  "time": "ab 23:59",
+  "title": "Aiken + Serkin",
+  "djs": [
+   "Serkin",
+   "Aiken"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619927",
+  "url": "https://www.technoairlines.com/event/aiken-serkin-moog-2027-01-13",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-14",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-14",
+  "time": "23:59–05:00",
+  "title": "FIEBRE - LULU OBETKO ALL NIGHT LONG - MAIN ROOM",
+  "djs": [
+   "Lulu Obetko",
+   "SRG",
+   "Cami",
+   "Kor",
+   "Erko"
+  ],
+  "price": "bis 15 €",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620008",
+  "url": "https://www.technoairlines.com/event/fiebre-lulu-obetko-all-night-long-main-room-city-hall-2027-01-14",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-14-2",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-14",
+  "time": "23:59–05:00",
+  "title": "MACHANGO - SECRET ROOM - HOUSE / UK GARAGE / TECH HOUSE",
+  "djs": [
+   "Dadi Merydlemus",
+   "Mr. Tugs"
+  ],
+  "price": "frei",
+  "priceMin": 0,
+  "ticketUrl": "https://ra.co/events/2620007",
+  "url": "https://www.technoairlines.com/event/machango-secret-room-house-uk-garage-tech-house-city-hall-2027-01-14",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-14",
+  "club": "moog-barcelona",
+  "date": "2027-01-14",
+  "time": "ab 23:00",
+  "title": "uroz",
+  "djs": [
+   "uroz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620128",
+  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-14",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-15",
+  "club": "moog-barcelona",
+  "date": "2027-01-15",
+  "time": "ab 23:59",
+  "title": "DAVE.IT + Ramiro López + Luzzatto",
+  "djs": [
+   "Ramiro Lopez",
+   "Lzztto",
+   "DAVE.IT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620130",
+  "url": "https://www.technoairlines.com/event/dave-it-ramiro-lopez-luzzatto-moog-2027-01-15",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-16",
+  "club": "moog-barcelona",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "Javi gOn",
+  "djs": [
+   "Javi gOn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620131",
+  "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-16",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-17",
+  "club": "moog-barcelona",
+  "date": "2027-01-17",
+  "time": "ab 23:59",
+  "title": "Ronze + Carol Nyx",
+  "djs": [
+   "Ronze",
+   "Carol Nyx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620133",
+  "url": "https://www.technoairlines.com/event/ronze-carol-nyx-moog-2027-01-17",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-18",
+  "club": "moog-barcelona",
+  "date": "2027-01-18",
+  "time": "ab 23:59",
+  "title": "uroz",
+  "djs": [
+   "uroz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620161",
+  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-18",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-19",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-19",
+  "time": "23:59–05:00",
+  "title": "TINY RAVE - RESIDENTS NIGHT - MAIN ROOM",
+  "djs": [
+   "KASTA",
+   "NEKROHARD",
+   "TWOSET"
+  ],
+  "price": "bis 15 €",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620018",
+  "url": "https://www.technoairlines.com/event/tiny-rave-residents-night-main-room-city-hall-2027-01-19",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-19",
+  "club": "moog-barcelona",
+  "date": "2027-01-19",
+  "time": "ab 23:59",
+  "title": "Men (L-Men-t)",
+  "djs": [
+   "DJ MEN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620165",
+  "url": "https://www.technoairlines.com/event/men-l-men-t-moog-2027-01-19",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-20",
+  "club": "moog-barcelona",
+  "date": "2027-01-20",
+  "time": "ab 23:59",
+  "title": "Kike Pravda + Rubén Seoane",
+  "djs": [
+   "Kike Pravda",
+   "Rubén Seoane"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620171",
+  "url": "https://www.technoairlines.com/event/kike-pravda-ruben-seoane-moog-2027-01-20",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-21",
+  "club": "moog-barcelona",
+  "date": "2027-01-21",
+  "time": "ab 23:59",
+  "title": "Bambi",
+  "djs": [
+   "BAMBI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620176",
+  "url": "https://www.technoairlines.com/event/bambi-moog-2027-01-21",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-22",
+  "club": "moog-barcelona",
+  "date": "2027-01-22",
+  "time": "ab 23:59",
+  "title": "Carlota",
+  "djs": [
+   "carlota."
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620177",
+  "url": "https://www.technoairlines.com/event/carlota-moog-2027-01-22",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-23",
+  "club": "moog-barcelona",
+  "date": "2027-01-23",
+  "time": "ab 23:59",
+  "title": "Javi gOn",
+  "djs": [
+   "Javi gOn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620181",
+  "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-23",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-24",
+  "club": "moog-barcelona",
+  "date": "2027-01-24",
+  "time": "ab 23:59",
+  "title": "Carol Nyx",
+  "djs": [
+   "Carol Nyx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620183",
+  "url": "https://www.technoairlines.com/event/carol-nyx-moog-2027-01-24",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-25",
+  "club": "moog-barcelona",
+  "date": "2027-01-25",
+  "time": "ab 23:59",
+  "title": "uroz",
+  "djs": [
+   "uroz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620186",
+  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-25",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-26",
+  "club": "moog-barcelona",
+  "date": "2027-01-26",
+  "time": "ab 23:59",
+  "title": "Rubén Seoane",
+  "djs": [
+   "Rubén Seoane"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620189",
+  "url": "https://www.technoairlines.com/event/ruben-seoane-moog-2027-01-26",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-27",
+  "club": "moog-barcelona",
+  "date": "2027-01-27",
+  "time": "ab 23:59",
+  "title": "Next Up: RHITA + SanguzJ + Møvak + Carlota",
+  "djs": [
+   "RHITA",
+   "Sanguz J",
+   "carlota.",
+   "Møvak"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620194",
+  "url": "https://www.technoairlines.com/event/next-up-rhita-sanguzj-movak-carlota-moog-2027-01-27",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-28",
+  "club": "moog-barcelona",
+  "date": "2027-01-28",
+  "time": "ab 23:59",
+  "title": "uroz",
+  "djs": [
+   "uroz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620196",
+  "url": "https://www.technoairlines.com/event/uroz-moog-2027-01-28",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-29",
+  "club": "moog-barcelona",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "Men (L-Men-T)",
+  "djs": [
+   "DJ MEN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620197",
+  "url": "https://www.technoairlines.com/event/men-l-men-t-moog-2027-01-29",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-30",
+  "club": "moog-barcelona",
+  "date": "2027-01-30",
+  "time": "ab 23:59",
+  "title": "Javi gOn",
+  "djs": [
+   "Javi gOn"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620200",
+  "url": "https://www.technoairlines.com/event/javi-gon-moog-2027-01-30",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-moog-barcelona-2027-01-31",
+  "club": "moog-barcelona",
+  "date": "2027-01-31",
+  "time": "ab 23:59",
+  "title": "Carol Nyx",
+  "djs": [
+   "Carol Nyx"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620202",
+  "url": "https://www.technoairlines.com/event/carol-nyx-moog-2027-01-31",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-02",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-02",
+  "time": "ab 23:59",
+  "title": "City Hall PRES. NEW CHAPTER - RESIDENTS TAKE OVER - MAIN ROOM",
+  "djs": [
+   "ANDY SUPRE",
+   "SZABØ",
+   "Nekrohard"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618770",
+  "url": "https://www.technoairlines.com/event/city-hall-pres-new-chapter-residents-take-over-main-room-city-hall-2027-01-02",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-city-hall-barcelona-2027-01-07",
+  "club": "city-hall-barcelona",
+  "date": "2027-01-07",
+  "time": "ab 23:59",
+  "title": "ROBERTA - SECRET ROOM - TECHNO ALL NIGHT LONG",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618775",
+  "url": "https://www.technoairlines.com/event/roberta-secret-room-techno-all-night-long-city-hall-2027-01-07",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-m7-club-barcelona-2027-01-14",
+  "club": "m7-club-barcelona",
+  "date": "2027-01-14",
+  "time": "ab 23:59",
+  "title": "HARD BOUNCE [Ardz & M&M]",
+  "djs": [
+   "Ardz"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2621049",
+  "url": "https://www.technoairlines.com/event/hard-bounce-ardz-mm-m7-club-2027-01-14",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
