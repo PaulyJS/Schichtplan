@@ -805,20 +805,6 @@
   "updatedAt": 1797850010407
  },
  {
-  "id": "p-ulster-sports-club-belfast-2027-01-02",
-  "club": "ulster-sports-club-belfast",
-  "date": "2027-01-02",
-  "time": "ab 22:00",
-  "title": "TUUUNEz.INC PRES. GOOD 'N' GROOVY",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2600442",
-  "url": "https://www.technoairlines.com/event/tuuunez-inc-pres-good-n-groovy-ulster-sports-club-2027-01-02",
-  "addedAt": 1797505009467,
-  "updatedAt": 1797505009467
- },
- {
   "id": "p-wigwam-dublin-2027-01-02",
   "club": "wigwam-dublin",
   "date": "2027-01-02",
@@ -3838,23 +3824,6 @@
   "ticketUrl": "https://ra.co/events/2583864",
   "url": "https://www.technoairlines.com/event/rotation-with-yanamaste-underslept-uebel-gefahrlich-2027-01-09",
   "addedAt": 1797504705516,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-ulster-sports-club-belfast-2027-01-09",
-  "club": "ulster-sports-club-belfast",
-  "date": "2027-01-09",
-  "time": "ab 22:00",
-  "title": "POST WORK SOCIAL 0007 - TAUREAN",
-  "djs": [
-   "TAUREAN",
-   "LUAIN"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606310",
-  "url": "https://www.technoairlines.com/event/post-work-social-0007-taurean-ulster-sports-club-2027-01-09",
-  "addedAt": 1797505009467,
   "updatedAt": 1798023364839
  },
  {
@@ -14350,22 +14319,6 @@
   "updatedAt": 1797504800905
  },
  {
-  "id": "p-the-telegraph-building-belfast-2027-01-30",
-  "club": "the-telegraph-building-belfast",
-  "date": "2027-01-30",
-  "time": "ab 22:00",
-  "title": "INDEX x SHINE -- Morgan Seatree",
-  "djs": [
-   "Morgan Seatree"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2595333",
-  "url": "https://www.technoairlines.com/event/index-x-shine-morgan-seatree-the-telegraph-building-2027-01-30",
-  "addedAt": 1797505009467,
-  "updatedAt": 1797505009467
- },
- {
   "id": "p-the-villa-oslo-2027-01-30",
   "club": "the-villa-oslo",
   "date": "2027-01-30",
@@ -17151,22 +17104,6 @@
   "url": "https://www.technoairlines.com/event/nest-with-pan-pot-tommahawk-justice-randali-uebel-gefahrlich-2027-02-06",
   "addedAt": 1797504705516,
   "updatedAt": 1797504705516
- },
- {
-  "id": "p-ulster-sports-club-belfast-2027-02-06",
-  "club": "ulster-sports-club-belfast",
-  "date": "2027-02-06",
-  "time": "ab 22:00",
-  "title": "Twitch - Luke Vibert (Warp, I Love Acid)",
-  "djs": [
-   "Luke Vibert"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.skiddle.com/whats-on/Belfast/Ulster-Sports-Club/Twitch---Luke-Vibert-Warp-I-Love-Acid/43248217/",
-  "url": "https://www.technoairlines.com/event/twitch-luke-vibert-warp-i-love-acid-ulster-sports-club-2027-02-06",
-  "addedAt": 1797505009467,
-  "updatedAt": 1797505009467
  },
  {
   "id": "p-venue-mot-london-2027-02-06",
@@ -27354,22 +27291,6 @@
   "updatedAt": 1798628018517
  },
  {
-  "id": "p-the-telegraph-building-belfast-2027-02-06",
-  "club": "the-telegraph-building-belfast",
-  "date": "2027-02-06",
-  "time": "ab 21:30",
-  "title": "Kearnage: PDYP 06: Bryan Kearney",
-  "djs": [
-   "Bryan Kearney"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/kearnage-pdyp-06-bryan-kearney-belfast-telegraph-building-2027-02-06-ChVprk8LFRKvMkL3BViLr",
-  "url": "https://www.technoairlines.com/event/kearnage-pdyp-06-bryan-kearney-telegraph-building-2027-02-06",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798628018517
- },
- {
   "id": "p-hemkade-zaandam-2027-01-23",
   "club": "hemkade-zaandam",
   "date": "2027-01-23",
@@ -28149,22 +28070,6 @@
   "url": "https://www.technoairlines.com/event/holz-und-blech-the-hacker-oier-dabadaba-2027-01-30",
   "addedAt": 1798109577670,
   "updatedAt": 1798109577670
- },
- {
-  "id": "p-ulster-sports-club-belfast-2027-02-19",
-  "club": "ulster-sports-club-belfast",
-  "date": "2027-02-19",
-  "time": "ab 22:30",
-  "title": "SHINE -- DJ BORING",
-  "djs": [
-   "DJ BORING"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2574823",
-  "url": "https://www.technoairlines.com/event/shine-dj-boring-ulster-sports-club-2027-02-19",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
  },
  {
   "id": "p-amt-berlin-2027-02-19",
@@ -29766,23 +29671,6 @@
   "url": "https://www.technoairlines.com/event/hard-night-no-mercy-cialo-2027-02-19",
   "addedAt": 1798195769578,
   "updatedAt": 1798368628728
- },
- {
-  "id": "p-the-telegraph-building-belfast-2027-02-20",
-  "club": "the-telegraph-building-belfast",
-  "date": "2027-02-20",
-  "time": "ab 22:00",
-  "title": "TELETECH X SHINE -- Vieze Asbak",
-  "djs": [
-   "Vieze Asbak",
-   "Mark Blair"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607078",
-  "url": "https://www.technoairlines.com/event/teletech-x-shine-vieze-asbak-the-telegraph-building-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
  },
  {
   "id": "p-kult-belgrad-2027-01-16",
@@ -43946,6 +43834,155 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619857",
   "url": "https://www.technoairlines.com/event/uberkikzs-presents-okta-nordstern-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2027-01-02",
+  "club": "ulster-sports-club-belfast",
+  "date": "2027-01-02",
+  "time": "ab 22:00",
+  "title": "TUUUNEz.INC PRES. GOOD 'N' GROOVY",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2600442",
+  "url": "https://www.technoairlines.com/event/tuuunez-inc-pres-good-n-groovy-ulster-sports-club-2027-01-02",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2027-01-09",
+  "club": "ulster-sports-club-belfast",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "POST WORK SOCIAL 0007 - TAUREAN",
+  "djs": [
+   "TAUREAN",
+   "LUAIN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606310",
+  "url": "https://www.technoairlines.com/event/post-work-social-0007-taurean-ulster-sports-club-2027-01-09",
+  "addedAt": 1797505009467,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-the-telegraph-building-belfast-2027-01-30",
+  "club": "the-telegraph-building-belfast",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "INDEX x SHINE -- Morgan Seatree",
+  "djs": [
+   "Morgan Seatree"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2595333",
+  "url": "https://www.technoairlines.com/event/index-x-shine-morgan-seatree-the-telegraph-building-2027-01-30",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2027-02-06",
+  "club": "ulster-sports-club-belfast",
+  "date": "2027-02-06",
+  "time": "ab 22:00",
+  "title": "Twitch - Luke Vibert (Warp, I Love Acid)",
+  "djs": [
+   "Luke Vibert"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Belfast/Ulster-Sports-Club/Twitch---Luke-Vibert-Warp-I-Love-Acid/43248217/",
+  "url": "https://www.technoairlines.com/event/twitch-luke-vibert-warp-i-love-acid-ulster-sports-club-2027-02-06",
+  "addedAt": 1797505009467,
+  "updatedAt": 1797505009467
+ },
+ {
+  "id": "p-the-telegraph-building-belfast-2027-02-06",
+  "club": "the-telegraph-building-belfast",
+  "date": "2027-02-06",
+  "time": "ab 21:30",
+  "title": "Kearnage: PDYP 06: Bryan Kearney",
+  "djs": [
+   "Bryan Kearney"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/kearnage-pdyp-06-bryan-kearney-belfast-telegraph-building-2027-02-06-ChVprk8LFRKvMkL3BViLr",
+  "url": "https://www.technoairlines.com/event/kearnage-pdyp-06-bryan-kearney-telegraph-building-2027-02-06",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2027-02-19",
+  "club": "ulster-sports-club-belfast",
+  "date": "2027-02-19",
+  "time": "ab 22:30",
+  "title": "SHINE -- DJ BORING",
+  "djs": [
+   "DJ BORING"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2574823",
+  "url": "https://www.technoairlines.com/event/shine-dj-boring-ulster-sports-club-2027-02-19",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-the-telegraph-building-belfast-2027-02-20",
+  "club": "the-telegraph-building-belfast",
+  "date": "2027-02-20",
+  "time": "ab 22:00",
+  "title": "TELETECH X SHINE -- Vieze Asbak",
+  "djs": [
+   "Vieze Asbak",
+   "Mark Blair"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607078",
+  "url": "https://www.technoairlines.com/event/teletech-x-shine-vieze-asbak-the-telegraph-building-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2027-02-27",
+  "club": "ulster-sports-club-belfast",
+  "date": "2027-02-27",
+  "time": "ab 22:30",
+  "title": "Féline w/ Muallem (Blitz Club) / Conor Schmtz / Rosskkoo",
+  "djs": [
+   "Féline",
+   "Muallem",
+   "Conor Schmtz",
+   "Rosskkoo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.skiddle.com/whats-on/Belfast/Ulster-Sports-Club/Fline-W-Muallem-Blitz-Club--Conor-Schmtz--Rosskkoo/43367274/",
+  "url": "https://www.technoairlines.com/event/feline-w-muallem-blitz-club-conor-schmtz-rosskkoo-ulster-sports-club-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-ulster-sports-club-belfast-2027-01-29",
+  "club": "ulster-sports-club-belfast",
+  "date": "2027-01-29",
+  "time": "21:00–02:00",
+  "title": "COUNTERCURRENTS 002",
+  "djs": [
+   "Ben Ferguson",
+   "Sam Robinson",
+   "Bru Fiach"
+  ],
+  "price": "£10",
+  "priceMin": 10,
+  "ticketUrl": "https://ra.co/events/2621350",
+  "url": "https://www.technoairlines.com/event/countercurrents-002-ulster-sports-club-2027-01-29",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
