@@ -173,24 +173,6 @@
   "updatedAt": 1797504786683
  },
  {
-  "id": "p-supermarket-zurich-2027-01-02",
-  "club": "supermarket-zurich",
-  "date": "2027-01-02",
-  "time": "ab 23:00",
-  "title": "Fly on Acid",
-  "djs": [
-   "Niotech",
-   "Patrik Widmer",
-   "mvdi"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2220837",
-  "url": "https://www.technoairlines.com/event/acid-town-supermarket-2026-11-06",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-the-bongo-club-edinburgh-2027-01-02",
   "club": "the-bongo-club-edinburgh",
   "date": "2027-01-02",
@@ -385,20 +367,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-hive-zurich-2027-01-07",
-  "club": "hive-zurich",
-  "date": "2027-01-07",
-  "time": "ab 22:00",
-  "title": "dihive",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2590003",
-  "url": "https://www.technoairlines.com/event/dihive-hive-2027-01-07",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-sneaky-pete-s-edinburgh-2027-01-07",
   "club": "sneaky-pete-s-edinburgh",
   "date": "2027-01-07",
@@ -545,22 +513,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-hive-zurich-2027-01-08",
-  "club": "hive-zurich",
-  "date": "2027-01-08",
-  "time": "ab 22:00",
-  "title": "Future House",
-  "djs": [
-   "Caromelle"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2598314",
-  "url": "https://www.technoairlines.com/event/future-house-hive-2027-01-08",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-jasna-1-warschau-2027-01-08",
   "club": "jasna-1-warschau",
   "date": "2027-01-08",
@@ -595,24 +547,6 @@
   "url": "https://www.technoairlines.com/event/alex-culross-jordan-villa-menaceri-free-party-joshua-brooks-2027-01-08",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
- },
- {
-  "id": "p-kauz-zurich-2027-01-08",
-  "club": "kauz-zurich",
-  "date": "2027-01-08",
-  "time": "ab 22:00",
-  "title": "EXPLICIT",
-  "djs": [
-   "ONX (CH)",
-   "Paulina",
-   "Valkyrion"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602886",
-  "url": "https://www.technoairlines.com/event/explicit-kauz-2027-01-08",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-khidi-tiflis-2027-01-08",
@@ -701,23 +635,6 @@
   "url": "https://www.technoairlines.com/event/rtm-slam-all-night-sub-club-2027-01-08",
   "addedAt": 1797504938084,
   "updatedAt": 1797504938084
- },
- {
-  "id": "p-supermarket-zurich-2027-01-08",
-  "club": "supermarket-zurich",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "Hidden Frequencies",
-  "djs": [
-   "Edgar Peng",
-   "Ambos"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606927",
-  "url": "https://www.technoairlines.com/event/hidden-frequencies-supermarket-2027-01-08",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-the-dba-manchester-2027-01-08",
@@ -911,26 +828,6 @@
   "ticketUrl": "https://ra.co/events/2608321",
   "url": "https://www.technoairlines.com/event/raving-society-elipamanoke-2027-01-09",
   "addedAt": 1797504741518,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-exil-zurich-2027-01-09",
-  "club": "exil-zurich",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "Choke - local edition",
-  "djs": [
-   "Cortez",
-   "kso12",
-   "Thomas Bianco",
-   "GCOD",
-   "KYLIE"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2593786",
-  "url": "https://www.technoairlines.com/event/choke-local-edition-exil-2027-01-09",
-  "addedAt": 1797591261816,
   "updatedAt": 1798023364839
  },
  {
@@ -1151,26 +1048,6 @@
   "url": "https://www.technoairlines.com/event/subculture-with-tba-sub-club-2027-01-09",
   "addedAt": 1797504938084,
   "updatedAt": 1797504938084
- },
- {
-  "id": "p-supermarket-zurich-2027-01-09",
-  "club": "supermarket-zurich",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "Camouflage & Friends",
-  "djs": [
-   "justin case",
-   "Rogi",
-   "ARWIN AZIZ",
-   "Tajara",
-   "Sam Rovisan"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2597954",
-  "url": "https://www.technoairlines.com/event/camouflage-friends-supermarket-2027-01-09",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-the-dba-manchester-2027-01-09",
@@ -1498,22 +1375,6 @@
   "updatedAt": 1797504786683
  },
  {
-  "id": "p-max-zurich-2027-01-15",
-  "club": "max-zurich",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "Closer with Ely Oaks",
-  "djs": [
-   "Ely Oaks"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2577511",
-  "url": "https://www.technoairlines.com/event/closer-with-ely-oaks-max-2027-01-15",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-nether-club-bukarest-2027-01-15",
   "club": "nether-club-bukarest",
   "date": "2027-01-15",
@@ -1800,22 +1661,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-frieda-s-buxe-zurich-2027-01-16",
-  "club": "frieda-s-buxe-zurich",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "groove works with Kr!z",
-  "djs": [
-   "Kr!z"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2586051",
-  "url": "https://www.technoairlines.com/event/groove-works-with-krz-friedas-buxe-2027-01-16",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-fuse-brussel-2027-01-16",
   "club": "fuse-brussel",
   "date": "2027-01-16",
@@ -1884,24 +1729,6 @@
   "updatedAt": 1797504786683
  },
  {
-  "id": "p-kauz-zurich-2027-01-16",
-  "club": "kauz-zurich",
-  "date": "2027-01-16",
-  "time": "ab 22:00",
-  "title": "Urem & FLAVE",
-  "djs": [
-   "FLAVE",
-   "Urem",
-   "Pettinato"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605941",
-  "url": "https://www.technoairlines.com/event/urem-flave-kauz-2027-01-16",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-le-sucre-lyon-2027-01-16",
   "club": "le-sucre-lyon",
   "date": "2027-01-16",
@@ -1934,22 +1761,6 @@
   "ticketUrl": "https://ra.co/events/2599403",
   "url": "https://www.technoairlines.com/event/club-le-sucre-2027-01-16",
   "addedAt": 1797591455583,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-max-zurich-2027-01-16",
-  "club": "max-zurich",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "Subset with Wilkinson // Zurich",
-  "djs": [
-   "Wilkinson"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2558714",
-  "url": "https://www.technoairlines.com/event/subset-with-wilkinson-zurich-max-2027-01-16",
-  "addedAt": 1797591261816,
   "updatedAt": 1798023364839
  },
  {
@@ -2057,25 +1868,6 @@
   "url": "https://www.technoairlines.com/event/techno-event-birmingham-musevents-suki10c-2027-01-16",
   "addedAt": 1797505018241,
   "updatedAt": 1797505018241
- },
- {
-  "id": "p-supermarket-zurich-2027-01-16",
-  "club": "supermarket-zurich",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "Caprices World Tour",
-  "djs": [
-   "Sweely",
-   "Alci",
-   "Mike The Connector",
-   "Madnax"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606935",
-  "url": "https://www.technoairlines.com/event/caprices-world-tour-supermarket-2027-01-16",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-tanzhaus-west-frankfurt-am-main-2027-01-16",
@@ -2494,25 +2286,6 @@
   "url": "https://www.technoairlines.com/event/warehouse-rave-gabriel-munoz-support-hidden-2027-01-22",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
- },
- {
-  "id": "p-hive-zurich-2027-01-22",
-  "club": "hive-zurich",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "RUND 11 years with Mira & Chris Schwarzwalder",
-  "djs": [
-   "Mira",
-   "Chris Schwarzwälder",
-   "Natch",
-   "Ruben Coslada"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605441",
-  "url": "https://www.technoairlines.com/event/rund-11-years-with-mira-chris-schwarzwalder-hive-2027-01-22",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-joshua-brooks-manchester-2027-01-22",
@@ -3003,23 +2776,6 @@
   "url": "https://www.technoairlines.com/event/subculture-with-tba-sub-club-2027-01-23",
   "addedAt": 1797504938084,
   "updatedAt": 1797504938084
- },
- {
-  "id": "p-supermarket-zurich-2027-01-23",
-  "club": "supermarket-zurich",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "Casa Amigoz",
-  "djs": [
-   "Sam Madi",
-   "Andri"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2597963",
-  "url": "https://www.technoairlines.com/event/casa-amigoz-supermarket-2027-01-23",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-the-bongo-club-edinburgh-2027-01-23",
@@ -3520,30 +3276,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-hive-zurich-2027-01-29",
-  "club": "hive-zurich",
-  "date": "2027-01-29",
-  "time": "ab 22:00",
-  "title": "Mad Katz mit Luke Slater & Quest",
-  "djs": [
-   "Quest (IT)",
-   "Luke Slater",
-   "Galopp",
-   "OG Lotti",
-   "Thomas Bianco",
-   "Zsófi",
-   "MARCISM",
-   "Laura Brandgefahr",
-   "Karo Kosmos"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2528852",
-  "url": "https://www.technoairlines.com/event/mad-katz-mit-quest-hive-2027-01-29",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798541560985
- },
- {
   "id": "p-klub-k4-ljubljana-2027-01-29",
   "club": "klub-k4-ljubljana",
   "date": "2027-01-29",
@@ -3661,23 +3393,6 @@
   "url": "https://www.technoairlines.com/event/modular-presents-dungeon-techno-acid-electronic-stage-radio-2027-01-29",
   "addedAt": 1797504786683,
   "updatedAt": 1797504786683
- },
- {
-  "id": "p-supermarket-zurich-2027-01-29",
-  "club": "supermarket-zurich",
-  "date": "2027-01-29",
-  "time": "ab 22:00",
-  "title": "We Love",
-  "djs": [
-   "Kellerkind",
-   "Anthik"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2606946",
-  "url": "https://www.technoairlines.com/event/we-love-supermarket-2027-01-29",
-  "addedAt": 1797591261816,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-swg3-glasgow-2027-01-29",
@@ -6445,173 +6160,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-club04-zurich-2027-01-08",
-  "club": "club04-zurich",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "COARSE - Hard Techno / Industrial",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612220",
-  "url": "https://www.technoairlines.com/event/coarse-hard-techno-industrial-club04-2027-01-08",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-hive-zurich-2027-01-09",
-  "club": "hive-zurich",
-  "date": "2027-01-09",
-  "time": "ab 17:00",
-  "title": "Grundton",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612859",
-  "url": "https://www.technoairlines.com/event/grundton-hive-2027-01-09",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-hive-zurich-2027-01-14",
-  "club": "hive-zurich",
-  "date": "2027-01-14",
-  "time": "ab 21:00",
-  "title": "dihive",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612864",
-  "url": "https://www.technoairlines.com/event/dihive-hive-2027-01-14",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-kauz-zurich-2027-01-15",
-  "club": "kauz-zurich",
-  "date": "2027-01-15",
-  "time": "ab 22:00",
-  "title": "CRiT",
-  "djs": [
-   "Vladimir Ivkovic",
-   "DJ Real Madrid",
-   "CRi",
-   "Princess P"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614770",
-  "url": "https://www.technoairlines.com/event/crit-kauz-2027-01-15",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-hive-zurich-2027-01-15",
-  "club": "hive-zurich",
-  "date": "2027-01-15",
-  "time": "ab 22:00",
-  "title": "Disco Rebels x SHIFT",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612870",
-  "url": "https://www.technoairlines.com/event/disco-rebels-x-shift-hive-2027-01-15",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-hive-zurich-2027-01-16",
-  "club": "hive-zurich",
-  "date": "2027-01-16",
-  "time": "ab 16:00",
-  "title": "Babalu x NYSA",
-  "djs": [
-   "Bloom"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612876",
-  "url": "https://www.technoairlines.com/event/babalu-x-nysa-hive-2027-01-16",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-kauz-zurich-2027-01-20",
-  "club": "kauz-zurich",
-  "date": "2027-01-20",
-  "time": "ab 18:00",
-  "title": "kaltstart",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613490",
-  "url": "https://www.technoairlines.com/event/kaltstart-kauz-2027-01-20",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-kauz-zurich-2027-01-23",
-  "club": "kauz-zurich",
-  "date": "2027-01-23",
-  "time": "ab 22:00",
-  "title": "project indigo",
-  "djs": [
-   "Martinou",
-   "boaksi",
-   "matsssiii",
-   "Mountain People",
-   "sjokomelk"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614784",
-  "url": "https://www.technoairlines.com/event/project-indigo-kauz-2027-01-23",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-hive-zurich-2027-01-23",
-  "club": "hive-zurich",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "Around Midnight x presence x Fuchseule",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612878",
-  "url": "https://www.technoairlines.com/event/around-midnight-x-presence-x-fuchseule-hive-2027-01-23",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-max-zurich-2027-02-12",
-  "club": "max-zurich",
-  "date": "2027-02-12",
-  "time": "ab 23:00",
-  "title": "Boiler Room Zurich 2027 - Friday",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605149",
-  "url": "https://www.technoairlines.com/event/boiler-room-zurich-2027-friday-max-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-max-zurich-2027-02-13",
-  "club": "max-zurich",
-  "date": "2027-02-13",
-  "time": "ab 23:00",
-  "title": "Boiler Room Zurich 2027 | Saturday",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/boiler-room-zurich-2027-zurich-max-2027-02-13-ChgQ8GKKkBiLyyzfFNtQY",
-  "url": "https://www.technoairlines.com/event/boiler-room-zurich-2027-max-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-triebwerk-erfurt-2027-02-13",
   "club": "triebwerk-erfurt",
   "date": "2027-02-13",
@@ -8394,75 +7942,6 @@
   "updatedAt": 1798195769578
  },
  {
-  "id": "p-exil-zurich-2027-01-22",
-  "club": "exil-zurich",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "Grüv x EXIL",
-  "djs": [
-   "Matrixxman",
-   "Antigone",
-   "Alex Nantaya"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615983",
-  "url": "https://www.technoairlines.com/event/gruv-x-exil-exil-2027-01-22",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-kaufleuten-zurich-2027-01-22",
-  "club": "kaufleuten-zurich",
-  "date": "2027-01-22",
-  "time": "",
-  "title": "Paul van Dyk at Kaufleuten",
-  "djs": [
-   "Paul van Dyk"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.technoairlines.com/event/paul-van-dyk-at-kaufleuten-kaufleuten-2027-01-22",
-  "url": "https://www.technoairlines.com/event/paul-van-dyk-at-kaufleuten-kaufleuten-2027-01-22",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-max-zurich-2027-01-09",
-  "club": "max-zurich",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "Opening 2027 with Vendex, Luciid, RIKHTER",
-  "djs": [
-   "Vendex",
-   "Luciid",
-   "RIKHTER",
-   "Megix"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615836",
-  "url": "https://www.technoairlines.com/event/opening-2027-with-vendex-luciid-rikhter-max-2027-01-09",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-supermarket-zurich-2027-01-30",
-  "club": "supermarket-zurich",
-  "date": "2027-01-30",
-  "time": "",
-  "title": "Fatima Hajji at Supermarket",
-  "djs": [
-   "Fatima Hajji"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://fatimahajji.com/",
-  "url": "https://www.technoairlines.com/event/fatima-hajji-at-supermarket-supermarket-2027-01-30",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-rodeo-klub-budapest-2027-01-16",
   "club": "rodeo-klub-budapest",
   "date": "2027-01-16",
@@ -9576,22 +9055,6 @@
   "updatedAt": 1798282276846
  },
  {
-  "id": "p-halle-622-zurich-2027-02-20",
-  "club": "halle-622-zurich",
-  "date": "2027-02-20",
-  "time": "",
-  "title": "John Summit at Halle 622",
-  "djs": [
-   "John Summit"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.johnsummitmusic.com/ctrl-escape-tour-uk-eu",
-  "url": "https://www.technoairlines.com/event/john-summit-at-halle-622-halle-622-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
   "id": "p-sneaky-pete-s-edinburgh-2027-01-20",
   "club": "sneaky-pete-s-edinburgh",
   "date": "2027-01-20",
@@ -9789,20 +9252,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2617515",
   "url": "https://www.technoairlines.com/event/niedziela-na-smolnej-x-redefined-smolna-2027-01-17",
-  "addedAt": 1798368628728,
-  "updatedAt": 1798368628728
- },
- {
-  "id": "p-kauz-zurich-2027-02-06",
-  "club": "kauz-zurich",
-  "date": "2027-02-06",
-  "time": "ab 14:00",
-  "title": "Nachti × Kauz",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615963",
-  "url": "https://www.technoairlines.com/event/nachti-x-kauz-kauz-2027-02-06",
   "addedAt": 1798368628728,
   "updatedAt": 1798368628728
  },
@@ -10816,29 +10265,6 @@
   "updatedAt": 1798628018517
  },
  {
-  "id": "p-kauz-zurich-2027-01-09",
-  "club": "kauz-zurich",
-  "date": "2027-01-09",
-  "time": "22:00–07:00",
-  "title": "aftercare",
-  "djs": [
-   "Kneubühler",
-   "Blue Girl",
-   "Lexx",
-   "Palmsi & Tuğba",
-   "Sodapop",
-   "Ponygirl",
-   "Luca Durán",
-   "Bamao Yendé"
-  ],
-  "price": "30 CHF",
-  "priceMin": 30,
-  "ticketUrl": "https://ra.co/events/2619229",
-  "url": "https://www.technoairlines.com/event/aftercare-kauz-2027-01-09",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
   "id": "p-rodeo-klub-budapest-2027-01-15",
   "club": "rodeo-klub-budapest",
   "date": "2027-01-15",
@@ -11102,23 +10528,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.ticketswap.com/club-tickets/carnaval-oguz-lucia-gea-special-k-dorisburg-live-felipe-valenzuela-valencia-spook-club-2027-02-13-CiW6D6hs4s8yGUFXSYuoA",
   "url": "https://www.technoairlines.com/event/carnaval-oguz-lucia-gea-special-k-dorisburg-live-felipe-valenz-spook-club-2027-02-13",
-  "addedAt": 1798714539001,
-  "updatedAt": 1798714539001
- },
- {
-  "id": "p-kauz-zurich-2027-01-22",
-  "club": "kauz-zurich",
-  "date": "2027-01-22",
-  "time": "ab 22:00",
-  "title": "kuchenfabrik",
-  "djs": [
-   "Amount",
-   "Aramiss"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619947",
-  "url": "https://www.technoairlines.com/event/kuchenfabrik-kauz-2027-01-22",
   "addedAt": 1798714539001,
   "updatedAt": 1798714539001
  },
@@ -45368,6 +44777,629 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2612691",
   "url": "https://www.technoairlines.com/event/extended-clubnight-hessle-audio-20-echidna-open-ground-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-supermarket-zurich-2027-01-02",
+  "club": "supermarket-zurich",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "Fly on Acid",
+  "djs": [
+   "Niotech",
+   "Patrik Widmer",
+   "mvdi"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2220837",
+  "url": "https://www.technoairlines.com/event/acid-town-supermarket-2026-11-06",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-hive-zurich-2027-01-07",
+  "club": "hive-zurich",
+  "date": "2027-01-07",
+  "time": "ab 22:00",
+  "title": "dihive",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2590003",
+  "url": "https://www.technoairlines.com/event/dihive-hive-2027-01-07",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-hive-zurich-2027-01-08",
+  "club": "hive-zurich",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "Future House",
+  "djs": [
+   "Caromelle"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2598314",
+  "url": "https://www.technoairlines.com/event/future-house-hive-2027-01-08",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kauz-zurich-2027-01-08",
+  "club": "kauz-zurich",
+  "date": "2027-01-08",
+  "time": "ab 22:00",
+  "title": "EXPLICIT",
+  "djs": [
+   "ONX (CH)",
+   "Paulina",
+   "Valkyrion"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602886",
+  "url": "https://www.technoairlines.com/event/explicit-kauz-2027-01-08",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-supermarket-zurich-2027-01-08",
+  "club": "supermarket-zurich",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "Hidden Frequencies",
+  "djs": [
+   "Edgar Peng",
+   "Ambos"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606927",
+  "url": "https://www.technoairlines.com/event/hidden-frequencies-supermarket-2027-01-08",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-exil-zurich-2027-01-09",
+  "club": "exil-zurich",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Choke - local edition",
+  "djs": [
+   "Cortez",
+   "kso12",
+   "Thomas Bianco",
+   "GCOD",
+   "KYLIE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593786",
+  "url": "https://www.technoairlines.com/event/choke-local-edition-exil-2027-01-09",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-supermarket-zurich-2027-01-09",
+  "club": "supermarket-zurich",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Camouflage & Friends",
+  "djs": [
+   "justin case",
+   "Rogi",
+   "ARWIN AZIZ",
+   "Tajara",
+   "Sam Rovisan"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597954",
+  "url": "https://www.technoairlines.com/event/camouflage-friends-supermarket-2027-01-09",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-max-zurich-2027-01-15",
+  "club": "max-zurich",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Closer with Ely Oaks",
+  "djs": [
+   "Ely Oaks"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577511",
+  "url": "https://www.technoairlines.com/event/closer-with-ely-oaks-max-2027-01-15",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-frieda-s-buxe-zurich-2027-01-16",
+  "club": "frieda-s-buxe-zurich",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "groove works with Kr!z",
+  "djs": [
+   "Kr!z"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2586051",
+  "url": "https://www.technoairlines.com/event/groove-works-with-krz-friedas-buxe-2027-01-16",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-kauz-zurich-2027-01-16",
+  "club": "kauz-zurich",
+  "date": "2027-01-16",
+  "time": "ab 22:00",
+  "title": "Urem & FLAVE",
+  "djs": [
+   "FLAVE",
+   "Urem",
+   "Pettinato"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605941",
+  "url": "https://www.technoairlines.com/event/urem-flave-kauz-2027-01-16",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-max-zurich-2027-01-16",
+  "club": "max-zurich",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Subset with Wilkinson // Zurich",
+  "djs": [
+   "Wilkinson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2558714",
+  "url": "https://www.technoairlines.com/event/subset-with-wilkinson-zurich-max-2027-01-16",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-supermarket-zurich-2027-01-16",
+  "club": "supermarket-zurich",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Caprices World Tour",
+  "djs": [
+   "Sweely",
+   "Alci",
+   "Mike The Connector",
+   "Madnax"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606935",
+  "url": "https://www.technoairlines.com/event/caprices-world-tour-supermarket-2027-01-16",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-hive-zurich-2027-01-22",
+  "club": "hive-zurich",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "RUND 11 years with Mira & Chris Schwarzwalder",
+  "djs": [
+   "Mira",
+   "Chris Schwarzwälder",
+   "Natch",
+   "Ruben Coslada"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605441",
+  "url": "https://www.technoairlines.com/event/rund-11-years-with-mira-chris-schwarzwalder-hive-2027-01-22",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-supermarket-zurich-2027-01-23",
+  "club": "supermarket-zurich",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Casa Amigoz",
+  "djs": [
+   "Sam Madi",
+   "Andri"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2597963",
+  "url": "https://www.technoairlines.com/event/casa-amigoz-supermarket-2027-01-23",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-hive-zurich-2027-01-29",
+  "club": "hive-zurich",
+  "date": "2027-01-29",
+  "time": "ab 22:00",
+  "title": "Mad Katz mit Luke Slater & Quest",
+  "djs": [
+   "Quest (IT)",
+   "Luke Slater",
+   "Galopp",
+   "OG Lotti",
+   "Thomas Bianco",
+   "Zsófi",
+   "MARCISM",
+   "Laura Brandgefahr",
+   "Karo Kosmos"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2528852",
+  "url": "https://www.technoairlines.com/event/mad-katz-mit-quest-hive-2027-01-29",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-supermarket-zurich-2027-01-29",
+  "club": "supermarket-zurich",
+  "date": "2027-01-29",
+  "time": "ab 22:00",
+  "title": "We Love",
+  "djs": [
+   "Kellerkind",
+   "Anthik"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2606946",
+  "url": "https://www.technoairlines.com/event/we-love-supermarket-2027-01-29",
+  "addedAt": 1797591261816,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-club04-zurich-2027-01-08",
+  "club": "club04-zurich",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "COARSE - Hard Techno / Industrial",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612220",
+  "url": "https://www.technoairlines.com/event/coarse-hard-techno-industrial-club04-2027-01-08",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-hive-zurich-2027-01-09",
+  "club": "hive-zurich",
+  "date": "2027-01-09",
+  "time": "ab 17:00",
+  "title": "Grundton",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612859",
+  "url": "https://www.technoairlines.com/event/grundton-hive-2027-01-09",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-hive-zurich-2027-01-14",
+  "club": "hive-zurich",
+  "date": "2027-01-14",
+  "time": "ab 21:00",
+  "title": "dihive",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612864",
+  "url": "https://www.technoairlines.com/event/dihive-hive-2027-01-14",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-kauz-zurich-2027-01-15",
+  "club": "kauz-zurich",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "CRiT",
+  "djs": [
+   "Vladimir Ivkovic",
+   "DJ Real Madrid",
+   "CRi",
+   "Princess P"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614770",
+  "url": "https://www.technoairlines.com/event/crit-kauz-2027-01-15",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-hive-zurich-2027-01-15",
+  "club": "hive-zurich",
+  "date": "2027-01-15",
+  "time": "ab 22:00",
+  "title": "Disco Rebels x SHIFT",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612870",
+  "url": "https://www.technoairlines.com/event/disco-rebels-x-shift-hive-2027-01-15",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-hive-zurich-2027-01-16",
+  "club": "hive-zurich",
+  "date": "2027-01-16",
+  "time": "ab 16:00",
+  "title": "Babalu x NYSA",
+  "djs": [
+   "Bloom"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612876",
+  "url": "https://www.technoairlines.com/event/babalu-x-nysa-hive-2027-01-16",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-kauz-zurich-2027-01-20",
+  "club": "kauz-zurich",
+  "date": "2027-01-20",
+  "time": "ab 18:00",
+  "title": "kaltstart",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613490",
+  "url": "https://www.technoairlines.com/event/kaltstart-kauz-2027-01-20",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-kauz-zurich-2027-01-23",
+  "club": "kauz-zurich",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "project indigo",
+  "djs": [
+   "Martinou",
+   "boaksi",
+   "matsssiii",
+   "Mountain People",
+   "sjokomelk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614784",
+  "url": "https://www.technoairlines.com/event/project-indigo-kauz-2027-01-23",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-hive-zurich-2027-01-23",
+  "club": "hive-zurich",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "Around Midnight x presence x Fuchseule",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612878",
+  "url": "https://www.technoairlines.com/event/around-midnight-x-presence-x-fuchseule-hive-2027-01-23",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-max-zurich-2027-02-12",
+  "club": "max-zurich",
+  "date": "2027-02-12",
+  "time": "ab 23:00",
+  "title": "Boiler Room Zurich 2027 - Friday",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605149",
+  "url": "https://www.technoairlines.com/event/boiler-room-zurich-2027-friday-max-2027-02-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-max-zurich-2027-02-13",
+  "club": "max-zurich",
+  "date": "2027-02-13",
+  "time": "ab 23:00",
+  "title": "Boiler Room Zurich 2027 | Saturday",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/boiler-room-zurich-2027-zurich-max-2027-02-13-ChgQ8GKKkBiLyyzfFNtQY",
+  "url": "https://www.technoairlines.com/event/boiler-room-zurich-2027-max-2027-02-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-exil-zurich-2027-01-22",
+  "club": "exil-zurich",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Grüv x EXIL",
+  "djs": [
+   "Matrixxman",
+   "Antigone",
+   "Alex Nantaya"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615983",
+  "url": "https://www.technoairlines.com/event/gruv-x-exil-exil-2027-01-22",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-kaufleuten-zurich-2027-01-22",
+  "club": "kaufleuten-zurich",
+  "date": "2027-01-22",
+  "time": "",
+  "title": "Paul van Dyk at Kaufleuten",
+  "djs": [
+   "Paul van Dyk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.technoairlines.com/event/paul-van-dyk-at-kaufleuten-kaufleuten-2027-01-22",
+  "url": "https://www.technoairlines.com/event/paul-van-dyk-at-kaufleuten-kaufleuten-2027-01-22",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-max-zurich-2027-01-09",
+  "club": "max-zurich",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Opening 2027 with Vendex, Luciid, RIKHTER",
+  "djs": [
+   "Vendex",
+   "Luciid",
+   "RIKHTER",
+   "Megix"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615836",
+  "url": "https://www.technoairlines.com/event/opening-2027-with-vendex-luciid-rikhter-max-2027-01-09",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-supermarket-zurich-2027-01-30",
+  "club": "supermarket-zurich",
+  "date": "2027-01-30",
+  "time": "",
+  "title": "Fatima Hajji at Supermarket",
+  "djs": [
+   "Fatima Hajji"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://fatimahajji.com/",
+  "url": "https://www.technoairlines.com/event/fatima-hajji-at-supermarket-supermarket-2027-01-30",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-halle-622-zurich-2027-02-20",
+  "club": "halle-622-zurich",
+  "date": "2027-02-20",
+  "time": "",
+  "title": "John Summit at Halle 622",
+  "djs": [
+   "John Summit"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.johnsummitmusic.com/ctrl-escape-tour-uk-eu",
+  "url": "https://www.technoairlines.com/event/john-summit-at-halle-622-halle-622-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-kauz-zurich-2027-02-06",
+  "club": "kauz-zurich",
+  "date": "2027-02-06",
+  "time": "ab 14:00",
+  "title": "Nachti × Kauz",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615963",
+  "url": "https://www.technoairlines.com/event/nachti-x-kauz-kauz-2027-02-06",
+  "addedAt": 1798368628728,
+  "updatedAt": 1798368628728
+ },
+ {
+  "id": "p-kauz-zurich-2027-01-09",
+  "club": "kauz-zurich",
+  "date": "2027-01-09",
+  "time": "22:00–07:00",
+  "title": "aftercare",
+  "djs": [
+   "Kneubühler",
+   "Blue Girl",
+   "Lexx",
+   "Palmsi & Tuğba",
+   "Sodapop",
+   "Ponygirl",
+   "Luca Durán",
+   "Bamao Yendé"
+  ],
+  "price": "30 CHF",
+  "priceMin": 30,
+  "ticketUrl": "https://ra.co/events/2619229",
+  "url": "https://www.technoairlines.com/event/aftercare-kauz-2027-01-09",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-kauz-zurich-2027-01-22",
+  "club": "kauz-zurich",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "kuchenfabrik",
+  "djs": [
+   "Amount",
+   "Aramiss"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619947",
+  "url": "https://www.technoairlines.com/event/kuchenfabrik-kauz-2027-01-22",
+  "addedAt": 1798714539001,
+  "updatedAt": 1798714539001
+ },
+ {
+  "id": "p-max-zurich-2027-02-27",
+  "club": "max-zurich",
+  "date": "2027-02-27",
+  "time": "23:00–04:30",
+  "title": "Closer with Toby Romeo",
+  "djs": [
+   "Toby Romeo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2604234",
+  "url": "https://www.technoairlines.com/event/closer-with-toby-romeo-max-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-hive-zurich-2027-02-26",
+  "club": "hive-zurich",
+  "date": "2027-02-26",
+  "time": "23:00–09:00",
+  "title": "MAD KATZ mit AMORAL",
+  "djs": [
+   "AMORAL"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2593861",
+  "url": "https://www.technoairlines.com/event/mad-katz-mit-amoral-hive-2027-02-26",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
