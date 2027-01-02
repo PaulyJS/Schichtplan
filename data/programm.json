@@ -7093,24 +7093,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-salon-des-amateurs-dusseldorf-2027-01-22",
-  "club": "salon-des-amateurs-dusseldorf",
-  "date": "2027-01-22",
-  "time": "ab 22:00",
-  "title": "Clubnight with VRIL (live)",
-  "djs": [
-   ".VRIL",
-   "Voltmar",
-   "Teuro"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2576568",
-  "url": "https://www.technoairlines.com/event/clubnight-with-vril-live-salon-des-amateurs-2027-01-22",
-  "addedAt": 1797504882451,
-  "updatedAt": 1797504882451
- },
- {
   "id": "p-smolna-warschau-2027-01-22",
   "club": "smolna-warschau",
   "date": "2027-01-22",
@@ -44257,6 +44239,41 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2619507",
   "url": "https://www.technoairlines.com/event/theorem-public-sphere-01-w-victor-magic-power-yamamori-tengu-2027-01-30",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-salon-des-amateurs-dusseldorf-2027-01-22",
+  "club": "salon-des-amateurs-dusseldorf",
+  "date": "2027-01-22",
+  "time": "ab 22:00",
+  "title": "Clubnight with VRIL (live)",
+  "djs": [
+   ".VRIL",
+   "Voltmar",
+   "Teuro"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2576568",
+  "url": "https://www.technoairlines.com/event/clubnight-with-vril-live-salon-des-amateurs-2027-01-22",
+  "addedAt": 1797504882451,
+  "updatedAt": 1797504882451
+ },
+ {
+  "id": "p-salon-des-amateurs-dusseldorf-2027-02-27",
+  "club": "salon-des-amateurs-dusseldorf",
+  "date": "2027-02-27",
+  "time": "ab 22:00",
+  "title": "Clubnight with Kris Baha (live)",
+  "djs": [
+   "Kris Baha",
+   "Voltmar"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601109",
+  "url": "https://www.technoairlines.com/event/clubnight-with-kris-baha-live-salon-des-amateurs-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
