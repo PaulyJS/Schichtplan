@@ -10360,22 +10360,6 @@
   "updatedAt": 1798628018517
  },
  {
-  "id": "p-gotec-karlsruhe-2027-01-30",
-  "club": "gotec-karlsruhe",
-  "date": "2027-01-30",
-  "time": "ab 20:30",
-  "title": "Nicolas Julian: All Night Long",
-  "djs": [
-   "Nicolas Julian"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/event/nicolas-julian-all-night-long/01a2198b-c148-700f-bf76-6e9f92449edd",
-  "url": "https://www.technoairlines.com/event/nicolas-julian-all-night-long-gotec-2027-01-30",
-  "addedAt": 1797505047324,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-gut-level-sheffield-2027-01-30",
   "club": "gut-level-sheffield",
   "date": "2027-01-30",
@@ -44488,6 +44472,38 @@
   "priceMin": null,
   "ticketUrl": "https://bgc.li/liB/MUAx5W0b",
   "url": "https://www.technoairlines.com/event/rx-clubnight-oscar-mulero-flux-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-gotec-karlsruhe-2027-01-30",
+  "club": "gotec-karlsruhe",
+  "date": "2027-01-30",
+  "time": "ab 20:30",
+  "title": "Nicolas Julian: All Night Long",
+  "djs": [
+   "Nicolas Julian"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/event/nicolas-julian-all-night-long/01a2198b-c148-700f-bf76-6e9f92449edd",
+  "url": "https://www.technoairlines.com/event/nicolas-julian-all-night-long-gotec-2027-01-30",
+  "addedAt": 1797505047324,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-gotec-karlsruhe-2027-02-27",
+  "club": "gotec-karlsruhe",
+  "date": "2027-02-27",
+  "time": "ab 14:00",
+  "title": "MARLON HOFFSTADT and more... DAYTIME!",
+  "djs": [
+   "Marlon Hoffstadt"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/marlon-hoffstadt-and-more-daytime-karlsruhe-gotec-club-2027-02-27-Ci2JZEGNrE8qtXg7YMDeY",
+  "url": "https://www.technoairlines.com/event/marlon-hoffstadt-and-more-daytime-gotec-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
