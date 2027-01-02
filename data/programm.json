@@ -1885,23 +1885,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-climax-institutes-stuttgart-2027-01-16",
-  "club": "climax-institutes-stuttgart",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "DANSE AVEC MOI w/Schlepp Geist (Ritter Butzke)",
-  "djs": [
-   "Chamelio 3000",
-   "Schlepp Geist"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2609483",
-  "url": "https://www.technoairlines.com/event/danse-avec-moi-climax-institutes-2027-01-16",
-  "addedAt": 1797504873288,
-  "updatedAt": 1798800802213
- },
- {
   "id": "p-control-club-bukarest-2027-01-16",
   "club": "control-club-bukarest",
   "date": "2027-01-16",
@@ -1976,42 +1959,6 @@
   "url": "https://www.technoairlines.com/event/ashx-the-heat-forge-club-2027-01-16",
   "addedAt": 1797591352831,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-fridas-pier-stuttgart-2027-01-16",
-  "club": "fridas-pier-stuttgart",
-  "date": "2027-01-16",
-  "time": "ab 16:00",
-  "title": "in.between [daytime event 16:00-22:00]",
-  "djs": [
-   "Mira",
-   "Chris Schwarzwälder",
-   "DIEGÖ"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2582377",
-  "url": "https://www.technoairlines.com/event/in-between-fridas-pier-2027-01-16",
-  "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
- },
- {
-  "id": "p-fridas-pier-stuttgart-2027-01-16-2",
-  "club": "fridas-pier-stuttgart",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "Pan-Pot [RE-OPENING 2027]",
-  "djs": [
-   "Pan-Pot",
-   "Bjørnson",
-   "Chris Hirose"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2582381",
-  "url": "https://www.technoairlines.com/event/pan-pot-re-opening-2027-fridas-pier-2027-01-16",
-  "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
  },
  {
   "id": "p-frieda-s-buxe-zurich-2027-01-16",
@@ -2655,23 +2602,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-climax-institutes-stuttgart-2027-01-22",
-  "club": "climax-institutes-stuttgart",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "WORN-OUT",
-  "djs": [
-   "Roseen",
-   "VAN HEGEN"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602342",
-  "url": "https://www.technoairlines.com/event/worn-out-climax-institutes-2027-01-22",
-  "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
- },
- {
   "id": "p-das-zimmer-mannheim-2027-01-22",
   "club": "das-zimmer-mannheim",
   "date": "2027-01-22",
@@ -3135,20 +3065,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-climax-institutes-stuttgart-2027-01-23",
-  "club": "climax-institutes-stuttgart",
-  "date": "2027-01-23",
-  "time": "ab 23:00",
-  "title": "HSTLR SERIES",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605847",
-  "url": "https://www.technoairlines.com/event/hstlr-series-climax-institutes-2027-01-23",
-  "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
- },
- {
   "id": "p-depo-klub-zagreb-2027-01-23",
   "club": "depo-klub-zagreb",
   "date": "2027-01-23",
@@ -3166,20 +3082,6 @@
   "url": "https://www.technoairlines.com/event/powercore-rave-4th-anniversary-zagreb-depo-klub-2027-01-23",
   "addedAt": 1797591437030,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-fridas-pier-stuttgart-2027-01-23",
-  "club": "fridas-pier-stuttgart",
-  "date": "2027-01-23",
-  "time": "ab 22:00",
-  "title": "RAZZIA x PLÖTZLICH",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608339",
-  "url": "https://www.technoairlines.com/event/razzia-x-plotzlich-fridas-pier-2027-01-23",
-  "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
  },
  {
   "id": "p-fuse-brussel-2027-01-23",
@@ -4048,25 +3950,6 @@
   "url": "https://www.technoairlines.com/event/glue-x-gegen-peti-kupe-2027-01-29",
   "addedAt": 1797591437030,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-romantica-stuttgart-2027-01-29",
-  "club": "romantica-stuttgart",
-  "date": "2027-01-29",
-  "time": "ab 23:59",
-  "title": "Entrance",
-  "djs": [
-   "Angel K",
-   "Grenouillette",
-   "Hjalte",
-   "Stereo Visions"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607733",
-  "url": "https://www.technoairlines.com/event/entrance-romantica-2027-01-29",
-  "addedAt": 1797504873288,
-  "updatedAt": 1797850290049
  },
  {
   "id": "p-sneaky-pete-s-edinburgh-2027-01-29",
@@ -5046,26 +4929,6 @@
   "url": "https://www.technoairlines.com/event/metodika-techno-w-danny-wabbit-de-forge-club-2027-02-05",
   "addedAt": 1797591352831,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-fridas-pier-stuttgart-2027-02-05",
-  "club": "fridas-pier-stuttgart",
-  "date": "2027-02-05",
-  "time": "ab 22:00",
-  "title": "DACHSESSION",
-  "djs": [
-   "CHIEF QUEEF",
-   "LEXII.",
-   "Gina Demarchi",
-   "Joy Boy",
-   "DJ BREXIT"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607104",
-  "url": "https://www.technoairlines.com/event/dachsession-fridas-pier-2027-02-05",
-  "addedAt": 1797504873288,
-  "updatedAt": 1797504873288
  },
  {
   "id": "p-gare-porto-porto-2027-02-05",
@@ -7600,143 +7463,6 @@
   "updatedAt": 1798023084487
  },
  {
-  "id": "p-climax-institutes-stuttgart-2027-01-07",
-  "club": "climax-institutes-stuttgart",
-  "date": "2027-01-07",
-  "time": "ab 22:00",
-  "title": "Appetizer - Neujahrsempfang",
-  "djs": [
-   "Magia Mafia",
-   "Kate no Sleep",
-   "andisis"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614315",
-  "url": "https://www.technoairlines.com/event/appetizer-neujahrsempfang-climax-institutes-2027-01-07",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-climax-institutes-stuttgart-2027-01-15",
-  "club": "climax-institutes-stuttgart",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "VIBRATION",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613555",
-  "url": "https://www.technoairlines.com/event/vibration-climax-institutes-2027-01-15",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-climax-institutes-stuttgart-2027-01-21",
-  "club": "climax-institutes-stuttgart",
-  "date": "2027-01-21",
-  "time": "ab 22:00",
-  "title": "Appetizer - SABEE & Kate no Sleep",
-  "djs": [
-   "SABEE",
-   "Kate no Sleep"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614323",
-  "url": "https://www.technoairlines.com/event/appetizer-sabee-kate-no-sleep-climax-institutes-2027-01-21",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-lehmann-club-stuttgart-2027-02-05",
-  "club": "lehmann-club-stuttgart",
-  "date": "2027-02-05",
-  "time": "ab 22:00",
-  "title": "HARDCORE GENERATORS x SUBLAND",
-  "djs": [
-   "Art of Fighters",
-   "Stormtrooper",
-   "Acriter",
-   "Barebone",
-   "Pada"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613835",
-  "url": "https://www.technoairlines.com/event/hardcore-generators-x-subland-lehmann-club-2027-02-05",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-fridas-pier-stuttgart-2027-02-06",
-  "club": "fridas-pier-stuttgart",
-  "date": "2027-02-06",
-  "time": "ab 20:00",
-  "title": "Discotronic Night pres. Extrawelt & Marius Lehnert",
-  "djs": [
-   "Extrawelt",
-   "Marius Lehnert"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614731",
-  "url": "https://www.technoairlines.com/event/discotronic-night-pres-extrawelt-marius-lehnert-fridas-pier-2027-02-06",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-fridas-pier-stuttgart-2027-02-12",
-  "club": "fridas-pier-stuttgart",
-  "date": "2027-02-12",
-  "time": "ab 22:00",
-  "title": "LANGEWEILE KOLLEKTIV x SOURIS KOLLEKTIV",
-  "djs": [
-   "Kos:mo",
-   "Cøral Negrø"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/langeweile-kollektiv-x-souris-kollektiv-stuttgart-fridas-pier-2027-02-12-Ci6uR4LwjjxNCiswocgDP",
-  "url": "https://www.technoairlines.com/event/langeweile-kollektiv-x-souris-kollektiv-fridas-pier-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-fridas-pier-stuttgart-2027-02-13",
-  "club": "fridas-pier-stuttgart",
-  "date": "2027-02-13",
-  "time": "ab 16:00",
-  "title": "in.between pres. Marek Hemmann (LIVE) [16:00 - 22:00 Uhr]",
-  "djs": [
-   "Marek Hemmann",
-   "Alexander Maier"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613869",
-  "url": "https://www.technoairlines.com/event/in-between-pres-marek-hemmann-live-1600-2200-uhr-fridas-pier-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-fridas-pier-stuttgart-2027-02-13-2",
-  "club": "fridas-pier-stuttgart",
-  "date": "2027-02-13",
-  "time": "ab 23:00",
-  "title": "The Tunegirl",
-  "djs": [
-   "Townes",
-   "LEO TIGER"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613892",
-  "url": "https://www.technoairlines.com/event/the-tunegirl-fridas-pier-2027-02-13",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
   "id": "p-open-ground-wuppertal-2027-02-13",
   "club": "open-ground-wuppertal",
   "date": "2027-02-13",
@@ -8975,41 +8701,6 @@
   "ticketUrl": "https://ra.co/events/2611938",
   "url": "https://www.technoairlines.com/event/peace-harmony-concert-clubnight-elipamanoke-2027-01-08",
   "addedAt": 1798109577670,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-climax-institutes-stuttgart-2027-01-02",
-  "club": "climax-institutes-stuttgart",
-  "date": "2027-01-02",
-  "time": "ab 23:00",
-  "title": "FLUID with MARTINA., Martin Rapp, MCG",
-  "djs": [
-   "MCG",
-   "MARTINA.",
-   "Martin Rapp"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616499",
-  "url": "https://www.technoairlines.com/event/fluid-with-martina-martin-rapp-mcg-climax-institutes-2027-01-02",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-climax-institutes-stuttgart-2027-01-08",
-  "club": "climax-institutes-stuttgart",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "COME Together Showcase x Climax Institutes",
-  "djs": [
-   "Martin Mind",
-   "Tyson Rodenfeld"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2620648",
-  "url": "https://www.technoairlines.com/event/come-together-showcase-x-climax-institutes-climax-institutes-2027-01-08",
-  "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
  {
@@ -10485,23 +10176,6 @@
   "updatedAt": 1798282276846
  },
  {
-  "id": "p-fridas-pier-stuttgart-2027-02-20",
-  "club": "fridas-pier-stuttgart",
-  "date": "2027-02-20",
-  "time": "ab 22:00",
-  "title": "Space 92",
-  "djs": [
-   "Space 92",
-   "Bjørnson"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613871",
-  "url": "https://www.technoairlines.com/event/space-92-fridas-pier-2027-02-20",
-  "addedAt": 1798282276846,
-  "updatedAt": 1798282276846
- },
- {
   "id": "p-azimut-turin-2027-02-20",
   "club": "azimut-turin",
   "date": "2027-02-20",
@@ -10984,23 +10658,6 @@
   "updatedAt": 1798455163690
  },
  {
-  "id": "p-romantica-stuttgart-2027-01-08",
-  "club": "romantica-stuttgart",
-  "date": "2027-01-08",
-  "time": "23:59–08:00",
-  "title": "Rythmo with Patrick Zigon (Traumraum · Konstanz)",
-  "djs": [
-   "Patrick Zigon",
-   "Jochen Junker"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618075",
-  "url": "https://www.technoairlines.com/event/rythmo-with-patrick-zigon-traumraum-%c2%b7-konstanz-romantica-2027-01-08",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
- },
- {
   "id": "p-left-bank-tiflis-2027-01-02",
   "club": "left-bank-tiflis",
   "date": "2027-01-02",
@@ -11172,27 +10829,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2618568",
   "url": "https://www.technoairlines.com/event/between-x-technik-elipamanoke-2027-01-27",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
-  "id": "p-romantica-stuttgart-2027-01-02",
-  "club": "romantica-stuttgart",
-  "date": "2027-01-02",
-  "time": "23:59–08:00",
-  "title": "ROMANZE meets HERTZWÄRTS KOLLEKTIV",
-  "djs": [
-   "Anica",
-   "Grenouillette",
-   "Carl Crocs",
-   "JOJO 909",
-   "ANOKI",
-   "ONEIREID"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619053",
-  "url": "https://www.technoairlines.com/event/romanze-meets-hertzwarts-kollektiv-romantica-2027-01-02",
   "addedAt": 1798541560985,
   "updatedAt": 1798541560985
  },
@@ -11943,92 +11579,6 @@
   "updatedAt": 1798628018517
  },
  {
-  "id": "p-romantica-stuttgart-2027-01-03",
-  "club": "romantica-stuttgart",
-  "date": "2027-01-03",
-  "time": "ab 23:30",
-  "title": "BUNTER HUND am SONNTAG mit VIKOSH",
-  "djs": [
-   "VIKOSH"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619051",
-  "url": "https://www.technoairlines.com/event/bunter-hund-am-sonntag-mit-vikosh-romantica-2027-01-03",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-lehmann-club-stuttgart-2027-01-08",
-  "club": "lehmann-club-stuttgart",
-  "date": "2027-01-08",
-  "time": "ab 23:59",
-  "title": "LEHMANN SCHRANZNACHT",
-  "djs": [
-   "Ornella",
-   "Nachtigaller",
-   "EDNA",
-   "GAAAS"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619616",
-  "url": "https://www.technoairlines.com/event/lehmann-schranznacht-lehmann-club-2027-01-08",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-lehmann-club-stuttgart-2027-01-09",
-  "club": "lehmann-club-stuttgart",
-  "date": "2027-01-09",
-  "time": "ab 23:59",
-  "title": "Deborah De Luca + SUPPORT",
-  "djs": [
-   "Deborah De Luca"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619621",
-  "url": "https://www.technoairlines.com/event/deborah-de-luca-support-lehmann-club-2027-01-09",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-lehmann-club-stuttgart-2027-01-16",
-  "club": "lehmann-club-stuttgart",
-  "date": "2027-01-16",
-  "time": "ab 23:59",
-  "title": "Lehmann ClubNACHT with Oscar Mulero, VIL, Yasmin Regisford, ROT.TON",
-  "djs": [
-   "Oscar Mulero",
-   "VIL (PT)",
-   "Yasmin Regisford",
-   "ROT.TON"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619627",
-  "url": "https://www.technoairlines.com/event/lehmann-clubnacht-with-oscar-mulero-vil-yasmin-regisford-rot-ton-lehmann-club-2027-01-16",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-lehmann-club-stuttgart-2027-01-29",
-  "club": "lehmann-club-stuttgart",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "LEHMANN CONCRETE with Natte Visstick",
-  "djs": [
-   "Natte Visstick"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2619628",
-  "url": "https://www.technoairlines.com/event/lehmann-concrete-with-natte-visstick-lehmann-club-2027-01-29",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
   "id": "p-grelle-forelle-wien-2027-01-22",
   "club": "grelle-forelle-wien",
   "date": "2027-01-22",
@@ -12548,24 +12098,6 @@
   "ticketUrl": "https://ra.co/events/2596885",
   "url": "https://www.technoairlines.com/event/nuet-indira-paganotto-berns-salonger-2027-02-26",
   "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-climax-institutes-stuttgart-2027-01-09",
-  "club": "climax-institutes-stuttgart",
-  "date": "2027-01-09",
-  "time": "23:00–08:00",
-  "title": "INTRODUCE X ROTES RAUSCHEN",
-  "djs": [
-   "Thorsten Graeber",
-   "Bine Coppola",
-   "Marius Sandrø"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615036",
-  "url": "https://www.technoairlines.com/event/introduce-x-rotes-rauschen-climax-institutes-2027-01-08",
-  "addedAt": 1798109577670,
   "updatedAt": 1798800802213
  },
  {
@@ -45318,6 +44850,490 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2605333",
   "url": "https://www.technoairlines.com/event/klub-camina-dj-schnake-all-night-long-tba-karmen-camina-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-climax-institutes-stuttgart-2027-01-16",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "DANSE AVEC MOI w/Schlepp Geist (Ritter Butzke)",
+  "djs": [
+   "Chamelio 3000",
+   "Schlepp Geist"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2609483",
+  "url": "https://www.technoairlines.com/event/danse-avec-moi-climax-institutes-2027-01-16",
+  "addedAt": 1797504873288,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-01-16",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-01-16",
+  "time": "ab 16:00",
+  "title": "in.between [daytime event 16:00-22:00]",
+  "djs": [
+   "Mira",
+   "Chris Schwarzwälder",
+   "DIEGÖ"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582377",
+  "url": "https://www.technoairlines.com/event/in-between-fridas-pier-2027-01-16",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-01-16-2",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Pan-Pot [RE-OPENING 2027]",
+  "djs": [
+   "Pan-Pot",
+   "Bjørnson",
+   "Chris Hirose"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582381",
+  "url": "https://www.technoairlines.com/event/pan-pot-re-opening-2027-fridas-pier-2027-01-16",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
+  "id": "p-climax-institutes-stuttgart-2027-01-22",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "WORN-OUT",
+  "djs": [
+   "Roseen",
+   "VAN HEGEN"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602342",
+  "url": "https://www.technoairlines.com/event/worn-out-climax-institutes-2027-01-22",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
+  "id": "p-climax-institutes-stuttgart-2027-01-23",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-23",
+  "time": "ab 23:00",
+  "title": "HSTLR SERIES",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605847",
+  "url": "https://www.technoairlines.com/event/hstlr-series-climax-institutes-2027-01-23",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-01-23",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-01-23",
+  "time": "ab 22:00",
+  "title": "RAZZIA x PLÖTZLICH",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608339",
+  "url": "https://www.technoairlines.com/event/razzia-x-plotzlich-fridas-pier-2027-01-23",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
+  "id": "p-romantica-stuttgart-2027-01-29",
+  "club": "romantica-stuttgart",
+  "date": "2027-01-29",
+  "time": "ab 23:59",
+  "title": "Entrance",
+  "djs": [
+   "Angel K",
+   "Grenouillette",
+   "Hjalte",
+   "Stereo Visions"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607733",
+  "url": "https://www.technoairlines.com/event/entrance-romantica-2027-01-29",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797850290049
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-02-05",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-02-05",
+  "time": "ab 22:00",
+  "title": "DACHSESSION",
+  "djs": [
+   "CHIEF QUEEF",
+   "LEXII.",
+   "Gina Demarchi",
+   "Joy Boy",
+   "DJ BREXIT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607104",
+  "url": "https://www.technoairlines.com/event/dachsession-fridas-pier-2027-02-05",
+  "addedAt": 1797504873288,
+  "updatedAt": 1797504873288
+ },
+ {
+  "id": "p-climax-institutes-stuttgart-2027-01-07",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-07",
+  "time": "ab 22:00",
+  "title": "Appetizer - Neujahrsempfang",
+  "djs": [
+   "Magia Mafia",
+   "Kate no Sleep",
+   "andisis"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614315",
+  "url": "https://www.technoairlines.com/event/appetizer-neujahrsempfang-climax-institutes-2027-01-07",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-climax-institutes-stuttgart-2027-01-15",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "VIBRATION",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613555",
+  "url": "https://www.technoairlines.com/event/vibration-climax-institutes-2027-01-15",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-climax-institutes-stuttgart-2027-01-21",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-21",
+  "time": "ab 22:00",
+  "title": "Appetizer - SABEE & Kate no Sleep",
+  "djs": [
+   "SABEE",
+   "Kate no Sleep"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614323",
+  "url": "https://www.technoairlines.com/event/appetizer-sabee-kate-no-sleep-climax-institutes-2027-01-21",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-lehmann-club-stuttgart-2027-02-05",
+  "club": "lehmann-club-stuttgart",
+  "date": "2027-02-05",
+  "time": "ab 22:00",
+  "title": "HARDCORE GENERATORS x SUBLAND",
+  "djs": [
+   "Art of Fighters",
+   "Stormtrooper",
+   "Acriter",
+   "Barebone",
+   "Pada"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613835",
+  "url": "https://www.technoairlines.com/event/hardcore-generators-x-subland-lehmann-club-2027-02-05",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-02-06",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-02-06",
+  "time": "ab 20:00",
+  "title": "Discotronic Night pres. Extrawelt & Marius Lehnert",
+  "djs": [
+   "Extrawelt",
+   "Marius Lehnert"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614731",
+  "url": "https://www.technoairlines.com/event/discotronic-night-pres-extrawelt-marius-lehnert-fridas-pier-2027-02-06",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-02-12",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-02-12",
+  "time": "ab 22:00",
+  "title": "LANGEWEILE KOLLEKTIV x SOURIS KOLLEKTIV",
+  "djs": [
+   "Kos:mo",
+   "Cøral Negrø"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/langeweile-kollektiv-x-souris-kollektiv-stuttgart-fridas-pier-2027-02-12-Ci6uR4LwjjxNCiswocgDP",
+  "url": "https://www.technoairlines.com/event/langeweile-kollektiv-x-souris-kollektiv-fridas-pier-2027-02-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-02-13",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-02-13",
+  "time": "ab 16:00",
+  "title": "in.between pres. Marek Hemmann (LIVE) [16:00 - 22:00 Uhr]",
+  "djs": [
+   "Marek Hemmann",
+   "Alexander Maier"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613869",
+  "url": "https://www.technoairlines.com/event/in-between-pres-marek-hemmann-live-1600-2200-uhr-fridas-pier-2027-02-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-02-13-2",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-02-13",
+  "time": "ab 23:00",
+  "title": "The Tunegirl",
+  "djs": [
+   "Townes",
+   "LEO TIGER"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613892",
+  "url": "https://www.technoairlines.com/event/the-tunegirl-fridas-pier-2027-02-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-climax-institutes-stuttgart-2027-01-02",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "FLUID with MARTINA., Martin Rapp, MCG",
+  "djs": [
+   "MCG",
+   "MARTINA.",
+   "Martin Rapp"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616499",
+  "url": "https://www.technoairlines.com/event/fluid-with-martina-martin-rapp-mcg-climax-institutes-2027-01-02",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-climax-institutes-stuttgart-2027-01-08",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "COME Together Showcase x Climax Institutes",
+  "djs": [
+   "Martin Mind",
+   "Tyson Rodenfeld"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2620648",
+  "url": "https://www.technoairlines.com/event/come-together-showcase-x-climax-institutes-climax-institutes-2027-01-08",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-02-20",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-02-20",
+  "time": "ab 22:00",
+  "title": "Space 92",
+  "djs": [
+   "Space 92",
+   "Bjørnson"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613871",
+  "url": "https://www.technoairlines.com/event/space-92-fridas-pier-2027-02-20",
+  "addedAt": 1798282276846,
+  "updatedAt": 1798282276846
+ },
+ {
+  "id": "p-romantica-stuttgart-2027-01-08",
+  "club": "romantica-stuttgart",
+  "date": "2027-01-08",
+  "time": "23:59–08:00",
+  "title": "Rythmo with Patrick Zigon (Traumraum · Konstanz)",
+  "djs": [
+   "Patrick Zigon",
+   "Jochen Junker"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618075",
+  "url": "https://www.technoairlines.com/event/rythmo-with-patrick-zigon-traumraum-%c2%b7-konstanz-romantica-2027-01-08",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-romantica-stuttgart-2027-01-02",
+  "club": "romantica-stuttgart",
+  "date": "2027-01-02",
+  "time": "23:59–08:00",
+  "title": "ROMANZE meets HERTZWÄRTS KOLLEKTIV",
+  "djs": [
+   "Anica",
+   "Grenouillette",
+   "Carl Crocs",
+   "JOJO 909",
+   "ANOKI",
+   "ONEIREID"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619053",
+  "url": "https://www.technoairlines.com/event/romanze-meets-hertzwarts-kollektiv-romantica-2027-01-02",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-romantica-stuttgart-2027-01-03",
+  "club": "romantica-stuttgart",
+  "date": "2027-01-03",
+  "time": "ab 23:30",
+  "title": "BUNTER HUND am SONNTAG mit VIKOSH",
+  "djs": [
+   "VIKOSH"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619051",
+  "url": "https://www.technoairlines.com/event/bunter-hund-am-sonntag-mit-vikosh-romantica-2027-01-03",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-lehmann-club-stuttgart-2027-01-08",
+  "club": "lehmann-club-stuttgart",
+  "date": "2027-01-08",
+  "time": "ab 23:59",
+  "title": "LEHMANN SCHRANZNACHT",
+  "djs": [
+   "Ornella",
+   "Nachtigaller",
+   "EDNA",
+   "GAAAS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619616",
+  "url": "https://www.technoairlines.com/event/lehmann-schranznacht-lehmann-club-2027-01-08",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-lehmann-club-stuttgart-2027-01-09",
+  "club": "lehmann-club-stuttgart",
+  "date": "2027-01-09",
+  "time": "ab 23:59",
+  "title": "Deborah De Luca + SUPPORT",
+  "djs": [
+   "Deborah De Luca"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619621",
+  "url": "https://www.technoairlines.com/event/deborah-de-luca-support-lehmann-club-2027-01-09",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-lehmann-club-stuttgart-2027-01-16",
+  "club": "lehmann-club-stuttgart",
+  "date": "2027-01-16",
+  "time": "ab 23:59",
+  "title": "Lehmann ClubNACHT with Oscar Mulero, VIL, Yasmin Regisford, ROT.TON",
+  "djs": [
+   "Oscar Mulero",
+   "VIL (PT)",
+   "Yasmin Regisford",
+   "ROT.TON"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619627",
+  "url": "https://www.technoairlines.com/event/lehmann-clubnacht-with-oscar-mulero-vil-yasmin-regisford-rot-ton-lehmann-club-2027-01-16",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-lehmann-club-stuttgart-2027-01-29",
+  "club": "lehmann-club-stuttgart",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "LEHMANN CONCRETE with Natte Visstick",
+  "djs": [
+   "Natte Visstick"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2619628",
+  "url": "https://www.technoairlines.com/event/lehmann-concrete-with-natte-visstick-lehmann-club-2027-01-29",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-climax-institutes-stuttgart-2027-01-09",
+  "club": "climax-institutes-stuttgart",
+  "date": "2027-01-09",
+  "time": "23:00–08:00",
+  "title": "INTRODUCE X ROTES RAUSCHEN",
+  "djs": [
+   "Thorsten Graeber",
+   "Bine Coppola",
+   "Marius Sandrø"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615036",
+  "url": "https://www.technoairlines.com/event/introduce-x-rotes-rauschen-climax-institutes-2027-01-08",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-fridas-pier-stuttgart-2027-02-27",
+  "club": "fridas-pier-stuttgart",
+  "date": "2027-02-27",
+  "time": "ab 22:00",
+  "title": "Karotte'S BIRTHDAY",
+  "djs": [
+   "Karotte"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613878",
+  "url": "https://www.technoairlines.com/event/karottes-birthday-fridas-pier-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
