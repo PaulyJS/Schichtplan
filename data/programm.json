@@ -10941,20 +10941,6 @@
   "updatedAt": 1797504554631
  },
  {
-  "id": "p-club-paula-dresden-2027-01-30",
-  "club": "club-paula-dresden",
-  "date": "2027-01-30",
-  "time": "ab 22:00",
-  "title": "INTO THE GROOVE with LOVRA",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2587406",
-  "url": "https://www.technoairlines.com/event/into-the-groove-with-lovra-club-paula-2027-01-30",
-  "addedAt": 1797504985525,
-  "updatedAt": 1797504985525
- },
- {
   "id": "p-clwd-sofia-2027-01-30",
   "club": "clwd-sofia",
   "date": "2027-01-30",
@@ -13447,20 +13433,6 @@
   "url": "https://www.technoairlines.com/event/cdvr-5-years-with-magda-cadavra-2027-02-06",
   "addedAt": 1797591685020,
   "updatedAt": 1798023364839
- },
- {
-  "id": "p-club-paula-dresden-2027-02-06",
-  "club": "club-paula-dresden",
-  "date": "2027-02-06",
-  "time": "ab 18:00",
-  "title": "Cups before Drops",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610966",
-  "url": "https://www.technoairlines.com/event/cups-before-drops-club-paula-2027-02-06",
-  "addedAt": 1797504985525,
-  "updatedAt": 1797504985525
  },
  {
   "id": "p-culture-box-kopenhagen-2027-02-06",
@@ -27663,27 +27635,6 @@
   "priceMin": null,
   "ticketUrl": "https://www.skiddle.com/whats-on/Birmingham/LAB11/Liquid-Frequency-Presents-Grant-Dell-At-Lab11/43251602/?sktag=15926",
   "url": "https://www.technoairlines.com/event/liquid-frequency-presents-grant-dell-at-lab11-lab11-2027-01-22",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
-  "id": "p-strasse-e-dresden-2027-01-09",
-  "club": "strasse-e-dresden",
-  "date": "2027-01-09",
-  "time": "ab 22:00",
-  "title": "NOSTALGIA - MEGA 90er RAVE",
-  "djs": [
-   "Guru Josh Project",
-   "DJ Falk",
-   "Danny P",
-   "NOSTALGIA DJ Team",
-   "Zoundshine",
-   "Speedraver"
-  ],
-  "price": "ab 18,90 €",
-  "priceMin": 18.9,
-  "ticketUrl": "https://www.eventim.de/noapp/event/22152061/",
-  "url": "https://www.mvp.de/dresden/veranstaltungen/nostalgia-mega-90er-rave/",
   "addedAt": 1798628018517,
   "updatedAt": 1798628018517
  },
@@ -44206,6 +44157,71 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2597130",
   "url": "https://www.technoairlines.com/event/only-music-can-save-us-galerie-kurzweil-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-club-paula-dresden-2027-01-30",
+  "club": "club-paula-dresden",
+  "date": "2027-01-30",
+  "time": "ab 22:00",
+  "title": "INTO THE GROOVE with LOVRA",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2587406",
+  "url": "https://www.technoairlines.com/event/into-the-groove-with-lovra-club-paula-2027-01-30",
+  "addedAt": 1797504985525,
+  "updatedAt": 1797504985525
+ },
+ {
+  "id": "p-club-paula-dresden-2027-02-06",
+  "club": "club-paula-dresden",
+  "date": "2027-02-06",
+  "time": "ab 18:00",
+  "title": "Cups before Drops",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610966",
+  "url": "https://www.technoairlines.com/event/cups-before-drops-club-paula-2027-02-06",
+  "addedAt": 1797504985525,
+  "updatedAt": 1797504985525
+ },
+ {
+  "id": "p-strasse-e-dresden-2027-01-09",
+  "club": "strasse-e-dresden",
+  "date": "2027-01-09",
+  "time": "ab 22:00",
+  "title": "NOSTALGIA - MEGA 90er RAVE",
+  "djs": [
+   "Guru Josh Project",
+   "DJ Falk",
+   "Danny P",
+   "NOSTALGIA DJ Team",
+   "Zoundshine",
+   "Speedraver"
+  ],
+  "price": "ab 18,90 €",
+  "priceMin": 18.9,
+  "ticketUrl": "https://www.eventim.de/noapp/event/22152061/",
+  "url": "https://www.mvp.de/dresden/veranstaltungen/nostalgia-mega-90er-rave/",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-club-paula-dresden-2027-02-27",
+  "club": "club-paula-dresden",
+  "date": "2027-02-27",
+  "time": "",
+  "title": "Extrawelt at Club Paula",
+  "djs": [
+   "Extrawelt"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.extrawelt.com/live.html",
+  "url": "https://www.technoairlines.com/event/extrawelt-at-club-paula-club-paula-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
