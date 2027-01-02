@@ -90,24 +90,6 @@
   "updatedAt": 1797505326336
  },
  {
-  "id": "p-das-werk-wien-2027-01-02",
-  "club": "das-werk-wien",
-  "date": "2027-01-02",
-  "time": "ab 23:00",
-  "title": "TECHNO OBSCENE #37",
-  "djs": [
-   "Albin Brezlan",
-   "Dana Melissa",
-   "Huebl"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2603713",
-  "url": "https://www.technoairlines.com/event/techno-obscene-37-nine-o-nine-x-lsh-das-werk-wien-das-werk-2027-01-02",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-jasna-1-warschau-2027-01-02",
   "club": "jasna-1-warschau",
   "date": "2027-01-02",
@@ -224,20 +206,6 @@
   "url": "https://www.technoairlines.com/event/hobbes-music-x-noetic-rhythm-first-footing-payback-party-limited-fre-the-bongo-club-2027-01-02",
   "addedAt": 1797504920836,
   "updatedAt": 1797504920836
- },
- {
-  "id": "p-the-loft-wien-2027-01-02",
-  "club": "the-loft-wien",
-  "date": "2027-01-02",
-  "time": "ab 21:30",
-  "title": "2000s & 2010s Club - Retroparty im The Loft",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602752",
-  "url": "https://www.technoairlines.com/event/2000s-2010s-club-retroparty-im-the-loft-the-loft-2027-01-02",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-la-cheetah-club-glasgow-2027-01-03",
@@ -530,26 +498,6 @@
   "updatedAt": 1797505303220
  },
  {
-  "id": "p-das-werk-wien-2027-01-08",
-  "club": "das-werk-wien",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "HERZFREQUENZ: RESIDENT FLINTA* SHOWCASE",
-  "djs": [
-   "Crystal O",
-   "Joey",
-   "DJ Wolle",
-   "DORAH",
-   "keha"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607718",
-  "url": "https://www.technoairlines.com/event/herzfrequenz-resident-flinta-showcase-das-werk-2027-01-08",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798455163690
- },
- {
   "id": "p-das-zimmer-mannheim-2027-01-08",
   "club": "das-zimmer-mannheim",
   "date": "2027-01-08",
@@ -722,26 +670,6 @@
   "ticketUrl": "https://ra.co/events/2564993",
   "url": "https://www.technoairlines.com/event/syztemiq-v-0-tba-2027-01-08",
   "addedAt": 1797591352831,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-prst-wien-2027-01-08",
-  "club": "prst-wien",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "PARK IT HERE",
-  "djs": [
-   "SKALAH (UK)",
-   "Co Bra",
-   "CHERCHES",
-   "KEEO.FM",
-   "Paul Mile"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607817",
-  "url": "https://www.technoairlines.com/event/park-it-here-prst-2027-01-08",
-  "addedAt": 1797591055369,
   "updatedAt": 1798023364839
  },
  {
@@ -1279,20 +1207,6 @@
   "updatedAt": 1797504786683
  },
  {
-  "id": "p-the-loft-wien-2027-01-09",
-  "club": "the-loft-wien",
-  "date": "2027-01-09",
-  "time": "ab 21:30",
-  "title": "90ies & 2000s Club - Retroparty im The Loft",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2603221",
-  "url": "https://www.technoairlines.com/event/90ies-2000s-club-retroparty-im-the-loft-the-loft-2027-01-09",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-the-white-hotel-salford-2027-01-09",
   "club": "the-white-hotel-salford",
   "date": "2027-01-09",
@@ -1639,43 +1553,6 @@
   "updatedAt": 1798368628728
  },
  {
-  "id": "p-o-der-klub-wien-2027-01-15",
-  "club": "o-der-klub-wien",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "SIGNAL presents Klangkarussell",
-  "djs": [
-   "Klangkarussell"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2556649",
-  "url": "https://www.technoairlines.com/event/signal-presents-klangkarussell-o-der-klub-2027-01-15",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-prst-wien-2027-01-15",
-  "club": "prst-wien",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "Paradies Garten with James Creed (The Ghost) - PRST",
-  "djs": [
-   "Izy (AT)",
-   "LUCA.",
-   "Isi",
-   "Dorian Mast",
-   "Da Vid",
-   "Alice (IT)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2605397",
-  "url": "https://www.technoairlines.com/event/paradies-garten-with-james-creed-the-ghost-prst-prst-2027-01-15",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-recyclart-brussel-2027-01-15",
   "club": "recyclart-brussel",
   "date": "2027-01-15",
@@ -1791,24 +1668,6 @@
   "url": "https://ra.co/events/2544027",
   "addedAt": 1797591407712,
   "updatedAt": 1798628018517
- },
- {
-  "id": "p-the-loft-wien-2027-01-15",
-  "club": "the-loft-wien",
-  "date": "2027-01-15",
-  "time": "ab 23:00",
-  "title": "BUSY ACTION: HART AM LIMIT !!!",
-  "djs": [
-   "KATANA",
-   "Distortina",
-   "DJ Warzone"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2607813",
-  "url": "https://www.technoairlines.com/event/busy-action-hart-am-limit-the-loft-2027-01-15",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-akvarium-klub-budapest-2027-01-16",
@@ -2014,22 +1873,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-grelle-forelle-wien-2027-01-16",
-  "club": "grelle-forelle-wien",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "Contrast presents: The Return Of Noisia",
-  "djs": [
-   "Noisia"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2585333",
-  "url": "https://www.technoairlines.com/event/contrast-presents-the-return-of-noisia-grelle-forelle-2027-01-16",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-gut-level-sheffield-2027-01-16",
   "club": "gut-level-sheffield",
   "date": "2027-01-16",
@@ -2166,23 +2009,6 @@
   "updatedAt": 1797504948880
  },
  {
-  "id": "p-prst-wien-2027-01-16",
-  "club": "prst-wien",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "BACKROOM invites Vitess (Paris), Vienna",
-  "djs": [
-   "Vitess",
-   "SUE (AT)"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608732",
-  "url": "https://www.technoairlines.com/event/backroom-invites-vitess-paris-vienna-prst-2027-01-16",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-sneaky-pete-s-edinburgh-2027-01-16",
   "club": "sneaky-pete-s-edinburgh",
   "date": "2027-01-16",
@@ -2312,20 +2138,6 @@
   "url": "https://www.technoairlines.com/event/colours-14-jahre-klanglos-olea-und-mehr-tanzhaus-west-2027-01-16",
   "addedAt": 1797504731451,
   "updatedAt": 1797504731451
- },
- {
-  "id": "p-the-loft-wien-2027-01-16",
-  "club": "the-loft-wien",
-  "date": "2027-01-16",
-  "time": "ab 21:30",
-  "title": "2000s & 2010s Club - Retroparty",
-  "djs": [],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610691",
-  "url": "https://www.technoairlines.com/event/2000s-2010s-club-retroparty-the-loft-2027-01-16",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-the-white-hotel-salford-2027-01-16",
@@ -2653,26 +2465,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-flucc-wien-2027-01-22",
-  "club": "flucc-wien",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "ALERT[A]",
-  "djs": [
-   "Isabel Soto",
-   "Eminelli",
-   "ninon.",
-   "PAUNA",
-   "VOLTMARIE"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2599446",
-  "url": "https://www.technoairlines.com/event/alerta-flucc-2027-01-22",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-forge-club-bukarest-2027-01-22",
   "club": "forge-club-bukarest",
   "date": "2027-01-22",
@@ -2813,22 +2605,6 @@
   "ticketUrl": "https://ra.co/events/2599412",
   "url": "https://www.technoairlines.com/event/club-x-silk-le-sucre-2027-01-22",
   "addedAt": 1797591455583,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-prater-dome-wien-2027-01-22",
-  "club": "prater-dome-wien",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "Triple A Events presents Access Another Atmosphere",
-  "djs": [
-   "Andrew Rayel"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2602083",
-  "url": "https://www.technoairlines.com/event/triple-a-events-presents-access-another-atmosphere-prater-dome-2027-01-22",
-  "addedAt": 1797591055369,
   "updatedAt": 1798023364839
  },
  {
@@ -3376,22 +3152,6 @@
   "updatedAt": 1797504786683
  },
  {
-  "id": "p-the-loft-wien-2027-01-23",
-  "club": "the-loft-wien",
-  "date": "2027-01-23",
-  "time": "ab 21:30",
-  "title": "90ies & 2000s Club - Retropartyvienna",
-  "djs": [
-   "Clark"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2612141",
-  "url": "https://www.technoairlines.com/event/90ies-2000s-club-retropartyvienna-the-loft-2027-01-23",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-the-white-hotel-salford-2027-01-23",
   "club": "the-white-hotel-salford",
   "date": "2027-01-23",
@@ -3799,31 +3559,6 @@
   "updatedAt": 1798023364839
  },
  {
-  "id": "p-grelle-forelle-wien-2027-01-29",
-  "club": "grelle-forelle-wien",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "MAHLWERK: Supergloss & DJ Hyperdrive",
-  "djs": [
-   "Supergloss",
-   "DJ Hyperdrive",
-   "maro",
-   "Max Wagner",
-   "GOLDI (AT)",
-   "Kat Ze",
-   "Crystal O",
-   "Joey",
-   "DJ Wolle",
-   "YØNDER"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2579815",
-  "url": "https://www.technoairlines.com/event/mahlwerk-supergloss-dj-hyperdrive-grelle-forelle-2027-01-29",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-hidden-manchester-2027-01-29",
   "club": "hidden-manchester",
   "date": "2027-01-29",
@@ -3915,22 +3650,6 @@
   "url": "https://www.technoairlines.com/event/patrick-topping-3-hour-extended-set-lab11-2027-01-29",
   "addedAt": 1797505018241,
   "updatedAt": 1798628018517
- },
- {
-  "id": "p-o-der-klub-wien-2027-01-29",
-  "club": "o-der-klub-wien",
-  "date": "2027-01-29",
-  "time": "ab 23:00",
-  "title": "SIGNAL presents Charlie Sparks",
-  "djs": [
-   "Charlie Sparks"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2577413",
-  "url": "https://www.technoairlines.com/event/signal-presents-charlie-sparks-o-der-klub-2027-01-29",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-peti-kupe-zagreb-2027-01-29",
@@ -4309,22 +4028,6 @@
   "updatedAt": 1797505081711
  },
  {
-  "id": "p-flex-wien-2027-01-30",
-  "club": "flex-wien",
-  "date": "2027-01-30",
-  "time": "ab 23:00",
-  "title": "Drum & Bassick pres. Tantrum Desire & Ekko & Sidetrack",
-  "djs": [
-   "Tantrum Desire"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2603159",
-  "url": "https://www.technoairlines.com/event/drum-bassick-pres-tantrum-desire-ekko-sidetrack-flex-2027-01-30",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
- },
- {
   "id": "p-fuse-brussel-2027-01-30",
   "club": "fuse-brussel",
   "date": "2027-01-30",
@@ -4512,23 +4215,6 @@
   "url": "https://www.technoairlines.com/event/clubnight-schleuse-eins-schick-standort-open-ground-2027-01-30",
   "addedAt": 1797505191582,
   "updatedAt": 1797505191582
- },
- {
-  "id": "p-sass-music-club-wien-2027-01-30",
-  "club": "sass-music-club-wien",
-  "date": "2027-01-30",
-  "time": "ab 23:00",
-  "title": "Zyklop: First Spin! with Gibs, Jesus&Genius and Kormos",
-  "djs": [
-   "Gibs (ID)",
-   "Kormos"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2601967",
-  "url": "https://www.technoairlines.com/event/zyklop-first-spin-with-gibs-jesusgenius-and-kormos-sass-music-club-2027-01-30",
-  "addedAt": 1797591055369,
-  "updatedAt": 1798023364839
  },
  {
   "id": "p-stage-radio-manchester-2027-01-30",
@@ -4950,28 +4636,6 @@
   "ticketUrl": "https://ra.co/events/2606027",
   "url": "https://www.technoairlines.com/event/gare-weekender-gare-porto-2027-02-05",
   "addedAt": 1797591511558,
-  "updatedAt": 1798023364839
- },
- {
-  "id": "p-grelle-forelle-wien-2027-02-05",
-  "club": "grelle-forelle-wien",
-  "date": "2027-02-05",
-  "time": "ab 23:00",
-  "title": "PUSH",
-  "djs": [
-   "GiGi FM",
-   "Mischa Beton",
-   "KAROLINA",
-   "Gydah",
-   "Malounadou",
-   "TONKS",
-   "WO.IZZY"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2608018",
-  "url": "https://www.technoairlines.com/event/push-grelle-forelle-2027-02-05",
-  "addedAt": 1797591055369,
   "updatedAt": 1798023364839
  },
  {
@@ -6789,201 +6453,6 @@
   "priceMin": 24.99,
   "ticketUrl": "https://shotgun.live/fr/events/boilerroom-lille-2",
   "url": "https://shotgun.live/fr/events/boilerroom-lille-2",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-sass-music-club-wien-2027-01-02",
-  "club": "sass-music-club-wien",
-  "date": "2027-01-02",
-  "time": "ab 23:00",
-  "title": "selektion 001",
-  "djs": [
-   "Frau Hofmann",
-   "TSODOR"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613508",
-  "url": "https://www.technoairlines.com/event/selektion-001-sass-music-club-2027-01-02",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-sass-music-club-wien-2027-01-03",
-  "club": "sass-music-club-wien",
-  "date": "2027-01-03",
-  "time": "ab 06:00",
-  "title": "Morgengymnastik with Malex, Elias Vo",
-  "djs": [
-   "Malek _"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613509",
-  "url": "https://www.technoairlines.com/event/morgengymnastik-with-malex-elias-vo-sass-music-club-2027-01-03",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-sass-music-club-wien-2027-01-07",
-  "club": "sass-music-club-wien",
-  "date": "2027-01-07",
-  "time": "ab 23:00",
-  "title": "Fabiano's Birthday Bash",
-  "djs": [
-   "Fabiano José",
-   "Artemuse"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613512",
-  "url": "https://www.technoairlines.com/event/fabianos-birthday-bash-sass-music-club-2027-01-07",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-sass-music-club-wien-2027-01-08",
-  "club": "sass-music-club-wien",
-  "date": "2027-01-08",
-  "time": "ab 23:00",
-  "title": "selektion 003",
-  "djs": [
-   "Mareia",
-   "Weise"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613514",
-  "url": "https://www.technoairlines.com/event/selektion-002-sass-music-club-2027-01-08",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798455163690
- },
- {
-  "id": "p-flucc-wien-2027-01-09",
-  "club": "flucc-wien",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "DISSONANCE",
-  "djs": [
-   "Gerald VDH",
-   "Violetta",
-   "Farbod",
-   "Albin Brezlan",
-   "ADAM19"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614179",
-  "url": "https://www.technoairlines.com/event/dissonance-flucc-2027-01-09",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-sass-music-club-wien-2027-01-09",
-  "club": "sass-music-club-wien",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "Romantica x Sass",
-  "djs": [
-   "Femcat",
-   "Jorkes",
-   "Nick Hanzo"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613517",
-  "url": "https://www.technoairlines.com/event/romantica-x-sass-sass-music-club-2027-01-09",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-sass-music-club-wien-2027-01-10",
-  "club": "sass-music-club-wien",
-  "date": "2027-01-10",
-  "time": "ab 06:00",
-  "title": "Morgengymnastik with Apua, Felix Rupprecht",
-  "djs": [
-   "Apua",
-   "Felix Rupprecht"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2613519",
-  "url": "https://www.technoairlines.com/event/morgengymnastik-with-apua-felix-rupprecht-sass-music-club-2027-01-10",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-flucc-wien-2027-01-16",
-  "club": "flucc-wien",
-  "date": "2027-01-16",
-  "time": "ab 23:00",
-  "title": "SCHLACHTHAUS with KUSS",
-  "djs": [
-   "KUSS",
-   "Alhena_",
-   "MELIMEKO",
-   "PSMT"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614294",
-  "url": "https://www.technoairlines.com/event/schlachthaus-with-kuss-flucc-2027-01-16",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-prst-wien-2027-02-05",
-  "club": "prst-wien",
-  "date": "2027-02-05",
-  "time": "ab 23:00",
-  "title": "REDIVIDER pres. Paquita Gordon",
-  "djs": [
-   "Paquita Gordon",
-   "Felix Rupprecht",
-   "DREYA"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2614697",
-  "url": "https://www.technoairlines.com/event/redivider-pres-paquita-gordon-prst-2027-02-05",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-o-der-klub-wien-2027-02-12",
-  "club": "o-der-klub-wien",
-  "date": "2027-02-12",
-  "time": "ab 23:00",
-  "title": "SIGNAL presents Schrotthagen",
-  "djs": [
-   "Schrotthagen"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2582680",
-  "url": "https://www.technoairlines.com/event/signal-presents-schrotthagen-o-der-klub-2027-02-12",
-  "addedAt": 1798023084487,
-  "updatedAt": 1798023084487
- },
- {
-  "id": "p-prst-wien-2027-02-13",
-  "club": "prst-wien",
-  "date": "2027-02-13",
-  "time": "ab 23:00",
-  "title": "TECHNO IN DER STRASSE with DLV [misguided]",
-  "djs": [
-   "DLV",
-   "Albin Brezlan",
-   "Dana Melissa",
-   "Huebl",
-   "Telicho"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2611734",
-  "url": "https://www.technoairlines.com/event/techno-in-der-strasse-with-dlv-misguided-prst-2027-02-13",
   "addedAt": 1798023084487,
   "updatedAt": 1798023084487
  },
@@ -9108,39 +8577,6 @@
   "updatedAt": 1798109577670
  },
  {
-  "id": "p-sass-music-club-wien-2027-01-05",
-  "club": "sass-music-club-wien",
-  "date": "2027-01-05",
-  "time": "ab 23:00",
-  "title": "selektion 002",
-  "djs": [
-   "brÅk"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615690",
-  "url": "https://www.technoairlines.com/event/selektion-002-sass-music-club-2027-01-05",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
-  "id": "p-sass-music-club-wien-2027-01-06",
-  "club": "sass-music-club-wien",
-  "date": "2027-01-06",
-  "time": "ab 23:00",
-  "title": "Morgengymnastik Spezial with Klanggerecht",
-  "djs": [
-   "NooK",
-   "TONKS"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2615695",
-  "url": "https://www.technoairlines.com/event/morgengymnastik-spezial-with-klanggerecht-sass-music-club-2027-01-06",
-  "addedAt": 1798109577670,
-  "updatedAt": 1798109577670
- },
- {
   "id": "p-rodeo-klub-budapest-2027-01-16",
   "club": "rodeo-klub-budapest",
   "date": "2027-01-16",
@@ -9816,25 +9252,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2613594",
   "url": "https://www.technoairlines.com/event/elastica-anthony-rother-%e2%9d%9a-inga-%e2%9d%9a-rolanas-%e2%9d%9a-mantas-t-x-ement-elastica-2027-02-19",
-  "addedAt": 1798195769578,
-  "updatedAt": 1798195769578
- },
- {
-  "id": "p-grelle-forelle-wien-2027-01-09",
-  "club": "grelle-forelle-wien",
-  "date": "2027-01-09",
-  "time": "ab 23:00",
-  "title": "KLANG909 with Morgan Seatree + Vagabund",
-  "djs": [
-   "Morgan Seatree",
-   "Vagabund",
-   "WO.IZZY",
-   "KORKI"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2616189",
-  "url": "https://www.technoairlines.com/event/klang909-with-morgan-seatree-vagabund-grelle-forelle-2027-01-09",
   "addedAt": 1798195769578,
   "updatedAt": 1798195769578
  },
@@ -10677,72 +10094,6 @@
   "updatedAt": 1798455163690
  },
  {
-  "id": "p-flucc-wien-2027-01-15",
-  "club": "flucc-wien",
-  "date": "2027-01-15",
-  "time": "22:00–06:00",
-  "title": "PANZERSCHOKOLADE #35",
-  "djs": [
-   "Mister Bellini",
-   "Donation",
-   "dj blackout",
-   "cave people",
-   "edith tiaf",
-   "evren",
-   "da concecao",
-   "faz",
-   "og"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2618105",
-  "url": "https://www.technoairlines.com/event/panzerschokolade-35-flucc-2027-01-15",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
- },
- {
-  "id": "p-das-werk-wien-2027-02-12",
-  "club": "das-werk-wien",
-  "date": "2027-02-12",
-  "time": "23:00–06:00",
-  "title": "HERZ33 - HERZFREQUENZ x HAUS 33",
-  "djs": [
-   "Joey",
-   "Kat Ze",
-   "Dominique Lamee",
-   "HNAS",
-   "EDNA",
-   "Crystal O"
-  ],
-  "price": "20 €",
-  "priceMin": 20,
-  "ticketUrl": "https://ra.co/events/2617852",
-  "url": "https://www.technoairlines.com/event/herz33-herzfrequenz-x-haus-33-das-werk-2027-02-12",
-  "addedAt": 1798455163690,
-  "updatedAt": 1798455163690
- },
- {
-  "id": "p-prst-wien-2027-01-09",
-  "club": "prst-wien",
-  "date": "2027-01-09",
-  "time": "23:00–06:00",
-  "title": "RED GROOVE (Social Club) with Söltmann, Adrian Tronic, Manu Script, RED GROOVE SYSTEM",
-  "djs": [
-   "Söltmann",
-   "Adrian Tronic",
-   "Manu Script",
-   "RED GROOVE SYSTEM",
-   "It's George!",
-   "Techno Ganoven"
-  ],
-  "price": "15–20 €",
-  "priceMin": 15,
-  "ticketUrl": "https://ra.co/events/2618489",
-  "url": "https://www.technoairlines.com/event/red-groove-social-club-with-soltmann-adrian-tronic-manu-script-re-prst-2027-01-09",
-  "addedAt": 1798541560985,
-  "updatedAt": 1798541560985
- },
- {
   "id": "p-la-fabriek-brussel-2027-01-15",
   "club": "la-fabriek-brussel",
   "date": "2027-01-15",
@@ -11579,22 +10930,6 @@
   "updatedAt": 1798628018517
  },
  {
-  "id": "p-grelle-forelle-wien-2027-01-22",
-  "club": "grelle-forelle-wien",
-  "date": "2027-01-22",
-  "time": "ab 23:00",
-  "title": "MIXED w/ DJ GUESTLIST",
-  "djs": [
-   "DJ Guestlist"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://www.ticketswap.com/club-tickets/mixed-w-dj-guestlist-vienna-grelle-forelle-2027-01-22-CiSUnVBfupsBsBzGvMekx",
-  "url": "https://www.technoairlines.com/event/mixed-w-dj-guestlist-grelle-forelle-2027-01-22",
-  "addedAt": 1798628018517,
-  "updatedAt": 1798628018517
- },
- {
   "id": "p-kauz-zurich-2027-01-09",
   "club": "kauz-zurich",
   "date": "2027-01-09",
@@ -12151,22 +11486,6 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2620950",
   "url": "https://www.technoairlines.com/event/wednesdance-luzztro-2027-01-02",
-  "addedAt": 1798800802213,
-  "updatedAt": 1798800802213
- },
- {
-  "id": "p-o-der-klub-wien-2027-02-26",
-  "club": "o-der-klub-wien",
-  "date": "2027-02-26",
-  "time": "ab 23:00",
-  "title": "SIGNAL presents HI-LO",
-  "djs": [
-   "HI-LO"
-  ],
-  "price": "",
-  "priceMin": null,
-  "ticketUrl": "https://ra.co/events/2610741",
-  "url": "https://www.technoairlines.com/event/signal-presents-hi-lo-o-der-klub-2027-02-26",
   "addedAt": 1798800802213,
   "updatedAt": 1798800802213
  },
@@ -45334,6 +44653,705 @@
   "priceMin": null,
   "ticketUrl": "https://ra.co/events/2613878",
   "url": "https://www.technoairlines.com/event/karottes-birthday-fridas-pier-2027-02-27",
+  "addedAt": 1798887234903,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-das-werk-wien-2027-01-02",
+  "club": "das-werk-wien",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "TECHNO OBSCENE #37",
+  "djs": [
+   "Albin Brezlan",
+   "Dana Melissa",
+   "Huebl"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603713",
+  "url": "https://www.technoairlines.com/event/techno-obscene-37-nine-o-nine-x-lsh-das-werk-wien-das-werk-2027-01-02",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-the-loft-wien-2027-01-02",
+  "club": "the-loft-wien",
+  "date": "2027-01-02",
+  "time": "ab 21:30",
+  "title": "2000s & 2010s Club - Retroparty im The Loft",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602752",
+  "url": "https://www.technoairlines.com/event/2000s-2010s-club-retroparty-im-the-loft-the-loft-2027-01-02",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-das-werk-wien-2027-01-08",
+  "club": "das-werk-wien",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "HERZFREQUENZ: RESIDENT FLINTA* SHOWCASE",
+  "djs": [
+   "Crystal O",
+   "Joey",
+   "DJ Wolle",
+   "DORAH",
+   "keha"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607718",
+  "url": "https://www.technoairlines.com/event/herzfrequenz-resident-flinta-showcase-das-werk-2027-01-08",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-prst-wien-2027-01-08",
+  "club": "prst-wien",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "PARK IT HERE",
+  "djs": [
+   "SKALAH (UK)",
+   "Co Bra",
+   "CHERCHES",
+   "KEEO.FM",
+   "Paul Mile"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607817",
+  "url": "https://www.technoairlines.com/event/park-it-here-prst-2027-01-08",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-the-loft-wien-2027-01-09",
+  "club": "the-loft-wien",
+  "date": "2027-01-09",
+  "time": "ab 21:30",
+  "title": "90ies & 2000s Club - Retroparty im The Loft",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603221",
+  "url": "https://www.technoairlines.com/event/90ies-2000s-club-retroparty-im-the-loft-the-loft-2027-01-09",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-o-der-klub-wien-2027-01-15",
+  "club": "o-der-klub-wien",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "SIGNAL presents Klangkarussell",
+  "djs": [
+   "Klangkarussell"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2556649",
+  "url": "https://www.technoairlines.com/event/signal-presents-klangkarussell-o-der-klub-2027-01-15",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-prst-wien-2027-01-15",
+  "club": "prst-wien",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "Paradies Garten with James Creed (The Ghost) - PRST",
+  "djs": [
+   "Izy (AT)",
+   "LUCA.",
+   "Isi",
+   "Dorian Mast",
+   "Da Vid",
+   "Alice (IT)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605397",
+  "url": "https://www.technoairlines.com/event/paradies-garten-with-james-creed-the-ghost-prst-prst-2027-01-15",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-the-loft-wien-2027-01-15",
+  "club": "the-loft-wien",
+  "date": "2027-01-15",
+  "time": "ab 23:00",
+  "title": "BUSY ACTION: HART AM LIMIT !!!",
+  "djs": [
+   "KATANA",
+   "Distortina",
+   "DJ Warzone"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2607813",
+  "url": "https://www.technoairlines.com/event/busy-action-hart-am-limit-the-loft-2027-01-15",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-grelle-forelle-wien-2027-01-16",
+  "club": "grelle-forelle-wien",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "Contrast presents: The Return Of Noisia",
+  "djs": [
+   "Noisia"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2585333",
+  "url": "https://www.technoairlines.com/event/contrast-presents-the-return-of-noisia-grelle-forelle-2027-01-16",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-prst-wien-2027-01-16",
+  "club": "prst-wien",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "BACKROOM invites Vitess (Paris), Vienna",
+  "djs": [
+   "Vitess",
+   "SUE (AT)"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608732",
+  "url": "https://www.technoairlines.com/event/backroom-invites-vitess-paris-vienna-prst-2027-01-16",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-the-loft-wien-2027-01-16",
+  "club": "the-loft-wien",
+  "date": "2027-01-16",
+  "time": "ab 21:30",
+  "title": "2000s & 2010s Club - Retroparty",
+  "djs": [],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610691",
+  "url": "https://www.technoairlines.com/event/2000s-2010s-club-retroparty-the-loft-2027-01-16",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-flucc-wien-2027-01-22",
+  "club": "flucc-wien",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "ALERT[A]",
+  "djs": [
+   "Isabel Soto",
+   "Eminelli",
+   "ninon.",
+   "PAUNA",
+   "VOLTMARIE"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2599446",
+  "url": "https://www.technoairlines.com/event/alerta-flucc-2027-01-22",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-prater-dome-wien-2027-01-22",
+  "club": "prater-dome-wien",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "Triple A Events presents Access Another Atmosphere",
+  "djs": [
+   "Andrew Rayel"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2602083",
+  "url": "https://www.technoairlines.com/event/triple-a-events-presents-access-another-atmosphere-prater-dome-2027-01-22",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-the-loft-wien-2027-01-23",
+  "club": "the-loft-wien",
+  "date": "2027-01-23",
+  "time": "ab 21:30",
+  "title": "90ies & 2000s Club - Retropartyvienna",
+  "djs": [
+   "Clark"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2612141",
+  "url": "https://www.technoairlines.com/event/90ies-2000s-club-retropartyvienna-the-loft-2027-01-23",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-grelle-forelle-wien-2027-01-29",
+  "club": "grelle-forelle-wien",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "MAHLWERK: Supergloss & DJ Hyperdrive",
+  "djs": [
+   "Supergloss",
+   "DJ Hyperdrive",
+   "maro",
+   "Max Wagner",
+   "GOLDI (AT)",
+   "Kat Ze",
+   "Crystal O",
+   "Joey",
+   "DJ Wolle",
+   "YØNDER"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2579815",
+  "url": "https://www.technoairlines.com/event/mahlwerk-supergloss-dj-hyperdrive-grelle-forelle-2027-01-29",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-o-der-klub-wien-2027-01-29",
+  "club": "o-der-klub-wien",
+  "date": "2027-01-29",
+  "time": "ab 23:00",
+  "title": "SIGNAL presents Charlie Sparks",
+  "djs": [
+   "Charlie Sparks"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2577413",
+  "url": "https://www.technoairlines.com/event/signal-presents-charlie-sparks-o-der-klub-2027-01-29",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-flex-wien-2027-01-30",
+  "club": "flex-wien",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Drum & Bassick pres. Tantrum Desire & Ekko & Sidetrack",
+  "djs": [
+   "Tantrum Desire"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2603159",
+  "url": "https://www.technoairlines.com/event/drum-bassick-pres-tantrum-desire-ekko-sidetrack-flex-2027-01-30",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-sass-music-club-wien-2027-01-30",
+  "club": "sass-music-club-wien",
+  "date": "2027-01-30",
+  "time": "ab 23:00",
+  "title": "Zyklop: First Spin! with Gibs, Jesus&Genius and Kormos",
+  "djs": [
+   "Gibs (ID)",
+   "Kormos"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2601967",
+  "url": "https://www.technoairlines.com/event/zyklop-first-spin-with-gibs-jesusgenius-and-kormos-sass-music-club-2027-01-30",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-grelle-forelle-wien-2027-02-05",
+  "club": "grelle-forelle-wien",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "PUSH",
+  "djs": [
+   "GiGi FM",
+   "Mischa Beton",
+   "KAROLINA",
+   "Gydah",
+   "Malounadou",
+   "TONKS",
+   "WO.IZZY"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2608018",
+  "url": "https://www.technoairlines.com/event/push-grelle-forelle-2027-02-05",
+  "addedAt": 1797591055369,
+  "updatedAt": 1798023364839
+ },
+ {
+  "id": "p-sass-music-club-wien-2027-01-02",
+  "club": "sass-music-club-wien",
+  "date": "2027-01-02",
+  "time": "ab 23:00",
+  "title": "selektion 001",
+  "djs": [
+   "Frau Hofmann",
+   "TSODOR"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613508",
+  "url": "https://www.technoairlines.com/event/selektion-001-sass-music-club-2027-01-02",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-sass-music-club-wien-2027-01-03",
+  "club": "sass-music-club-wien",
+  "date": "2027-01-03",
+  "time": "ab 06:00",
+  "title": "Morgengymnastik with Malek, Elias Vo",
+  "djs": [
+   "Malek _"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613509",
+  "url": "https://www.technoairlines.com/event/morgengymnastik-with-malex-elias-vo-sass-music-club-2027-01-03",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798887234903
+ },
+ {
+  "id": "p-sass-music-club-wien-2027-01-07",
+  "club": "sass-music-club-wien",
+  "date": "2027-01-07",
+  "time": "ab 23:00",
+  "title": "Fabiano's Birthday Bash",
+  "djs": [
+   "Fabiano José",
+   "Artemuse"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613512",
+  "url": "https://www.technoairlines.com/event/fabianos-birthday-bash-sass-music-club-2027-01-07",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-sass-music-club-wien-2027-01-08",
+  "club": "sass-music-club-wien",
+  "date": "2027-01-08",
+  "time": "ab 23:00",
+  "title": "selektion 003",
+  "djs": [
+   "Mareia",
+   "Weise"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613514",
+  "url": "https://www.technoairlines.com/event/selektion-002-sass-music-club-2027-01-08",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-flucc-wien-2027-01-09",
+  "club": "flucc-wien",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "DISSONANCE",
+  "djs": [
+   "Gerald VDH",
+   "Violetta",
+   "Farbod",
+   "Albin Brezlan",
+   "ADAM19"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614179",
+  "url": "https://www.technoairlines.com/event/dissonance-flucc-2027-01-09",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-sass-music-club-wien-2027-01-09",
+  "club": "sass-music-club-wien",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "Romantica x Sass",
+  "djs": [
+   "Femcat",
+   "Jorkes",
+   "Nick Hanzo"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613517",
+  "url": "https://www.technoairlines.com/event/romantica-x-sass-sass-music-club-2027-01-09",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-sass-music-club-wien-2027-01-10",
+  "club": "sass-music-club-wien",
+  "date": "2027-01-10",
+  "time": "ab 06:00",
+  "title": "Morgengymnastik with Apua, Felix Rupprecht",
+  "djs": [
+   "Apua",
+   "Felix Rupprecht"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2613519",
+  "url": "https://www.technoairlines.com/event/morgengymnastik-with-apua-felix-rupprecht-sass-music-club-2027-01-10",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-flucc-wien-2027-01-16",
+  "club": "flucc-wien",
+  "date": "2027-01-16",
+  "time": "ab 23:00",
+  "title": "SCHLACHTHAUS with KUSS",
+  "djs": [
+   "KUSS",
+   "Alhena_",
+   "MELIMEKO",
+   "PSMT"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614294",
+  "url": "https://www.technoairlines.com/event/schlachthaus-with-kuss-flucc-2027-01-16",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-prst-wien-2027-02-05",
+  "club": "prst-wien",
+  "date": "2027-02-05",
+  "time": "ab 23:00",
+  "title": "REDIVIDER pres. Paquita Gordon",
+  "djs": [
+   "Paquita Gordon",
+   "Felix Rupprecht",
+   "DREYA"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2614697",
+  "url": "https://www.technoairlines.com/event/redivider-pres-paquita-gordon-prst-2027-02-05",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-o-der-klub-wien-2027-02-12",
+  "club": "o-der-klub-wien",
+  "date": "2027-02-12",
+  "time": "ab 23:00",
+  "title": "SIGNAL presents Schrotthagen",
+  "djs": [
+   "Schrotthagen"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2582680",
+  "url": "https://www.technoairlines.com/event/signal-presents-schrotthagen-o-der-klub-2027-02-12",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-prst-wien-2027-02-13",
+  "club": "prst-wien",
+  "date": "2027-02-13",
+  "time": "ab 23:00",
+  "title": "TECHNO IN DER STRASSE with DLV [misguided]",
+  "djs": [
+   "DLV",
+   "Albin Brezlan",
+   "Dana Melissa",
+   "Huebl",
+   "Telicho"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2611734",
+  "url": "https://www.technoairlines.com/event/techno-in-der-strasse-with-dlv-misguided-prst-2027-02-13",
+  "addedAt": 1798023084487,
+  "updatedAt": 1798023084487
+ },
+ {
+  "id": "p-sass-music-club-wien-2027-01-05",
+  "club": "sass-music-club-wien",
+  "date": "2027-01-05",
+  "time": "ab 23:00",
+  "title": "selektion 002",
+  "djs": [
+   "brÅk"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615690",
+  "url": "https://www.technoairlines.com/event/selektion-002-sass-music-club-2027-01-05",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-sass-music-club-wien-2027-01-06",
+  "club": "sass-music-club-wien",
+  "date": "2027-01-06",
+  "time": "ab 23:00",
+  "title": "Morgengymnastik Spezial with Klanggerecht",
+  "djs": [
+   "NooK",
+   "TONKS"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2615695",
+  "url": "https://www.technoairlines.com/event/morgengymnastik-spezial-with-klanggerecht-sass-music-club-2027-01-06",
+  "addedAt": 1798109577670,
+  "updatedAt": 1798109577670
+ },
+ {
+  "id": "p-grelle-forelle-wien-2027-01-09",
+  "club": "grelle-forelle-wien",
+  "date": "2027-01-09",
+  "time": "ab 23:00",
+  "title": "KLANG909 with Morgan Seatree + Vagabund",
+  "djs": [
+   "Morgan Seatree",
+   "Vagabund",
+   "WO.IZZY",
+   "KORKI"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2616189",
+  "url": "https://www.technoairlines.com/event/klang909-with-morgan-seatree-vagabund-grelle-forelle-2027-01-09",
+  "addedAt": 1798195769578,
+  "updatedAt": 1798195769578
+ },
+ {
+  "id": "p-flucc-wien-2027-01-15",
+  "club": "flucc-wien",
+  "date": "2027-01-15",
+  "time": "22:00–06:00",
+  "title": "PANZERSCHOKOLADE #35",
+  "djs": [
+   "Mister Bellini",
+   "Donation",
+   "dj blackout",
+   "cave people",
+   "edith tiaf",
+   "evren",
+   "da concecao",
+   "faz",
+   "og"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2618105",
+  "url": "https://www.technoairlines.com/event/panzerschokolade-35-flucc-2027-01-15",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-das-werk-wien-2027-02-12",
+  "club": "das-werk-wien",
+  "date": "2027-02-12",
+  "time": "23:00–06:00",
+  "title": "HERZ33 - HERZFREQUENZ x HAUS 33",
+  "djs": [
+   "Joey",
+   "Kat Ze",
+   "Dominique Lamee",
+   "HNAS",
+   "EDNA",
+   "Crystal O"
+  ],
+  "price": "20 €",
+  "priceMin": 20,
+  "ticketUrl": "https://ra.co/events/2617852",
+  "url": "https://www.technoairlines.com/event/herz33-herzfrequenz-x-haus-33-das-werk-2027-02-12",
+  "addedAt": 1798455163690,
+  "updatedAt": 1798455163690
+ },
+ {
+  "id": "p-prst-wien-2027-01-09",
+  "club": "prst-wien",
+  "date": "2027-01-09",
+  "time": "23:00–06:00",
+  "title": "RED GROOVE (Social Club) with Söltmann, Adrian Tronic, Manu Script, RED GROOVE SYSTEM",
+  "djs": [
+   "Söltmann",
+   "Adrian Tronic",
+   "Manu Script",
+   "RED GROOVE SYSTEM",
+   "It's George!",
+   "Techno Ganoven"
+  ],
+  "price": "15–20 €",
+  "priceMin": 15,
+  "ticketUrl": "https://ra.co/events/2618489",
+  "url": "https://www.technoairlines.com/event/red-groove-social-club-with-soltmann-adrian-tronic-manu-script-re-prst-2027-01-09",
+  "addedAt": 1798541560985,
+  "updatedAt": 1798541560985
+ },
+ {
+  "id": "p-grelle-forelle-wien-2027-01-22",
+  "club": "grelle-forelle-wien",
+  "date": "2027-01-22",
+  "time": "ab 23:00",
+  "title": "MIXED w/ DJ GUESTLIST",
+  "djs": [
+   "DJ Guestlist"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://www.ticketswap.com/club-tickets/mixed-w-dj-guestlist-vienna-grelle-forelle-2027-01-22-CiSUnVBfupsBsBzGvMekx",
+  "url": "https://www.technoairlines.com/event/mixed-w-dj-guestlist-grelle-forelle-2027-01-22",
+  "addedAt": 1798628018517,
+  "updatedAt": 1798628018517
+ },
+ {
+  "id": "p-o-der-klub-wien-2027-02-26",
+  "club": "o-der-klub-wien",
+  "date": "2027-02-26",
+  "time": "ab 23:00",
+  "title": "SIGNAL presents HI-LO",
+  "djs": [
+   "HI-LO"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2610741",
+  "url": "https://www.technoairlines.com/event/signal-presents-hi-lo-o-der-klub-2027-02-26",
+  "addedAt": 1798800802213,
+  "updatedAt": 1798800802213
+ },
+ {
+  "id": "p-grelle-forelle-wien-2027-02-27",
+  "club": "grelle-forelle-wien",
+  "date": "2027-02-27",
+  "time": "ab 23:00",
+  "title": "Zuckerwatt pres. Laurent Garnier - < Grelle Forelle",
+  "djs": [
+   "Laurent Garnier",
+   "Fabian Hofer",
+   "Crazy Sonic"
+  ],
+  "price": "",
+  "priceMin": null,
+  "ticketUrl": "https://ra.co/events/2605381",
+  "url": "https://www.technoairlines.com/event/zuckerwatt-pres-laurent-garnier-grelle-forelle-grelle-forelle-2027-02-27",
   "addedAt": 1798887234903,
   "updatedAt": 1798887234903
  }
